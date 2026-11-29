@@ -7,7 +7,7 @@ decisions. Every school adds its bonuses to one national spirit, the
 - 48 schools across six decision categories: country, warfare, army, agency, air and naval.
 - Most schools have 5 levels. Reliability and Secureness have 3, and Ecologist has 2.
 - Five difficulty modes: Easy, Normal, Realistic, Cheats and Cheats max level.
-- Only player countries get the spirit. AI countries never do.
+- Only player countries can take the schools and get the spirit. AI countries never do.
 - Text in English, French, German, Polish, Russian and Spanish.
 
 ## Install
