@@ -1,6 +1,10 @@
 on_actions = {
 	on_startup = {
 		effect = {
+			# Institute of National Leadership: every country gets the spirit, all values at 0
+			every_country = {
+				leaders_school_init_institute = yes
+			}
 			every_possible_country = {
 				limit = {
 					is_ai = no

@@ -1,0 +1,229 @@
+# Institute of National Leadership
+# One national spirit that holds every Schools for Leaders bonus.
+# Each value is a country variable set by the leaders_school_grant_* scripted effects.
+
+leaders_school_institute_of_national_leadership = {
+	icon = GFX_idea_generic_research_bonus
+	enable = { always = yes }
+
+	# engineer
+	production_speed_buildings_factor = leaders_school_production_speed_buildings_factor
+	industry_repair_factor = leaders_school_industry_repair_factor
+
+	# ecologist
+	consumer_goods_factor = leaders_school_consumer_goods_factor
+
+	# compactness
+	global_building_slots_factor = leaders_school_global_building_slots_factor
+
+	# productivity
+	industrial_capacity_dockyard = leaders_school_industrial_capacity_dockyard
+	industrial_capacity_factory = leaders_school_industrial_capacity_factory
+
+	# oil_magnate
+	base_fuel_gain_factor = leaders_school_base_fuel_gain_factor
+	max_fuel_factor = leaders_school_max_fuel_factor
+
+	# scientist
+	research_speed_factor = leaders_school_research_speed_factor
+
+	# endurance
+	surrender_limit = leaders_school_surrender_limit
+	max_surrender_limit_offset = leaders_school_max_surrender_limit_offset
+
+	# persuasiveness
+	political_power_factor = leaders_school_political_power_factor
+	political_power_gain = leaders_school_political_power_gain
+
+	# reliability
+	stability_weekly = leaders_school_stability_weekly
+
+	# secureness
+	war_support_weekly = leaders_school_war_support_weekly
+
+	# warmonger
+	justify_war_goal_time = leaders_school_justify_war_goal_time
+
+	# helper
+	send_volunteer_factor = leaders_school_send_volunteer_factor
+	air_volunteer_cap = leaders_school_air_volunteer_cap
+	send_volunteer_size = leaders_school_send_volunteer_size
+
+	# fertility
+	monthly_population = leaders_school_monthly_population
+
+	# scavenger
+	equipment_capture = leaders_school_equipment_capture
+
+	# inventor
+	equipment_upgrade_xp_cost = leaders_school_equipment_upgrade_xp_cost
+
+	# commander
+	command_power_gain_mult = leaders_school_command_power_gain_mult
+	max_command_power_mult = leaders_school_max_command_power_mult
+
+	# recruiter
+	conscription = leaders_school_conscription
+	weekly_manpower = leaders_school_weekly_manpower
+
+	# puppet_master
+	puppet_cost_factor = leaders_school_puppet_cost_factor
+	subjects_autonomy_gain = leaders_school_subjects_autonomy_gain
+	autonomy_gain = leaders_school_autonomy_gain
+
+	# specialization_focus
+	special_forces_cap = leaders_school_special_forces_cap
+	special_forces_out_of_supply_factor = leaders_school_special_forces_out_of_supply_factor
+	special_forces_training_time_factor = leaders_school_special_forces_training_time_factor
+
+	# adaptability
+	attrition = leaders_school_attrition
+	terrain_penalty_reduction = leaders_school_terrain_penalty_reduction
+	winter_attrition_factor = leaders_school_winter_attrition_factor
+	heat_attrition_factor = leaders_school_heat_attrition_factor
+
+	# land_air_education
+	air_superiority_bonus_in_combat = leaders_school_air_superiority_bonus_in_combat
+	cas_damage_reduction = leaders_school_cas_damage_reduction
+
+	# aggressiveness
+	army_attack_factor = leaders_school_army_attack_factor
+	breakthrough_factor = leaders_school_breakthrough_factor
+	army_speed_factor = leaders_school_army_speed_factor
+
+	# defensiveness
+	army_defence_factor = leaders_school_army_defence_factor
+	dig_in_speed_factor = leaders_school_dig_in_speed_factor
+	max_dig_in_factor = leaders_school_max_dig_in_factor
+
+	# homeland_knowledge
+	army_core_attack_factor = leaders_school_army_core_attack_factor
+	army_core_defence_factor = leaders_school_army_core_defence_factor
+
+	# army_psychology
+	army_morale_factor = leaders_school_army_morale_factor
+	land_reinforce_rate = leaders_school_land_reinforce_rate
+	army_org_regain = leaders_school_army_org_regain
+
+	# army_trainer
+	experience_loss_factor = leaders_school_experience_loss_factor
+	minimum_training_level = leaders_school_minimum_training_level
+	experience_gain_army = leaders_school_experience_gain_army
+	experience_gain_air = leaders_school_experience_gain_air
+	experience_gain_navy = leaders_school_experience_gain_navy
+
+	# anti_separatism
+	compliance_growth = leaders_school_compliance_growth
+	required_garrison_factor = leaders_school_required_garrison_factor
+	resistance_growth = leaders_school_resistance_growth
+	starting_compliance = leaders_school_starting_compliance
+
+	# supplier
+	supply_factor = leaders_school_supply_factor
+	supply_node_range = leaders_school_supply_node_range
+	truck_attrition_factor = leaders_school_truck_attrition_factor
+
+	# agents_quantity
+	agency_upgrade_time = leaders_school_agency_upgrade_time
+	new_operative_slot_bonus = leaders_school_new_operative_slot_bonus
+	operative_slot = leaders_school_operative_slot
+
+	# iron_curtain
+	airforce_intel_to_others = leaders_school_airforce_intel_to_others
+	civilian_intel_to_others = leaders_school_civilian_intel_to_others
+	navy_intel_to_others = leaders_school_navy_intel_to_others
+
+	# cryptography
+	decryption_factor = leaders_school_decryption_factor
+	encryption_factor = leaders_school_encryption_factor
+
+	# counter_agency
+	enemy_operative_detection_chance_factor = leaders_school_enemy_operative_detection_chance_factor
+	foreign_subversive_activites = leaders_school_foreign_subversive_activites
+
+	# agents_training
+	intel_network_gain_factor = leaders_school_intel_network_gain_factor
+	own_operative_capture_chance_factor = leaders_school_own_operative_capture_chance_factor
+	own_operative_detection_chance_factor = leaders_school_own_operative_detection_chance_factor
+	own_operative_harmed_time_factor = leaders_school_own_operative_harmed_time_factor
+
+	# operations_quality
+	operation_cost = leaders_school_operation_cost
+	operation_outcome = leaders_school_operation_outcome
+
+	# quality_mining
+	local_resources_factor = leaders_school_local_resources_factor
+	min_export = leaders_school_min_export
+
+	# amphibious
+	amphibious_invasion = leaders_school_amphibious_invasion
+	amphibious_invasion_defence = leaders_school_amphibious_invasion_defence
+	invasion_preparation = leaders_school_invasion_preparation
+	naval_invasion_capacity = leaders_school_naval_invasion_capacity
+	naval_invasion_penalty = leaders_school_naval_invasion_penalty
+
+	# flying_carefulness
+	air_escort_efficiency = leaders_school_air_escort_efficiency
+	air_accidents_factor = leaders_school_air_accidents_factor
+	air_night_penalty = leaders_school_air_night_penalty
+	air_weather_penalty = leaders_school_air_weather_penalty
+
+	# aviation_alloy
+	air_defence_factor = leaders_school_air_defence_factor
+	air_agility_factor = leaders_school_air_agility_factor
+	air_detection = leaders_school_air_detection
+
+	# avgas_efficiency
+	air_fuel_consumption_factor = leaders_school_air_fuel_consumption_factor
+	air_maximum_speed_factor = leaders_school_air_maximum_speed_factor
+	air_range_factor = leaders_school_air_range_factor
+
+	# bomber_precision
+	air_bombing_targetting = leaders_school_air_bombing_targetting
+	air_strategic_bomber_bombing_factor = leaders_school_air_strategic_bomber_bombing_factor
+	air_strategic_bomber_night_penalty = leaders_school_air_strategic_bomber_night_penalty
+	strategic_bomb_visibility = leaders_school_strategic_bomb_visibility
+
+	# navy_engineers
+	critical_receive_chance = leaders_school_critical_receive_chance
+	naval_accidents_chance = leaders_school_naval_accidents_chance
+	naval_attrition = leaders_school_naval_attrition
+
+	# convoys_practicality
+	transport_capacity = leaders_school_transport_capacity
+	convoy_retreat_speed = leaders_school_convoy_retreat_speed
+	convoy_escort_efficiency = leaders_school_convoy_escort_efficiency
+
+	# consolidated_fleet
+	naval_defense_factor = leaders_school_naval_defense_factor
+	naval_morale_factor = leaders_school_naval_morale_factor
+	naval_coordination = leaders_school_naval_coordination
+
+	# floating_airport
+	carrier_capacity_penalty_reduction = leaders_school_carrier_capacity_penalty_reduction
+	sortie_efficiency = leaders_school_sortie_efficiency
+	navy_carrier_air_agility_factor = leaders_school_navy_carrier_air_agility_factor
+	navy_carrier_air_attack_factor = leaders_school_navy_carrier_air_attack_factor
+	navy_carrier_air_targetting_factor = leaders_school_navy_carrier_air_targetting_factor
+
+	# mine_usage
+	mines_planting_by_fleets_factor = leaders_school_mines_planting_by_fleets_factor
+	mines_sweeping_by_fleets_factor = leaders_school_mines_sweeping_by_fleets_factor
+	mines_planting_by_air_factor = leaders_school_mines_planting_by_air_factor
+	mines_sweeping_by_air_factor = leaders_school_mines_sweeping_by_air_factor
+
+	# fleets_diligence
+	# naval_accidents_chance is shared, see navy_engineers
+	naval_retreat_speed = leaders_school_naval_retreat_speed
+	# convoy_retreat_speed is shared, see convoys_practicality
+	sub_retreat_speed = leaders_school_sub_retreat_speed
+
+	# promptitude
+	refit_speed = leaders_school_refit_speed
+	repair_speed_factor = leaders_school_repair_speed_factor
+	naval_speed_factor = leaders_school_naval_speed_factor
+
+	# scrapping
+	equipment_conversion_speed = leaders_school_equipment_conversion_speed
+	production_lack_of_resource_penalty_factor = leaders_school_production_lack_of_resource_penalty_factor
+}
