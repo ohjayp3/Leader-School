@@ -719,11 +719,11 @@ ROOT = {
 
 		available = {
 			NOT = { has_country_flag = leaders_school_educating}
-			NOT = { has_country_flag = leaders_school_endurance_IV}
+			NOT = { has_country_flag = leaders_school_endurance_V}
 		}
 
 		visible = {
-			NOT = {has_country_flag = leaders_school_endurance_IV}
+			NOT = {has_country_flag = leaders_school_endurance_V}
 			has_country_flag=leaders_school_normal
 		}
 
@@ -763,6 +763,12 @@ ROOT = {
 ROOT = {
 			if = {
 				limit = {
+					has_country_flag = leaders_school_endurance_IV
+				}
+				leaders_school_grant_endurance_V = yes
+			}
+			else_if = {
+				limit = {
 					has_country_flag = leaders_school_endurance_III
 				}
 				leaders_school_grant_endurance_IV = yes 				
@@ -782,7 +788,7 @@ ROOT = {
 			
 			else_if = {
 				limit = {
-					NOT = {has_country_flag = leaders_school_endurance_IV}
+					NOT = {has_country_flag = leaders_school_endurance_V}
 				}
 				leaders_school_grant_endurance_I = yes			
 			}
@@ -798,11 +804,11 @@ ROOT = {
 
 		available = {
 			NOT = { has_country_flag = leaders_school_educating}
-			NOT = { has_country_flag = leaders_school_fertility_IV}
+			NOT = { has_country_flag = leaders_school_fertility_V}
 		}
 
 		visible = {
-			NOT = {has_country_flag = leaders_school_fertility_IV}
+			NOT = {has_country_flag = leaders_school_fertility_V}
 			has_country_flag=leaders_school_normal
 		}
 
@@ -842,6 +848,12 @@ ROOT = {
 ROOT = {
 			if = {
 				limit = {
+					has_country_flag = leaders_school_fertility_IV
+				}
+				leaders_school_grant_fertility_V = yes
+			}
+			else_if = {
+				limit = {
 					has_country_flag = leaders_school_fertility_III
 				}
 				leaders_school_grant_fertility_IV = yes 				
@@ -861,7 +873,7 @@ ROOT = {
 			
 			else_if = {
 				limit = {
-					NOT = {has_country_flag = leaders_school_fertility_IV}
+					NOT = {has_country_flag = leaders_school_fertility_V}
 				}
 				leaders_school_grant_fertility_I = yes			
 				}
@@ -1046,11 +1058,11 @@ ROOT = {
 
 		available = {
 			NOT = { has_country_flag = leaders_school_educating}
-			NOT = { has_country_flag = leaders_school_oil_magnate_IV}
+			NOT = { has_country_flag = leaders_school_oil_magnate_V}
 		}
 
 		visible = {
-			NOT = {has_country_flag = leaders_school_oil_magnate_IV}
+			NOT = {has_country_flag = leaders_school_oil_magnate_V}
 			has_country_flag=leaders_school_normal
 		}
 
@@ -1091,6 +1103,12 @@ ROOT = {
 ROOT = {
 			if = {
 				limit = {
+					has_country_flag = leaders_school_oil_magnate_IV
+				}
+				leaders_school_grant_oil_magnate_V = yes
+			}
+			else_if = {
+				limit = {
 					has_country_flag = leaders_school_oil_magnate_III
 				}
 				leaders_school_grant_oil_magnate_IV = yes 				
@@ -1110,7 +1128,7 @@ ROOT = {
 			
 			else_if = {
 				limit = {
-					NOT = {has_country_flag = leaders_school_oil_magnate_IV}
+					NOT = {has_country_flag = leaders_school_oil_magnate_V}
 				}
 				leaders_school_grant_oil_magnate_I = yes			
 				}
@@ -1841,11 +1859,11 @@ ROOT = {
 
 		available = {
 			NOT = { has_country_flag = leaders_school_educating}
-			NOT = { has_country_flag = leaders_school_endurance_IV}
+			NOT = { has_country_flag = leaders_school_endurance_V}
 		}
 
 		visible = {
-			NOT = {has_country_flag = leaders_school_endurance_IV}
+			NOT = {has_country_flag = leaders_school_endurance_V}
 			has_country_flag = leaders_school_easy
 		}
 
@@ -1885,6 +1903,12 @@ ROOT = {
 ROOT = {
 			if = {
 				limit = {
+					has_country_flag = leaders_school_endurance_IV
+				}
+				leaders_school_grant_endurance_V = yes
+			}
+			else_if = {
+				limit = {
 					has_country_flag = leaders_school_endurance_III
 				}
 				leaders_school_grant_endurance_IV = yes 				
@@ -1904,7 +1928,7 @@ ROOT = {
 			
 			else_if = {
 				limit = {
-					NOT = {has_country_flag = leaders_school_endurance_IV}
+					NOT = {has_country_flag = leaders_school_endurance_V}
 				}
 				leaders_school_grant_endurance_I = yes			
 			}
@@ -1920,11 +1944,11 @@ ROOT = {
 
 		available = {
 			NOT = { has_country_flag = leaders_school_educating}
-			NOT = { has_country_flag = leaders_school_fertility_IV}
+			NOT = { has_country_flag = leaders_school_fertility_V}
 		}
 
 		visible = {
-			NOT = {has_country_flag = leaders_school_fertility_IV}
+			NOT = {has_country_flag = leaders_school_fertility_V}
 			has_country_flag = leaders_school_easy
 		}
 
@@ -1964,6 +1988,12 @@ ROOT = {
 ROOT = {
 			if = {
 				limit = {
+					has_country_flag = leaders_school_fertility_IV
+				}
+				leaders_school_grant_fertility_V = yes
+			}
+			else_if = {
+				limit = {
 					has_country_flag = leaders_school_fertility_III
 				}
 				leaders_school_grant_fertility_IV = yes 				
@@ -1983,7 +2013,7 @@ ROOT = {
 			
 			else_if = {
 				limit = {
-					NOT = {has_country_flag = leaders_school_fertility_IV}
+					NOT = {has_country_flag = leaders_school_fertility_V}
 				}
 				leaders_school_grant_fertility_I = yes			
 				}
@@ -2168,11 +2198,11 @@ ROOT = {
 
 		available = {
 			NOT = { has_country_flag = leaders_school_educating}
-			NOT = { has_country_flag = leaders_school_oil_magnate_IV}
+			NOT = { has_country_flag = leaders_school_oil_magnate_V}
 		}
 
 		visible = {
-			NOT = {has_country_flag = leaders_school_oil_magnate_IV}
+			NOT = {has_country_flag = leaders_school_oil_magnate_V}
 			has_country_flag = leaders_school_easy
 		}
 
@@ -2213,6 +2243,12 @@ ROOT = {
 ROOT = {
 			if = {
 				limit = {
+					has_country_flag = leaders_school_oil_magnate_IV
+				}
+				leaders_school_grant_oil_magnate_V = yes
+			}
+			else_if = {
+				limit = {
 					has_country_flag = leaders_school_oil_magnate_III
 				}
 				leaders_school_grant_oil_magnate_IV = yes 				
@@ -2232,7 +2268,7 @@ ROOT = {
 			
 			else_if = {
 				limit = {
-					NOT = {has_country_flag = leaders_school_oil_magnate_IV}
+					NOT = {has_country_flag = leaders_school_oil_magnate_V}
 				}
 				leaders_school_grant_oil_magnate_I = yes			
 				}
@@ -2964,11 +3000,11 @@ ROOT = {
 
 		available = {
 			NOT = { has_country_flag = leaders_school_educating}
-			NOT = { has_country_flag = leaders_school_endurance_IV}
+			NOT = { has_country_flag = leaders_school_endurance_V}
 		}
 
 		visible = {
-			NOT = {has_country_flag = leaders_school_endurance_IV}
+			NOT = {has_country_flag = leaders_school_endurance_V}
 			has_country_flag = leaders_school_realistic
 		}
 
@@ -3008,6 +3044,12 @@ ROOT = {
 ROOT = {
 			if = {
 				limit = {
+					has_country_flag = leaders_school_endurance_IV
+				}
+				leaders_school_grant_endurance_V = yes
+			}
+			else_if = {
+				limit = {
 					has_country_flag = leaders_school_endurance_III
 				}
 				leaders_school_grant_endurance_IV = yes 				
@@ -3027,7 +3069,7 @@ ROOT = {
 			
 			else_if = {
 				limit = {
-					NOT = {has_country_flag = leaders_school_endurance_IV}
+					NOT = {has_country_flag = leaders_school_endurance_V}
 				}
 				leaders_school_grant_endurance_I = yes			
 			}
@@ -3043,11 +3085,11 @@ ROOT = {
 
 		available = {
 			NOT = { has_country_flag = leaders_school_educating}
-			NOT = { has_country_flag = leaders_school_fertility_IV}
+			NOT = { has_country_flag = leaders_school_fertility_V}
 		}
 
 		visible = {
-			NOT = {has_country_flag = leaders_school_fertility_IV}
+			NOT = {has_country_flag = leaders_school_fertility_V}
 			has_country_flag = leaders_school_realistic
 		}
 
@@ -3087,6 +3129,12 @@ ROOT = {
 ROOT = {
 			if = {
 				limit = {
+					has_country_flag = leaders_school_fertility_IV
+				}
+				leaders_school_grant_fertility_V = yes
+			}
+			else_if = {
+				limit = {
 					has_country_flag = leaders_school_fertility_III
 				}
 				leaders_school_grant_fertility_IV = yes 				
@@ -3106,7 +3154,7 @@ ROOT = {
 			
 			else_if = {
 				limit = {
-					NOT = {has_country_flag = leaders_school_fertility_IV}
+					NOT = {has_country_flag = leaders_school_fertility_V}
 				}
 				leaders_school_grant_fertility_I = yes			
 				}
@@ -3291,11 +3339,11 @@ ROOT = {
 
 		available = {
 			NOT = { has_country_flag = leaders_school_educating}
-			NOT = { has_country_flag = leaders_school_oil_magnate_IV}
+			NOT = { has_country_flag = leaders_school_oil_magnate_V}
 		}
 
 		visible = {
-			NOT = {has_country_flag = leaders_school_oil_magnate_IV}
+			NOT = {has_country_flag = leaders_school_oil_magnate_V}
 			has_country_flag = leaders_school_realistic
 		}
 
@@ -3336,6 +3384,12 @@ ROOT = {
 ROOT = {
 			if = {
 				limit = {
+					has_country_flag = leaders_school_oil_magnate_IV
+				}
+				leaders_school_grant_oil_magnate_V = yes
+			}
+			else_if = {
+				limit = {
 					has_country_flag = leaders_school_oil_magnate_III
 				}
 				leaders_school_grant_oil_magnate_IV = yes 				
@@ -3355,7 +3409,7 @@ ROOT = {
 			
 			else_if = {
 				limit = {
-					NOT = {has_country_flag = leaders_school_oil_magnate_IV}
+					NOT = {has_country_flag = leaders_school_oil_magnate_V}
 				}
 				leaders_school_grant_oil_magnate_I = yes			
 				}
@@ -4051,11 +4105,11 @@ ROOT = {
 		}
 
 		available = {
-			NOT = { has_country_flag = leaders_school_endurance_IV}
+			NOT = { has_country_flag = leaders_school_endurance_V}
 		}
 
 		visible = {
-			NOT = {has_country_flag = leaders_school_endurance_IV}
+			NOT = {has_country_flag = leaders_school_endurance_V}
 			has_country_flag = leaders_school_cheats
 		}
 
@@ -4091,6 +4145,12 @@ ROOT = {
 ROOT = {
 			if = {
 				limit = {
+					has_country_flag = leaders_school_endurance_IV
+				}
+				leaders_school_grant_endurance_V = yes
+			}
+			else_if = {
+				limit = {
 					has_country_flag = leaders_school_endurance_III
 				}
 				leaders_school_grant_endurance_IV = yes 				
@@ -4110,7 +4170,7 @@ ROOT = {
 			
 			else_if = {
 				limit = {
-					NOT = {has_country_flag = leaders_school_endurance_IV}
+					NOT = {has_country_flag = leaders_school_endurance_V}
 				}
 				leaders_school_grant_endurance_I = yes			
 			}
@@ -4125,11 +4185,11 @@ ROOT = {
 		}
 
 		available = {
-			NOT = { has_country_flag = leaders_school_fertility_IV}
+			NOT = { has_country_flag = leaders_school_fertility_V}
 		}
 
 		visible = {
-			NOT = {has_country_flag = leaders_school_fertility_IV}
+			NOT = {has_country_flag = leaders_school_fertility_V}
 			has_country_flag = leaders_school_cheats
 		}
 
@@ -4165,6 +4225,12 @@ ROOT = {
 ROOT = {
 			if = {
 				limit = {
+					has_country_flag = leaders_school_fertility_IV
+				}
+				leaders_school_grant_fertility_V = yes
+			}
+			else_if = {
+				limit = {
 					has_country_flag = leaders_school_fertility_III
 				}
 				leaders_school_grant_fertility_IV = yes 				
@@ -4184,7 +4250,7 @@ ROOT = {
 			
 			else_if = {
 				limit = {
-					NOT = {has_country_flag = leaders_school_fertility_IV}
+					NOT = {has_country_flag = leaders_school_fertility_V}
 				}
 				leaders_school_grant_fertility_I = yes			
 				}
@@ -4359,11 +4425,11 @@ ROOT = {
 		}
 
 		available = {
-			NOT = { has_country_flag = leaders_school_oil_magnate_IV}
+			NOT = { has_country_flag = leaders_school_oil_magnate_V}
 		}
 
 		visible = {
-			NOT = {has_country_flag = leaders_school_oil_magnate_IV}
+			NOT = {has_country_flag = leaders_school_oil_magnate_V}
 			has_country_flag = leaders_school_cheats
 		}
 
@@ -4399,6 +4465,12 @@ ROOT = {
 ROOT = {
 			if = {
 				limit = {
+					has_country_flag = leaders_school_oil_magnate_IV
+				}
+				leaders_school_grant_oil_magnate_V = yes
+			}
+			else_if = {
+				limit = {
 					has_country_flag = leaders_school_oil_magnate_III
 				}
 				leaders_school_grant_oil_magnate_IV = yes 				
@@ -4418,7 +4490,7 @@ ROOT = {
 			
 			else_if = {
 				limit = {
-					NOT = {has_country_flag = leaders_school_oil_magnate_IV}
+					NOT = {has_country_flag = leaders_school_oil_magnate_V}
 				}
 				leaders_school_grant_oil_magnate_I = yes			
 				}
@@ -5122,11 +5194,11 @@ ROOT = {
 		}
 
 		available = {
-			NOT = { has_country_flag = leaders_school_endurance_IV}
+			NOT = { has_country_flag = leaders_school_endurance_V}
 		}
 
 		visible = {
-			NOT = {has_country_flag = leaders_school_endurance_IV}
+			NOT = {has_country_flag = leaders_school_endurance_V}
 			has_country_flag = leaders_school_cheats_max
 		}
 
@@ -5163,28 +5235,34 @@ ROOT = {
 ROOT = {
 			if = {
 				limit = {
+					has_country_flag = leaders_school_endurance_IV
+				}
+				leaders_school_grant_endurance_V = yes
+			}
+			else_if = {
+				limit = {
 					has_country_flag = leaders_school_endurance_III
 				}
-				leaders_school_grant_endurance_IV = yes 				
+				leaders_school_grant_endurance_V = yes 				
 			}
 			else_if = {
 				limit = {
 					has_country_flag = leaders_school_endurance_II
 				}
-				leaders_school_grant_endurance_IV = yes 				
+				leaders_school_grant_endurance_V = yes 				
 			}
 			else_if = {
 				limit = {
 					has_country_flag = leaders_school_endurance_I
 				}
-				leaders_school_grant_endurance_IV = yes 		
+				leaders_school_grant_endurance_V = yes 		
 			}
 			
 			else_if = {
 				limit = {
-					NOT = {has_country_flag = leaders_school_endurance_IV}
+					NOT = {has_country_flag = leaders_school_endurance_V}
 				}
-				leaders_school_grant_endurance_IV = yes			
+				leaders_school_grant_endurance_V = yes			
 			}
 			}
 		}
@@ -5197,11 +5275,11 @@ ROOT = {
 		}
 
 		available = {
-			NOT = { has_country_flag = leaders_school_fertility_IV}
+			NOT = { has_country_flag = leaders_school_fertility_V}
 		}
 
 		visible = {
-			NOT = {has_country_flag = leaders_school_fertility_IV}
+			NOT = {has_country_flag = leaders_school_fertility_V}
 			has_country_flag = leaders_school_cheats_max
 		}
 
@@ -5238,28 +5316,34 @@ ROOT = {
 ROOT = {
 			if = {
 				limit = {
+					has_country_flag = leaders_school_fertility_IV
+				}
+				leaders_school_grant_fertility_V = yes
+			}
+			else_if = {
+				limit = {
 					has_country_flag = leaders_school_fertility_III
 				}
-				leaders_school_grant_fertility_IV = yes 				
+				leaders_school_grant_fertility_V = yes 				
 			}
 			else_if = {
 				limit = {
 					has_country_flag = leaders_school_fertility_II
 				}
-				leaders_school_grant_fertility_IV = yes 				
+				leaders_school_grant_fertility_V = yes 				
 			}
 			else_if = {
 				limit = {
 					has_country_flag = leaders_school_fertility_I
 				}
-				leaders_school_grant_fertility_IV = yes 		
+				leaders_school_grant_fertility_V = yes 		
 			}
 			
 			else_if = {
 				limit = {
-					NOT = {has_country_flag = leaders_school_fertility_IV}
+					NOT = {has_country_flag = leaders_school_fertility_V}
 				}
-				leaders_school_grant_fertility_IV = yes			
+				leaders_school_grant_fertility_V = yes			
 				}
 			}
 		}
@@ -5434,11 +5518,11 @@ ROOT = {
 		}
 
 		available = {
-			NOT = { has_country_flag = leaders_school_oil_magnate_IV}
+			NOT = { has_country_flag = leaders_school_oil_magnate_V}
 		}
 
 		visible = {
-			NOT = {has_country_flag = leaders_school_oil_magnate_IV}
+			NOT = {has_country_flag = leaders_school_oil_magnate_V}
 			has_country_flag = leaders_school_cheats_max
 		}
 
@@ -5475,28 +5559,34 @@ ROOT = {
 ROOT = {
 			if = {
 				limit = {
+					has_country_flag = leaders_school_oil_magnate_IV
+				}
+				leaders_school_grant_oil_magnate_V = yes
+			}
+			else_if = {
+				limit = {
 					has_country_flag = leaders_school_oil_magnate_III
 				}
-				leaders_school_grant_oil_magnate_IV = yes 				
+				leaders_school_grant_oil_magnate_V = yes 				
 			}
 			else_if = {
 				limit = {
 					has_country_flag = leaders_school_oil_magnate_II
 				}
-				leaders_school_grant_oil_magnate_IV = yes 				
+				leaders_school_grant_oil_magnate_V = yes 				
 			}
 			else_if = {
 				limit = {
 					has_country_flag = leaders_school_oil_magnate_I
 				}
-				leaders_school_grant_oil_magnate_IV = yes 		
+				leaders_school_grant_oil_magnate_V = yes 		
 			}
 			
 			else_if = {
 				limit = {
-					NOT = {has_country_flag = leaders_school_oil_magnate_IV}
+					NOT = {has_country_flag = leaders_school_oil_magnate_V}
 				}
-				leaders_school_grant_oil_magnate_IV = yes			
+				leaders_school_grant_oil_magnate_V = yes			
 				}
 			}
 		}
@@ -5679,11 +5769,11 @@ ROOT = {
 
 		available = {
 			NOT = { has_country_flag = leaders_school_educating}
-			NOT = { has_country_flag = leaders_school_scavenger_IV}
+			NOT = { has_country_flag = leaders_school_scavenger_V}
 		}
 
 		visible = {
-			NOT = {has_country_flag = leaders_school_scavenger_IV}
+			NOT = {has_country_flag = leaders_school_scavenger_V}
 			has_country_flag=leaders_school_normal
 		}
 
@@ -5715,6 +5805,12 @@ ROOT = {
 ROOT = {
 			if = {
 				limit = {
+					has_country_flag = leaders_school_scavenger_IV
+				}
+				leaders_school_grant_scavenger_V = yes
+			}
+			else_if = {
+				limit = {
 					has_country_flag = leaders_school_scavenger_III
 				}
 				leaders_school_grant_scavenger_IV = yes 				
@@ -5734,7 +5830,7 @@ ROOT = {
 			
 			else_if = {
 				limit = {
-					NOT = {has_country_flag = leaders_school_scavenger_IV}
+					NOT = {has_country_flag = leaders_school_scavenger_V}
 				}
 				leaders_school_grant_scavenger_I = yes			
 				}
@@ -5919,11 +6015,11 @@ ROOT = {
 
 		available = {
 			NOT = { has_country_flag = leaders_school_educating}
-			NOT = { has_country_flag = leaders_school_helper_IV}
+			NOT = { has_country_flag = leaders_school_helper_V}
 		}
 
 		visible = {
-			NOT = {has_country_flag = leaders_school_helper_IV}
+			NOT = {has_country_flag = leaders_school_helper_V}
 			has_country_flag=leaders_school_normal
 		}
 
@@ -5955,6 +6051,12 @@ ROOT = {
 ROOT = {
 			if = {
 				limit = {
+					has_country_flag = leaders_school_helper_IV
+				}
+				leaders_school_grant_helper_V = yes
+			}
+			else_if = {
+				limit = {
 					has_country_flag = leaders_school_helper_III
 				}
 				leaders_school_grant_helper_IV = yes 				
@@ -5974,7 +6076,7 @@ ROOT = {
 			
 			else_if = {
 				limit = {
-					NOT = {has_country_flag = leaders_school_helper_IV}
+					NOT = {has_country_flag = leaders_school_helper_V}
 				}
 				leaders_school_grant_helper_I = yes			
 				}
@@ -6154,11 +6256,11 @@ ROOT = {
 
 		available = {
 			NOT = { has_country_flag = leaders_school_educating}
-			NOT = { has_country_flag = leaders_school_scavenger_IV}
+			NOT = { has_country_flag = leaders_school_scavenger_V}
 		}
 
 		visible = {
-			NOT = {has_country_flag = leaders_school_scavenger_IV}
+			NOT = {has_country_flag = leaders_school_scavenger_V}
 			has_country_flag= leaders_school_easy
 		}
 
@@ -6190,6 +6292,12 @@ ROOT = {
 ROOT = {
 			if = {
 				limit = {
+					has_country_flag = leaders_school_scavenger_IV
+				}
+				leaders_school_grant_scavenger_V = yes
+			}
+			else_if = {
+				limit = {
 					has_country_flag = leaders_school_scavenger_III
 				}
 				leaders_school_grant_scavenger_IV = yes 				
@@ -6209,7 +6317,7 @@ ROOT = {
 			
 			else_if = {
 				limit = {
-					NOT = {has_country_flag = leaders_school_scavenger_IV}
+					NOT = {has_country_flag = leaders_school_scavenger_V}
 				}
 				leaders_school_grant_scavenger_I = yes			
 				}
@@ -6394,11 +6502,11 @@ ROOT = {
 
 		available = {
 			NOT = { has_country_flag = leaders_school_educating}
-			NOT = { has_country_flag = leaders_school_helper_IV}
+			NOT = { has_country_flag = leaders_school_helper_V}
 		}
 
 		visible = {
-			NOT = {has_country_flag = leaders_school_helper_IV}
+			NOT = {has_country_flag = leaders_school_helper_V}
 			has_country_flag= leaders_school_easy
 		}
 
@@ -6430,6 +6538,12 @@ ROOT = {
 ROOT = {
 			if = {
 				limit = {
+					has_country_flag = leaders_school_helper_IV
+				}
+				leaders_school_grant_helper_V = yes
+			}
+			else_if = {
+				limit = {
 					has_country_flag = leaders_school_helper_III
 				}
 				leaders_school_grant_helper_IV = yes 				
@@ -6449,7 +6563,7 @@ ROOT = {
 			
 			else_if = {
 				limit = {
-					NOT = {has_country_flag = leaders_school_helper_IV}
+					NOT = {has_country_flag = leaders_school_helper_V}
 				}
 				leaders_school_grant_helper_I = yes			
 				}
@@ -6629,11 +6743,11 @@ ROOT = {
 
 		available = {
 			NOT = { has_country_flag = leaders_school_educating}
-			NOT = { has_country_flag = leaders_school_scavenger_IV}
+			NOT = { has_country_flag = leaders_school_scavenger_V}
 		}
 
 		visible = {
-			NOT = {has_country_flag = leaders_school_scavenger_IV}
+			NOT = {has_country_flag = leaders_school_scavenger_V}
 			has_country_flag= leaders_school_realistic
 		}
 
@@ -6665,6 +6779,12 @@ ROOT = {
 ROOT = {
 			if = {
 				limit = {
+					has_country_flag = leaders_school_scavenger_IV
+				}
+				leaders_school_grant_scavenger_V = yes
+			}
+			else_if = {
+				limit = {
 					has_country_flag = leaders_school_scavenger_III
 				}
 				leaders_school_grant_scavenger_IV = yes 				
@@ -6684,7 +6804,7 @@ ROOT = {
 			
 			else_if = {
 				limit = {
-					NOT = {has_country_flag = leaders_school_scavenger_IV}
+					NOT = {has_country_flag = leaders_school_scavenger_V}
 				}
 				leaders_school_grant_scavenger_I = yes			
 				}
@@ -6869,11 +6989,11 @@ ROOT = {
 
 		available = {
 			NOT = { has_country_flag = leaders_school_educating}
-			NOT = { has_country_flag = leaders_school_helper_IV}
+			NOT = { has_country_flag = leaders_school_helper_V}
 		}
 
 		visible = {
-			NOT = {has_country_flag = leaders_school_helper_IV}
+			NOT = {has_country_flag = leaders_school_helper_V}
 			has_country_flag= leaders_school_realistic
 		}
 
@@ -6905,6 +7025,12 @@ ROOT = {
 ROOT = {
 			if = {
 				limit = {
+					has_country_flag = leaders_school_helper_IV
+				}
+				leaders_school_grant_helper_V = yes
+			}
+			else_if = {
+				limit = {
 					has_country_flag = leaders_school_helper_III
 				}
 				leaders_school_grant_helper_IV = yes 				
@@ -6924,7 +7050,7 @@ ROOT = {
 			
 			else_if = {
 				limit = {
-					NOT = {has_country_flag = leaders_school_helper_IV}
+					NOT = {has_country_flag = leaders_school_helper_V}
 				}
 				leaders_school_grant_helper_I = yes			
 				}
@@ -7093,11 +7219,11 @@ ROOT = {
 		}
 
 		available = {
-			NOT = { has_country_flag = leaders_school_scavenger_IV}
+			NOT = { has_country_flag = leaders_school_scavenger_V}
 		}
 
 		visible = {
-			NOT = {has_country_flag = leaders_school_scavenger_IV}
+			NOT = {has_country_flag = leaders_school_scavenger_V}
 			has_country_flag= leaders_school_cheats
 		}
 
@@ -7125,6 +7251,12 @@ ROOT = {
 ROOT = {
 			if = {
 				limit = {
+					has_country_flag = leaders_school_scavenger_IV
+				}
+				leaders_school_grant_scavenger_V = yes
+			}
+			else_if = {
+				limit = {
 					has_country_flag = leaders_school_scavenger_III
 				}
 				leaders_school_grant_scavenger_IV = yes 				
@@ -7144,7 +7276,7 @@ ROOT = {
 			
 			else_if = {
 				limit = {
-					NOT = {has_country_flag = leaders_school_scavenger_IV}
+					NOT = {has_country_flag = leaders_school_scavenger_V}
 				}
 				leaders_school_grant_scavenger_I = yes			
 				}
@@ -7320,11 +7452,11 @@ ROOT = {
 		}
 
 		available = {
-			NOT = { has_country_flag = leaders_school_helper_IV}
+			NOT = { has_country_flag = leaders_school_helper_V}
 		}
 
 		visible = {
-			NOT = {has_country_flag = leaders_school_helper_IV}
+			NOT = {has_country_flag = leaders_school_helper_V}
 			has_country_flag= leaders_school_cheats
 		}
 
@@ -7352,26 +7484,32 @@ ROOT = {
 ROOT = {
 			if = {
 				limit = {
+					has_country_flag = leaders_school_helper_IV
+				}
+				leaders_school_grant_helper_V = yes
+			}
+			else_if = {
+				limit = {
 					has_country_flag = leaders_school_helper_III
 				}
-				leaders_school_grant_helper_IV = yes 				
+				leaders_school_grant_helper_V = yes 				
 			}
 			else_if = {
 				limit = {
 					has_country_flag = leaders_school_helper_II
 				}
-				leaders_school_grant_helper_IV = yes 				
+				leaders_school_grant_helper_V = yes 				
 			}
 			else_if = {
 				limit = {
 					has_country_flag = leaders_school_helper_I
 				}
-				leaders_school_grant_helper_IV = yes 		
+				leaders_school_grant_helper_V = yes 		
 			}
 			
 			else_if = {
 				limit = {
-					NOT = {has_country_flag = leaders_school_helper_IV}
+					NOT = {has_country_flag = leaders_school_helper_V}
 				}
 				leaders_school_grant_helper_I = yes			
 				}
@@ -7542,11 +7680,11 @@ ROOT = {
 		}
 
 		available = {
-			NOT = { has_country_flag = leaders_school_scavenger_IV}
+			NOT = { has_country_flag = leaders_school_scavenger_V}
 		}
 
 		visible = {
-			NOT = {has_country_flag = leaders_school_scavenger_IV}
+			NOT = {has_country_flag = leaders_school_scavenger_V}
 			has_country_flag= leaders_school_cheats_max
 		}
 
@@ -7575,28 +7713,34 @@ ROOT = {
 ROOT = {
 			if = {
 				limit = {
+					has_country_flag = leaders_school_scavenger_IV
+				}
+				leaders_school_grant_scavenger_V = yes
+			}
+			else_if = {
+				limit = {
 					has_country_flag = leaders_school_scavenger_III
 				}
-				leaders_school_grant_scavenger_IV = yes 				
+				leaders_school_grant_scavenger_V = yes 				
 			}
 			else_if = {
 				limit = {
 					has_country_flag = leaders_school_scavenger_II
 				}
-				leaders_school_grant_scavenger_IV = yes 				
+				leaders_school_grant_scavenger_V = yes 				
 			}
 			else_if = {
 				limit = {
 					has_country_flag = leaders_school_scavenger_I
 				}
-				leaders_school_grant_scavenger_IV = yes 		
+				leaders_school_grant_scavenger_V = yes 		
 			}
 			
 			else_if = {
 				limit = {
-					NOT = {has_country_flag = leaders_school_scavenger_IV}
+					NOT = {has_country_flag = leaders_school_scavenger_V}
 				}
-				leaders_school_grant_scavenger_IV = yes			
+				leaders_school_grant_scavenger_V = yes			
 				}
 			}
 		}
@@ -7772,11 +7916,11 @@ ROOT = {
 		}
 
 		available = {
-			NOT = { has_country_flag = leaders_school_helper_IV}
+			NOT = { has_country_flag = leaders_school_helper_V}
 		}
 
 		visible = {
-			NOT = {has_country_flag = leaders_school_helper_IV}
+			NOT = {has_country_flag = leaders_school_helper_V}
 			has_country_flag= leaders_school_cheats_max
 		}
 
@@ -7805,28 +7949,34 @@ ROOT = {
 ROOT = {
 			if = {
 				limit = {
+					has_country_flag = leaders_school_helper_IV
+				}
+				leaders_school_grant_helper_V = yes
+			}
+			else_if = {
+				limit = {
 					has_country_flag = leaders_school_helper_III
 				}
-				leaders_school_grant_helper_IV = yes 				
+				leaders_school_grant_helper_V = yes 				
 			}
 			else_if = {
 				limit = {
 					has_country_flag = leaders_school_helper_II
 				}
-				leaders_school_grant_helper_IV = yes 				
+				leaders_school_grant_helper_V = yes 				
 			}
 			else_if = {
 				limit = {
 					has_country_flag = leaders_school_helper_I
 				}
-				leaders_school_grant_helper_IV = yes 		
+				leaders_school_grant_helper_V = yes 		
 			}
 			
 			else_if = {
 				limit = {
-					NOT = {has_country_flag = leaders_school_helper_IV}
+					NOT = {has_country_flag = leaders_school_helper_V}
 				}
-				leaders_school_grant_helper_IV = yes			
+				leaders_school_grant_helper_V = yes			
 				}
 			}
 		}
@@ -7920,11 +8070,11 @@ ROOT = {
 
 		available = {
 			NOT = { has_country_flag = leaders_school_educating}
-			NOT = { has_country_flag = leaders_school_defensiveness_IV}
+			NOT = { has_country_flag = leaders_school_defensiveness_V}
 		}
 
 		visible = {
-			NOT = {has_country_flag = leaders_school_defensiveness_IV}
+			NOT = {has_country_flag = leaders_school_defensiveness_V}
 			has_country_flag=leaders_school_normal
 		}
 
@@ -7955,6 +8105,12 @@ ROOT = {
 ROOT = {
 			if = {
 				limit = {
+					has_country_flag = leaders_school_defensiveness_IV
+				}
+				leaders_school_grant_defensiveness_V = yes
+			}
+			else_if = {
+				limit = {
 					has_country_flag = leaders_school_defensiveness_III
 				}
 				leaders_school_grant_defensiveness_IV = yes 				
@@ -7974,7 +8130,7 @@ ROOT = {
 			
 			else_if = {
 				limit = {
-					NOT = {has_country_flag = leaders_school_defensiveness_IV}
+					NOT = {has_country_flag = leaders_school_defensiveness_V}
 				}
 				leaders_school_grant_defensiveness_I = yes			
 				}
@@ -7990,11 +8146,11 @@ ROOT = {
 
 		available = {
 			NOT = { has_country_flag = leaders_school_educating}
-			NOT = { has_country_flag = leaders_school_army_psychology_IV}
+			NOT = { has_country_flag = leaders_school_army_psychology_V}
 		}
 
 		visible = {
-			NOT = {has_country_flag = leaders_school_army_psychology_IV}
+			NOT = {has_country_flag = leaders_school_army_psychology_V}
 			has_country_flag=leaders_school_normal
 		}
 
@@ -8026,6 +8182,12 @@ ROOT = {
 ROOT = {
 			if = {
 				limit = {
+					has_country_flag = leaders_school_army_psychology_IV
+				}
+				leaders_school_grant_army_psychology_V = yes
+			}
+			else_if = {
+				limit = {
 					has_country_flag = leaders_school_army_psychology_III
 				}
 				leaders_school_grant_army_psychology_IV = yes 				
@@ -8045,7 +8207,7 @@ ROOT = {
 			
 			else_if = {
 				limit = {
-					NOT = {has_country_flag = leaders_school_army_psychology_IV}
+					NOT = {has_country_flag = leaders_school_army_psychology_V}
 				}
 				leaders_school_grant_army_psychology_I = yes			
 				}
@@ -8209,11 +8371,11 @@ ROOT = {
 
 		available = {
 			NOT = { has_country_flag = leaders_school_educating}
-			NOT = { has_country_flag = leaders_school_army_trainer_IV}
+			NOT = { has_country_flag = leaders_school_army_trainer_V}
 		}
 
 		visible = {
-			NOT = {has_country_flag = leaders_school_army_trainer_IV}
+			NOT = {has_country_flag = leaders_school_army_trainer_V}
 			has_country_flag=leaders_school_normal
 		}
 
@@ -8244,6 +8406,12 @@ ROOT = {
 ROOT = {
 			if = {
 				limit = {
+					has_country_flag = leaders_school_army_trainer_IV
+				}
+				leaders_school_grant_army_trainer_V = yes
+			}
+			else_if = {
+				limit = {
 					has_country_flag = leaders_school_army_trainer_III
 				}
 				leaders_school_grant_army_trainer_IV = yes 				
@@ -8263,7 +8431,7 @@ ROOT = {
 			
 			else_if = {
 				limit = {
-					NOT = {has_country_flag = leaders_school_army_trainer_IV}
+					NOT = {has_country_flag = leaders_school_army_trainer_V}
 				}
 				leaders_school_grant_army_trainer_I = yes			
 				}
@@ -8279,11 +8447,11 @@ ROOT = {
 
 		available = {
 			NOT = { has_country_flag = leaders_school_educating}
-			NOT = { has_country_flag = leaders_school_homeland_knowledge_IV}
+			NOT = { has_country_flag = leaders_school_homeland_knowledge_V}
 		}
 
 		visible = {
-			NOT = {has_country_flag = leaders_school_homeland_knowledge_IV}
+			NOT = {has_country_flag = leaders_school_homeland_knowledge_V}
 			has_country_flag=leaders_school_normal
 		}
 
@@ -8333,6 +8501,12 @@ ROOT = {
 ROOT = {
 			if = {
 				limit = {
+					has_country_flag = leaders_school_homeland_knowledge_IV
+				}
+				leaders_school_grant_homeland_knowledge_V = yes
+			}
+			else_if = {
+				limit = {
 					has_country_flag = leaders_school_homeland_knowledge_III
 				}
 				leaders_school_grant_homeland_knowledge_IV = yes 				
@@ -8352,7 +8526,7 @@ ROOT = {
 			
 			else_if = {
 				limit = {
-					NOT = {has_country_flag = leaders_school_homeland_knowledge_IV}
+					NOT = {has_country_flag = leaders_school_homeland_knowledge_V}
 				}
 				leaders_school_grant_homeland_knowledge_I = yes			
 				}
@@ -8450,11 +8624,11 @@ ROOT = {
 
 		available = {
 			NOT = { has_country_flag = leaders_school_educating}
-			NOT = { has_country_flag = leaders_school_land_air_education_IV}
+			NOT = { has_country_flag = leaders_school_land_air_education_V}
 		}
 
 		visible = {
-			NOT = {has_country_flag = leaders_school_land_air_education_IV}
+			NOT = {has_country_flag = leaders_school_land_air_education_V}
 			has_country_flag=leaders_school_normal
 		}
 
@@ -8492,6 +8666,12 @@ ROOT = {
 ROOT = {
 			if = {
 				limit = {
+					has_country_flag = leaders_school_land_air_education_IV
+				}
+				leaders_school_grant_land_air_education_V = yes
+			}
+			else_if = {
+				limit = {
 					has_country_flag = leaders_school_land_air_education_III
 				}
 				leaders_school_grant_land_air_education_IV = yes 				
@@ -8511,7 +8691,7 @@ ROOT = {
 			
 			else_if = {
 				limit = {
-					NOT = {has_country_flag = leaders_school_land_air_education_IV}
+					NOT = {has_country_flag = leaders_school_land_air_education_V}
 				}
 				leaders_school_grant_land_air_education_I = yes			
 				}
@@ -8763,11 +8943,11 @@ ROOT = {
 
 		available = {
 			NOT = { has_country_flag = leaders_school_educating}
-			NOT = { has_country_flag = leaders_school_defensiveness_IV}
+			NOT = { has_country_flag = leaders_school_defensiveness_V}
 		}
 
 		visible = {
-			NOT = {has_country_flag = leaders_school_defensiveness_IV}
+			NOT = {has_country_flag = leaders_school_defensiveness_V}
 			has_country_flag=leaders_school_easy
 		}
 
@@ -8798,6 +8978,12 @@ ROOT = {
 ROOT = {
 			if = {
 				limit = {
+					has_country_flag = leaders_school_defensiveness_IV
+				}
+				leaders_school_grant_defensiveness_V = yes
+			}
+			else_if = {
+				limit = {
 					has_country_flag = leaders_school_defensiveness_III
 				}
 				leaders_school_grant_defensiveness_IV = yes 				
@@ -8817,7 +9003,7 @@ ROOT = {
 			
 			else_if = {
 				limit = {
-					NOT = {has_country_flag = leaders_school_defensiveness_IV}
+					NOT = {has_country_flag = leaders_school_defensiveness_V}
 				}
 				leaders_school_grant_defensiveness_I = yes			
 				}
@@ -8833,11 +9019,11 @@ ROOT = {
 
 		available = {
 			NOT = { has_country_flag = leaders_school_educating}
-			NOT = { has_country_flag = leaders_school_army_psychology_IV}
+			NOT = { has_country_flag = leaders_school_army_psychology_V}
 		}
 
 		visible = {
-			NOT = {has_country_flag = leaders_school_army_psychology_IV}
+			NOT = {has_country_flag = leaders_school_army_psychology_V}
 			has_country_flag=leaders_school_easy
 		}
 
@@ -8869,6 +9055,12 @@ ROOT = {
 ROOT = {
 			if = {
 				limit = {
+					has_country_flag = leaders_school_army_psychology_IV
+				}
+				leaders_school_grant_army_psychology_V = yes
+			}
+			else_if = {
+				limit = {
 					has_country_flag = leaders_school_army_psychology_III
 				}
 				leaders_school_grant_army_psychology_IV = yes 				
@@ -8888,7 +9080,7 @@ ROOT = {
 			
 			else_if = {
 				limit = {
-					NOT = {has_country_flag = leaders_school_army_psychology_IV}
+					NOT = {has_country_flag = leaders_school_army_psychology_V}
 				}
 				leaders_school_grant_army_psychology_I = yes			
 				}
@@ -9052,11 +9244,11 @@ ROOT = {
 
 		available = {
 			NOT = { has_country_flag = leaders_school_educating}
-			NOT = { has_country_flag = leaders_school_army_trainer_IV}
+			NOT = { has_country_flag = leaders_school_army_trainer_V}
 		}
 
 		visible = {
-			NOT = {has_country_flag = leaders_school_army_trainer_IV}
+			NOT = {has_country_flag = leaders_school_army_trainer_V}
 			has_country_flag=leaders_school_easy
 		}
 
@@ -9087,6 +9279,12 @@ ROOT = {
 ROOT = {
 			if = {
 				limit = {
+					has_country_flag = leaders_school_army_trainer_IV
+				}
+				leaders_school_grant_army_trainer_V = yes
+			}
+			else_if = {
+				limit = {
 					has_country_flag = leaders_school_army_trainer_III
 				}
 				leaders_school_grant_army_trainer_IV = yes 				
@@ -9106,7 +9304,7 @@ ROOT = {
 			
 			else_if = {
 				limit = {
-					NOT = {has_country_flag = leaders_school_army_trainer_IV}
+					NOT = {has_country_flag = leaders_school_army_trainer_V}
 				}
 				leaders_school_grant_army_trainer_I = yes			
 				}
@@ -9122,11 +9320,11 @@ ROOT = {
 
 		available = {
 			NOT = { has_country_flag = leaders_school_educating}
-			NOT = { has_country_flag = leaders_school_homeland_knowledge_IV}
+			NOT = { has_country_flag = leaders_school_homeland_knowledge_V}
 		}
 
 		visible = {
-			NOT = {has_country_flag = leaders_school_homeland_knowledge_IV}
+			NOT = {has_country_flag = leaders_school_homeland_knowledge_V}
 			has_country_flag=leaders_school_easy
 		}
 
@@ -9176,6 +9374,12 @@ ROOT = {
 ROOT = {
 			if = {
 				limit = {
+					has_country_flag = leaders_school_homeland_knowledge_IV
+				}
+				leaders_school_grant_homeland_knowledge_V = yes
+			}
+			else_if = {
+				limit = {
 					has_country_flag = leaders_school_homeland_knowledge_III
 				}
 				leaders_school_grant_homeland_knowledge_IV = yes 				
@@ -9195,7 +9399,7 @@ ROOT = {
 			
 			else_if = {
 				limit = {
-					NOT = {has_country_flag = leaders_school_homeland_knowledge_IV}
+					NOT = {has_country_flag = leaders_school_homeland_knowledge_V}
 				}
 				leaders_school_grant_homeland_knowledge_I = yes			
 				}
@@ -9293,11 +9497,11 @@ ROOT = {
 
 		available = {
 			NOT = { has_country_flag = leaders_school_educating}
-			NOT = { has_country_flag = leaders_school_land_air_education_IV}
+			NOT = { has_country_flag = leaders_school_land_air_education_V}
 		}
 
 		visible = {
-			NOT = {has_country_flag = leaders_school_land_air_education_IV}
+			NOT = {has_country_flag = leaders_school_land_air_education_V}
 			has_country_flag=leaders_school_easy
 		}
 
@@ -9335,6 +9539,12 @@ ROOT = {
 ROOT = {
 			if = {
 				limit = {
+					has_country_flag = leaders_school_land_air_education_IV
+				}
+				leaders_school_grant_land_air_education_V = yes
+			}
+			else_if = {
+				limit = {
 					has_country_flag = leaders_school_land_air_education_III
 				}
 				leaders_school_grant_land_air_education_IV = yes 				
@@ -9354,7 +9564,7 @@ ROOT = {
 			
 			else_if = {
 				limit = {
-					NOT = {has_country_flag = leaders_school_land_air_education_IV}
+					NOT = {has_country_flag = leaders_school_land_air_education_V}
 				}
 				leaders_school_grant_land_air_education_I = yes			
 				}
@@ -9605,11 +9815,11 @@ ROOT = {
 
 		available = {
 			NOT = { has_country_flag = leaders_school_educating}
-			NOT = { has_country_flag = leaders_school_defensiveness_IV}
+			NOT = { has_country_flag = leaders_school_defensiveness_V}
 		}
 
 		visible = {
-			NOT = {has_country_flag = leaders_school_defensiveness_IV}
+			NOT = {has_country_flag = leaders_school_defensiveness_V}
 			has_country_flag=leaders_school_realistic
 		}
 
@@ -9640,6 +9850,12 @@ ROOT = {
 ROOT = {
 			if = {
 				limit = {
+					has_country_flag = leaders_school_defensiveness_IV
+				}
+				leaders_school_grant_defensiveness_V = yes
+			}
+			else_if = {
+				limit = {
 					has_country_flag = leaders_school_defensiveness_III
 				}
 				leaders_school_grant_defensiveness_IV = yes 				
@@ -9659,7 +9875,7 @@ ROOT = {
 			
 			else_if = {
 				limit = {
-					NOT = {has_country_flag = leaders_school_defensiveness_IV}
+					NOT = {has_country_flag = leaders_school_defensiveness_V}
 				}
 				leaders_school_grant_defensiveness_I = yes			
 				}
@@ -9675,11 +9891,11 @@ ROOT = {
 
 		available = {
 			NOT = { has_country_flag = leaders_school_educating}
-			NOT = { has_country_flag = leaders_school_army_psychology_IV}
+			NOT = { has_country_flag = leaders_school_army_psychology_V}
 		}
 
 		visible = {
-			NOT = {has_country_flag = leaders_school_army_psychology_IV}
+			NOT = {has_country_flag = leaders_school_army_psychology_V}
 			has_country_flag=leaders_school_realistic
 		}
 
@@ -9711,6 +9927,12 @@ ROOT = {
 ROOT = {
 			if = {
 				limit = {
+					has_country_flag = leaders_school_army_psychology_IV
+				}
+				leaders_school_grant_army_psychology_V = yes
+			}
+			else_if = {
+				limit = {
 					has_country_flag = leaders_school_army_psychology_III
 				}
 				leaders_school_grant_army_psychology_IV = yes 				
@@ -9730,7 +9952,7 @@ ROOT = {
 			
 			else_if = {
 				limit = {
-					NOT = {has_country_flag = leaders_school_army_psychology_IV}
+					NOT = {has_country_flag = leaders_school_army_psychology_V}
 				}
 				leaders_school_grant_army_psychology_I = yes			
 				}
@@ -9894,11 +10116,11 @@ ROOT = {
 
 		available = {
 			NOT = { has_country_flag = leaders_school_educating}
-			NOT = { has_country_flag = leaders_school_army_trainer_IV}
+			NOT = { has_country_flag = leaders_school_army_trainer_V}
 		}
 
 		visible = {
-			NOT = {has_country_flag = leaders_school_army_trainer_IV}
+			NOT = {has_country_flag = leaders_school_army_trainer_V}
 			has_country_flag=leaders_school_realistic
 		}
 
@@ -9929,6 +10151,12 @@ ROOT = {
 ROOT = {
 			if = {
 				limit = {
+					has_country_flag = leaders_school_army_trainer_IV
+				}
+				leaders_school_grant_army_trainer_V = yes
+			}
+			else_if = {
+				limit = {
 					has_country_flag = leaders_school_army_trainer_III
 				}
 				leaders_school_grant_army_trainer_IV = yes 				
@@ -9948,7 +10176,7 @@ ROOT = {
 			
 			else_if = {
 				limit = {
-					NOT = {has_country_flag = leaders_school_army_trainer_IV}
+					NOT = {has_country_flag = leaders_school_army_trainer_V}
 				}
 				leaders_school_grant_army_trainer_I = yes			
 				}
@@ -9964,11 +10192,11 @@ ROOT = {
 
 		available = {
 			NOT = { has_country_flag = leaders_school_educating}
-			NOT = { has_country_flag = leaders_school_homeland_knowledge_IV}
+			NOT = { has_country_flag = leaders_school_homeland_knowledge_V}
 		}
 
 		visible = {
-			NOT = {has_country_flag = leaders_school_homeland_knowledge_IV}
+			NOT = {has_country_flag = leaders_school_homeland_knowledge_V}
 			has_country_flag=leaders_school_realistic
 		}
 
@@ -10018,6 +10246,12 @@ ROOT = {
 ROOT = {
 			if = {
 				limit = {
+					has_country_flag = leaders_school_homeland_knowledge_IV
+				}
+				leaders_school_grant_homeland_knowledge_V = yes
+			}
+			else_if = {
+				limit = {
 					has_country_flag = leaders_school_homeland_knowledge_III
 				}
 				leaders_school_grant_homeland_knowledge_IV = yes 				
@@ -10037,7 +10271,7 @@ ROOT = {
 			
 			else_if = {
 				limit = {
-					NOT = {has_country_flag = leaders_school_homeland_knowledge_IV}
+					NOT = {has_country_flag = leaders_school_homeland_knowledge_V}
 				}
 				leaders_school_grant_homeland_knowledge_I = yes			
 				}
@@ -10135,11 +10369,11 @@ ROOT = {
 
 		available = {
 			NOT = { has_country_flag = leaders_school_educating}
-			NOT = { has_country_flag = leaders_school_land_air_education_IV}
+			NOT = { has_country_flag = leaders_school_land_air_education_V}
 		}
 
 		visible = {
-			NOT = {has_country_flag = leaders_school_land_air_education_IV}
+			NOT = {has_country_flag = leaders_school_land_air_education_V}
 			has_country_flag=leaders_school_realistic
 		}
 
@@ -10177,6 +10411,12 @@ ROOT = {
 ROOT = {
 			if = {
 				limit = {
+					has_country_flag = leaders_school_land_air_education_IV
+				}
+				leaders_school_grant_land_air_education_V = yes
+			}
+			else_if = {
+				limit = {
 					has_country_flag = leaders_school_land_air_education_III
 				}
 				leaders_school_grant_land_air_education_IV = yes 				
@@ -10196,7 +10436,7 @@ ROOT = {
 			
 			else_if = {
 				limit = {
-					NOT = {has_country_flag = leaders_school_land_air_education_IV}
+					NOT = {has_country_flag = leaders_school_land_air_education_V}
 				}
 				leaders_school_grant_land_air_education_I = yes			
 				}
@@ -10443,11 +10683,11 @@ ROOT = {
 		}
 
 		available = {
-			NOT = { has_country_flag = leaders_school_defensiveness_IV}
+			NOT = { has_country_flag = leaders_school_defensiveness_V}
 		}
 
 		visible = {
-			NOT = {has_country_flag = leaders_school_defensiveness_IV}
+			NOT = {has_country_flag = leaders_school_defensiveness_V}
 			has_country_flag=leaders_school_cheats
 		}
 
@@ -10475,6 +10715,12 @@ ROOT = {
 ROOT = {
 			if = {
 				limit = {
+					has_country_flag = leaders_school_defensiveness_IV
+				}
+				leaders_school_grant_defensiveness_V = yes
+			}
+			else_if = {
+				limit = {
 					has_country_flag = leaders_school_defensiveness_III
 				}
 				leaders_school_grant_defensiveness_IV = yes 				
@@ -10494,7 +10740,7 @@ ROOT = {
 			
 			else_if = {
 				limit = {
-					NOT = {has_country_flag = leaders_school_defensiveness_IV}
+					NOT = {has_country_flag = leaders_school_defensiveness_V}
 				}
 				leaders_school_grant_defensiveness_I = yes			
 				}
@@ -10509,11 +10755,11 @@ ROOT = {
 		}
 
 		available = {
-			NOT = { has_country_flag = leaders_school_army_psychology_IV}
+			NOT = { has_country_flag = leaders_school_army_psychology_V}
 		}
 
 		visible = {
-			NOT = {has_country_flag = leaders_school_army_psychology_IV}
+			NOT = {has_country_flag = leaders_school_army_psychology_V}
 			has_country_flag=leaders_school_cheats
 		}
 
@@ -10541,6 +10787,12 @@ ROOT = {
 ROOT = {
 			if = {
 				limit = {
+					has_country_flag = leaders_school_army_psychology_IV
+				}
+				leaders_school_grant_army_psychology_V = yes
+			}
+			else_if = {
+				limit = {
 					has_country_flag = leaders_school_army_psychology_III
 				}
 				leaders_school_grant_army_psychology_IV = yes 				
@@ -10560,7 +10812,7 @@ ROOT = {
 			
 			else_if = {
 				limit = {
-					NOT = {has_country_flag = leaders_school_army_psychology_IV}
+					NOT = {has_country_flag = leaders_school_army_psychology_V}
 				}
 				leaders_school_grant_army_psychology_I = yes			
 				}
@@ -10717,11 +10969,11 @@ ROOT = {
 		}
 
 		available = {
-			NOT = { has_country_flag = leaders_school_army_trainer_IV}
+			NOT = { has_country_flag = leaders_school_army_trainer_V}
 		}
 
 		visible = {
-			NOT = {has_country_flag = leaders_school_army_trainer_IV}
+			NOT = {has_country_flag = leaders_school_army_trainer_V}
 			has_country_flag=leaders_school_cheats
 		}
 
@@ -10749,6 +11001,12 @@ ROOT = {
 ROOT = {
 			if = {
 				limit = {
+					has_country_flag = leaders_school_army_trainer_IV
+				}
+				leaders_school_grant_army_trainer_V = yes
+			}
+			else_if = {
+				limit = {
 					has_country_flag = leaders_school_army_trainer_III
 				}
 				leaders_school_grant_army_trainer_IV = yes 				
@@ -10768,7 +11026,7 @@ ROOT = {
 			
 			else_if = {
 				limit = {
-					NOT = {has_country_flag = leaders_school_army_trainer_IV}
+					NOT = {has_country_flag = leaders_school_army_trainer_V}
 				}
 				leaders_school_grant_army_trainer_I = yes			
 				}
@@ -10783,11 +11041,11 @@ ROOT = {
 		}
 
 		available = {
-			NOT = { has_country_flag = leaders_school_homeland_knowledge_IV}
+			NOT = { has_country_flag = leaders_school_homeland_knowledge_V}
 		}
 
 		visible = {
-			NOT = {has_country_flag = leaders_school_homeland_knowledge_IV}
+			NOT = {has_country_flag = leaders_school_homeland_knowledge_V}
 			has_country_flag=leaders_school_cheats
 		}
 
@@ -10833,6 +11091,12 @@ ROOT = {
 ROOT = {
 			if = {
 				limit = {
+					has_country_flag = leaders_school_homeland_knowledge_IV
+				}
+				leaders_school_grant_homeland_knowledge_V = yes
+			}
+			else_if = {
+				limit = {
 					has_country_flag = leaders_school_homeland_knowledge_III
 				}
 				leaders_school_grant_homeland_knowledge_IV = yes 				
@@ -10852,7 +11116,7 @@ ROOT = {
 			
 			else_if = {
 				limit = {
-					NOT = {has_country_flag = leaders_school_homeland_knowledge_IV}
+					NOT = {has_country_flag = leaders_school_homeland_knowledge_V}
 				}
 				leaders_school_grant_homeland_knowledge_I = yes			
 				}
@@ -10946,11 +11210,11 @@ ROOT = {
 		}
 
 		available = {
-			NOT = { has_country_flag = leaders_school_land_air_education_IV}
+			NOT = { has_country_flag = leaders_school_land_air_education_V}
 		}
 
 		visible = {
-			NOT = {has_country_flag = leaders_school_land_air_education_IV}
+			NOT = {has_country_flag = leaders_school_land_air_education_V}
 			has_country_flag=leaders_school_cheats
 		}
 
@@ -10984,6 +11248,12 @@ ROOT = {
 ROOT = {
 			if = {
 				limit = {
+					has_country_flag = leaders_school_land_air_education_IV
+				}
+				leaders_school_grant_land_air_education_V = yes
+			}
+			else_if = {
+				limit = {
 					has_country_flag = leaders_school_land_air_education_III
 				}
 				leaders_school_grant_land_air_education_IV = yes 				
@@ -11003,7 +11273,7 @@ ROOT = {
 			
 			else_if = {
 				limit = {
-					NOT = {has_country_flag = leaders_school_land_air_education_IV}
+					NOT = {has_country_flag = leaders_school_land_air_education_V}
 				}
 				leaders_school_grant_land_air_education_I = yes			
 				}
@@ -11245,11 +11515,11 @@ ROOT = {
 		}
 
 		available = {
-			NOT = { has_country_flag = leaders_school_defensiveness_IV}
+			NOT = { has_country_flag = leaders_school_defensiveness_V}
 		}
 
 		visible = {
-			NOT = {has_country_flag = leaders_school_defensiveness_IV}
+			NOT = {has_country_flag = leaders_school_defensiveness_V}
 			has_country_flag=leaders_school_cheats_max
 		}
 
@@ -11278,28 +11548,34 @@ ROOT = {
 ROOT = {
 			if = {
 				limit = {
+					has_country_flag = leaders_school_defensiveness_IV
+				}
+				leaders_school_grant_defensiveness_V = yes
+			}
+			else_if = {
+				limit = {
 					has_country_flag = leaders_school_defensiveness_III
 				}
-				leaders_school_grant_defensiveness_IV = yes 				
+				leaders_school_grant_defensiveness_V = yes 				
 			}
 			else_if = {
 				limit = {
 					has_country_flag = leaders_school_defensiveness_II
 				}
-				leaders_school_grant_defensiveness_IV = yes 				
+				leaders_school_grant_defensiveness_V = yes 				
 			}
 			else_if = {
 				limit = {
 					has_country_flag = leaders_school_defensiveness_I
 				}
-				leaders_school_grant_defensiveness_IV = yes 		
+				leaders_school_grant_defensiveness_V = yes 		
 			}
 			
 			else_if = {
 				limit = {
-					NOT = {has_country_flag = leaders_school_defensiveness_IV}
+					NOT = {has_country_flag = leaders_school_defensiveness_V}
 				}
-				leaders_school_grant_defensiveness_IV = yes			
+				leaders_school_grant_defensiveness_V = yes			
 				}
 			}
 		}
@@ -11312,11 +11588,11 @@ ROOT = {
 		}
 
 		available = {
-			NOT = { has_country_flag = leaders_school_army_psychology_IV}
+			NOT = { has_country_flag = leaders_school_army_psychology_V}
 		}
 
 		visible = {
-			NOT = {has_country_flag = leaders_school_army_psychology_IV}
+			NOT = {has_country_flag = leaders_school_army_psychology_V}
 			has_country_flag=leaders_school_cheats_max
 		}
 
@@ -11345,28 +11621,34 @@ ROOT = {
 ROOT = {
 			if = {
 				limit = {
+					has_country_flag = leaders_school_army_psychology_IV
+				}
+				leaders_school_grant_army_psychology_V = yes
+			}
+			else_if = {
+				limit = {
 					has_country_flag = leaders_school_army_psychology_III
 				}
-				leaders_school_grant_army_psychology_IV = yes 				
+				leaders_school_grant_army_psychology_V = yes 				
 			}
 			else_if = {
 				limit = {
 					has_country_flag = leaders_school_army_psychology_II
 				}
-				leaders_school_grant_army_psychology_IV = yes 				
+				leaders_school_grant_army_psychology_V = yes 				
 			}
 			else_if = {
 				limit = {
 					has_country_flag = leaders_school_army_psychology_I
 				}
-				leaders_school_grant_army_psychology_IV = yes 		
+				leaders_school_grant_army_psychology_V = yes 		
 			}
 			
 			else_if = {
 				limit = {
-					NOT = {has_country_flag = leaders_school_army_psychology_IV}
+					NOT = {has_country_flag = leaders_school_army_psychology_V}
 				}
-				leaders_school_grant_army_psychology_IV = yes			
+				leaders_school_grant_army_psychology_V = yes			
 				}
 			}
 		}
@@ -11523,11 +11805,11 @@ ROOT = {
 		}
 
 		available = {
-			NOT = { has_country_flag = leaders_school_army_trainer_IV}
+			NOT = { has_country_flag = leaders_school_army_trainer_V}
 		}
 
 		visible = {
-			NOT = {has_country_flag = leaders_school_army_trainer_IV}
+			NOT = {has_country_flag = leaders_school_army_trainer_V}
 			has_country_flag=leaders_school_cheats_max
 		}
 
@@ -11556,28 +11838,34 @@ ROOT = {
 ROOT = {
 			if = {
 				limit = {
+					has_country_flag = leaders_school_army_trainer_IV
+				}
+				leaders_school_grant_army_trainer_V = yes
+			}
+			else_if = {
+				limit = {
 					has_country_flag = leaders_school_army_trainer_III
 				}
-				leaders_school_grant_army_trainer_IV = yes 				
+				leaders_school_grant_army_trainer_V = yes 				
 			}
 			else_if = {
 				limit = {
 					has_country_flag = leaders_school_army_trainer_II
 				}
-				leaders_school_grant_army_trainer_IV = yes 				
+				leaders_school_grant_army_trainer_V = yes 				
 			}
 			else_if = {
 				limit = {
 					has_country_flag = leaders_school_army_trainer_I
 				}
-				leaders_school_grant_army_trainer_IV = yes 		
+				leaders_school_grant_army_trainer_V = yes 		
 			}
 			
 			else_if = {
 				limit = {
-					NOT = {has_country_flag = leaders_school_army_trainer_IV}
+					NOT = {has_country_flag = leaders_school_army_trainer_V}
 				}
-				leaders_school_grant_army_trainer_IV = yes			
+				leaders_school_grant_army_trainer_V = yes			
 				}
 			}
 		}
@@ -11590,11 +11878,11 @@ ROOT = {
 		}
 
 		available = {
-			NOT = { has_country_flag = leaders_school_homeland_knowledge_IV}
+			NOT = { has_country_flag = leaders_school_homeland_knowledge_V}
 		}
 
 		visible = {
-			NOT = {has_country_flag = leaders_school_homeland_knowledge_IV}
+			NOT = {has_country_flag = leaders_school_homeland_knowledge_V}
 			has_country_flag=leaders_school_cheats_max
 		}
 
@@ -11641,28 +11929,34 @@ ROOT = {
 ROOT = {
 			if = {
 				limit = {
+					has_country_flag = leaders_school_homeland_knowledge_IV
+				}
+				leaders_school_grant_homeland_knowledge_V = yes
+			}
+			else_if = {
+				limit = {
 					has_country_flag = leaders_school_homeland_knowledge_III
 				}
-				leaders_school_grant_homeland_knowledge_IV = yes 				
+				leaders_school_grant_homeland_knowledge_V = yes 				
 			}
 			else_if = {
 				limit = {
 					has_country_flag = leaders_school_homeland_knowledge_II
 				}
-				leaders_school_grant_homeland_knowledge_IV = yes 				
+				leaders_school_grant_homeland_knowledge_V = yes 				
 			}
 			else_if = {
 				limit = {
 					has_country_flag = leaders_school_homeland_knowledge_I
 				}
-				leaders_school_grant_homeland_knowledge_IV = yes 		
+				leaders_school_grant_homeland_knowledge_V = yes 		
 			}
 			
 			else_if = {
 				limit = {
-					NOT = {has_country_flag = leaders_school_homeland_knowledge_IV}
+					NOT = {has_country_flag = leaders_school_homeland_knowledge_V}
 				}
-				leaders_school_grant_homeland_knowledge_IV = yes			
+				leaders_school_grant_homeland_knowledge_V = yes			
 				}
 			}
 		}
@@ -11755,11 +12049,11 @@ ROOT = {
 		}
 
 		available = {
-			NOT = { has_country_flag = leaders_school_land_air_education_IV}
+			NOT = { has_country_flag = leaders_school_land_air_education_V}
 		}
 
 		visible = {
-			NOT = {has_country_flag = leaders_school_land_air_education_IV}
+			NOT = {has_country_flag = leaders_school_land_air_education_V}
 			has_country_flag=leaders_school_cheats_max
 		}
 
@@ -11794,28 +12088,34 @@ ROOT = {
 ROOT = {
 			if = {
 				limit = {
+					has_country_flag = leaders_school_land_air_education_IV
+				}
+				leaders_school_grant_land_air_education_V = yes
+			}
+			else_if = {
+				limit = {
 					has_country_flag = leaders_school_land_air_education_III
 				}
-				leaders_school_grant_land_air_education_IV = yes 				
+				leaders_school_grant_land_air_education_V = yes 				
 			}
 			else_if = {
 				limit = {
 					has_country_flag = leaders_school_land_air_education_II
 				}
-				leaders_school_grant_land_air_education_IV = yes 				
+				leaders_school_grant_land_air_education_V = yes 				
 			}
 			else_if = {
 				limit = {
 					has_country_flag = leaders_school_land_air_education_I
 				}
-				leaders_school_grant_land_air_education_IV = yes 		
+				leaders_school_grant_land_air_education_V = yes 		
 			}
 			
 			else_if = {
 				limit = {
-					NOT = {has_country_flag = leaders_school_land_air_education_IV}
+					NOT = {has_country_flag = leaders_school_land_air_education_V}
 				}
-				leaders_school_grant_land_air_education_IV = yes			
+				leaders_school_grant_land_air_education_V = yes			
 				}
 			}
 		}

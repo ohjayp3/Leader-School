@@ -4,7 +4,10 @@
 
 - Leader traits converted to one national spirit, the Institute of National Leadership (players only, never AI).
 - Updated for HOI4 1.20 (`supported_version="1.20.*"`) and fixed the review bugs.
-- Every school capped at 5 levels. Schools that had fewer (2 to 4) were left as they were.
+- Every school capped at 5 levels.
+- The ten 4-level schools raised to 5. Each level V value repeats that bonus's
+  last step (V = IV + (IV - III)). Reliability (3), Secureness (3) and Ecologist (2)
+  were left as they were.
 
 ## Later
 

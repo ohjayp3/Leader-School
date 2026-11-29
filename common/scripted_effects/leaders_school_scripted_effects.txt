@@ -409,6 +409,7 @@ leaders_school_grant_oil_magnate_I = {
 		clr_country_flag = leaders_school_oil_magnate_II
 		clr_country_flag = leaders_school_oil_magnate_III
 		clr_country_flag = leaders_school_oil_magnate_IV
+		clr_country_flag = leaders_school_oil_magnate_V
 		set_country_flag = leaders_school_oil_magnate_I
 		set_variable = { leaders_school_base_fuel_gain_factor = 0.1 }
 		set_variable = { leaders_school_max_fuel_factor = 0.1 }
@@ -424,6 +425,7 @@ leaders_school_grant_oil_magnate_II = {
 		clr_country_flag = leaders_school_oil_magnate_II
 		clr_country_flag = leaders_school_oil_magnate_III
 		clr_country_flag = leaders_school_oil_magnate_IV
+		clr_country_flag = leaders_school_oil_magnate_V
 		set_country_flag = leaders_school_oil_magnate_II
 		set_variable = { leaders_school_base_fuel_gain_factor = 0.2 }
 		set_variable = { leaders_school_max_fuel_factor = 0.2 }
@@ -439,6 +441,7 @@ leaders_school_grant_oil_magnate_III = {
 		clr_country_flag = leaders_school_oil_magnate_II
 		clr_country_flag = leaders_school_oil_magnate_III
 		clr_country_flag = leaders_school_oil_magnate_IV
+		clr_country_flag = leaders_school_oil_magnate_V
 		set_country_flag = leaders_school_oil_magnate_III
 		set_variable = { leaders_school_base_fuel_gain_factor = 0.3 }
 		set_variable = { leaders_school_max_fuel_factor = 0.3 }
@@ -454,9 +457,26 @@ leaders_school_grant_oil_magnate_IV = {
 		clr_country_flag = leaders_school_oil_magnate_II
 		clr_country_flag = leaders_school_oil_magnate_III
 		clr_country_flag = leaders_school_oil_magnate_IV
+		clr_country_flag = leaders_school_oil_magnate_V
 		set_country_flag = leaders_school_oil_magnate_IV
 		set_variable = { leaders_school_base_fuel_gain_factor = 0.4 }
 		set_variable = { leaders_school_max_fuel_factor = 0.4 }
+		force_update_dynamic_modifier = yes
+	}
+}
+
+leaders_school_grant_oil_magnate_V = {
+	custom_effect_tooltip = leaders_school_grant_oil_magnate_V_tt
+	hidden_effect = {
+		leaders_school_init_institute = yes
+		clr_country_flag = leaders_school_oil_magnate_I
+		clr_country_flag = leaders_school_oil_magnate_II
+		clr_country_flag = leaders_school_oil_magnate_III
+		clr_country_flag = leaders_school_oil_magnate_IV
+		clr_country_flag = leaders_school_oil_magnate_V
+		set_country_flag = leaders_school_oil_magnate_V
+		set_variable = { leaders_school_base_fuel_gain_factor = 0.5 }
+		set_variable = { leaders_school_max_fuel_factor = 0.5 }
 		force_update_dynamic_modifier = yes
 	}
 }
@@ -569,6 +589,7 @@ leaders_school_grant_endurance_I = {
 		clr_country_flag = leaders_school_endurance_II
 		clr_country_flag = leaders_school_endurance_III
 		clr_country_flag = leaders_school_endurance_IV
+		clr_country_flag = leaders_school_endurance_V
 		set_country_flag = leaders_school_endurance_I
 		set_variable = { leaders_school_surrender_limit = 1 }
 		set_variable = { leaders_school_max_surrender_limit_offset = 0.15 }
@@ -584,6 +605,7 @@ leaders_school_grant_endurance_II = {
 		clr_country_flag = leaders_school_endurance_II
 		clr_country_flag = leaders_school_endurance_III
 		clr_country_flag = leaders_school_endurance_IV
+		clr_country_flag = leaders_school_endurance_V
 		set_country_flag = leaders_school_endurance_II
 		set_variable = { leaders_school_surrender_limit = 1 }
 		set_variable = { leaders_school_max_surrender_limit_offset = 0.10 }
@@ -599,6 +621,7 @@ leaders_school_grant_endurance_III = {
 		clr_country_flag = leaders_school_endurance_II
 		clr_country_flag = leaders_school_endurance_III
 		clr_country_flag = leaders_school_endurance_IV
+		clr_country_flag = leaders_school_endurance_V
 		set_country_flag = leaders_school_endurance_III
 		set_variable = { leaders_school_surrender_limit = 1 }
 		set_variable = { leaders_school_max_surrender_limit_offset = 0.08 }
@@ -614,9 +637,26 @@ leaders_school_grant_endurance_IV = {
 		clr_country_flag = leaders_school_endurance_II
 		clr_country_flag = leaders_school_endurance_III
 		clr_country_flag = leaders_school_endurance_IV
+		clr_country_flag = leaders_school_endurance_V
 		set_country_flag = leaders_school_endurance_IV
 		set_variable = { leaders_school_surrender_limit = 1 }
 		set_variable = { leaders_school_max_surrender_limit_offset = 0.05 }
+		force_update_dynamic_modifier = yes
+	}
+}
+
+leaders_school_grant_endurance_V = {
+	custom_effect_tooltip = leaders_school_grant_endurance_V_tt
+	hidden_effect = {
+		leaders_school_init_institute = yes
+		clr_country_flag = leaders_school_endurance_I
+		clr_country_flag = leaders_school_endurance_II
+		clr_country_flag = leaders_school_endurance_III
+		clr_country_flag = leaders_school_endurance_IV
+		clr_country_flag = leaders_school_endurance_V
+		set_country_flag = leaders_school_endurance_V
+		set_variable = { leaders_school_surrender_limit = 1 }
+		set_variable = { leaders_school_max_surrender_limit_offset = 0.02 }
 		force_update_dynamic_modifier = yes
 	}
 }
@@ -867,6 +907,7 @@ leaders_school_grant_helper_I = {
 		clr_country_flag = leaders_school_helper_II
 		clr_country_flag = leaders_school_helper_III
 		clr_country_flag = leaders_school_helper_IV
+		clr_country_flag = leaders_school_helper_V
 		set_country_flag = leaders_school_helper_I
 		set_variable = { leaders_school_send_volunteer_factor = 0.1 }
 		set_variable = { leaders_school_air_volunteer_cap = 10 }
@@ -883,6 +924,7 @@ leaders_school_grant_helper_II = {
 		clr_country_flag = leaders_school_helper_II
 		clr_country_flag = leaders_school_helper_III
 		clr_country_flag = leaders_school_helper_IV
+		clr_country_flag = leaders_school_helper_V
 		set_country_flag = leaders_school_helper_II
 		set_variable = { leaders_school_send_volunteer_factor = 0.2 }
 		set_variable = { leaders_school_air_volunteer_cap = 100 }
@@ -899,6 +941,7 @@ leaders_school_grant_helper_III = {
 		clr_country_flag = leaders_school_helper_II
 		clr_country_flag = leaders_school_helper_III
 		clr_country_flag = leaders_school_helper_IV
+		clr_country_flag = leaders_school_helper_V
 		set_country_flag = leaders_school_helper_III
 		set_variable = { leaders_school_send_volunteer_factor = 0.3 }
 		set_variable = { leaders_school_air_volunteer_cap = 200 }
@@ -915,10 +958,28 @@ leaders_school_grant_helper_IV = {
 		clr_country_flag = leaders_school_helper_II
 		clr_country_flag = leaders_school_helper_III
 		clr_country_flag = leaders_school_helper_IV
+		clr_country_flag = leaders_school_helper_V
 		set_country_flag = leaders_school_helper_IV
 		set_variable = { leaders_school_send_volunteer_factor = 0.5 }
 		set_variable = { leaders_school_air_volunteer_cap = 500 }
 		set_variable = { leaders_school_send_volunteer_size = 14 }
+		force_update_dynamic_modifier = yes
+	}
+}
+
+leaders_school_grant_helper_V = {
+	custom_effect_tooltip = leaders_school_grant_helper_V_tt
+	hidden_effect = {
+		leaders_school_init_institute = yes
+		clr_country_flag = leaders_school_helper_I
+		clr_country_flag = leaders_school_helper_II
+		clr_country_flag = leaders_school_helper_III
+		clr_country_flag = leaders_school_helper_IV
+		clr_country_flag = leaders_school_helper_V
+		set_country_flag = leaders_school_helper_V
+		set_variable = { leaders_school_send_volunteer_factor = 0.7 }
+		set_variable = { leaders_school_air_volunteer_cap = 800 }
+		set_variable = { leaders_school_send_volunteer_size = 16 }
 		force_update_dynamic_modifier = yes
 	}
 }
@@ -931,6 +992,7 @@ leaders_school_grant_fertility_I = {
 		clr_country_flag = leaders_school_fertility_II
 		clr_country_flag = leaders_school_fertility_III
 		clr_country_flag = leaders_school_fertility_IV
+		clr_country_flag = leaders_school_fertility_V
 		set_country_flag = leaders_school_fertility_I
 		set_variable = { leaders_school_monthly_population = 0.2 }
 		force_update_dynamic_modifier = yes
@@ -945,6 +1007,7 @@ leaders_school_grant_fertility_II = {
 		clr_country_flag = leaders_school_fertility_II
 		clr_country_flag = leaders_school_fertility_III
 		clr_country_flag = leaders_school_fertility_IV
+		clr_country_flag = leaders_school_fertility_V
 		set_country_flag = leaders_school_fertility_II
 		set_variable = { leaders_school_monthly_population = 0.4 }
 		force_update_dynamic_modifier = yes
@@ -959,6 +1022,7 @@ leaders_school_grant_fertility_III = {
 		clr_country_flag = leaders_school_fertility_II
 		clr_country_flag = leaders_school_fertility_III
 		clr_country_flag = leaders_school_fertility_IV
+		clr_country_flag = leaders_school_fertility_V
 		set_country_flag = leaders_school_fertility_III
 		set_variable = { leaders_school_monthly_population = 0.8 }
 		force_update_dynamic_modifier = yes
@@ -973,8 +1037,24 @@ leaders_school_grant_fertility_IV = {
 		clr_country_flag = leaders_school_fertility_II
 		clr_country_flag = leaders_school_fertility_III
 		clr_country_flag = leaders_school_fertility_IV
+		clr_country_flag = leaders_school_fertility_V
 		set_country_flag = leaders_school_fertility_IV
 		set_variable = { leaders_school_monthly_population = 1.2 }
+		force_update_dynamic_modifier = yes
+	}
+}
+
+leaders_school_grant_fertility_V = {
+	custom_effect_tooltip = leaders_school_grant_fertility_V_tt
+	hidden_effect = {
+		leaders_school_init_institute = yes
+		clr_country_flag = leaders_school_fertility_I
+		clr_country_flag = leaders_school_fertility_II
+		clr_country_flag = leaders_school_fertility_III
+		clr_country_flag = leaders_school_fertility_IV
+		clr_country_flag = leaders_school_fertility_V
+		set_country_flag = leaders_school_fertility_V
+		set_variable = { leaders_school_monthly_population = 1.6 }
 		force_update_dynamic_modifier = yes
 	}
 }
@@ -987,6 +1067,7 @@ leaders_school_grant_scavenger_I = {
 		clr_country_flag = leaders_school_scavenger_II
 		clr_country_flag = leaders_school_scavenger_III
 		clr_country_flag = leaders_school_scavenger_IV
+		clr_country_flag = leaders_school_scavenger_V
 		set_country_flag = leaders_school_scavenger_I
 		set_variable = { leaders_school_equipment_capture = 0.2 }
 		force_update_dynamic_modifier = yes
@@ -1001,6 +1082,7 @@ leaders_school_grant_scavenger_II = {
 		clr_country_flag = leaders_school_scavenger_II
 		clr_country_flag = leaders_school_scavenger_III
 		clr_country_flag = leaders_school_scavenger_IV
+		clr_country_flag = leaders_school_scavenger_V
 		set_country_flag = leaders_school_scavenger_II
 		set_variable = { leaders_school_equipment_capture = 0.4 }
 		force_update_dynamic_modifier = yes
@@ -1015,6 +1097,7 @@ leaders_school_grant_scavenger_III = {
 		clr_country_flag = leaders_school_scavenger_II
 		clr_country_flag = leaders_school_scavenger_III
 		clr_country_flag = leaders_school_scavenger_IV
+		clr_country_flag = leaders_school_scavenger_V
 		set_country_flag = leaders_school_scavenger_III
 		set_variable = { leaders_school_equipment_capture = 0.6 }
 		force_update_dynamic_modifier = yes
@@ -1029,8 +1112,24 @@ leaders_school_grant_scavenger_IV = {
 		clr_country_flag = leaders_school_scavenger_II
 		clr_country_flag = leaders_school_scavenger_III
 		clr_country_flag = leaders_school_scavenger_IV
+		clr_country_flag = leaders_school_scavenger_V
 		set_country_flag = leaders_school_scavenger_IV
 		set_variable = { leaders_school_equipment_capture = 0.8 }
+		force_update_dynamic_modifier = yes
+	}
+}
+
+leaders_school_grant_scavenger_V = {
+	custom_effect_tooltip = leaders_school_grant_scavenger_V_tt
+	hidden_effect = {
+		leaders_school_init_institute = yes
+		clr_country_flag = leaders_school_scavenger_I
+		clr_country_flag = leaders_school_scavenger_II
+		clr_country_flag = leaders_school_scavenger_III
+		clr_country_flag = leaders_school_scavenger_IV
+		clr_country_flag = leaders_school_scavenger_V
+		set_country_flag = leaders_school_scavenger_V
+		set_variable = { leaders_school_equipment_capture = 1 }
 		force_update_dynamic_modifier = yes
 	}
 }
@@ -1568,6 +1667,7 @@ leaders_school_grant_land_air_education_I = {
 		clr_country_flag = leaders_school_land_air_education_II
 		clr_country_flag = leaders_school_land_air_education_III
 		clr_country_flag = leaders_school_land_air_education_IV
+		clr_country_flag = leaders_school_land_air_education_V
 		set_country_flag = leaders_school_land_air_education_I
 		set_variable = { leaders_school_air_superiority_bonus_in_combat = 0.2 }
 		set_variable = { leaders_school_cas_damage_reduction = 0.15 }
@@ -1583,6 +1683,7 @@ leaders_school_grant_land_air_education_II = {
 		clr_country_flag = leaders_school_land_air_education_II
 		clr_country_flag = leaders_school_land_air_education_III
 		clr_country_flag = leaders_school_land_air_education_IV
+		clr_country_flag = leaders_school_land_air_education_V
 		set_country_flag = leaders_school_land_air_education_II
 		set_variable = { leaders_school_air_superiority_bonus_in_combat = 0.4 }
 		set_variable = { leaders_school_cas_damage_reduction = 0.3 }
@@ -1598,6 +1699,7 @@ leaders_school_grant_land_air_education_III = {
 		clr_country_flag = leaders_school_land_air_education_II
 		clr_country_flag = leaders_school_land_air_education_III
 		clr_country_flag = leaders_school_land_air_education_IV
+		clr_country_flag = leaders_school_land_air_education_V
 		set_country_flag = leaders_school_land_air_education_III
 		set_variable = { leaders_school_air_superiority_bonus_in_combat = 0.6 }
 		set_variable = { leaders_school_cas_damage_reduction = 0.45 }
@@ -1613,9 +1715,26 @@ leaders_school_grant_land_air_education_IV = {
 		clr_country_flag = leaders_school_land_air_education_II
 		clr_country_flag = leaders_school_land_air_education_III
 		clr_country_flag = leaders_school_land_air_education_IV
+		clr_country_flag = leaders_school_land_air_education_V
 		set_country_flag = leaders_school_land_air_education_IV
 		set_variable = { leaders_school_air_superiority_bonus_in_combat = 0.8 }
 		set_variable = { leaders_school_cas_damage_reduction = 0.6 }
+		force_update_dynamic_modifier = yes
+	}
+}
+
+leaders_school_grant_land_air_education_V = {
+	custom_effect_tooltip = leaders_school_grant_land_air_education_V_tt
+	hidden_effect = {
+		leaders_school_init_institute = yes
+		clr_country_flag = leaders_school_land_air_education_I
+		clr_country_flag = leaders_school_land_air_education_II
+		clr_country_flag = leaders_school_land_air_education_III
+		clr_country_flag = leaders_school_land_air_education_IV
+		clr_country_flag = leaders_school_land_air_education_V
+		set_country_flag = leaders_school_land_air_education_V
+		set_variable = { leaders_school_air_superiority_bonus_in_combat = 1 }
+		set_variable = { leaders_school_cas_damage_reduction = 0.75 }
 		force_update_dynamic_modifier = yes
 	}
 }
@@ -1713,6 +1832,7 @@ leaders_school_grant_defensiveness_I = {
 		clr_country_flag = leaders_school_defensiveness_II
 		clr_country_flag = leaders_school_defensiveness_III
 		clr_country_flag = leaders_school_defensiveness_IV
+		clr_country_flag = leaders_school_defensiveness_V
 		set_country_flag = leaders_school_defensiveness_I
 		set_variable = { leaders_school_army_defence_factor = 0.1 }
 		set_variable = { leaders_school_dig_in_speed_factor = 0.2 }
@@ -1729,6 +1849,7 @@ leaders_school_grant_defensiveness_II = {
 		clr_country_flag = leaders_school_defensiveness_II
 		clr_country_flag = leaders_school_defensiveness_III
 		clr_country_flag = leaders_school_defensiveness_IV
+		clr_country_flag = leaders_school_defensiveness_V
 		set_country_flag = leaders_school_defensiveness_II
 		set_variable = { leaders_school_army_defence_factor = 0.2 }
 		set_variable = { leaders_school_dig_in_speed_factor = 0.4 }
@@ -1745,6 +1866,7 @@ leaders_school_grant_defensiveness_III = {
 		clr_country_flag = leaders_school_defensiveness_II
 		clr_country_flag = leaders_school_defensiveness_III
 		clr_country_flag = leaders_school_defensiveness_IV
+		clr_country_flag = leaders_school_defensiveness_V
 		set_country_flag = leaders_school_defensiveness_III
 		set_variable = { leaders_school_army_defence_factor = 0.3 }
 		set_variable = { leaders_school_dig_in_speed_factor = 0.6 }
@@ -1761,10 +1883,28 @@ leaders_school_grant_defensiveness_IV = {
 		clr_country_flag = leaders_school_defensiveness_II
 		clr_country_flag = leaders_school_defensiveness_III
 		clr_country_flag = leaders_school_defensiveness_IV
+		clr_country_flag = leaders_school_defensiveness_V
 		set_country_flag = leaders_school_defensiveness_IV
 		set_variable = { leaders_school_army_defence_factor = 0.4 }
 		set_variable = { leaders_school_dig_in_speed_factor = 0.8 }
 		set_variable = { leaders_school_max_dig_in_factor = 0.6 }
+		force_update_dynamic_modifier = yes
+	}
+}
+
+leaders_school_grant_defensiveness_V = {
+	custom_effect_tooltip = leaders_school_grant_defensiveness_V_tt
+	hidden_effect = {
+		leaders_school_init_institute = yes
+		clr_country_flag = leaders_school_defensiveness_I
+		clr_country_flag = leaders_school_defensiveness_II
+		clr_country_flag = leaders_school_defensiveness_III
+		clr_country_flag = leaders_school_defensiveness_IV
+		clr_country_flag = leaders_school_defensiveness_V
+		set_country_flag = leaders_school_defensiveness_V
+		set_variable = { leaders_school_army_defence_factor = 0.5 }
+		set_variable = { leaders_school_dig_in_speed_factor = 1 }
+		set_variable = { leaders_school_max_dig_in_factor = 0.75 }
 		force_update_dynamic_modifier = yes
 	}
 }
@@ -1777,6 +1917,7 @@ leaders_school_grant_homeland_knowledge_I = {
 		clr_country_flag = leaders_school_homeland_knowledge_II
 		clr_country_flag = leaders_school_homeland_knowledge_III
 		clr_country_flag = leaders_school_homeland_knowledge_IV
+		clr_country_flag = leaders_school_homeland_knowledge_V
 		set_country_flag = leaders_school_homeland_knowledge_I
 		set_variable = { leaders_school_army_core_attack_factor = 0.1 }
 		set_variable = { leaders_school_army_core_defence_factor = 0.1 }
@@ -1792,6 +1933,7 @@ leaders_school_grant_homeland_knowledge_II = {
 		clr_country_flag = leaders_school_homeland_knowledge_II
 		clr_country_flag = leaders_school_homeland_knowledge_III
 		clr_country_flag = leaders_school_homeland_knowledge_IV
+		clr_country_flag = leaders_school_homeland_knowledge_V
 		set_country_flag = leaders_school_homeland_knowledge_II
 		set_variable = { leaders_school_army_core_attack_factor = 0.2 }
 		set_variable = { leaders_school_army_core_defence_factor = 0.2 }
@@ -1807,6 +1949,7 @@ leaders_school_grant_homeland_knowledge_III = {
 		clr_country_flag = leaders_school_homeland_knowledge_II
 		clr_country_flag = leaders_school_homeland_knowledge_III
 		clr_country_flag = leaders_school_homeland_knowledge_IV
+		clr_country_flag = leaders_school_homeland_knowledge_V
 		set_country_flag = leaders_school_homeland_knowledge_III
 		set_variable = { leaders_school_army_core_attack_factor = 0.3 }
 		set_variable = { leaders_school_army_core_defence_factor = 0.3 }
@@ -1822,9 +1965,26 @@ leaders_school_grant_homeland_knowledge_IV = {
 		clr_country_flag = leaders_school_homeland_knowledge_II
 		clr_country_flag = leaders_school_homeland_knowledge_III
 		clr_country_flag = leaders_school_homeland_knowledge_IV
+		clr_country_flag = leaders_school_homeland_knowledge_V
 		set_country_flag = leaders_school_homeland_knowledge_IV
 		set_variable = { leaders_school_army_core_attack_factor = 0.4 }
 		set_variable = { leaders_school_army_core_defence_factor = 0.4 }
+		force_update_dynamic_modifier = yes
+	}
+}
+
+leaders_school_grant_homeland_knowledge_V = {
+	custom_effect_tooltip = leaders_school_grant_homeland_knowledge_V_tt
+	hidden_effect = {
+		leaders_school_init_institute = yes
+		clr_country_flag = leaders_school_homeland_knowledge_I
+		clr_country_flag = leaders_school_homeland_knowledge_II
+		clr_country_flag = leaders_school_homeland_knowledge_III
+		clr_country_flag = leaders_school_homeland_knowledge_IV
+		clr_country_flag = leaders_school_homeland_knowledge_V
+		set_country_flag = leaders_school_homeland_knowledge_V
+		set_variable = { leaders_school_army_core_attack_factor = 0.5 }
+		set_variable = { leaders_school_army_core_defence_factor = 0.5 }
 		force_update_dynamic_modifier = yes
 	}
 }
@@ -1837,6 +1997,7 @@ leaders_school_grant_army_psychology_I = {
 		clr_country_flag = leaders_school_army_psychology_II
 		clr_country_flag = leaders_school_army_psychology_III
 		clr_country_flag = leaders_school_army_psychology_IV
+		clr_country_flag = leaders_school_army_psychology_V
 		set_country_flag = leaders_school_army_psychology_I
 		set_variable = { leaders_school_army_morale_factor = 0.15 }
 		set_variable = { leaders_school_land_reinforce_rate = 0.15 }
@@ -1853,6 +2014,7 @@ leaders_school_grant_army_psychology_II = {
 		clr_country_flag = leaders_school_army_psychology_II
 		clr_country_flag = leaders_school_army_psychology_III
 		clr_country_flag = leaders_school_army_psychology_IV
+		clr_country_flag = leaders_school_army_psychology_V
 		set_country_flag = leaders_school_army_psychology_II
 		set_variable = { leaders_school_army_morale_factor = 0.3 }
 		set_variable = { leaders_school_land_reinforce_rate = 0.3 }
@@ -1869,6 +2031,7 @@ leaders_school_grant_army_psychology_III = {
 		clr_country_flag = leaders_school_army_psychology_II
 		clr_country_flag = leaders_school_army_psychology_III
 		clr_country_flag = leaders_school_army_psychology_IV
+		clr_country_flag = leaders_school_army_psychology_V
 		set_country_flag = leaders_school_army_psychology_III
 		set_variable = { leaders_school_army_morale_factor = 0.45 }
 		set_variable = { leaders_school_land_reinforce_rate = 0.45 }
@@ -1885,10 +2048,28 @@ leaders_school_grant_army_psychology_IV = {
 		clr_country_flag = leaders_school_army_psychology_II
 		clr_country_flag = leaders_school_army_psychology_III
 		clr_country_flag = leaders_school_army_psychology_IV
+		clr_country_flag = leaders_school_army_psychology_V
 		set_country_flag = leaders_school_army_psychology_IV
 		set_variable = { leaders_school_army_morale_factor = 0.6 }
 		set_variable = { leaders_school_land_reinforce_rate = 0.6 }
 		set_variable = { leaders_school_army_org_regain = 0.4 }
+		force_update_dynamic_modifier = yes
+	}
+}
+
+leaders_school_grant_army_psychology_V = {
+	custom_effect_tooltip = leaders_school_grant_army_psychology_V_tt
+	hidden_effect = {
+		leaders_school_init_institute = yes
+		clr_country_flag = leaders_school_army_psychology_I
+		clr_country_flag = leaders_school_army_psychology_II
+		clr_country_flag = leaders_school_army_psychology_III
+		clr_country_flag = leaders_school_army_psychology_IV
+		clr_country_flag = leaders_school_army_psychology_V
+		set_country_flag = leaders_school_army_psychology_V
+		set_variable = { leaders_school_army_morale_factor = 0.75 }
+		set_variable = { leaders_school_land_reinforce_rate = 0.75 }
+		set_variable = { leaders_school_army_org_regain = 0.5 }
 		force_update_dynamic_modifier = yes
 	}
 }
@@ -1901,6 +2082,7 @@ leaders_school_grant_army_trainer_I = {
 		clr_country_flag = leaders_school_army_trainer_II
 		clr_country_flag = leaders_school_army_trainer_III
 		clr_country_flag = leaders_school_army_trainer_IV
+		clr_country_flag = leaders_school_army_trainer_V
 		set_country_flag = leaders_school_army_trainer_I
 		set_variable = { leaders_school_experience_loss_factor = -0.2 }
 		set_variable = { leaders_school_minimum_training_level = -0.1 }
@@ -1919,6 +2101,7 @@ leaders_school_grant_army_trainer_II = {
 		clr_country_flag = leaders_school_army_trainer_II
 		clr_country_flag = leaders_school_army_trainer_III
 		clr_country_flag = leaders_school_army_trainer_IV
+		clr_country_flag = leaders_school_army_trainer_V
 		set_country_flag = leaders_school_army_trainer_II
 		set_variable = { leaders_school_experience_loss_factor = -0.4 }
 		set_variable = { leaders_school_minimum_training_level = -0.2 }
@@ -1937,6 +2120,7 @@ leaders_school_grant_army_trainer_III = {
 		clr_country_flag = leaders_school_army_trainer_II
 		clr_country_flag = leaders_school_army_trainer_III
 		clr_country_flag = leaders_school_army_trainer_IV
+		clr_country_flag = leaders_school_army_trainer_V
 		set_country_flag = leaders_school_army_trainer_III
 		set_variable = { leaders_school_experience_loss_factor = -0.6 }
 		set_variable = { leaders_school_minimum_training_level = -0.3 }
@@ -1955,12 +2139,32 @@ leaders_school_grant_army_trainer_IV = {
 		clr_country_flag = leaders_school_army_trainer_II
 		clr_country_flag = leaders_school_army_trainer_III
 		clr_country_flag = leaders_school_army_trainer_IV
+		clr_country_flag = leaders_school_army_trainer_V
 		set_country_flag = leaders_school_army_trainer_IV
 		set_variable = { leaders_school_experience_loss_factor = -0.8 }
 		set_variable = { leaders_school_minimum_training_level = -0.4 }
 		set_variable = { leaders_school_experience_gain_army = 2 }
 		set_variable = { leaders_school_experience_gain_air = 1 }
 		set_variable = { leaders_school_experience_gain_navy = 0.5 }
+		force_update_dynamic_modifier = yes
+	}
+}
+
+leaders_school_grant_army_trainer_V = {
+	custom_effect_tooltip = leaders_school_grant_army_trainer_V_tt
+	hidden_effect = {
+		leaders_school_init_institute = yes
+		clr_country_flag = leaders_school_army_trainer_I
+		clr_country_flag = leaders_school_army_trainer_II
+		clr_country_flag = leaders_school_army_trainer_III
+		clr_country_flag = leaders_school_army_trainer_IV
+		clr_country_flag = leaders_school_army_trainer_V
+		set_country_flag = leaders_school_army_trainer_V
+		set_variable = { leaders_school_experience_loss_factor = -1 }
+		set_variable = { leaders_school_minimum_training_level = -0.5 }
+		set_variable = { leaders_school_experience_gain_army = 2.5 }
+		set_variable = { leaders_school_experience_gain_air = 1.1 }
+		set_variable = { leaders_school_experience_gain_navy = 0.7 }
 		force_update_dynamic_modifier = yes
 	}
 }
