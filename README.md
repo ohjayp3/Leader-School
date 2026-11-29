@@ -18,7 +18,7 @@ decisions. Every school adds its bonuses to one national spirit, the
    You should get an `institute_of_national_leadership` folder and an
    `institute_of_national_leadership.mod` file side by side.
 3. In the HOI4 launcher, add **Institute of National Leadership** to your playset.
-   Turn off *School for leaders Remastered* if you have it, because the two clash.
+   It uses its own names throughout, so it doesn't clash with *School for leaders Remastered*.
 4. Start a new game. The spirit is added when a game starts.
 
 ## Credit
