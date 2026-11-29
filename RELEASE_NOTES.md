@@ -1,12 +1,17 @@
-**Institute of National Leadership** v2.3 for Hearts of Iron IV 1.20.
+**Institute of National Leadership** v2.4 for Hearts of Iron IV 1.20.
 
-## What's new in v2.3
+## What's new in v2.4
 
-- All schools now live in **one** decision tab, "Institute of National Leadership",
+- New **Hide schools** button. It appears while a department is open and closes
+  it, so the tab goes back to just the department buttons.
+
+## From v2.3
+
+- All schools live in **one** decision tab, "Institute of National Leadership",
   instead of six.
 - Six free buttons at the top, *Show schools: Country / Warfare / Army / Agency /
   Air / Naval*, pick which department's schools are listed. The rest are hidden.
-- A school you're studying stays listed even if you switch department.
+- A school you're studying stays listed even if you switch or hide departments.
 - Costs, levels and bonuses are unchanged.
 
 Saves made with earlier versions or with the original mod are not compatible.
