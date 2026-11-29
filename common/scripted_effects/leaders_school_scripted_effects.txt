@@ -1246,7 +1246,7 @@ leaders_school_grant_commander_I = {
 		clr_country_flag = leaders_school_commander_VI
 		set_country_flag = leaders_school_commander_I
 		set_variable = { leaders_school_command_power_gain_mult = 0.15 }
-		set_variable = { leaders_school_max_command_power_mult = 0 }
+		set_variable = { leaders_school_max_command_power_mult = 0.1 }
 		force_update_dynamic_modifier = yes
 	}
 }
@@ -1263,7 +1263,7 @@ leaders_school_grant_commander_II = {
 		clr_country_flag = leaders_school_commander_VI
 		set_country_flag = leaders_school_commander_II
 		set_variable = { leaders_school_command_power_gain_mult = 0.25 }
-		set_variable = { leaders_school_max_command_power_mult = 0 }
+		set_variable = { leaders_school_max_command_power_mult = 0.2 }
 		force_update_dynamic_modifier = yes
 	}
 }
@@ -1280,7 +1280,7 @@ leaders_school_grant_commander_III = {
 		clr_country_flag = leaders_school_commander_VI
 		set_country_flag = leaders_school_commander_III
 		set_variable = { leaders_school_command_power_gain_mult = 0.35 }
-		set_variable = { leaders_school_max_command_power_mult = 0 }
+		set_variable = { leaders_school_max_command_power_mult = 0.3 }
 		force_update_dynamic_modifier = yes
 	}
 }
@@ -1297,7 +1297,7 @@ leaders_school_grant_commander_IV = {
 		clr_country_flag = leaders_school_commander_VI
 		set_country_flag = leaders_school_commander_IV
 		set_variable = { leaders_school_command_power_gain_mult = 0.4 }
-		set_variable = { leaders_school_max_command_power_mult = 0.5 }
+		set_variable = { leaders_school_max_command_power_mult = 0.4 }
 		force_update_dynamic_modifier = yes
 	}
 }
@@ -1330,7 +1330,7 @@ leaders_school_grant_recruiter_I = {
 		clr_country_flag = leaders_school_recruiter_V
 		set_country_flag = leaders_school_recruiter_I
 		set_variable = { leaders_school_conscription = 0.01 }
-		set_variable = { leaders_school_weekly_manpower = 0 }
+		set_variable = { leaders_school_weekly_manpower = 500 }
 		force_update_dynamic_modifier = yes
 	}
 }
@@ -1346,7 +1346,7 @@ leaders_school_grant_recruiter_II = {
 		clr_country_flag = leaders_school_recruiter_V
 		set_country_flag = leaders_school_recruiter_II
 		set_variable = { leaders_school_conscription = 0.02 }
-		set_variable = { leaders_school_weekly_manpower = 0 }
+		set_variable = { leaders_school_weekly_manpower = 1000 }
 		force_update_dynamic_modifier = yes
 	}
 }
@@ -1362,7 +1362,7 @@ leaders_school_grant_recruiter_III = {
 		clr_country_flag = leaders_school_recruiter_V
 		set_country_flag = leaders_school_recruiter_III
 		set_variable = { leaders_school_conscription = 0.06 }
-		set_variable = { leaders_school_weekly_manpower = 0 }
+		set_variable = { leaders_school_weekly_manpower = 1500 }
 		force_update_dynamic_modifier = yes
 	}
 }
@@ -1378,7 +1378,7 @@ leaders_school_grant_recruiter_IV = {
 		clr_country_flag = leaders_school_recruiter_V
 		set_country_flag = leaders_school_recruiter_IV
 		set_variable = { leaders_school_conscription = 0.08 }
-		set_variable = { leaders_school_weekly_manpower = 0 }
+		set_variable = { leaders_school_weekly_manpower = 2000 }
 		force_update_dynamic_modifier = yes
 	}
 }
@@ -1409,7 +1409,7 @@ leaders_school_grant_puppet_master_I = {
 		clr_country_flag = leaders_school_puppet_master_IV
 		clr_country_flag = leaders_school_puppet_master_V
 		set_country_flag = leaders_school_puppet_master_I
-		set_variable = { leaders_school_puppet_cost_factor = -0.15 }
+		set_variable = { leaders_school_puppet_cost_factor = -0.12 }
 		set_variable = { leaders_school_subjects_autonomy_gain = -1 }
 		set_variable = { leaders_school_autonomy_gain = 1 }
 		force_update_dynamic_modifier = yes
@@ -1426,7 +1426,7 @@ leaders_school_grant_puppet_master_II = {
 		clr_country_flag = leaders_school_puppet_master_IV
 		clr_country_flag = leaders_school_puppet_master_V
 		set_country_flag = leaders_school_puppet_master_II
-		set_variable = { leaders_school_puppet_cost_factor = -0.3 }
+		set_variable = { leaders_school_puppet_cost_factor = -0.24 }
 		set_variable = { leaders_school_subjects_autonomy_gain = -2 }
 		set_variable = { leaders_school_autonomy_gain = 2 }
 		force_update_dynamic_modifier = yes
@@ -1443,7 +1443,7 @@ leaders_school_grant_puppet_master_III = {
 		clr_country_flag = leaders_school_puppet_master_IV
 		clr_country_flag = leaders_school_puppet_master_V
 		set_country_flag = leaders_school_puppet_master_III
-		set_variable = { leaders_school_puppet_cost_factor = -0.45 }
+		set_variable = { leaders_school_puppet_cost_factor = -0.36 }
 		set_variable = { leaders_school_subjects_autonomy_gain = -4 }
 		set_variable = { leaders_school_autonomy_gain = 4 }
 		force_update_dynamic_modifier = yes
@@ -1460,7 +1460,7 @@ leaders_school_grant_puppet_master_IV = {
 		clr_country_flag = leaders_school_puppet_master_IV
 		clr_country_flag = leaders_school_puppet_master_V
 		set_country_flag = leaders_school_puppet_master_IV
-		set_variable = { leaders_school_puppet_cost_factor = -0.6 }
+		set_variable = { leaders_school_puppet_cost_factor = -0.48 }
 		set_variable = { leaders_school_subjects_autonomy_gain = -6 }
 		set_variable = { leaders_school_autonomy_gain = 6 }
 		force_update_dynamic_modifier = yes
@@ -2270,7 +2270,7 @@ leaders_school_grant_supplier_I = {
 		clr_country_flag = leaders_school_supplier_V
 		set_country_flag = leaders_school_supplier_I
 		set_variable = { leaders_school_supply_factor = 0.06 }
-		set_variable = { leaders_school_supply_node_range = 0.08 }
+		set_variable = { leaders_school_supply_node_range = 0.12 }
 		set_variable = { leaders_school_truck_attrition_factor = -0.1 }
 		force_update_dynamic_modifier = yes
 	}
@@ -2287,7 +2287,7 @@ leaders_school_grant_supplier_II = {
 		clr_country_flag = leaders_school_supplier_V
 		set_country_flag = leaders_school_supplier_II
 		set_variable = { leaders_school_supply_factor = 0.12 }
-		set_variable = { leaders_school_supply_node_range = 0.12 }
+		set_variable = { leaders_school_supply_node_range = 0.24 }
 		set_variable = { leaders_school_truck_attrition_factor = -0.2 }
 		force_update_dynamic_modifier = yes
 	}
@@ -2304,7 +2304,7 @@ leaders_school_grant_supplier_III = {
 		clr_country_flag = leaders_school_supplier_V
 		set_country_flag = leaders_school_supplier_III
 		set_variable = { leaders_school_supply_factor = 0.25 }
-		set_variable = { leaders_school_supply_node_range = 0.2 }
+		set_variable = { leaders_school_supply_node_range = 0.36 }
 		set_variable = { leaders_school_truck_attrition_factor = -0.4 }
 		force_update_dynamic_modifier = yes
 	}
@@ -2321,7 +2321,7 @@ leaders_school_grant_supplier_IV = {
 		clr_country_flag = leaders_school_supplier_V
 		set_country_flag = leaders_school_supplier_IV
 		set_variable = { leaders_school_supply_factor = 0.35 }
-		set_variable = { leaders_school_supply_node_range = 0.4 }
+		set_variable = { leaders_school_supply_node_range = 0.48 }
 		set_variable = { leaders_school_truck_attrition_factor = -0.6 }
 		force_update_dynamic_modifier = yes
 	}
@@ -2974,11 +2974,11 @@ leaders_school_grant_amphibious_I = {
 		clr_country_flag = leaders_school_amphibious_IV
 		clr_country_flag = leaders_school_amphibious_V
 		set_country_flag = leaders_school_amphibious_I
-		set_variable = { leaders_school_amphibious_invasion = 0.05 }
-		set_variable = { leaders_school_amphibious_invasion_defence = 0.1 }
+		set_variable = { leaders_school_amphibious_invasion = 0.16 }
+		set_variable = { leaders_school_amphibious_invasion_defence = 0.15 }
 		set_variable = { leaders_school_invasion_preparation = -0.1 }
-		set_variable = { leaders_school_naval_invasion_capacity = 5 }
-		set_variable = { leaders_school_naval_invasion_penalty = -0.1 }
+		set_variable = { leaders_school_naval_invasion_capacity = 6 }
+		set_variable = { leaders_school_naval_invasion_penalty = -0.12 }
 		force_update_dynamic_modifier = yes
 	}
 }
@@ -2993,11 +2993,11 @@ leaders_school_grant_amphibious_II = {
 		clr_country_flag = leaders_school_amphibious_IV
 		clr_country_flag = leaders_school_amphibious_V
 		set_country_flag = leaders_school_amphibious_II
-		set_variable = { leaders_school_amphibious_invasion = 0.1 }
-		set_variable = { leaders_school_amphibious_invasion_defence = 0.15 }
+		set_variable = { leaders_school_amphibious_invasion = 0.32 }
+		set_variable = { leaders_school_amphibious_invasion_defence = 0.3 }
 		set_variable = { leaders_school_invasion_preparation = -0.2 }
-		set_variable = { leaders_school_naval_invasion_capacity = 7 }
-		set_variable = { leaders_school_naval_invasion_penalty = -0.15 }
+		set_variable = { leaders_school_naval_invasion_capacity = 12 }
+		set_variable = { leaders_school_naval_invasion_penalty = -0.24 }
 		force_update_dynamic_modifier = yes
 	}
 }
@@ -3012,11 +3012,11 @@ leaders_school_grant_amphibious_III = {
 		clr_country_flag = leaders_school_amphibious_IV
 		clr_country_flag = leaders_school_amphibious_V
 		set_country_flag = leaders_school_amphibious_III
-		set_variable = { leaders_school_amphibious_invasion = 0.2 }
-		set_variable = { leaders_school_amphibious_invasion_defence = 0.3 }
+		set_variable = { leaders_school_amphibious_invasion = 0.48 }
+		set_variable = { leaders_school_amphibious_invasion_defence = 0.45 }
 		set_variable = { leaders_school_invasion_preparation = -0.5 }
-		set_variable = { leaders_school_naval_invasion_capacity = 10 }
-		set_variable = { leaders_school_naval_invasion_penalty = -0.3 }
+		set_variable = { leaders_school_naval_invasion_capacity = 18 }
+		set_variable = { leaders_school_naval_invasion_penalty = -0.36 }
 		force_update_dynamic_modifier = yes
 	}
 }
@@ -3031,11 +3031,11 @@ leaders_school_grant_amphibious_IV = {
 		clr_country_flag = leaders_school_amphibious_IV
 		clr_country_flag = leaders_school_amphibious_V
 		set_country_flag = leaders_school_amphibious_IV
-		set_variable = { leaders_school_amphibious_invasion = 0.5 }
-		set_variable = { leaders_school_amphibious_invasion_defence = 0.5 }
+		set_variable = { leaders_school_amphibious_invasion = 0.64 }
+		set_variable = { leaders_school_amphibious_invasion_defence = 0.6 }
 		set_variable = { leaders_school_invasion_preparation = -0.6 }
-		set_variable = { leaders_school_naval_invasion_capacity = 15 }
-		set_variable = { leaders_school_naval_invasion_penalty = -0.5 }
+		set_variable = { leaders_school_naval_invasion_capacity = 24 }
+		set_variable = { leaders_school_naval_invasion_penalty = -0.48 }
 		force_update_dynamic_modifier = yes
 	}
 }
@@ -3245,7 +3245,7 @@ leaders_school_grant_avgas_efficiency_I = {
 		clr_country_flag = leaders_school_avgas_efficiency_V
 		set_country_flag = leaders_school_avgas_efficiency_I
 		set_variable = { leaders_school_air_fuel_consumption_factor = -0.2 }
-		set_variable = { leaders_school_air_maximum_speed_factor = 0.1 }
+		set_variable = { leaders_school_air_maximum_speed_factor = 0.12 }
 		set_variable = { leaders_school_air_range_factor = 0.15 }
 		force_update_dynamic_modifier = yes
 	}
@@ -3262,7 +3262,7 @@ leaders_school_grant_avgas_efficiency_II = {
 		clr_country_flag = leaders_school_avgas_efficiency_V
 		set_country_flag = leaders_school_avgas_efficiency_II
 		set_variable = { leaders_school_air_fuel_consumption_factor = -0.35 }
-		set_variable = { leaders_school_air_maximum_speed_factor = 0.2 }
+		set_variable = { leaders_school_air_maximum_speed_factor = 0.24 }
 		set_variable = { leaders_school_air_range_factor = 0.3 }
 		force_update_dynamic_modifier = yes
 	}
@@ -3279,7 +3279,7 @@ leaders_school_grant_avgas_efficiency_III = {
 		clr_country_flag = leaders_school_avgas_efficiency_V
 		set_country_flag = leaders_school_avgas_efficiency_III
 		set_variable = { leaders_school_air_fuel_consumption_factor = -0.5 }
-		set_variable = { leaders_school_air_maximum_speed_factor = 0.4 }
+		set_variable = { leaders_school_air_maximum_speed_factor = 0.36 }
 		set_variable = { leaders_school_air_range_factor = 0.40 }
 		force_update_dynamic_modifier = yes
 	}
@@ -3296,7 +3296,7 @@ leaders_school_grant_avgas_efficiency_IV = {
 		clr_country_flag = leaders_school_avgas_efficiency_V
 		set_country_flag = leaders_school_avgas_efficiency_IV
 		set_variable = { leaders_school_air_fuel_consumption_factor = -0.6 }
-		set_variable = { leaders_school_air_maximum_speed_factor = 0.6 }
+		set_variable = { leaders_school_air_maximum_speed_factor = 0.48 }
 		set_variable = { leaders_school_air_range_factor = 0.45 }
 		force_update_dynamic_modifier = yes
 	}
@@ -3789,7 +3789,7 @@ leaders_school_grant_mine_usage_I = {
 		clr_country_flag = leaders_school_mine_usage_IV
 		clr_country_flag = leaders_school_mine_usage_V
 		set_country_flag = leaders_school_mine_usage_I
-		set_variable = { leaders_school_mines_planting_by_fleets_factor = 0.15 }
+		set_variable = { leaders_school_mines_planting_by_fleets_factor = 0.12 }
 		set_variable = { leaders_school_mines_sweeping_by_fleets_factor = 0.1 }
 		set_variable = { leaders_school_mines_planting_by_air_factor = 0.1 }
 		set_variable = { leaders_school_mines_sweeping_by_air_factor = 0.05 }
@@ -3807,8 +3807,8 @@ leaders_school_grant_mine_usage_II = {
 		clr_country_flag = leaders_school_mine_usage_IV
 		clr_country_flag = leaders_school_mine_usage_V
 		set_country_flag = leaders_school_mine_usage_II
-		set_variable = { leaders_school_mines_planting_by_fleets_factor = 0.25 }
-		set_variable = { leaders_school_mines_sweeping_by_fleets_factor = 0.15 }
+		set_variable = { leaders_school_mines_planting_by_fleets_factor = 0.24 }
+		set_variable = { leaders_school_mines_sweeping_by_fleets_factor = 0.2 }
 		set_variable = { leaders_school_mines_planting_by_air_factor = 0.2 }
 		set_variable = { leaders_school_mines_sweeping_by_air_factor = 0.10 }
 		force_update_dynamic_modifier = yes
@@ -3825,8 +3825,8 @@ leaders_school_grant_mine_usage_III = {
 		clr_country_flag = leaders_school_mine_usage_IV
 		clr_country_flag = leaders_school_mine_usage_V
 		set_country_flag = leaders_school_mine_usage_III
-		set_variable = { leaders_school_mines_planting_by_fleets_factor = 0.3 }
-		set_variable = { leaders_school_mines_sweeping_by_fleets_factor = 0.2 }
+		set_variable = { leaders_school_mines_planting_by_fleets_factor = 0.36 }
+		set_variable = { leaders_school_mines_sweeping_by_fleets_factor = 0.3 }
 		set_variable = { leaders_school_mines_planting_by_air_factor = 0.25 }
 		set_variable = { leaders_school_mines_sweeping_by_air_factor = 0.2 }
 		force_update_dynamic_modifier = yes
@@ -3843,7 +3843,7 @@ leaders_school_grant_mine_usage_IV = {
 		clr_country_flag = leaders_school_mine_usage_IV
 		clr_country_flag = leaders_school_mine_usage_V
 		set_country_flag = leaders_school_mine_usage_IV
-		set_variable = { leaders_school_mines_planting_by_fleets_factor = 0.35 }
+		set_variable = { leaders_school_mines_planting_by_fleets_factor = 0.48 }
 		set_variable = { leaders_school_mines_sweeping_by_fleets_factor = 0.4 }
 		set_variable = { leaders_school_mines_planting_by_air_factor = 0.4 }
 		set_variable = { leaders_school_mines_sweeping_by_air_factor = 0.3 }
@@ -3879,7 +3879,7 @@ leaders_school_grant_fleets_diligence_I = {
 		clr_country_flag = leaders_school_fleets_diligence_IV
 		clr_country_flag = leaders_school_fleets_diligence_V
 		set_country_flag = leaders_school_fleets_diligence_I
-		set_variable = { leaders_school_fleets_diligence_naval_accidents_chance = -0.15 }
+		set_variable = { leaders_school_fleets_diligence_naval_accidents_chance = -0.12 }
 		set_variable = { leaders_school_naval_retreat_speed = 0.1 }
 		set_variable = { leaders_school_fleets_diligence_convoy_retreat_speed = 0.2 }
 		set_variable = { leaders_school_sub_retreat_speed = 0.15 }
@@ -3901,7 +3901,7 @@ leaders_school_grant_fleets_diligence_II = {
 		clr_country_flag = leaders_school_fleets_diligence_IV
 		clr_country_flag = leaders_school_fleets_diligence_V
 		set_country_flag = leaders_school_fleets_diligence_II
-		set_variable = { leaders_school_fleets_diligence_naval_accidents_chance = -0.25 }
+		set_variable = { leaders_school_fleets_diligence_naval_accidents_chance = -0.24 }
 		set_variable = { leaders_school_naval_retreat_speed = 0.2 }
 		set_variable = { leaders_school_fleets_diligence_convoy_retreat_speed = 0.35 }
 		set_variable = { leaders_school_sub_retreat_speed = 0.3 }
@@ -3923,7 +3923,7 @@ leaders_school_grant_fleets_diligence_III = {
 		clr_country_flag = leaders_school_fleets_diligence_IV
 		clr_country_flag = leaders_school_fleets_diligence_V
 		set_country_flag = leaders_school_fleets_diligence_III
-		set_variable = { leaders_school_fleets_diligence_naval_accidents_chance = -0.45 }
+		set_variable = { leaders_school_fleets_diligence_naval_accidents_chance = -0.36 }
 		set_variable = { leaders_school_naval_retreat_speed = 0.3 }
 		set_variable = { leaders_school_fleets_diligence_convoy_retreat_speed = 0.4 }
 		set_variable = { leaders_school_sub_retreat_speed = 0.4 }
@@ -3945,7 +3945,7 @@ leaders_school_grant_fleets_diligence_IV = {
 		clr_country_flag = leaders_school_fleets_diligence_IV
 		clr_country_flag = leaders_school_fleets_diligence_V
 		set_country_flag = leaders_school_fleets_diligence_IV
-		set_variable = { leaders_school_fleets_diligence_naval_accidents_chance = -0.55 }
+		set_variable = { leaders_school_fleets_diligence_naval_accidents_chance = -0.48 }
 		set_variable = { leaders_school_naval_retreat_speed = 0.4 }
 		set_variable = { leaders_school_fleets_diligence_convoy_retreat_speed = 0.6 }
 		set_variable = { leaders_school_sub_retreat_speed = 0.5 }

@@ -11,6 +11,10 @@
 - Endurance fixed. The original gave +100% Surrender Limit at every level and a
   Minimum Surrender Limit that shrank each level (15%, 10%, 8%, 5%). Now both grow:
   +20/40/60/80/100% and +5/8/10/15/20%.
+- Bonuses that stopped growing early or jumped unevenly now rise in equal steps
+  to the same level V value (level n = V × n / 5): puppet cost, avgas air speed,
+  max command power, weekly manpower, supply range, the four amphibious invasion
+  bonuses, naval minelaying and minesweeping, and Fleets Diligence accident chance.
 
 ## Later
 
