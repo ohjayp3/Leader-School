@@ -4,7 +4,7 @@
 
 leaders_school_institute_of_national_leadership = {
 	icon = GFX_idea_generic_research_bonus
-	enable = { always = yes }
+	enable = { is_ai = no }	# players only, never AI
 
 	# engineer
 	production_speed_buildings_factor = leaders_school_production_speed_buildings_factor

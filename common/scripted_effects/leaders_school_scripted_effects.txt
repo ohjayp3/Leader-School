@@ -134,7 +134,10 @@ leaders_school_init_institute = {
 		set_variable = { leaders_school_production_lack_of_resource_penalty_factor = 0 }
 	}
 	if = {
-		limit = { NOT = { has_dynamic_modifier = { modifier = leaders_school_institute_of_national_leadership } } }
+		limit = {
+			is_ai = no
+			NOT = { has_dynamic_modifier = { modifier = leaders_school_institute_of_national_leadership } }
+		}
 		add_dynamic_modifier = { modifier = leaders_school_institute_of_national_leadership }
 	}
 }
