@@ -1,0 +1,799 @@
+# Schools built on newer game mechanics (added in v2.5).
+# Industrial Partnerships needs Arms Against Tyranny, Grand Projects needs Gotterdammerung.
+inl_institute_category = {
+	# ---- normal ----
+	inl_partnership_school = {
+		icon = GFX_inl_decision_icon_default
+		allowed = {
+		}
+		available = {
+			NOT = { has_country_flag = inl_educating }
+			NOT = { has_country_flag = inl_industrialist_V }
+		}
+		visible = {
+			OR = { has_country_flag = inl_dept_country has_decision = inl_partnership_school }
+			NOT = { has_country_flag = inl_industrialist_V }
+			has_country_flag = inl_normal
+			has_dlc = "Arms Against Tyranny"
+		}
+		fire_only_once = no
+		cost = 120
+		days_remove = 40
+		modifier = {
+			military_industrial_organization_funds_gain=-0.3
+			political_power_gain=-0.2
+		}
+		ai_will_do = {
+			base = 0
+		}
+		complete_effect = {
+			set_country_flag = inl_educating
+		}
+		remove_effect = {
+			clr_country_flag = inl_educating
+			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
+			ROOT = {
+				if = {
+					limit = { has_country_flag = inl_industrialist_IV }
+					inl_grant_industrialist_V = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_industrialist_III }
+					inl_grant_industrialist_IV = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_industrialist_II }
+					inl_grant_industrialist_III = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_industrialist_I }
+					inl_grant_industrialist_II = yes
+				}
+				else_if = {
+					limit = { NOT = { has_country_flag = inl_industrialist_V } }
+					inl_grant_industrialist_I = yes
+				}
+			}
+		}
+	}
+	inl_grand_projects_school = {
+		icon = GFX_inl_decision_icon_default
+		allowed = {
+		}
+		available = {
+			NOT = { has_country_flag = inl_educating }
+			NOT = { has_country_flag = inl_visionary_V }
+		}
+		visible = {
+			OR = { has_country_flag = inl_dept_country has_decision = inl_grand_projects_school }
+			NOT = { has_country_flag = inl_visionary_V }
+			has_country_flag = inl_normal
+			has_dlc = "Gotterdammerung"
+		}
+		fire_only_once = no
+		cost = 140
+		days_remove = 45
+		modifier = {
+			special_project_speed_factor=-0.2
+			political_power_gain=-0.2
+		}
+		ai_will_do = {
+			base = 0
+		}
+		complete_effect = {
+			set_country_flag = inl_educating
+		}
+		remove_effect = {
+			clr_country_flag = inl_educating
+			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
+			ROOT = {
+				if = {
+					limit = { has_country_flag = inl_visionary_IV }
+					inl_grant_visionary_V = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_visionary_III }
+					inl_grant_visionary_IV = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_visionary_II }
+					inl_grant_visionary_III = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_visionary_I }
+					inl_grant_visionary_II = yes
+				}
+				else_if = {
+					limit = { NOT = { has_country_flag = inl_visionary_V } }
+					inl_grant_visionary_I = yes
+				}
+			}
+		}
+	}
+	inl_railways_school = {
+		icon = GFX_inl_decision_icon_default
+		allowed = {
+		}
+		available = {
+			NOT = { has_country_flag = inl_educating }
+			NOT = { has_country_flag = inl_railwayman_V }
+		}
+		visible = {
+			OR = { has_country_flag = inl_dept_army has_decision = inl_railways_school }
+			NOT = { has_country_flag = inl_railwayman_V }
+			has_country_flag = inl_normal
+		}
+		fire_only_once = no
+		cost = 100
+		days_remove = 45
+		modifier = {
+			production_speed_rail_way_factor=-0.3
+			production_speed_supply_node_factor=-0.3
+			political_power_gain=-0.2
+		}
+		ai_will_do = {
+			base = 0
+		}
+		complete_effect = {
+			set_country_flag = inl_educating
+		}
+		remove_effect = {
+			clr_country_flag = inl_educating
+			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
+			ROOT = {
+				if = {
+					limit = { has_country_flag = inl_railwayman_IV }
+					inl_grant_railwayman_V = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_railwayman_III }
+					inl_grant_railwayman_IV = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_railwayman_II }
+					inl_grant_railwayman_III = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_railwayman_I }
+					inl_grant_railwayman_II = yes
+				}
+				else_if = {
+					limit = { NOT = { has_country_flag = inl_railwayman_V } }
+					inl_grant_railwayman_I = yes
+				}
+			}
+		}
+	}
+	# ---- easy ----
+	inl_partnership_school_easy = {
+		icon = GFX_inl_decision_icon_default
+		allowed = {
+		}
+		available = {
+			NOT = { has_country_flag = inl_educating }
+			NOT = { has_country_flag = inl_industrialist_V }
+		}
+		visible = {
+			OR = { has_country_flag = inl_dept_country has_decision = inl_partnership_school_easy }
+			NOT = { has_country_flag = inl_industrialist_V }
+			has_country_flag = inl_easy
+			has_dlc = "Arms Against Tyranny"
+		}
+		fire_only_once = no
+		cost = 70
+		days_remove = 25
+		modifier = {
+			military_industrial_organization_funds_gain=-0.3
+			political_power_gain=-0.2
+		}
+		ai_will_do = {
+			base = 0
+		}
+		complete_effect = {
+			set_country_flag = inl_educating
+		}
+		remove_effect = {
+			clr_country_flag = inl_educating
+			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
+			ROOT = {
+				if = {
+					limit = { has_country_flag = inl_industrialist_IV }
+					inl_grant_industrialist_V = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_industrialist_III }
+					inl_grant_industrialist_IV = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_industrialist_II }
+					inl_grant_industrialist_III = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_industrialist_I }
+					inl_grant_industrialist_II = yes
+				}
+				else_if = {
+					limit = { NOT = { has_country_flag = inl_industrialist_V } }
+					inl_grant_industrialist_I = yes
+				}
+			}
+		}
+	}
+	inl_grand_projects_school_easy = {
+		icon = GFX_inl_decision_icon_default
+		allowed = {
+		}
+		available = {
+			NOT = { has_country_flag = inl_educating }
+			NOT = { has_country_flag = inl_visionary_V }
+		}
+		visible = {
+			OR = { has_country_flag = inl_dept_country has_decision = inl_grand_projects_school_easy }
+			NOT = { has_country_flag = inl_visionary_V }
+			has_country_flag = inl_easy
+			has_dlc = "Gotterdammerung"
+		}
+		fire_only_once = no
+		cost = 90
+		days_remove = 30
+		modifier = {
+			special_project_speed_factor=-0.2
+			political_power_gain=-0.2
+		}
+		ai_will_do = {
+			base = 0
+		}
+		complete_effect = {
+			set_country_flag = inl_educating
+		}
+		remove_effect = {
+			clr_country_flag = inl_educating
+			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
+			ROOT = {
+				if = {
+					limit = { has_country_flag = inl_visionary_IV }
+					inl_grant_visionary_V = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_visionary_III }
+					inl_grant_visionary_IV = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_visionary_II }
+					inl_grant_visionary_III = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_visionary_I }
+					inl_grant_visionary_II = yes
+				}
+				else_if = {
+					limit = { NOT = { has_country_flag = inl_visionary_V } }
+					inl_grant_visionary_I = yes
+				}
+			}
+		}
+	}
+	inl_railways_school_easy = {
+		icon = GFX_inl_decision_icon_default
+		allowed = {
+		}
+		available = {
+			NOT = { has_country_flag = inl_educating }
+			NOT = { has_country_flag = inl_railwayman_V }
+		}
+		visible = {
+			OR = { has_country_flag = inl_dept_army has_decision = inl_railways_school_easy }
+			NOT = { has_country_flag = inl_railwayman_V }
+			has_country_flag = inl_easy
+		}
+		fire_only_once = no
+		cost = 60
+		days_remove = 30
+		modifier = {
+			production_speed_rail_way_factor=-0.3
+			production_speed_supply_node_factor=-0.3
+			political_power_gain=-0.2
+		}
+		ai_will_do = {
+			base = 0
+		}
+		complete_effect = {
+			set_country_flag = inl_educating
+		}
+		remove_effect = {
+			clr_country_flag = inl_educating
+			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
+			ROOT = {
+				if = {
+					limit = { has_country_flag = inl_railwayman_IV }
+					inl_grant_railwayman_V = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_railwayman_III }
+					inl_grant_railwayman_IV = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_railwayman_II }
+					inl_grant_railwayman_III = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_railwayman_I }
+					inl_grant_railwayman_II = yes
+				}
+				else_if = {
+					limit = { NOT = { has_country_flag = inl_railwayman_V } }
+					inl_grant_railwayman_I = yes
+				}
+			}
+		}
+	}
+	# ---- realistic ----
+	inl_partnership_school_realistic = {
+		icon = GFX_inl_decision_icon_default
+		allowed = {
+		}
+		available = {
+			NOT = { has_country_flag = inl_educating }
+			NOT = { has_country_flag = inl_industrialist_V }
+		}
+		visible = {
+			OR = { has_country_flag = inl_dept_country has_decision = inl_partnership_school_realistic }
+			NOT = { has_country_flag = inl_industrialist_V }
+			has_country_flag = inl_realistic
+			has_dlc = "Arms Against Tyranny"
+		}
+		fire_only_once = no
+		cost = 170
+		days_remove = 55
+		modifier = {
+			military_industrial_organization_funds_gain=-0.3
+			political_power_gain=-0.2
+		}
+		ai_will_do = {
+			base = 0
+		}
+		complete_effect = {
+			set_country_flag = inl_educating
+		}
+		remove_effect = {
+			clr_country_flag = inl_educating
+			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
+			ROOT = {
+				if = {
+					limit = { has_country_flag = inl_industrialist_IV }
+					inl_grant_industrialist_V = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_industrialist_III }
+					inl_grant_industrialist_IV = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_industrialist_II }
+					inl_grant_industrialist_III = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_industrialist_I }
+					inl_grant_industrialist_II = yes
+				}
+				else_if = {
+					limit = { NOT = { has_country_flag = inl_industrialist_V } }
+					inl_grant_industrialist_I = yes
+				}
+			}
+		}
+	}
+	inl_grand_projects_school_realistic = {
+		icon = GFX_inl_decision_icon_default
+		allowed = {
+		}
+		available = {
+			NOT = { has_country_flag = inl_educating }
+			NOT = { has_country_flag = inl_visionary_V }
+		}
+		visible = {
+			OR = { has_country_flag = inl_dept_country has_decision = inl_grand_projects_school_realistic }
+			NOT = { has_country_flag = inl_visionary_V }
+			has_country_flag = inl_realistic
+			has_dlc = "Gotterdammerung"
+		}
+		fire_only_once = no
+		cost = 190
+		days_remove = 60
+		modifier = {
+			special_project_speed_factor=-0.2
+			political_power_gain=-0.2
+		}
+		ai_will_do = {
+			base = 0
+		}
+		complete_effect = {
+			set_country_flag = inl_educating
+		}
+		remove_effect = {
+			clr_country_flag = inl_educating
+			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
+			ROOT = {
+				if = {
+					limit = { has_country_flag = inl_visionary_IV }
+					inl_grant_visionary_V = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_visionary_III }
+					inl_grant_visionary_IV = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_visionary_II }
+					inl_grant_visionary_III = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_visionary_I }
+					inl_grant_visionary_II = yes
+				}
+				else_if = {
+					limit = { NOT = { has_country_flag = inl_visionary_V } }
+					inl_grant_visionary_I = yes
+				}
+			}
+		}
+	}
+	inl_railways_school_realistic = {
+		icon = GFX_inl_decision_icon_default
+		allowed = {
+		}
+		available = {
+			NOT = { has_country_flag = inl_educating }
+			NOT = { has_country_flag = inl_railwayman_V }
+		}
+		visible = {
+			OR = { has_country_flag = inl_dept_army has_decision = inl_railways_school_realistic }
+			NOT = { has_country_flag = inl_railwayman_V }
+			has_country_flag = inl_realistic
+		}
+		fire_only_once = no
+		cost = 150
+		days_remove = 65
+		modifier = {
+			production_speed_rail_way_factor=-0.3
+			production_speed_supply_node_factor=-0.3
+			political_power_gain=-0.2
+		}
+		ai_will_do = {
+			base = 0
+		}
+		complete_effect = {
+			set_country_flag = inl_educating
+		}
+		remove_effect = {
+			clr_country_flag = inl_educating
+			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
+			ROOT = {
+				if = {
+					limit = { has_country_flag = inl_railwayman_IV }
+					inl_grant_railwayman_V = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_railwayman_III }
+					inl_grant_railwayman_IV = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_railwayman_II }
+					inl_grant_railwayman_III = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_railwayman_I }
+					inl_grant_railwayman_II = yes
+				}
+				else_if = {
+					limit = { NOT = { has_country_flag = inl_railwayman_V } }
+					inl_grant_railwayman_I = yes
+				}
+			}
+		}
+	}
+	# ---- cheats ----
+	inl_partnership_school_cheats = {
+		icon = GFX_inl_decision_icon_default
+		allowed = {
+		}
+		available = {
+			NOT = { has_country_flag = inl_industrialist_V }
+		}
+		visible = {
+			OR = { has_country_flag = inl_dept_country has_decision = inl_partnership_school_cheats }
+			NOT = { has_country_flag = inl_industrialist_V }
+			has_country_flag = inl_cheats
+			has_dlc = "Arms Against Tyranny"
+		}
+		fire_only_once = no
+		cost = 0
+		days_remove = 0
+		modifier = {
+		}
+		ai_will_do = {
+			base = 0
+		}
+		complete_effect = {
+			set_country_flag = inl_educating
+		}
+		remove_effect = {
+			clr_country_flag = inl_educating
+			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
+			ROOT = {
+				if = {
+					limit = { has_country_flag = inl_industrialist_IV }
+					inl_grant_industrialist_V = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_industrialist_III }
+					inl_grant_industrialist_IV = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_industrialist_II }
+					inl_grant_industrialist_III = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_industrialist_I }
+					inl_grant_industrialist_II = yes
+				}
+				else_if = {
+					limit = { NOT = { has_country_flag = inl_industrialist_V } }
+					inl_grant_industrialist_I = yes
+				}
+			}
+		}
+	}
+	inl_grand_projects_school_cheats = {
+		icon = GFX_inl_decision_icon_default
+		allowed = {
+		}
+		available = {
+			NOT = { has_country_flag = inl_visionary_V }
+		}
+		visible = {
+			OR = { has_country_flag = inl_dept_country has_decision = inl_grand_projects_school_cheats }
+			NOT = { has_country_flag = inl_visionary_V }
+			has_country_flag = inl_cheats
+			has_dlc = "Gotterdammerung"
+		}
+		fire_only_once = no
+		cost = 0
+		days_remove = 0
+		modifier = {
+		}
+		ai_will_do = {
+			base = 0
+		}
+		complete_effect = {
+			set_country_flag = inl_educating
+		}
+		remove_effect = {
+			clr_country_flag = inl_educating
+			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
+			ROOT = {
+				if = {
+					limit = { has_country_flag = inl_visionary_IV }
+					inl_grant_visionary_V = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_visionary_III }
+					inl_grant_visionary_IV = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_visionary_II }
+					inl_grant_visionary_III = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_visionary_I }
+					inl_grant_visionary_II = yes
+				}
+				else_if = {
+					limit = { NOT = { has_country_flag = inl_visionary_V } }
+					inl_grant_visionary_I = yes
+				}
+			}
+		}
+	}
+	inl_railways_school_cheats = {
+		icon = GFX_inl_decision_icon_default
+		allowed = {
+		}
+		available = {
+			NOT = { has_country_flag = inl_railwayman_V }
+		}
+		visible = {
+			OR = { has_country_flag = inl_dept_army has_decision = inl_railways_school_cheats }
+			NOT = { has_country_flag = inl_railwayman_V }
+			has_country_flag = inl_cheats
+		}
+		fire_only_once = no
+		cost = 0
+		days_remove = 0
+		modifier = {
+		}
+		ai_will_do = {
+			base = 0
+		}
+		complete_effect = {
+			set_country_flag = inl_educating
+		}
+		remove_effect = {
+			clr_country_flag = inl_educating
+			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
+			ROOT = {
+				if = {
+					limit = { has_country_flag = inl_railwayman_IV }
+					inl_grant_railwayman_V = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_railwayman_III }
+					inl_grant_railwayman_IV = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_railwayman_II }
+					inl_grant_railwayman_III = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_railwayman_I }
+					inl_grant_railwayman_II = yes
+				}
+				else_if = {
+					limit = { NOT = { has_country_flag = inl_railwayman_V } }
+					inl_grant_railwayman_I = yes
+				}
+			}
+		}
+	}
+	# ---- cheats_max ----
+	inl_partnership_school_cheats_max = {
+		icon = GFX_inl_decision_icon_default
+		allowed = {
+		}
+		available = {
+			NOT = { has_country_flag = inl_industrialist_V }
+		}
+		visible = {
+			OR = { has_country_flag = inl_dept_country has_decision = inl_partnership_school_cheats_max }
+			NOT = { has_country_flag = inl_industrialist_V }
+			has_country_flag = inl_cheats_max
+			has_dlc = "Arms Against Tyranny"
+		}
+		fire_only_once = no
+		cost = 0
+		days_remove = 0
+		modifier = {
+		}
+		ai_will_do = {
+			base = 0
+		}
+		complete_effect = {
+			set_country_flag = inl_educating
+		}
+		remove_effect = {
+			clr_country_flag = inl_educating
+			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
+			ROOT = {
+				if = {
+					limit = { has_country_flag = inl_industrialist_IV }
+					inl_grant_industrialist_V = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_industrialist_III }
+					inl_grant_industrialist_V = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_industrialist_II }
+					inl_grant_industrialist_V = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_industrialist_I }
+					inl_grant_industrialist_V = yes
+				}
+				else_if = {
+					limit = { NOT = { has_country_flag = inl_industrialist_V } }
+					inl_grant_industrialist_V = yes
+				}
+			}
+		}
+	}
+	inl_grand_projects_school_cheats_max = {
+		icon = GFX_inl_decision_icon_default
+		allowed = {
+		}
+		available = {
+			NOT = { has_country_flag = inl_visionary_V }
+		}
+		visible = {
+			OR = { has_country_flag = inl_dept_country has_decision = inl_grand_projects_school_cheats_max }
+			NOT = { has_country_flag = inl_visionary_V }
+			has_country_flag = inl_cheats_max
+			has_dlc = "Gotterdammerung"
+		}
+		fire_only_once = no
+		cost = 0
+		days_remove = 0
+		modifier = {
+		}
+		ai_will_do = {
+			base = 0
+		}
+		complete_effect = {
+			set_country_flag = inl_educating
+		}
+		remove_effect = {
+			clr_country_flag = inl_educating
+			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
+			ROOT = {
+				if = {
+					limit = { has_country_flag = inl_visionary_IV }
+					inl_grant_visionary_V = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_visionary_III }
+					inl_grant_visionary_V = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_visionary_II }
+					inl_grant_visionary_V = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_visionary_I }
+					inl_grant_visionary_V = yes
+				}
+				else_if = {
+					limit = { NOT = { has_country_flag = inl_visionary_V } }
+					inl_grant_visionary_V = yes
+				}
+			}
+		}
+	}
+	inl_railways_school_cheats_max = {
+		icon = GFX_inl_decision_icon_default
+		allowed = {
+		}
+		available = {
+			NOT = { has_country_flag = inl_railwayman_V }
+		}
+		visible = {
+			OR = { has_country_flag = inl_dept_army has_decision = inl_railways_school_cheats_max }
+			NOT = { has_country_flag = inl_railwayman_V }
+			has_country_flag = inl_cheats_max
+		}
+		fire_only_once = no
+		cost = 0
+		days_remove = 0
+		modifier = {
+		}
+		ai_will_do = {
+			base = 0
+		}
+		complete_effect = {
+			set_country_flag = inl_educating
+		}
+		remove_effect = {
+			clr_country_flag = inl_educating
+			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
+			ROOT = {
+				if = {
+					limit = { has_country_flag = inl_railwayman_IV }
+					inl_grant_railwayman_V = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_railwayman_III }
+					inl_grant_railwayman_V = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_railwayman_II }
+					inl_grant_railwayman_V = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_railwayman_I }
+					inl_grant_railwayman_V = yes
+				}
+				else_if = {
+					limit = { NOT = { has_country_flag = inl_railwayman_V } }
+					inl_grant_railwayman_V = yes
+				}
+			}
+		}
+	}
+}

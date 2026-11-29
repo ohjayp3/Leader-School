@@ -132,6 +132,13 @@ inl_init_institute = {
 		set_variable = { inl_naval_speed_factor = 0 }
 		set_variable = { inl_equipment_conversion_speed = 0 }
 		set_variable = { inl_production_lack_of_resource_penalty_factor = 0 }
+		set_variable = { inl_mio_funds_gain = 0 }
+		set_variable = { inl_mio_size_up_requirement = 0 }
+		set_variable = { inl_mio_research_bonus = 0 }
+		set_variable = { inl_special_project_speed_factor = 0 }
+		set_variable = { inl_special_project_facility_supply_consumption_factor = 0 }
+		set_variable = { inl_production_speed_rail_way_factor = 0 }
+		set_variable = { inl_production_speed_supply_node_factor = 0 }
 	}
 	if = {
 		limit = {
@@ -4040,6 +4047,251 @@ inl_grant_scrapping_V = {
 		set_country_flag = inl_scrapping_V
 		set_variable = { inl_equipment_conversion_speed = 0.8 }
 		set_variable = { inl_production_lack_of_resource_penalty_factor = -0.6 }
+		force_update_dynamic_modifier = yes
+	}
+}
+
+inl_grant_industrialist_I = {
+	custom_effect_tooltip = inl_grant_industrialist_I_tt
+	hidden_effect = {
+		inl_init_institute = yes
+		clr_country_flag = inl_industrialist_I
+		clr_country_flag = inl_industrialist_II
+		clr_country_flag = inl_industrialist_III
+		clr_country_flag = inl_industrialist_IV
+		clr_country_flag = inl_industrialist_V
+		set_country_flag = inl_industrialist_I
+		set_variable = { inl_mio_funds_gain = 0.1 }
+		set_variable = { inl_mio_size_up_requirement = -0.05 }
+		set_variable = { inl_mio_research_bonus = 0.05 }
+		force_update_dynamic_modifier = yes
+	}
+}
+
+inl_grant_industrialist_II = {
+	custom_effect_tooltip = inl_grant_industrialist_II_tt
+	hidden_effect = {
+		inl_init_institute = yes
+		clr_country_flag = inl_industrialist_I
+		clr_country_flag = inl_industrialist_II
+		clr_country_flag = inl_industrialist_III
+		clr_country_flag = inl_industrialist_IV
+		clr_country_flag = inl_industrialist_V
+		set_country_flag = inl_industrialist_II
+		set_variable = { inl_mio_funds_gain = 0.2 }
+		set_variable = { inl_mio_size_up_requirement = -0.1 }
+		set_variable = { inl_mio_research_bonus = 0.1 }
+		force_update_dynamic_modifier = yes
+	}
+}
+
+inl_grant_industrialist_III = {
+	custom_effect_tooltip = inl_grant_industrialist_III_tt
+	hidden_effect = {
+		inl_init_institute = yes
+		clr_country_flag = inl_industrialist_I
+		clr_country_flag = inl_industrialist_II
+		clr_country_flag = inl_industrialist_III
+		clr_country_flag = inl_industrialist_IV
+		clr_country_flag = inl_industrialist_V
+		set_country_flag = inl_industrialist_III
+		set_variable = { inl_mio_funds_gain = 0.3 }
+		set_variable = { inl_mio_size_up_requirement = -0.15 }
+		set_variable = { inl_mio_research_bonus = 0.15 }
+		force_update_dynamic_modifier = yes
+	}
+}
+
+inl_grant_industrialist_IV = {
+	custom_effect_tooltip = inl_grant_industrialist_IV_tt
+	hidden_effect = {
+		inl_init_institute = yes
+		clr_country_flag = inl_industrialist_I
+		clr_country_flag = inl_industrialist_II
+		clr_country_flag = inl_industrialist_III
+		clr_country_flag = inl_industrialist_IV
+		clr_country_flag = inl_industrialist_V
+		set_country_flag = inl_industrialist_IV
+		set_variable = { inl_mio_funds_gain = 0.4 }
+		set_variable = { inl_mio_size_up_requirement = -0.2 }
+		set_variable = { inl_mio_research_bonus = 0.2 }
+		force_update_dynamic_modifier = yes
+	}
+}
+
+inl_grant_industrialist_V = {
+	custom_effect_tooltip = inl_grant_industrialist_V_tt
+	hidden_effect = {
+		inl_init_institute = yes
+		clr_country_flag = inl_industrialist_I
+		clr_country_flag = inl_industrialist_II
+		clr_country_flag = inl_industrialist_III
+		clr_country_flag = inl_industrialist_IV
+		clr_country_flag = inl_industrialist_V
+		set_country_flag = inl_industrialist_V
+		set_variable = { inl_mio_funds_gain = 0.5 }
+		set_variable = { inl_mio_size_up_requirement = -0.25 }
+		set_variable = { inl_mio_research_bonus = 0.25 }
+		force_update_dynamic_modifier = yes
+	}
+}
+
+inl_grant_visionary_I = {
+	custom_effect_tooltip = inl_grant_visionary_I_tt
+	hidden_effect = {
+		inl_init_institute = yes
+		clr_country_flag = inl_visionary_I
+		clr_country_flag = inl_visionary_II
+		clr_country_flag = inl_visionary_III
+		clr_country_flag = inl_visionary_IV
+		clr_country_flag = inl_visionary_V
+		set_country_flag = inl_visionary_I
+		set_variable = { inl_special_project_speed_factor = 0.05 }
+		set_variable = { inl_special_project_facility_supply_consumption_factor = -0.1 }
+		force_update_dynamic_modifier = yes
+	}
+}
+
+inl_grant_visionary_II = {
+	custom_effect_tooltip = inl_grant_visionary_II_tt
+	hidden_effect = {
+		inl_init_institute = yes
+		clr_country_flag = inl_visionary_I
+		clr_country_flag = inl_visionary_II
+		clr_country_flag = inl_visionary_III
+		clr_country_flag = inl_visionary_IV
+		clr_country_flag = inl_visionary_V
+		set_country_flag = inl_visionary_II
+		set_variable = { inl_special_project_speed_factor = 0.1 }
+		set_variable = { inl_special_project_facility_supply_consumption_factor = -0.2 }
+		force_update_dynamic_modifier = yes
+	}
+}
+
+inl_grant_visionary_III = {
+	custom_effect_tooltip = inl_grant_visionary_III_tt
+	hidden_effect = {
+		inl_init_institute = yes
+		clr_country_flag = inl_visionary_I
+		clr_country_flag = inl_visionary_II
+		clr_country_flag = inl_visionary_III
+		clr_country_flag = inl_visionary_IV
+		clr_country_flag = inl_visionary_V
+		set_country_flag = inl_visionary_III
+		set_variable = { inl_special_project_speed_factor = 0.15 }
+		set_variable = { inl_special_project_facility_supply_consumption_factor = -0.3 }
+		force_update_dynamic_modifier = yes
+	}
+}
+
+inl_grant_visionary_IV = {
+	custom_effect_tooltip = inl_grant_visionary_IV_tt
+	hidden_effect = {
+		inl_init_institute = yes
+		clr_country_flag = inl_visionary_I
+		clr_country_flag = inl_visionary_II
+		clr_country_flag = inl_visionary_III
+		clr_country_flag = inl_visionary_IV
+		clr_country_flag = inl_visionary_V
+		set_country_flag = inl_visionary_IV
+		set_variable = { inl_special_project_speed_factor = 0.2 }
+		set_variable = { inl_special_project_facility_supply_consumption_factor = -0.4 }
+		force_update_dynamic_modifier = yes
+	}
+}
+
+inl_grant_visionary_V = {
+	custom_effect_tooltip = inl_grant_visionary_V_tt
+	hidden_effect = {
+		inl_init_institute = yes
+		clr_country_flag = inl_visionary_I
+		clr_country_flag = inl_visionary_II
+		clr_country_flag = inl_visionary_III
+		clr_country_flag = inl_visionary_IV
+		clr_country_flag = inl_visionary_V
+		set_country_flag = inl_visionary_V
+		set_variable = { inl_special_project_speed_factor = 0.25 }
+		set_variable = { inl_special_project_facility_supply_consumption_factor = -0.5 }
+		force_update_dynamic_modifier = yes
+	}
+}
+
+inl_grant_railwayman_I = {
+	custom_effect_tooltip = inl_grant_railwayman_I_tt
+	hidden_effect = {
+		inl_init_institute = yes
+		clr_country_flag = inl_railwayman_I
+		clr_country_flag = inl_railwayman_II
+		clr_country_flag = inl_railwayman_III
+		clr_country_flag = inl_railwayman_IV
+		clr_country_flag = inl_railwayman_V
+		set_country_flag = inl_railwayman_I
+		set_variable = { inl_production_speed_rail_way_factor = 0.1 }
+		set_variable = { inl_production_speed_supply_node_factor = 0.1 }
+		force_update_dynamic_modifier = yes
+	}
+}
+
+inl_grant_railwayman_II = {
+	custom_effect_tooltip = inl_grant_railwayman_II_tt
+	hidden_effect = {
+		inl_init_institute = yes
+		clr_country_flag = inl_railwayman_I
+		clr_country_flag = inl_railwayman_II
+		clr_country_flag = inl_railwayman_III
+		clr_country_flag = inl_railwayman_IV
+		clr_country_flag = inl_railwayman_V
+		set_country_flag = inl_railwayman_II
+		set_variable = { inl_production_speed_rail_way_factor = 0.2 }
+		set_variable = { inl_production_speed_supply_node_factor = 0.2 }
+		force_update_dynamic_modifier = yes
+	}
+}
+
+inl_grant_railwayman_III = {
+	custom_effect_tooltip = inl_grant_railwayman_III_tt
+	hidden_effect = {
+		inl_init_institute = yes
+		clr_country_flag = inl_railwayman_I
+		clr_country_flag = inl_railwayman_II
+		clr_country_flag = inl_railwayman_III
+		clr_country_flag = inl_railwayman_IV
+		clr_country_flag = inl_railwayman_V
+		set_country_flag = inl_railwayman_III
+		set_variable = { inl_production_speed_rail_way_factor = 0.3 }
+		set_variable = { inl_production_speed_supply_node_factor = 0.3 }
+		force_update_dynamic_modifier = yes
+	}
+}
+
+inl_grant_railwayman_IV = {
+	custom_effect_tooltip = inl_grant_railwayman_IV_tt
+	hidden_effect = {
+		inl_init_institute = yes
+		clr_country_flag = inl_railwayman_I
+		clr_country_flag = inl_railwayman_II
+		clr_country_flag = inl_railwayman_III
+		clr_country_flag = inl_railwayman_IV
+		clr_country_flag = inl_railwayman_V
+		set_country_flag = inl_railwayman_IV
+		set_variable = { inl_production_speed_rail_way_factor = 0.4 }
+		set_variable = { inl_production_speed_supply_node_factor = 0.4 }
+		force_update_dynamic_modifier = yes
+	}
+}
+
+inl_grant_railwayman_V = {
+	custom_effect_tooltip = inl_grant_railwayman_V_tt
+	hidden_effect = {
+		inl_init_institute = yes
+		clr_country_flag = inl_railwayman_I
+		clr_country_flag = inl_railwayman_II
+		clr_country_flag = inl_railwayman_III
+		clr_country_flag = inl_railwayman_IV
+		clr_country_flag = inl_railwayman_V
+		set_country_flag = inl_railwayman_V
+		set_variable = { inl_production_speed_rail_way_factor = 0.5 }
+		set_variable = { inl_production_speed_supply_node_factor = 0.5 }
 		force_update_dynamic_modifier = yes
 	}
 }

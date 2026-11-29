@@ -4,8 +4,12 @@ A Hearts of Iron IV mod (game version 1.20). Send your leader to school through
 decisions. Every school adds its bonuses to one national spirit, the
 **Institute of National Leadership**, instead of giving the leader a trait.
 
-- 48 schools in one decision tab, split into six departments: country, warfare,
+- 51 schools in one decision tab, split into six departments: country, warfare,
   army, agency, air and naval. Pick a department to show only its schools.
+- Schools for newer mechanics: Industrial Partnerships (military industrial
+  organizations, needs *Arms Against Tyranny*), Grand Projects (special projects,
+  needs *Götterdämmerung*) and Railways (railway and supply hub building). A school
+  whose DLC you don't own is hidden.
 - Most schools have 5 levels. Reliability and Secureness have 3, and Ecologist has 2.
 - Five difficulty modes: Easy, Normal, Realistic, Cheats and Cheats max level.
 - Only player countries can take the schools and get the spirit. AI countries never do.

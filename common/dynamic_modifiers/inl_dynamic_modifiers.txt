@@ -226,4 +226,17 @@ inl_institute_of_national_leadership = {
 	# scrapping
 	equipment_conversion_speed = inl_equipment_conversion_speed
 	production_lack_of_resource_penalty_factor = inl_production_lack_of_resource_penalty_factor
+
+	# industrialist
+	military_industrial_organization_funds_gain = inl_mio_funds_gain
+	military_industrial_organization_size_up_requirement = inl_mio_size_up_requirement
+	military_industrial_organization_research_bonus = inl_mio_research_bonus
+
+	# visionary
+	special_project_speed_factor = inl_special_project_speed_factor
+	special_project_facility_supply_consumption_factor = inl_special_project_facility_supply_consumption_factor
+
+	# railwayman
+	production_speed_rail_way_factor = inl_production_speed_rail_way_factor
+	production_speed_supply_node_factor = inl_production_speed_supply_node_factor
 }

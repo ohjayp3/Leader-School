@@ -21,8 +21,17 @@
 - One decision tab instead of six. Six free "Show schools" buttons pick a department
   (flag `inl_dept_<name>`); each school shows only in its department, or while it is
   being studied (`has_decision`).
+- "Hide schools" button closes the open department.
+- Three schools for newer mechanics, in `common/decisions/inl_modern_decisions.txt`:
+  Industrial Partnerships (MIO funds, size-up requirement, research bonus; needs
+  Arms Against Tyranny), Grand Projects (special project speed, facility supply use;
+  needs Gotterdammerung) and Railways (railway and supply hub construction speed).
+  Scientist XP gain was left out because it only works on the scientist, not the country.
 
 ## Later
+
+- **More new schools.** Ideas not built yet: Raiding (raids), World Trade
+  (international market), Diplomacy, Fortification, Field Command.
 
 - **Raise school levels.** Look at taking schools above 5 again, picked one by one.
   Leave the capped ones alone (Reliability: stability, Secureness: war support,

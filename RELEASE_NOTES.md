@@ -1,18 +1,25 @@
-**Institute of National Leadership** v2.4 for Hearts of Iron IV 1.20.
+**Institute of National Leadership** v2.5 for Hearts of Iron IV 1.20.
 
-## What's new in v2.4
+## What's new in v2.5
 
-- New **Hide schools** button. It appears while a department is open and closes
-  it, so the tab goes back to just the department buttons.
+Three new schools, each with 5 levels:
 
-## From v2.3
+- **School Of Industrial Partnerships** (Country). Military industrial organizations
+  gain funds faster (+10% to +50%), need less to grow in size (-5% to -25%) and give
+  a bigger research bonus (+5% to +25%). Needs *Arms Against Tyranny*.
+- **School Of Grand Projects** (Country). Special projects finish faster (+5% to +25%)
+  and their facilities use less supply (-10% to -50%). Needs *Götterdämmerung*.
+- **School Of Railways** (Army). Railways and supply hubs are built faster
+  (+10% to +50% each).
 
-- All schools live in **one** decision tab, "Institute of National Leadership",
-  instead of six.
-- Six free buttons at the top, *Show schools: Country / Warfare / Army / Agency /
-  Air / Naval*, pick which department's schools are listed. The rest are hidden.
+A school whose DLC you don't own is hidden. Also fixed the Scrapping IV tooltip,
+which showed a code name instead of the level name.
+
+## From v2.4 and v2.3
+
+- All schools live in **one** decision tab, "Institute of National Leadership".
+- Six free *Show schools* buttons pick a department; **Hide schools** closes it.
 - A school you're studying stays listed even if you switch or hide departments.
-- Costs, levels and bonuses are unchanged.
 
 Saves made with earlier versions or with the original mod are not compatible.
 Start a new game.

@@ -311,4 +311,20 @@
  inl_promptitude_school_cheats_max:0"Go To School of Fleets Reflex"
  inl_fleets_diligence_school_cheats_max:0"Go To School of Fleets Diligence"
  inl_mine_usage_school_cheats_max:0"Play MineSweeper"
- 
+
+ # New schools (v2.5)
+ inl_partnership_school:0 "Go To School Of Industrial Partnerships"
+ inl_grand_projects_school:0 "Go To School Of Grand Projects"
+ inl_railways_school:0 "Go To School Of Railways"
+ inl_partnership_school_easy:0 "Go To School Of Industrial Partnerships"
+ inl_grand_projects_school_easy:0 "Go To School Of Grand Projects"
+ inl_railways_school_easy:0 "Go To School Of Railways"
+ inl_partnership_school_realistic:0 "Go To School Of Industrial Partnerships"
+ inl_grand_projects_school_realistic:0 "Go To School Of Grand Projects"
+ inl_railways_school_realistic:0 "Go To School Of Railways"
+ inl_partnership_school_cheats:0 "Go To School Of Industrial Partnerships"
+ inl_grand_projects_school_cheats:0 "Go To School Of Grand Projects"
+ inl_railways_school_cheats:0 "Go To School Of Railways"
+ inl_partnership_school_cheats_max:0 "Go To School Of Industrial Partnerships"
+ inl_grand_projects_school_cheats_max:0 "Go To School Of Grand Projects"
+ inl_railways_school_cheats_max:0 "Go To School Of Railways"
