@@ -1,6 +1,6 @@
 ﻿l_spanish:
  
- leaders_school_country_category:0 "Escuelas para líder (país)" 
+ leaders_school_country_category:0 "Institute of National Leadership (País)"
  leaders_school_educating:0 "Líder en la escuela"
  #Country Upgrades
  
@@ -84,7 +84,7 @@
  scrapper_school_cheats_max:0"ir a la escuela de desguace"
  
  
- leaders_school_warfare_category:0 "Escuelas para líderes (guerra)" 
+ leaders_school_warfare_category:0 "Institute of National Leadership (Guerra)"
  #Warfare Upgrades
  
  #NORMAL
@@ -127,7 +127,7 @@
  commander_school_cheats_max:0 "Ir a la universidad de comando y personal"
  recruiter_school_cheats_max:0 "Ir a la escuela de movilización"
  
- leaders_school_army_category:0 "Escuelas para líder (ejército)" 
+ leaders_school_army_category:0 "Institute of National Leadership (Ejército)"
  #Army Upgrades
  
  #NORMAL
@@ -195,7 +195,7 @@
   supplier_school_cheats_max:0 "Ir a la escuela de suministros"
  amphibious_school_cheats_max:0"Ir a la Escuela de Desembarco Anfibio"
  
- leaders_school_agency_category:0 "escuelas para líder (Agencia)" 
+ leaders_school_agency_category:0 "Institute of National Leadership (Agencia)"
  #Agency Upgrades
  
  #NORMAL
@@ -236,7 +236,7 @@
  agents_training_school_cheats_max:0"Ir a la formación de la escuela de agentes"
  operations_quality_school_cheats_max:0"Ir a la escuela de calidad de operación" 
  
- leaders_school_air_category:0 "Escuelas para líder (aire)" 
+ leaders_school_air_category:0 "Institute of National Leadership (Aire)"
  #Air Upgrades
  
  #NORMAL
@@ -266,7 +266,7 @@
  bomber_precision_school_cheats_max:0"Ir a la escuela de bombarderos"
  
  
- leaders_school_naval_category:0 "Escuelas para líder (Naval)" 
+ leaders_school_naval_category:0 "Institute of National Leadership (Naval)"
  #Naval Upgrades
  
  #NORMAL

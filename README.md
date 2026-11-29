@@ -1,2 +1,33 @@
-# Leader-School
-A school for leaders that improves various aspects of the leader.
+# Institute of National Leadership
+
+A Hearts of Iron IV mod (game version 1.20). Send your leader to school through
+decisions. Every school adds its bonuses to one national spirit, the
+**Institute of National Leadership**, instead of giving the leader a trait.
+
+- 48 schools across six decision categories: country, warfare, army, agency, air and naval.
+- Most schools have 5 levels. Reliability and Secureness have 3, and Ecologist has 2.
+- Five difficulty modes: Easy, Normal, Realistic, Cheats and Cheats max level.
+- Only player countries get the spirit. AI countries never do.
+- Text in English, French, German, Polish, Russian and Spanish.
+
+## Install
+
+1. Download `Institute-of-National-Leadership.zip` from the latest
+   [release](https://github.com/ohjayp3/Leader-School/releases/latest).
+2. Unzip it into `Documents\Paradox Interactive\Hearts of Iron IV\mod`.
+   You should get an `institute_of_national_leadership` folder and an
+   `institute_of_national_leadership.mod` file side by side.
+3. In the HOI4 launcher, add **Institute of National Leadership** to your playset.
+   Turn off *School for leaders Remastered* if you have it, because the two clash.
+4. Start a new game. The spirit is added when a game starts.
+
+## Credit
+
+Based on [School for leaders Remastered](https://steamcommunity.com/sharedfiles/filedetails/?id=3486241824)
+on the Steam Workshop. This version turns its leader traits into a national spirit
+and updates it for HOI4 1.20.
+
+## Releases
+
+Pushing a tag such as `v2.0` builds the zip and publishes a GitHub release
+(see `.github/workflows/release.yml`).

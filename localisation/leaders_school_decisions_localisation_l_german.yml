@@ -1,6 +1,6 @@
 ﻿l_german:
  
- leaders_school_country_category:0 "Schulen für Führungskräfte (Land)" 
+ leaders_school_country_category:0 "Institute of National Leadership (Land)"
  leaders_school_educating:0 "Führer in der Schule"
  #Country Upgrades
  
@@ -84,7 +84,7 @@
  scrapper_school_cheats_max:0"Gehen Sie zur Schule des Verschrottens"
  
  
- leaders_school_warfare_category:0 "Schulen für Anführer (Kriegsführung)" 
+ leaders_school_warfare_category:0 "Institute of National Leadership (Kriegsführung)"
  #Warfare Upgrades
  
  #NORMAL
@@ -126,7 +126,7 @@
  commander_school_cheats_max:0 "Gehe zu Kommando und Stabshochschule"
  recruiter_school_cheats_max:0 "Gehe zur Schule der Mobilisierung"
  
- leaders_school_army_category:0 "Schulen für Führer (Armee)" 
+ leaders_school_army_category:0 "Institute of National Leadership (Armee)"
  #Army Upgrades
  
  #NORMAL
@@ -194,7 +194,7 @@
  amphibious_school_cheats_max:0"Gehen Sie zur Schule der amphibischen Landung"
  
  
- leaders_school_agency_category:0 "Schulen für Führungskräfte (Agentur)" 
+ leaders_school_agency_category:0 "Institute of National Leadership (Agentur)"
  #Agency Upgrades
  
  #NORMAL
@@ -235,7 +235,7 @@
  agents_training_school_cheats_max:0"Gehen Sie zur Schule für Agenten-Ausbildung"
  operations_quality_school_cheats_max:0"Gehen Sie zur Schule für Betriebsqualität" 
  
- leaders_school_air_category:0 "Schulen für Leiter (Luft)" 
+ leaders_school_air_category:0 "Institute of National Leadership (Luft)"
  #Air Upgrades
  
  #NORMAL
@@ -263,7 +263,7 @@
  aviation_alloy_school_cheats_max:0"Gehen Sie zur Schule für Luftfahrtlegierungen"
  avgas_efficiency_school_cheats_max:0"Gehen Sie zur Schule für Luftkraftstoff"
  bomber_precision_school_cheats_max:0"Gehen Sie zur Schule der Bomber"
- leaders_school_naval_category:0 "Schulen für Führer (Marine)" 
+ leaders_school_naval_category:0 "Institute of National Leadership (Marine)"
  #Naval Upgrades
  
  #NORMAL

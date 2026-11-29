@@ -1,0 +1,42 @@
+name: Release
+
+# Push a tag like v2.0 to build the mod zip and publish a GitHub release.
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check tag matches descriptor.mod version
+        run: |
+          tag="${GITHUB_REF_NAME#v}"
+          ver=$(sed -n 's/^version="\(.*\)"\r\{0,1\}$/\1/p' descriptor.mod)
+          if [ "$tag" != "$ver" ]; then
+            echo "Tag $GITHUB_REF_NAME does not match descriptor.mod version \"$ver\""
+            exit 1
+          fi
+
+      - name: Build zip
+        run: |
+          mod=institute_of_national_leadership
+          mkdir -p "build/$mod"
+          cp -r common events gfx interface localisation descriptor.mod thumbnail.png "build/$mod/"
+          { sed -e '$a\' descriptor.mod; echo "path=\"mod/$mod\""; } > "build/$mod.mod"
+          (cd build && zip -r -X ../Institute-of-National-Leadership.zip "$mod" "$mod.mod")
+          unzip -l Institute-of-National-Leadership.zip
+
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" Institute-of-National-Leadership.zip \
+            --title "Institute of National Leadership $GITHUB_REF_NAME" \
+            --notes-file RELEASE_NOTES.md

@@ -1,6 +1,6 @@
 ﻿l_polish:
  
- leaders_school_country_category:0 "Szkoły dla lidera (kraj)" 
+ leaders_school_country_category:0 "Institute of National Leadership (Kraj)"
  leaders_school_educating:0 "Lider w szkole"
  #Country Upgrades
  
@@ -85,7 +85,7 @@
  scrapper_school_cheats_max:0"Go To School Of Scrapping"
  
  
- leaders_school_warfare_category:0 "Szkoły dla lidera (wojna)" 
+ leaders_school_warfare_category:0 "Institute of National Leadership (Wojna)"
  #Warfare Upgrades
  
  #NORMAL
@@ -127,7 +127,7 @@
  commander_school_cheats_max:0 "Idź do Kolegium Dowództwa i Sztabu"
  recruiter_school_cheats_max:0 "Idź do szkoły mobilizacji"
  
- leaders_school_army_category:0 "Szkoły Lidera (Armia)" 
+ leaders_school_army_category:0 "Institute of National Leadership (Armia)"
  #Army Upgrades
  
  #NORMAL
@@ -194,7 +194,7 @@
   supplier_school_cheats_max:0 "Idź do szkoły zaopatrzenia"
   amphibious_school_cheats_max:0"Idź do szkoły desantu amfibii"
   
- leaders_school_agency_category:0 "Szkoły Lidera (Agencja)" 
+ leaders_school_agency_category:0 "Institute of National Leadership (Agencja)"
  #Agency Upgrades
  
  #NORMAL
@@ -235,7 +235,7 @@
  agents_training_school_cheats_max:0"Przejdź do szkoły dla agentów szkolenia"
  operations_quality_school_cheats_max:0"Idź do Szkoły Jakości Operacyjnej" 
  
- leaders_school_air_category:0 "Szkoły dla lidera (powietrze)" 
+ leaders_school_air_category:0 "Institute of National Leadership (Powietrze)"
  #Air Upgrades
  
  #NORMAL
@@ -264,7 +264,7 @@
  avgas_efficiency_school_cheats_max:0"Idź do Szkoły Paliw Powietrznych"
  bomber_precision_school_cheats_max:0"Idź do szkoły bombowców"
  
- leaders_school_naval_category:0 "Szkoły dla dowódcy (morskie)" 
+ leaders_school_naval_category:0 "Institute of National Leadership (Morskie)"
  #Naval Upgrades
  
  #NORMAL
