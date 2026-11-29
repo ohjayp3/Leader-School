@@ -1,0 +1,154 @@
+# Department picker: one button per department. Taking one shows that
+# department's schools and hides the rest.
+inl_institute_category = {
+	inl_show_country = {
+		icon = GFX_inl_decision_icon_default
+		priority = 100
+		allowed = {
+		}
+		visible = {
+			NOT = { has_country_flag = inl_dept_country }
+		}
+		fire_only_once = no
+		cost = 0
+		complete_effect = {
+			hidden_effect = {
+				clr_country_flag = inl_dept_country
+				clr_country_flag = inl_dept_warfare
+				clr_country_flag = inl_dept_army
+				clr_country_flag = inl_dept_agency
+				clr_country_flag = inl_dept_air
+				clr_country_flag = inl_dept_naval
+				set_country_flag = inl_dept_country
+			}
+		}
+		ai_will_do = {
+			base = 0
+		}
+	}
+	inl_show_warfare = {
+		icon = GFX_inl_decision_icon_default
+		priority = 99
+		allowed = {
+		}
+		visible = {
+			NOT = { has_country_flag = inl_dept_warfare }
+		}
+		fire_only_once = no
+		cost = 0
+		complete_effect = {
+			hidden_effect = {
+				clr_country_flag = inl_dept_country
+				clr_country_flag = inl_dept_warfare
+				clr_country_flag = inl_dept_army
+				clr_country_flag = inl_dept_agency
+				clr_country_flag = inl_dept_air
+				clr_country_flag = inl_dept_naval
+				set_country_flag = inl_dept_warfare
+			}
+		}
+		ai_will_do = {
+			base = 0
+		}
+	}
+	inl_show_army = {
+		icon = GFX_inl_decision_icon_default
+		priority = 98
+		allowed = {
+		}
+		visible = {
+			NOT = { has_country_flag = inl_dept_army }
+		}
+		fire_only_once = no
+		cost = 0
+		complete_effect = {
+			hidden_effect = {
+				clr_country_flag = inl_dept_country
+				clr_country_flag = inl_dept_warfare
+				clr_country_flag = inl_dept_army
+				clr_country_flag = inl_dept_agency
+				clr_country_flag = inl_dept_air
+				clr_country_flag = inl_dept_naval
+				set_country_flag = inl_dept_army
+			}
+		}
+		ai_will_do = {
+			base = 0
+		}
+	}
+	inl_show_agency = {
+		icon = GFX_inl_decision_icon_default
+		priority = 97
+		allowed = {
+		}
+		visible = {
+			NOT = { has_country_flag = inl_dept_agency }
+		}
+		fire_only_once = no
+		cost = 0
+		complete_effect = {
+			hidden_effect = {
+				clr_country_flag = inl_dept_country
+				clr_country_flag = inl_dept_warfare
+				clr_country_flag = inl_dept_army
+				clr_country_flag = inl_dept_agency
+				clr_country_flag = inl_dept_air
+				clr_country_flag = inl_dept_naval
+				set_country_flag = inl_dept_agency
+			}
+		}
+		ai_will_do = {
+			base = 0
+		}
+	}
+	inl_show_air = {
+		icon = GFX_inl_decision_icon_default
+		priority = 96
+		allowed = {
+		}
+		visible = {
+			NOT = { has_country_flag = inl_dept_air }
+		}
+		fire_only_once = no
+		cost = 0
+		complete_effect = {
+			hidden_effect = {
+				clr_country_flag = inl_dept_country
+				clr_country_flag = inl_dept_warfare
+				clr_country_flag = inl_dept_army
+				clr_country_flag = inl_dept_agency
+				clr_country_flag = inl_dept_air
+				clr_country_flag = inl_dept_naval
+				set_country_flag = inl_dept_air
+			}
+		}
+		ai_will_do = {
+			base = 0
+		}
+	}
+	inl_show_naval = {
+		icon = GFX_inl_decision_icon_default
+		priority = 95
+		allowed = {
+		}
+		visible = {
+			NOT = { has_country_flag = inl_dept_naval }
+		}
+		fire_only_once = no
+		cost = 0
+		complete_effect = {
+			hidden_effect = {
+				clr_country_flag = inl_dept_country
+				clr_country_flag = inl_dept_warfare
+				clr_country_flag = inl_dept_army
+				clr_country_flag = inl_dept_agency
+				clr_country_flag = inl_dept_air
+				clr_country_flag = inl_dept_naval
+				set_country_flag = inl_dept_naval
+			}
+		}
+		ai_will_do = {
+			base = 0
+		}
+	}
+}

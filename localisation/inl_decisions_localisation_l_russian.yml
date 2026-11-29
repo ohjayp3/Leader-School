@@ -1,6 +1,12 @@
 ﻿l_russian:
+ inl_institute_category:0 "Institute of National Leadership"
+ inl_show_country:0 "Show schools: Country"
+ inl_show_warfare:0 "Show schools: Warfare"
+ inl_show_army:0 "Show schools: Army"
+ inl_show_agency:0 "Show schools: Agency"
+ inl_show_air:0 "Show schools: Air"
+ inl_show_naval:0 "Show schools: Naval"
  
- inl_country_category:0 "Institute of National Leadership (Country)"
  inl_educating:0 "Leader in school"
  #Country Upgrades
  
@@ -85,7 +91,6 @@
  inl_play_tetris_cheats_max:0 "Play Tetris"
  
  
- inl_warfare_category:0 "Institute of National Leadership (Warfare)"
  #Warfare Upgrades
  
  #NORMAL
@@ -128,7 +133,6 @@
  inl_commander_school_cheats_max:0 "Go To Command & Staff College"
  inl_recruiter_school_cheats_max:0 "Go To School Of Mobilization"
  
- inl_army_category:0 "Institute of National Leadership (Army)"
  #Army Upgrades
  
  #NORMAL
@@ -197,7 +201,6 @@
  inl_supplier_school_cheats_max:0"Go To School Of Supply"
  inl_amphibious_school_cheats_max:0"Go To School of Amphibious Landing"
  
- inl_agency_category:0 "Institute of National Leadership (Agency)"
  #Agency Upgrades
  
  #NORMAL
@@ -237,7 +240,6 @@
  inl_agents_training_school_cheats_max:0"Go To School Of Agents Training"
  inl_operations_quality_school_cheats_max:0"Go To School Of Operation Quality" 
  
- inl_air_category:0 "Institute of National Leadership (Air)"
  #Air Upgrades
  
  #NORMAL
@@ -266,7 +268,6 @@
  inl_avgas_efficiency_school_cheats_max:0"Go To School of Air Fuel"
  inl_bomber_precision_school_cheats_max:0"Go To School of Bombers"
  
- inl_naval_category:0 "Institute of National Leadership (Naval)"
  #Naval Upgrades
  
  #NORMAL

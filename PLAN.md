@@ -18,6 +18,9 @@
 - Renamed everything in the code from `leaders_school` to the `inl` prefix (files,
   decisions, flags, variables, effects, events, text keys and sprites), so the mod
   no longer clashes with School for leaders Remastered. Old saves are not supported.
+- One decision tab instead of six. Six free "Show schools" buttons pick a department
+  (flag `inl_dept_<name>`); each school shows only in its department, or while it is
+  being studied (`has_decision`).
 
 ## Later
 

@@ -1,6 +1,12 @@
 ﻿l_french:
+ inl_institute_category:0 "Institute of National Leadership"
+ inl_show_country:0 "Afficher les écoles : Pays"
+ inl_show_warfare:0 "Afficher les écoles : Guerre"
+ inl_show_army:0 "Afficher les écoles : Armée"
+ inl_show_agency:0 "Afficher les écoles : Agence"
+ inl_show_air:0 "Afficher les écoles : Air"
+ inl_show_naval:0 "Afficher les écoles : Marine"
  
- inl_country_category:0 "Institute of National Leadership (Pays)"
  inl_educating:0 "Leader à l’école"
  #Country Upgrades
  
@@ -84,7 +90,6 @@
  inl_play_tetris_cheats_max:0 "Jouer à Tetris"
  
  
- inl_warfare_category:0 "Institute of National Leadership (Guerre)"
  #Warfare Upgrades
  
  #NORMAL
@@ -126,7 +131,6 @@
  inl_commander_school_cheats_max:0 "Aller au Collège de commandement et d'état-major"
  inl_recruiter_school_cheats_max:0 "Aller à l'école de la mobilisation"
  
- inl_army_category:0 "Institute of National Leadership (Armée)"
  #Army Upgrades
  
  #NORMAL
@@ -193,7 +197,6 @@
   inl_supplier_school_cheats_max:0 "Aller à l'école du ravitaillement"
  inl_amphibious_school_cheats_max:0"Aller à l'école du débarquement amphibie"
  
- inl_agency_category:0 "Institute of National Leadership (Agence)"
  #Agency Upgrades
  
  #NORMAL
@@ -233,7 +236,6 @@
  inl_agents_training_school_cheats_max:0"Aller à l'école des agents de formation"
  inl_operations_quality_school_cheats_max:0"Aller à l'école de la qualité des opérations" 
  
- inl_air_category:0 "Institute of National Leadership (Air)"
  #Air Upgrades
  
  #NORMAL
@@ -262,7 +264,6 @@
  inl_avgas_efficiency_school_cheats_max:0"Aller à l'école d'Air Fuel"
  inl_bomber_precision_school_cheats_max:0"Aller à l'école des bombardiers"
  
- inl_naval_category:0 "Institute of National Leadership (Marine)"
  #Naval Upgrades
  
  #NORMAL
