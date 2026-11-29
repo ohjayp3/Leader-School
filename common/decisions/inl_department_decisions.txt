@@ -1,6 +1,39 @@
 # Department picker: one button per department. Taking one shows that
 # department's schools and hides the rest.
 inl_institute_category = {
+	# Hide schools: shown while a department is open, closes it again
+	inl_hide_schools = {
+		icon = GFX_inl_decision_icon_default
+		priority = 101
+		allowed = {
+		}
+		visible = {
+			OR = {
+				has_country_flag = inl_dept_country
+				has_country_flag = inl_dept_warfare
+				has_country_flag = inl_dept_army
+				has_country_flag = inl_dept_agency
+				has_country_flag = inl_dept_air
+				has_country_flag = inl_dept_naval
+			}
+		}
+		fire_only_once = no
+		cost = 0
+		complete_effect = {
+			hidden_effect = {
+				clr_country_flag = inl_dept_country
+				clr_country_flag = inl_dept_warfare
+				clr_country_flag = inl_dept_army
+				clr_country_flag = inl_dept_agency
+				clr_country_flag = inl_dept_air
+				clr_country_flag = inl_dept_naval
+			}
+		}
+		ai_will_do = {
+			base = 0
+		}
+	}
+
 	inl_show_country = {
 		icon = GFX_inl_decision_icon_default
 		priority = 100
