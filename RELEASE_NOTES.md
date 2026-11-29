@@ -1,13 +1,13 @@
-**Institute of National Leadership** v2.2 for Hearts of Iron IV 1.20.
+**Institute of National Leadership** v2.3 for Hearts of Iron IV 1.20.
 
-## What's new in v2.2
+## What's new in v2.3
 
-- AI countries never use the schools. The "Everyone" setup option and the AI
-  difficulty events are gone, and the decision tabs are hidden from the AI.
-- Helper school in Cheats mode now reaches level V on the first decision.
-- The Naval tab always sorts after the Air tab.
-- Cheats players now get the notifications question, like the other modes.
-- Removed an unused icon.
+- All schools now live in **one** decision tab, "Institute of National Leadership",
+  instead of six.
+- Six free buttons at the top, *Show schools: Country / Warfare / Army / Agency /
+  Air / Naval*, pick which department's schools are listed. The rest are hidden.
+- A school you're studying stays listed even if you switch department.
+- Costs, levels and bonuses are unchanged.
 
 Saves made with earlier versions or with the original mod are not compatible.
 Start a new game.
