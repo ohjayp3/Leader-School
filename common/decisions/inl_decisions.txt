@@ -7511,7 +7511,7 @@ ROOT = {
 				limit = {
 					NOT = {has_country_flag = inl_helper_V}
 				}
-				inl_grant_helper_I = yes			
+				inl_grant_helper_V = yes			
 				}
 			}
 		}

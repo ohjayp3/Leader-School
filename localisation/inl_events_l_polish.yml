@@ -12,7 +12,6 @@
 
  inl.3.t:0 "Ustawienia: Institute of National Leadership"
  inl.3.d:0 "Kto będzie mógł korzystać z decyzji Institute of National Leadership?"
- inl.3.a:0 "Wszyscy"
  inl.3.b:0 "Nikt"
  inl.3.c:0 "Gracze"
  
@@ -22,23 +21,11 @@
  inl.4.b:0 "Normalna"
  inl.4.c:0 "Realistyczny" 
  inl.4.e:0 "Kody"
-
- inl.5.t:0 "Poziom trudności: Institute of National Leadership"
- inl.5.d:0 "Jak trudno będzie uzyskać pewne cechy(AI)"
- inl.5.a:0 "Łatwo"
- inl.5.b:0 "Normalna"
- inl.5.c:0 "Realistyczny" 
- inl.5.e:0 "Kody"
-
+ 
  inl.6.t:0 "Rodzaje kodów(Gracz)"
  inl.6.d:0 "Jaki rodzaj kodów chcesz wprowadzić do decyzji dotyczących gier."
  inl.6.a:0 "Kody MAX POZIOM"
  inl.6.b:0 "Kody"
- 
- inl.7.t:0 "Rodzaje kodów (AI)"
- inl.7.d:0 "Jaki rodzaj kodów chcesz wprowadzić do decyzji dotyczących gier."
- inl.7.a:0 "Kody MAX POZIOM"
- inl.7.b:0 "Kody" 
  
  inl.8.t:0 "Powiadomienia: Institute of National Leadership"
  inl.8.d:0 "Czy chcesz otrzymywać powiadomienia za każdym razem, gdy Twój lider kończy naukę w formie wydarzenia."

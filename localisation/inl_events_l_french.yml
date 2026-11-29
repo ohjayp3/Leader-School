@@ -12,7 +12,6 @@
 
  inl.3.t:0 "Paramètres de l'Institute of National Leadership"
  inl.3.d:0 "Qui pourra utiliser les décisions de l'Institute of National Leadership ?"
- inl.3.a:0 "Toutes les personnes"
  inl.3.b:0 "Personne"
  inl.3.c:0 "Joueurs"
  
@@ -23,22 +22,10 @@
  inl.4.c:0 "Réaliste" 
  inl.4.e:0 "Astuces"
  
- inl.5.t:0 "Difficulté de l'Institute of National Leadership"
- inl.5.d:0 "Comme il sera difficile d'acquérir certaines qualités(AI)"
- inl.5.a:0 "Facile"
- inl.5.b:0 "Normal"
- inl.5.c:0 "Réaliste" 
- inl.5.e:0 "Astuces"
- 
  inl.6.t:0 "Types de triche (Joueur)"
  inl.6.d:0 "Quel type de triche vous souhaitez implémenter dans les décisions de jeux."
  inl.6.a:0 "Astuces MAX NIVEAU"
  inl.6.b:0 "Astuces"
- 
- inl.7.t:0 "Types de triche (AI)"
- inl.7.d:0 "Quel type de triche vous souhaitez implémenter dans les décisions de jeux."
- inl.7.a:0 "Astuces MAX NIVEAU"
- inl.7.b:0 "Astuces"
  
  inl.8.t:0 "Notifications de l'Institute of National Leadership"
  inl.8.d:0 "Voulez-vous une notification chaque fois que votre leader a terminé ses études sous forme d'événement."
@@ -48,11 +35,4 @@
  inl.9.t:0 "Votre leader est diplômé"
  inl.9.d:0 "Ceci est juste une notification ennuyeuse pour vous faire savoir que votre chef a obtenu son diplôme."
  inl.9.a:0 "Finalement"
- 
- 
- 
- 
- 
- 
- 
  

@@ -12,7 +12,6 @@
 
  inl.3.t:0 "Configuración del Institute of National Leadership"
  inl.3.d:0 "¿Quién podrá utilizar las decisiones del Institute of National Leadership?"
- inl.3.a:0 "Todos"
  inl.3.b:0 "Nadie"
  inl.3.c:0 "Jugadores"
  
@@ -23,23 +22,11 @@
  inl.4.c:0 "Realista" 
  inl.4.e:0 "Trucos"
  
- inl.5.t:0 "Dificultad del Institute of National Leadership"
- inl.5.d:0 "Qué tan difícil será obtener ciertos rasgos(AI)"
- inl.5.a:0 "Fácil"
- inl.5.b:0 "Normal"
- inl.5.c:0 "Realista" 
- inl.5.e:0 "Trucos"
-
  inl.6.t:0 "Tipos de trucos(JUGADOR)"
  inl.6.d:0 "Qué tipo de trucos desea implementar en las decisiones de los juegos."
  inl.6.a:0 "Trucos NIVEL MAX"
  inl.6.b:0 "Trucos"
  
- inl.7.t:0 "Tipos de trucos (AI)"
- inl.7.d:0 "Qué tipo de trucos desea implementar en las decisiones de los juegos."
- inl.7.a:0 "Trucos NIVEL MAX"
- inl.7.b:0 "Trucos"
-  
  inl.8.t:0 "Notificaciones del Institute of National Leadership"
  inl.8.d:0 "¿Desea recibir una notificación cada vez que su líder termine de estudiar en forma de evento."
  inl.8.a:0 "sí"

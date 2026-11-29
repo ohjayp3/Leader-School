@@ -6,10 +6,8 @@
 		always = yes
 	}
 	visible = {
-		OR = {	
-			has_country_flag=inl_ai	
-			has_country_flag=inl_player
-			}
+			is_ai = no
+			has_country_flag = inl_player
 		}
 	}
 	
@@ -21,10 +19,8 @@
 		always = yes
 	}
 	visible = {
-		OR = {
-			has_country_flag=inl_ai
-			has_country_flag=inl_player
-			}
+			is_ai = no
+			has_country_flag = inl_player
 		}
 	}
 	
@@ -36,10 +32,8 @@
 		always = yes
 	}
 	visible = {
-		OR = {
-			has_country_flag=inl_ai
-			has_country_flag=inl_player
-			}
+			is_ai = no
+			has_country_flag = inl_player
 		}
 	}
 	
@@ -51,10 +45,8 @@
 		always = yes
 	}
 	visible = {
-		OR = {
-			has_country_flag=inl_ai
-			has_country_flag=inl_player
-			}
+			is_ai = no
+			has_country_flag = inl_player
 		}
 	}
 	inl_air_category = {	
@@ -65,23 +57,19 @@
 		always = yes
 	}
 	visible = {
-		OR = {
-			has_country_flag=inl_ai
-			has_country_flag=inl_player
-			}
+			is_ai = no
+			has_country_flag = inl_player
 		}
 	}
 	inl_naval_category = {	
-	priority =995
+	priority =994
 	icon = GFX_inl_agency_naval_icon	
 	
 	allowed = {
 		always = yes
 	}
 	visible = {
-		OR = {
-			has_country_flag=inl_ai
-			has_country_flag=inl_player
-			}
+			is_ai = no
+			has_country_flag = inl_player
 		}
 	}
