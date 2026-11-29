@@ -19,5 +19,8 @@ look for:
 - Localisation keys missing from any of the six languages, files that are
   not UTF-8 with BOM, and keys that are not indented under the `l_<lang>:`
   header.
-- `common/decisions/leaders_school_decisions.txt` uses a legacy encoding
+- Every name in the code uses the `inl` prefix (files, decisions, flags,
+  variables, effects, events, text keys, sprites), so the mod never clashes
+  with School for leaders Remastered. New names must keep it.
+- `common/decisions/inl_decisions.txt` uses a legacy encoding
   and CRLF line endings. Edits must keep both.

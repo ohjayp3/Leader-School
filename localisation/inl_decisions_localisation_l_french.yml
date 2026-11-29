@@ -1,0 +1,307 @@
+﻿l_french:
+ 
+ inl_country_category:0 "Institute of National Leadership (Pays)"
+ inl_educating:0 "Leader à l’école"
+ #Country Upgrades
+ 
+ #NORMAL
+ inl_industrial_school:0 "Aller à l'école de l'industrie"
+ inl_engineer_school:0 "Aller à l'école d'ingénieur"
+ inl_ecology_school:0 "Aller à l'école d'économie" 
+ inl_oil_tycoon_school:0 "Aller à l'école des combustibles fossiles"
+ inl_science_school:0 "Aller à l'école des sciences"
+ inl_endurance_training:0 "Aller à l'Académie militaire"
+ inl_train_persuasiveness:0 "Aller à l'école de la communication populaire"
+ inl_scrapper_school:0"Aller à l'école du scrap"
+ inl_read_about_reliability:0 "Aller à l'école des bonnes manières"
+ inl_secureness_school:0 "Aller à l'école des études de sécurité"
+ inl_resources_school:0"Aller à l'école de la thésaurisation"
+ inl_fertility_school:0 "Aller à l'école d'anatomie"
+ inl_puppet_master_school:0 "Aller au théâtre"
+ inl_play_tetris:0 "Jouer à Tetris"
+ 
+ #EASY
+ inl_industrial_school_easy:0 "Aller à l'école de l'industrie"
+ inl_engineer_school_easy:0 "Aller à l'école d'ingénieur"
+ inl_ecology_school_easy:0 "Aller à l'école d'économie" 
+ inl_oil_tycoon_school_easy:0 "Aller à l'école des combustibles fossiles"
+ inl_science_school_easy:0 "Aller à l'école des sciences"
+ inl_endurance_training_easy:0 "Aller à l'Académie militaire"
+ inl_train_persuasiveness_easy:0 "Aller à l'école de la communication populaire"
+  inl_scrapper_school_easy:0"Aller à l'école du scrap"
+ inl_read_about_reliability_easy:0 "Aller à l'école des bonnes manières"
+ inl_secureness_school_easy:0 "Aller à l'école des études de sécurité"
+ inl_resources_school_easy:0"Aller à l'école de la thésaurisation"
+ inl_fertility_school_easy:0 "Aller à l'école d'anatomie"
+ inl_puppet_master_school_easy:0 "Aller au théâtre"
+ inl_play_tetris_easy:0 "Jouer à Tetris"
+ 
+ #REALISTIC
+ inl_industrial_school_realistic:0 "Aller à l'école de l'industrie"
+ inl_engineer_school_realistic:0 "Aller à l'école d'ingénieur"
+ inl_ecology_school_realistic:0 "Aller à l'école d'économie" 
+ inl_oil_tycoon_school_realistic:0 "Aller à l'école des combustibles fossiles"
+ inl_science_school_realistic:0 "Aller à l'école des sciences"
+ inl_endurance_training_realistic:0 "Aller à l'Académie militaire"
+ inl_train_persuasiveness_realistic:0 "Aller à l'école de la communication populaire"
+ inl_scrapper_school_realistic:0"Aller à l'école du scrap" 
+ inl_read_about_reliability_realistic:0 "Aller à l'école des bonnes manières"
+ inl_secureness_school_realistic:0 "Aller à l'école des études de sécurité"
+ inl_resources_school_realistic:0"Aller à l'école de la thésaurisation"
+ inl_fertility_school_realistic:0 "Aller à l'école d'anatomie"
+ inl_puppet_master_school_realistic:0 "Aller au théâtre"
+ inl_play_tetris_realistic:0 "Jouer à Tetris"
+ 
+ #CHEATS
+ inl_industrial_school_cheats:0 "Aller à l'école de l'industrie"
+ inl_engineer_school_cheats:0 "Aller à l'école d'ingénieur"
+ inl_ecology_school_cheats:0 "Aller à l'école d'économie" 
+ inl_oil_tycoon_school_cheats:0 "Aller à l'école des combustibles fossiles"
+ inl_science_school_cheats:0 "Aller à l'école des sciences"
+ inl_endurance_training_cheats:0 "Aller à l'Académie militaire"
+ inl_train_persuasiveness_cheats:0 "Aller à l'école de la communication populaire"
+ inl_scrapper_school_cheats:0"Aller à l'école du scrap" 
+ inl_read_about_reliability_cheats:0 "Aller à l'école des bonnes manières"
+ inl_secureness_school_cheats:0 "Aller à l'école des études de sécurité"
+ inl_resources_school_cheats:0"Aller à l'école de la thésaurisation"
+ inl_fertility_school_cheats:0 "Aller à l'école d'anatomie"
+ inl_puppet_master_school_cheats:0 "Aller au théâtre"
+ inl_play_tetris_cheats:0 "Jouer à Tetris"
+ #CHEATS_MAX
+ inl_industrial_school_cheats_max:0 "Aller à l'école de l'industrie"
+ inl_engineer_school_cheats_max:0 "Aller à l'école d'ingénieur"
+ inl_ecology_school_cheats_max:0 "Aller à l'école d'économie" 
+ inl_oil_tycoon_school_cheats_max:0 "Aller à l'école des combustibles fossiles"
+ inl_science_school_cheats_max:0 "Aller à l'école des sciences"
+ inl_endurance_training_cheats_max:0 "Aller à l'Académie militaire"
+ inl_train_persuasiveness_cheats_max:0 "Aller à l'école de la communication populaire"
+ inl_scrapper_school_cheats_max:0"Aller à l'école du scrap" 
+ inl_read_about_reliability_cheats_max:0 "Aller à l'école des bonnes manières"
+ inl_secureness_school_cheats_max:0 "Aller à l'école des études de sécurité"
+ inl_resources_school_cheats_max:0"Aller à l'école de la thésaurisation"
+ inl_fertility_school_cheats_max:0 "Aller à l'école d'anatomie"
+ inl_puppet_master_school_cheats_max:0 "Aller au théâtre"
+ inl_play_tetris_cheats_max:0 "Jouer à Tetris"
+ 
+ 
+ inl_warfare_category:0 "Institute of National Leadership (Guerre)"
+ #Warfare Upgrades
+ 
+ #NORMAL
+ inl_warmonger_school:0 "Aller à l'école de psychologie"
+ inl_helper_school:0 "Aller à l'école des pionniers"  
+ inl_inventor_school:0 "Aller à l'école des développeurs"
+ inl_scavenger_school:0 "Aller à l'école de survie"
+ inl_commander_school:0 "Aller au Collège de commandement et d'état-major"
+ inl_recruiter_school:0 "Aller à l'école de la mobilisation"
+ 
+ #EASY
+ inl_warmonger_school_easy:0 "Aller à l'école de psychologie"
+ inl_helper_school_easy:0 "Aller à l'école des pionniers"  
+ inl_inventor_school_easy:0 "Aller à l'école des développeurs"
+ inl_scavenger_school_easy:0 "Aller à l'école de survie"
+ inl_commander_school_easy:0 "Aller au Collège de commandement et d'état-major"
+ inl_recruiter_school_easy:0 "Aller à l'école de la mobilisation"
+ 
+ #REALISTIC
+ inl_warmonger_school_realistic:0 "Aller à l'école de psychologie"
+ inl_helper_school_realistic:0 "Aller à l'école des pionniers"  
+ inl_inventor_school_realistic:0 "Aller à l'école des développeurs"
+ inl_scavenger_school_realistic:0 "Aller à l'école de survie"
+ inl_commander_school_realistic:0 "Aller au Collège de commandement et d'état-major"
+ inl_recruiter_school_realistic:0 "Aller à l'école de la mobilisation"
+ 
+ #CHEATS
+ inl_warmonger_school_cheats:0 "Aller à l'école de psychologie"
+ inl_helper_school_cheats:0 "Aller à l'école des pionniers"  
+ inl_inventor_school_cheats:0 "Aller à l'école des développeurs"
+ inl_scavenger_school_cheats:0 "Aller à l'école de survie"
+ inl_commander_school_cheats:0 "Aller au Collège de commandement et d'état-major"
+ inl_recruiter_school_cheats:0 "Aller à l'école de la mobilisation"
+ #CHEATS_MAX
+ inl_warmonger_school_cheats_max:0 "Aller à l'école de psychologie"
+ inl_helper_school_cheats_max:0 "Aller à l'école des pionniers"  
+ inl_inventor_school_cheats_max:0 "Aller à l'école des développeurs"
+ inl_scavenger_school_cheats_max:0 "Aller à l'école de survie"
+ inl_commander_school_cheats_max:0 "Aller au Collège de commandement et d'état-major"
+ inl_recruiter_school_cheats_max:0 "Aller à l'école de la mobilisation"
+ 
+ inl_army_category:0 "Institute of National Leadership (Armée)"
+ #Army Upgrades
+ 
+ #NORMAL
+ inl_specialization_focus_school:0"Aller à l'Académie des forces spéciales" 
+ inl_adaptability_school:0"Aller à l'école de l'adaptabilité"
+ inl_aggressiveness_school:0"Aller à l'école de Blitzkrieg"
+ inl_anti_separatism_school:0"Aller à l'école d'assimilation"
+ inl_land_air_education_school:0"Aller à l'école de coopération de l'armée de terre et de l'air"
+ inl_defensiveness_school:0"Aller à l'école des gardes"
+ inl_homeland_knowledge_school:0"Aller à l'école d'études sur la patrie"
+ inl_army_psychology_school:0"Aller à l'école de guerre psychologique"
+ inl_army_trainer_school:0"Aller à l'école pour les entraîneurs de l'armée"
+  inl_supplier_school:0 "Aller à l'école du ravitaillement"
+ inl_amphibious_school:0"Aller à l'école du débarquement amphibie"
+ 
+ #EASY
+ inl_specialization_focus_school_easy:0"Aller à l'Académie des forces spéciales" 
+ inl_adaptability_school_easy:0"Aller à l'école de l'adaptabilité"
+ inl_aggressiveness_school_easy:0"Aller à l'école de Blitzkrieg"
+ inl_anti_separatism_school_easy:0"Aller à l'école d'assimilation"
+ inl_land_air_education_school_easy:0"Aller à l'école de coopération de l'armée de terre et de l'air"
+ inl_defensiveness_school_easy:0"Aller à l'école des gardes"
+ inl_homeland_knowledge_school_easy:0"Aller à l'école d'études sur la patrie"
+ inl_army_psychology_school_easy:0"Aller à l'école de guerre psychologique"
+ inl_army_trainer_school_easy:0"Aller à l'école pour les entraîneurs de l'armée"
+  inl_supplier_school_easy:0 "Aller à l'école du ravitaillement"
+ inl_amphibious_school_easy:0"Aller à l'école du débarquement amphibie"
+ 
+ #REALISTIC
+ inl_specialization_focus_school_realistic:0"Aller à l'Académie des forces spéciales" 
+ inl_adaptability_school_realistic:0"Aller à l'école de l'adaptabilité"
+ inl_aggressiveness_school_realistic:0"Aller à l'école de Blitzkrieg"
+ inl_anti_separatism_school_realistic:0"Aller à l'école d'assimilation"
+ inl_land_air_education_school_realistic:0"Aller à l'école de coopération de l'armée de terre et de l'air"
+ inl_defensiveness_school_realistic:0"Aller à l'école des gardes"
+ inl_homeland_knowledge_school_realistic:0"Aller à l'école d'études sur la patrie"
+ inl_army_psychology_school_realistic:0"Aller à l'école de guerre psychologique"
+ inl_army_trainer_school_realistic:0"Aller à l'école pour les entraîneurs de l'armée"
+  inl_supplier_school_realistic:0 "Aller à l'école du ravitaillement"
+ inl_amphibious_school_realistic:0"Aller à l'école du débarquement amphibie"
+ 
+ #CHEATS
+ inl_specialization_focus_school_cheats:0"Aller à l'Académie des forces spéciales" 
+ inl_adaptability_school_cheats:0"Aller à l'école de l'adaptabilité"
+ inl_aggressiveness_school_cheats:0"Aller à l'école de Blitzkrieg"
+ inl_anti_separatism_school_cheats:0"Aller à l'école d'assimilation"
+ inl_land_air_education_school_cheats:0"Aller à l'école de coopération de l'armée de terre et de l'air"
+ inl_defensiveness_school_cheats:0"Aller à l'école des gardes"
+ inl_homeland_knowledge_school_cheats:0"Aller à l'école d'études sur la patrie"
+ inl_army_psychology_school_cheats:0"Aller à l'école de guerre psychologique"
+ inl_army_trainer_school_cheats:0"Aller à l'école pour les entraîneurs de l'armée"
+  inl_supplier_school_cheats:0 "Aller à l'école du ravitaillement"
+ inl_amphibious_school_cheats:0"Aller à l'école du débarquement amphibie"
+ #CHEATS_MAX
+ inl_specialization_focus_school_cheats_max:0"Aller à l'Académie des forces spéciales" 
+ inl_adaptability_school_cheats_max:0"Aller à l'école de l'adaptabilité"
+ inl_aggressiveness_school_cheats_max:0"Aller à l'école de Blitzkrieg"
+ inl_anti_separatism_school_cheats_max:0"Aller à l'école d'assimilation"
+ inl_land_air_education_school_cheats_max:0"Aller à l'école de coopération de l'armée de terre et de l'air"
+ inl_defensiveness_school_cheats_max:0"Aller à l'école des gardes"
+ inl_homeland_knowledge_school_cheats_max:0"Aller à l'école d'études sur la patrie"
+ inl_army_psychology_school_cheats_max:0"Aller à l'école de guerre psychologique"
+ inl_army_trainer_school_cheats_max:0"Aller à l'école pour les entraîneurs de l'armée"
+  inl_supplier_school_cheats_max:0 "Aller à l'école du ravitaillement"
+ inl_amphibious_school_cheats_max:0"Aller à l'école du débarquement amphibie"
+ 
+ inl_agency_category:0 "Institute of National Leadership (Agence)"
+ #Agency Upgrades
+ 
+ #NORMAL
+ inl_agents_quantity_school:0"Aller à l'école des agents"
+ inl_iron_curtain_school:0"Aller à l'école du rideau de fer"
+ inl_cryptography_school:0"Aller à l'école de cryptographie"
+ inl_counter_agency_school:0"Aller à l'école de l'agence de comptoir"
+ inl_agents_training_school:0"Aller à l'école des agents de formation"
+ inl_operations_quality_school:0"Aller à l'école de la qualité des opérations" 
+ 
+ #EASY
+ inl_agents_quantity_school_easy:0"Aller à l'école des agents"
+ inl_iron_curtain_school_easy:0"Aller à l'école du rideau de fer"
+ inl_cryptography_school_easy:0"Aller à l'école de cryptographie"
+ inl_counter_agency_school_easy:0"Aller à l'école de l'agence de comptoir"
+ inl_agents_training_school_easy:0"Aller à l'école des agents de formation"
+ inl_operations_quality_school_easy:0"Aller à l'école de la qualité des opérations" 
+ #REALISTIC
+ inl_agents_quantity_school_realistic:0"Aller à l'école des agents"
+ inl_iron_curtain_school_realistic:0"Aller à l'école du rideau de fer"
+ inl_cryptography_school_realistic:0"Aller à l'école de cryptographie"
+ inl_counter_agency_school_realistic:0"Aller à l'école de l'agence de comptoir"
+ inl_agents_training_school_realistic:0"Aller à l'école des agents de formation"
+ inl_operations_quality_school_realistic:0"Aller à l'école de la qualité des opérations" 
+ #CHEATS
+ inl_agents_quantity_school_cheats:0"Aller à l'école des agents"
+ inl_iron_curtain_school_cheats:0"Aller à l'école du rideau de fer"
+ inl_cryptography_school_cheats:0"Aller à l'école de cryptographie"
+ inl_counter_agency_school_cheats:0"Aller à l'école de l'agence de comptoir"
+ inl_agents_training_school_cheats:0"Aller à l'école des agents de formation"
+ inl_operations_quality_school_cheats:0"Aller à l'école de la qualité des opérations" 
+  #CHEATS_MAX
+ inl_agents_quantity_school_cheats_max:0"Aller à l'école des agents"
+ inl_iron_curtain_school_cheats_max:0"Aller à l'école du rideau de fer"
+ inl_cryptography_school_cheats_max:0"Aller à l'école de cryptographie"
+ inl_counter_agency_school_cheats_max:0"Aller à l'école de l'agence de comptoir"
+ inl_agents_training_school_cheats_max:0"Aller à l'école des agents de formation"
+ inl_operations_quality_school_cheats_max:0"Aller à l'école de la qualité des opérations" 
+ 
+ inl_air_category:0 "Institute of National Leadership (Air)"
+ #Air Upgrades
+ 
+ #NORMAL
+ inl_flying_carefulness_school:0"Aller à l'école de prudence en vol"
+ inl_aviation_alloy_school:0"Aller à l'école des alliages d'aviation"
+ inl_avgas_efficiency_school:0"Aller à l'école d'Air Fuel"
+ inl_bomber_precision_school:0"Aller à l'école des bombardiers"
+ #EASY
+ inl_flying_carefulness_school_easy:0"Aller à l'école de prudence en vol"
+ inl_aviation_alloy_school_easy:0"Aller à l'école des alliages d'aviation"
+ inl_avgas_efficiency_school_easy:0"Aller à l'école d'Air Fuel"
+ inl_bomber_precision_school_easy:0"Aller à l'école des bombardiers"
+ #REALISTIC
+ inl_flying_carefulness_school_realistic:0"Aller à l'école de prudence en vol"
+ inl_aviation_alloy_school_realistic:0"Aller à l'école des alliages d'aviation"
+ inl_avgas_efficiency_school_realistic:0"Aller à l'école d'Air Fuel"
+ inl_bomber_precision_school_realistic:0"Aller à l'école des bombardiers"
+ #CHEATS
+ inl_flying_carefulness_school_cheats:0"Aller à l'école de prudence en vol"
+ inl_aviation_alloy_school_cheats:0"Aller à l'école des alliages d'aviation"
+ inl_avgas_efficiency_school_cheats:0"Aller à l'école d'Air Fuel"
+ inl_bomber_precision_school_cheats:0"Aller à l'école des bombardiers"
+ #CHEATS_MAX
+ inl_flying_carefulness_school_cheats_max:0"Aller à l'école de prudence en vol"
+ inl_aviation_alloy_school_cheats_max:0"Aller à l'école des alliages d'aviation"
+ inl_avgas_efficiency_school_cheats_max:0"Aller à l'école d'Air Fuel"
+ inl_bomber_precision_school_cheats_max:0"Aller à l'école des bombardiers"
+ 
+ inl_naval_category:0 "Institute of National Leadership (Marine)"
+ #Naval Upgrades
+ 
+ #NORMAL
+ inl_navy_engineers_school:0"Aller à l'école de génie naval"
+ inl_convoys_practicality_school:0"Aller à l'école de gestion des convois"
+ inl_consolidated_fleet_school:0"Aller à l'école de la flotte de l'armée"
+ inl_floating_airport_school:0"Aller à l'école des transporteurs"
+ inl_promptitude_school:0"Aller à l'école des flottes Reflex"
+ inl_fleets_diligence_school:0"Aller à l'école de diligence des flottes"
+ inl_mine_usage_school:0"Jouer au Démineur"
+ #EASY
+ inl_navy_engineers_school_easy:0"Aller à l'école de génie naval"
+ inl_convoys_practicality_school_easy:0"Aller à l'école de gestion des convois"
+ inl_consolidated_fleet_school_easy:0"Aller à l'école de la flotte de l'armée"
+ inl_floating_airport_school_easy:0"Aller à l'école des transporteurs"
+ inl_promptitude_school_easy:0"Aller à l'école des flottes Reflex"
+ inl_fleets_diligence_school_easy:0"Aller à l'école de diligence des flottes"
+ inl_mine_usage_school_easy:0"Jouer au Démineur"
+ #REALISTIC
+ inl_navy_engineers_school_realistic:0"Aller à l'école de génie naval"
+ inl_convoys_practicality_school_realistic:0"Aller à l'école de gestion des convois"
+ inl_consolidated_fleet_school_realistic:0"Aller à l'école de la flotte de l'armée"
+ inl_floating_airport_school_realistic:0"Aller à l'école des transporteurs"
+ inl_promptitude_school_realistic:0"Aller à l'école des flottes Reflex"
+ inl_fleets_diligence_school_realistic:0"Aller à l'école de diligence des flottes"
+ inl_mine_usage_school_realistic:0"Jouer au Démineur"
+ #CHEATS
+ inl_navy_engineers_school_cheats:0"Aller à l'école de génie naval"
+ inl_convoys_practicality_school_cheats:0"Aller à l'école de gestion des convois"
+ inl_consolidated_fleet_school_cheats:0"Aller à l'école de la flotte de l'armée"
+ inl_floating_airport_school_cheats:0"Aller à l'école des transporteurs"
+ inl_promptitude_school_cheats:0"Aller à l'école des flottes Reflex"
+ inl_fleets_diligence_school_cheats:0"Aller à l'école de diligence des flottes"
+ inl_mine_usage_school_cheats:0"Jouer au Démineur"
+ #CHEATS_MAX
+ inl_navy_engineers_school_cheats_max:0"Aller à l'école de génie naval"
+ inl_convoys_practicality_school_cheats_max:0"Aller à l'école de gestion des convois"
+ inl_consolidated_fleet_school_cheats_max:0"Aller à l'école de la flotte de l'armée"
+ inl_floating_airport_school_cheats_max:0"Aller à l'école des transporteurs"
+ inl_promptitude_school_cheats_max:0"Aller à l'école des flottes Reflex"
+ inl_fleets_diligence_school_cheats_max:0"Aller à l'école de diligence des flottes"
+ inl_mine_usage_school_cheats_max:0"Jouer au Démineur"

@@ -1,0 +1,229 @@
+# Institute of National Leadership
+# One national spirit that holds every Schools for Leaders bonus.
+# Each value is a country variable set by the inl_grant_* scripted effects.
+
+inl_institute_of_national_leadership = {
+	icon = GFX_idea_generic_research_bonus
+	enable = { is_ai = no }	# players only, never AI
+
+	# engineer
+	production_speed_buildings_factor = inl_production_speed_buildings_factor
+	industry_repair_factor = inl_industry_repair_factor
+
+	# ecologist
+	consumer_goods_factor = inl_consumer_goods_factor
+
+	# compactness
+	global_building_slots_factor = inl_global_building_slots_factor
+
+	# productivity
+	industrial_capacity_dockyard = inl_industrial_capacity_dockyard
+	industrial_capacity_factory = inl_industrial_capacity_factory
+
+	# oil_magnate
+	base_fuel_gain_factor = inl_base_fuel_gain_factor
+	max_fuel_factor = inl_max_fuel_factor
+
+	# scientist
+	research_speed_factor = inl_research_speed_factor
+
+	# endurance
+	surrender_limit = inl_surrender_limit
+	max_surrender_limit_offset = inl_max_surrender_limit_offset
+
+	# persuasiveness
+	political_power_factor = inl_political_power_factor
+	political_power_gain = inl_political_power_gain
+
+	# reliability
+	stability_weekly = inl_stability_weekly
+
+	# secureness
+	war_support_weekly = inl_war_support_weekly
+
+	# warmonger
+	justify_war_goal_time = inl_justify_war_goal_time
+
+	# helper
+	send_volunteer_factor = inl_send_volunteer_factor
+	air_volunteer_cap = inl_air_volunteer_cap
+	send_volunteer_size = inl_send_volunteer_size
+
+	# fertility
+	monthly_population = inl_monthly_population
+
+	# scavenger
+	equipment_capture = inl_equipment_capture
+
+	# inventor
+	equipment_upgrade_xp_cost = inl_equipment_upgrade_xp_cost
+
+	# commander
+	command_power_gain_mult = inl_command_power_gain_mult
+	max_command_power_mult = inl_max_command_power_mult
+
+	# recruiter
+	conscription = inl_conscription
+	weekly_manpower = inl_weekly_manpower
+
+	# puppet_master
+	puppet_cost_factor = inl_puppet_cost_factor
+	subjects_autonomy_gain = inl_subjects_autonomy_gain
+	autonomy_gain = inl_autonomy_gain
+
+	# specialization_focus
+	special_forces_cap = inl_special_forces_cap
+	special_forces_out_of_supply_factor = inl_special_forces_out_of_supply_factor
+	special_forces_training_time_factor = inl_special_forces_training_time_factor
+
+	# adaptability
+	attrition = inl_attrition
+	terrain_penalty_reduction = inl_terrain_penalty_reduction
+	winter_attrition_factor = inl_winter_attrition_factor
+	heat_attrition_factor = inl_heat_attrition_factor
+
+	# land_air_education
+	air_superiority_bonus_in_combat = inl_air_superiority_bonus_in_combat
+	cas_damage_reduction = inl_cas_damage_reduction
+
+	# aggressiveness
+	army_attack_factor = inl_army_attack_factor
+	breakthrough_factor = inl_breakthrough_factor
+	army_speed_factor = inl_army_speed_factor
+
+	# defensiveness
+	army_defence_factor = inl_army_defence_factor
+	dig_in_speed_factor = inl_dig_in_speed_factor
+	max_dig_in_factor = inl_max_dig_in_factor
+
+	# homeland_knowledge
+	army_core_attack_factor = inl_army_core_attack_factor
+	army_core_defence_factor = inl_army_core_defence_factor
+
+	# army_psychology
+	army_morale_factor = inl_army_morale_factor
+	land_reinforce_rate = inl_land_reinforce_rate
+	army_org_regain = inl_army_org_regain
+
+	# army_trainer
+	experience_loss_factor = inl_experience_loss_factor
+	minimum_training_level = inl_minimum_training_level
+	experience_gain_army = inl_experience_gain_army
+	experience_gain_air = inl_experience_gain_air
+	experience_gain_navy = inl_experience_gain_navy
+
+	# anti_separatism
+	compliance_growth = inl_compliance_growth
+	required_garrison_factor = inl_required_garrison_factor
+	resistance_growth = inl_resistance_growth
+	starting_compliance = inl_starting_compliance
+
+	# supplier
+	supply_factor = inl_supply_factor
+	supply_node_range = inl_supply_node_range
+	truck_attrition_factor = inl_truck_attrition_factor
+
+	# agents_quantity
+	agency_upgrade_time = inl_agency_upgrade_time
+	new_operative_slot_bonus = inl_new_operative_slot_bonus
+	operative_slot = inl_operative_slot
+
+	# iron_curtain
+	airforce_intel_to_others = inl_airforce_intel_to_others
+	civilian_intel_to_others = inl_civilian_intel_to_others
+	navy_intel_to_others = inl_navy_intel_to_others
+
+	# cryptography
+	decryption_factor = inl_decryption_factor
+	encryption_factor = inl_encryption_factor
+
+	# counter_agency
+	enemy_operative_detection_chance_factor = inl_enemy_operative_detection_chance_factor
+	foreign_subversive_activites = inl_foreign_subversive_activites
+
+	# agents_training
+	intel_network_gain_factor = inl_intel_network_gain_factor
+	own_operative_capture_chance_factor = inl_own_operative_capture_chance_factor
+	own_operative_detection_chance_factor = inl_own_operative_detection_chance_factor
+	own_operative_harmed_time_factor = inl_own_operative_harmed_time_factor
+
+	# operations_quality
+	operation_cost = inl_operation_cost
+	operation_outcome = inl_operation_outcome
+
+	# quality_mining
+	local_resources_factor = inl_local_resources_factor
+	min_export = inl_min_export
+
+	# amphibious
+	amphibious_invasion = inl_amphibious_invasion
+	amphibious_invasion_defence = inl_amphibious_invasion_defence
+	invasion_preparation = inl_invasion_preparation
+	naval_invasion_capacity = inl_naval_invasion_capacity
+	naval_invasion_penalty = inl_naval_invasion_penalty
+
+	# flying_carefulness
+	air_escort_efficiency = inl_air_escort_efficiency
+	air_accidents_factor = inl_air_accidents_factor
+	air_night_penalty = inl_air_night_penalty
+	air_weather_penalty = inl_air_weather_penalty
+
+	# aviation_alloy
+	air_defence_factor = inl_air_defence_factor
+	air_agility_factor = inl_air_agility_factor
+	air_detection = inl_air_detection
+
+	# avgas_efficiency
+	air_fuel_consumption_factor = inl_air_fuel_consumption_factor
+	air_maximum_speed_factor = inl_air_maximum_speed_factor
+	air_range_factor = inl_air_range_factor
+
+	# bomber_precision
+	air_bombing_targetting = inl_air_bombing_targetting
+	air_strategic_bomber_bombing_factor = inl_air_strategic_bomber_bombing_factor
+	air_strategic_bomber_night_penalty = inl_air_strategic_bomber_night_penalty
+	strategic_bomb_visibility = inl_strategic_bomb_visibility
+
+	# navy_engineers
+	critical_receive_chance = inl_critical_receive_chance
+	naval_accidents_chance = inl_naval_accidents_chance
+	naval_attrition = inl_naval_attrition
+
+	# convoys_practicality
+	transport_capacity = inl_transport_capacity
+	convoy_retreat_speed = inl_convoy_retreat_speed
+	convoy_escort_efficiency = inl_convoy_escort_efficiency
+
+	# consolidated_fleet
+	naval_defense_factor = inl_naval_defense_factor
+	naval_morale_factor = inl_naval_morale_factor
+	naval_coordination = inl_naval_coordination
+
+	# floating_airport
+	carrier_capacity_penalty_reduction = inl_carrier_capacity_penalty_reduction
+	sortie_efficiency = inl_sortie_efficiency
+	navy_carrier_air_agility_factor = inl_navy_carrier_air_agility_factor
+	navy_carrier_air_attack_factor = inl_navy_carrier_air_attack_factor
+	navy_carrier_air_targetting_factor = inl_navy_carrier_air_targetting_factor
+
+	# mine_usage
+	mines_planting_by_fleets_factor = inl_mines_planting_by_fleets_factor
+	mines_sweeping_by_fleets_factor = inl_mines_sweeping_by_fleets_factor
+	mines_planting_by_air_factor = inl_mines_planting_by_air_factor
+	mines_sweeping_by_air_factor = inl_mines_sweeping_by_air_factor
+
+	# fleets_diligence
+	# naval_accidents_chance is shared, see navy_engineers
+	naval_retreat_speed = inl_naval_retreat_speed
+	# convoy_retreat_speed is shared, see convoys_practicality
+	sub_retreat_speed = inl_sub_retreat_speed
+
+	# promptitude
+	refit_speed = inl_refit_speed
+	repair_speed_factor = inl_repair_speed_factor
+	naval_speed_factor = inl_naval_speed_factor
+
+	# scrapping
+	equipment_conversion_speed = inl_equipment_conversion_speed
+	production_lack_of_resource_penalty_factor = inl_production_lack_of_resource_penalty_factor
+}

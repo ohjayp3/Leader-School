@@ -1,12 +1,12 @@
 ﻿
-add_namespace = leaders_school
+add_namespace = inl
 
 #WHAT TYPE OF GAME ARE YOU PLAYING MP/SP
 country_event = {
 	
-	id = leaders_school.1
-	title = leaders_school.1.t
-	desc = leaders_school.1.d
+	id = inl.1
+	title = inl.1.t
+	desc = inl.1.d
 	picture = GFX_report_event_generic_read_write
 	
 	timeout_days=365
@@ -23,24 +23,24 @@ country_event = {
 	
 	#SINGLEPLAYER
 	option = {		
-			name = leaders_school.1.a
-			country_event=leaders_school.3
+			name = inl.1.a
+			country_event=inl.3
 			}
 
 		
 	#MULTIPLAYER
 	option = { 
-			name = leaders_school.1.b
-			country_event=leaders_school.2
+			name = inl.1.b
+			country_event=inl.2
 			}
 }
 
 #ARE YOU THE HOST OR NORMAL PLAYER
 country_event = {
 	
-	id = leaders_school.2
-	title = leaders_school.2.t
-	desc = leaders_school.2.d
+	id = inl.2
+	title = inl.2.t
+	desc = inl.2.d
 	picture = GFX_report_event_generic_read_write
 	
 	timeout_days=365
@@ -52,24 +52,24 @@ country_event = {
 	
 	#HOST
 	option = {		
-			name = leaders_school.2.a
-			country_event=leaders_school.3
+			name = inl.2.a
+			country_event=inl.3
 			}
 
 		
 	#NORMAL PLAYER
 	option = { 
-			name = leaders_school.2.b
-			country_event=leaders_school.8
+			name = inl.2.b
+			country_event=inl.8
 			}
 }
 
 #WHO WILL GET DECISIONS
 country_event = {
 	
-	id = leaders_school.3
-	title = leaders_school.3.t
-	desc = leaders_school.3.d
+	id = inl.3
+	title = inl.3.t
+	desc = inl.3.d
 	picture = GFX_report_event_generic_read_write
 	
 	timeout_days=365
@@ -78,54 +78,54 @@ country_event = {
 	is_triggered_only = yes
 	immediate = {
 			every_country = {		
-				clr_country_flag=leaders_school_player	
-				clr_country_flag=leaders_school_ai				
+				clr_country_flag=inl_player	
+				clr_country_flag=inl_ai				
 		}
 	}
 	
 	#EVERYONE
 	option = {		
-		name = leaders_school.3.a
+		name = inl.3.a
 		every_country = {
 				limit = {
 				is_ai = yes
 			}	
-		set_country_flag=leaders_school_ai
+		set_country_flag=inl_ai
 		}
 		
 			every_country = {
 			limit = {
 				is_ai = no
 			}			
-			set_country_flag=leaders_school_player
+			set_country_flag=inl_player
 		}
-		country_event=leaders_school.5
+		country_event=inl.5
 		}
 		
 	#NOONE
 	option = { 
-		name = leaders_school.3.b
+		name = inl.3.b
 			}
 	
 	#PLAYER
 	option = {
-		name = leaders_school.3.c
+		name = inl.3.c
 		every_country = {
 				limit = {
 					is_ai = no
 				}			
-				set_country_flag=leaders_school_player
+				set_country_flag=inl_player
 			}
-		country_event=leaders_school.4
+		country_event=inl.4
 	}
 }
 
 #DIFFICULTY OPTIONS (PLAYER)
 country_event = {
 	
-	id = leaders_school.4
-	title = leaders_school.4.t
-	desc = leaders_school.4.d
+	id = inl.4
+	title = inl.4.t
+	desc = inl.4.d
 	picture = GFX_report_event_generic_read_write
 	
 	timeout_days=365
@@ -137,58 +137,58 @@ country_event = {
 				limit = {
 				is_ai = no
 			}		
-		clr_country_flag = leaders_school_easy
-		clr_country_flag = leaders_school_normal
-		clr_country_flag = leaders_school_realistic
-		clr_country_flag = leaders_school_cheats
-		clr_country_flag=leaders_school_cheats_max
+		clr_country_flag = inl_easy
+		clr_country_flag = inl_normal
+		clr_country_flag = inl_realistic
+		clr_country_flag = inl_cheats
+		clr_country_flag=inl_cheats_max
 	}}
 	
 	option = {		
-		name = leaders_school.4.a		
-		country_event=leaders_school.8
+		name = inl.4.a		
+		country_event=inl.8
 				every_country= {
 				limit = {
 				is_ai = no
 			}	
-		set_country_flag = leaders_school_easy
+		set_country_flag = inl_easy
 				}
 	}
 
 	option = { 
-		name = leaders_school.4.b			
-		country_event=leaders_school.8
+		name = inl.4.b			
+		country_event=inl.8
 				every_country= {
 				limit = {
 				is_ai = no
 			}	
-		set_country_flag = leaders_school_normal
+		set_country_flag = inl_normal
 				}
 	}
 			
 	option = {		
-		name = leaders_school.4.c		
-		country_event=leaders_school.8
+		name = inl.4.c		
+		country_event=inl.8
 				every_country= {
 				limit = {
 				is_ai = no
 			}	
-		set_country_flag = leaders_school_realistic	
+		set_country_flag = inl_realistic	
 				}		
 	}
 	
 		option = {		
-		name = leaders_school.4.e	
-		country_event=leaders_school.6
+		name = inl.4.e	
+		country_event=inl.6
 	}
 }
 
 #DIFFICULTY OPTIONS (AI)
 country_event = {
 	
-	id = leaders_school.5
-	title = leaders_school.5.t
-	desc = leaders_school.5.d
+	id = inl.5
+	title = inl.5.t
+	desc = inl.5.d
 	picture = GFX_report_event_generic_read_write
 	
 	timeout_days=365
@@ -200,55 +200,55 @@ country_event = {
 				limit = {
 				is_ai = yes
 			}			
-		clr_country_flag = leaders_school_easy
-		clr_country_flag = leaders_school_normal
-		clr_country_flag = leaders_school_realistic
-		clr_country_flag = leaders_school_cheats
-		clr_country_flag=leaders_school_cheats_max
+		clr_country_flag = inl_easy
+		clr_country_flag = inl_normal
+		clr_country_flag = inl_realistic
+		clr_country_flag = inl_cheats
+		clr_country_flag=inl_cheats_max
 	}}
 	
 	option = {		
-		name = leaders_school.5.a		
-		country_event=leaders_school.4
+		name = inl.5.a		
+		country_event=inl.4
 				every_country = {
 				limit = {
 				is_ai = yes
 			}	
-		set_country_flag = leaders_school_easy
+		set_country_flag = inl_easy
 	}}
 
 	option = { 
-		name = leaders_school.5.b			
-		country_event=leaders_school.4
+		name = inl.5.b			
+		country_event=inl.4
 				every_country = {
 				limit = {
 				is_ai = yes
 			}	
-		set_country_flag = leaders_school_normal		
+		set_country_flag = inl_normal		
 	}}
 			
 	option = {		
-		name = leaders_school.5.c		
-		country_event=leaders_school.4
+		name = inl.5.c		
+		country_event=inl.4
 				every_country = {
 				limit = {
 				is_ai = yes
 			}	
-		set_country_flag = leaders_school_realistic		
+		set_country_flag = inl_realistic		
 	}}
 	
 		option = {		
-		name = leaders_school.5.e	
-		country_event=leaders_school.7
+		name = inl.5.e	
+		country_event=inl.7
 		}
 }
 
 #WHAT TYPE OF CHEATS/CHEATS_MAX PLAYER
 country_event = {
 	
-	id = leaders_school.6
-	title = leaders_school.6.t
-	desc = leaders_school.6.d
+	id = inl.6
+	title = inl.6.t
+	desc = inl.6.d
 	picture = GFX_report_event_generic_read_write
 	
 	timeout_days=365
@@ -260,28 +260,28 @@ country_event = {
 				limit = {
 				is_ai = no
 			}			
-				clr_country_flag=leaders_school_cheats
-				clr_country_flag=leaders_school_cheats_max
+				clr_country_flag=inl_cheats
+				clr_country_flag=inl_cheats_max
 		}
 	}
 	
 	option = {		
-		name = leaders_school.6.a	
+		name = inl.6.a	
 				every_country= {
 				limit = {
 				is_ai = no
 			}	
-		set_country_flag=leaders_school_cheats_max
+		set_country_flag=inl_cheats_max
 				}
 	}
 
 	option = { 
-		name = leaders_school.6.b	
+		name = inl.6.b	
 				every_country= {
 				limit = {
 				is_ai = no
 			}	
-		set_country_flag=leaders_school_cheats
+		set_country_flag=inl_cheats
 				}
 	}
 }
@@ -289,9 +289,9 @@ country_event = {
 #WHAT TYPE OF CHEATS/CHEATS_MAX AI
 country_event = {
 	
-	id = leaders_school.7
-	title = leaders_school.7.t
-	desc = leaders_school.7.d
+	id = inl.7
+	title = inl.7.t
+	desc = inl.7.d
 	picture = GFX_report_event_generic_read_write
 	
 	timeout_days=365
@@ -303,38 +303,38 @@ country_event = {
 				limit = {
 				is_ai = yes
 			}			
-				clr_country_flag=leaders_school_cheats
-				clr_country_flag=leaders_school_cheats_max
+				clr_country_flag=inl_cheats
+				clr_country_flag=inl_cheats_max
 		}
 	}
 	
 		option = {		
-		name = leaders_school.7.a
-		country_event=leaders_school.4
+		name = inl.7.a
+		country_event=inl.4
 				every_country = {
 				limit = {
 				is_ai = yes
 			}	
-		set_country_flag = leaders_school_cheats_max		
+		set_country_flag = inl_cheats_max		
 		}}
 
 		option = {		
-		name = leaders_school.7.b	
-		country_event=leaders_school.4
+		name = inl.7.b	
+		country_event=inl.4
 				every_country = {
 				limit = {
 				is_ai = yes
 			}	
-		set_country_flag = leaders_school_cheats		
+		set_country_flag = inl_cheats		
 		}}
 }
 
 #IF YOU WANT NOTIFICATIONS
 country_event = {
 	
-	id = leaders_school.8
-	title = leaders_school.8.t
-	desc = leaders_school.8.d
+	id = inl.8
+	title = inl.8.t
+	desc = inl.8.d
 	picture = GFX_report_event_generic_read_write
 	
 	timeout_days=365
@@ -345,22 +345,22 @@ country_event = {
 	}
 	
 	option = {		
-		name = leaders_school.8.a	
-			set_country_flag=leaders_school_notify
+		name = inl.8.a	
+			set_country_flag=inl_notify
 			}
 
 	option = { 
-		name = leaders_school.8.b	
-				clr_country_flag=leaders_school_notify	
+		name = inl.8.b	
+				clr_country_flag=inl_notify	
 			}
 }
 
 #NOTIFICATION
 country_event = {
 	
-	id = leaders_school.9
-	title = leaders_school.9.t
-	desc = leaders_school.9.d
+	id = inl.9
+	title = inl.9.t
+	desc = inl.9.d
 	picture = GFX_report_event_generic_read_write
 	
 	timeout_days=5
@@ -369,7 +369,7 @@ country_event = {
 	is_triggered_only = yes
 	
 	option = {		
-		name = leaders_school.9.a
+		name = inl.9.a
 	}
 
 }

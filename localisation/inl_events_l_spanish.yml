@@ -1,0 +1,51 @@
+﻿l_spanish:
+
+ inl.1.t:0 "Tipo de juego"
+ inl.1.d:0 "¿Qué tipo de juego estás jugando?"
+ inl.1.a:0 "Un solo jugador"
+ inl.1.b:0 "Multijugador"
+ 
+ inl.2.t:0 "Tipo de jugador"
+ inl.2.d:0 "¿Con quién estás jugando?"
+ inl.2.a:0 "Anfitrión"
+ inl.2.b:0 "Invitado"
+
+ inl.3.t:0 "Configuración del Institute of National Leadership"
+ inl.3.d:0 "¿Quién podrá utilizar las decisiones del Institute of National Leadership?"
+ inl.3.a:0 "Todos"
+ inl.3.b:0 "Nadie"
+ inl.3.c:0 "Jugadores"
+ 
+ inl.4.t:0 "Dificultad del Institute of National Leadership"
+ inl.4.d:0 "Qué tan difícil será obtener ciertos rasgos(JUGADOR)"
+ inl.4.a:0 "Fácil"
+ inl.4.b:0 "Normal"
+ inl.4.c:0 "Realista" 
+ inl.4.e:0 "Trucos"
+ 
+ inl.5.t:0 "Dificultad del Institute of National Leadership"
+ inl.5.d:0 "Qué tan difícil será obtener ciertos rasgos(AI)"
+ inl.5.a:0 "Fácil"
+ inl.5.b:0 "Normal"
+ inl.5.c:0 "Realista" 
+ inl.5.e:0 "Trucos"
+
+ inl.6.t:0 "Tipos de trucos(JUGADOR)"
+ inl.6.d:0 "Qué tipo de trucos desea implementar en las decisiones de los juegos."
+ inl.6.a:0 "Trucos NIVEL MAX"
+ inl.6.b:0 "Trucos"
+ 
+ inl.7.t:0 "Tipos de trucos (AI)"
+ inl.7.d:0 "Qué tipo de trucos desea implementar en las decisiones de los juegos."
+ inl.7.a:0 "Trucos NIVEL MAX"
+ inl.7.b:0 "Trucos"
+  
+ inl.8.t:0 "Notificaciones del Institute of National Leadership"
+ inl.8.d:0 "¿Desea recibir una notificación cada vez que su líder termine de estudiar en forma de evento."
+ inl.8.a:0 "sí"
+ inl.8.b:0 "No"
+ 
+ inl.9.t:0 "Tu lider graduado"
+ inl.9.d:0 "Esta es solo una notificación molesta para hacerle saber que su líder se graduó."
+ inl.9.a:0 "Finalmente"
+ 

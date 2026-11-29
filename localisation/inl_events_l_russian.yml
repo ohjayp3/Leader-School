@@ -1,0 +1,59 @@
+﻿l_russian:
+ 
+ inl.1.t:0 "Type of Game"
+ inl.1.d:0 "What type of game are you playing?"
+ inl.1.a:0 "Singleplayer"
+ inl.1.b:0 "Multiplayer"
+ 
+ inl.2.t:0 "Type of player"
+ inl.2.d:0 "Who are you playing as?"
+ inl.2.a:0 "Host"
+ inl.2.b:0 "Guest"
+ 
+ inl.3.t:0 "Institute of National Leadership Settings"
+ inl.3.d:0 "Who will be able to use Institute of National Leadership decisions?"
+ inl.3.a:0 "Everyone"
+ inl.3.b:0 "No one"
+ inl.3.c:0 "Players"
+ 
+ inl.4.t:0 "Institute of National Leadership Difficulty"
+ inl.4.d:0 "How hard it will be to get certain traits (PLAYER)"
+ inl.4.a:0 "Easy"
+ inl.4.b:0 "Normal"
+ inl.4.c:0 "Realistic" 
+ inl.4.e:0 "Cheats"
+ 
+ inl.5.t:0 "Institute of National Leadership Difficulty"
+ inl.5.d:0 "How hard it will be to get certain traits (AI)"
+ inl.5.a:0 "Easy"
+ inl.5.b:0 "Normal"
+ inl.5.c:0 "Realistic" 
+ inl.5.e:0 "Cheats"
+ 
+ inl.6.t:0 "Types of Cheats(PLAYER)"
+ inl.6.d:0 "What Type of Cheats you want to implement in to the games decisions."
+ inl.6.a:0 "Cheats MAX LEVEL"
+ inl.6.b:0 "Cheats"
+ 
+ inl.7.t:0 "Types of Cheats(AI)"
+ inl.7.d:0 "What Type of Cheats you want to implement in to the games decisions."
+ inl.7.a:0 "Cheats MAX LEVEL"
+ inl.7.b:0 "Cheats"
+ 
+ inl.8.t:0 "Institute of National Leadership Notifications"
+ inl.8.d:0 "Do you want notification every time your leader is done with studying in form of event."
+ inl.8.a:0 "Yes"
+ inl.8.b:0 "No"
+ 
+ inl.9.t:0 "Your Leader Graduated"
+ inl.9.d:0 "This is just a annoying notification to let you know that your leader graduated."
+ inl.9.a:0 "Finally"
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 

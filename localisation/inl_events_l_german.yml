@@ -1,0 +1,53 @@
+﻿l_german:
+
+ inl.1.t:0 "Art des Spiels"
+ inl.1.d:0 "Welche Art von Spiel spielst du?"
+ inl.1.a:0 "Einzelspieler"
+ inl.1.b:0 "Mehrspieler"
+ 
+ inl.2.t:0 "Art des Spielers"
+ inl.2.d:0 "Als wen spielst du?"
+ inl.2.a:0 "Gastgeber"
+ inl.2.b:0 "Gast"
+
+ inl.3.t:0 "Einstellungen: Institute of National Leadership"
+ inl.3.d:0 "Wer kann die Entscheidungen des Institute of National Leadership verwenden?"
+ inl.3.a:0 "Jedermann"
+ inl.3.b:0 "Niemand"
+ inl.3.c:0 "Spieler"
+ 
+ inl.4.t:0 "Schwierigkeitsgrad: Institute of National Leadership"
+ inl.4.d:0 "Wie schwer wird es sein, bestimmte Eigenschaften zu bekommen(Spieler)"
+ inl.4.a:0 "Einfach"
+ inl.4.b:0 "Normal"
+ inl.4.c:0 "Realistisch" 
+ inl.4.e:0 "Betrügt"
+
+ inl.5.t:0 "Schwierigkeitsgrad: Institute of National Leadership"
+ inl.5.d:0 "Wie schwer wird es sein, bestimmte Eigenschaften zu bekommen(AI)"
+ inl.5.a:0 "Einfach"
+ inl.5.b:0 "Normal"
+ inl.5.c:0 "Realistisch" 
+ inl.5.e:0 "Betrügt"
+  
+ inl.6.t:0 "Arten von Betrügt (PLAYER)"
+ inl.6.d:0 "Welche Art von Cheats Sie in die Spielentscheidungen implementieren möchten."
+ inl.6.a:0 "Betrügt MAX LEVEL"
+ inl.6.b:0 "Betrügt"
+ 
+ inl.7.t:0 "Arten von Betrügt (AI)"
+ inl.7.d:0 "Welche Art von Cheats Sie in die Spielentscheidungen implementieren möchten."
+ inl.7.a:0 "Betrügt MAX LEVEL"
+ inl.7.b:0 "Betrügt"
+ 
+ inl.8.t:0 "Benachrichtigungen: Institute of National Leadership"
+ inl.8.d:0 "Möchten Sie jedes Mal benachrichtigt werden, wenn Ihr Leiter mit dem Lernen in Form einer Veranstaltung fertig ist."
+ inl.8.a:0 "Jawohl"
+ inl.8.b:0 "Nein"
+ 
+ inl.9.t:0 "Ihre Führungskraft hat ihren Abschluss gemacht"
+ inl.9.d:0 "Dies ist nur eine nervige Benachrichtigung, um Sie darüber zu informieren, dass Ihr Vorgesetzter seinen Abschluss gemacht hat."
+ inl.9.a:0 "Schließlich"
+ 
+ 
+ 

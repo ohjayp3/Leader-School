@@ -15,6 +15,9 @@
   to the same level V value (level n = V × n / 5): puppet cost, avgas air speed,
   max command power, weekly manpower, supply range, the four amphibious invasion
   bonuses, naval minelaying and minesweeping, and Fleets Diligence accident chance.
+- Renamed everything in the code from `leaders_school` to the `inl` prefix (files,
+  decisions, flags, variables, effects, events, text keys and sprites), so the mod
+  no longer clashes with School for leaders Remastered. Old saves are not supported.
 
 ## Later
 
@@ -22,9 +25,8 @@
   Leave the capped ones alone (Reliability: stability, Secureness: war support,
   Ecologist: consumer goods), because more levels there break the game.
   Levels VI to X were removed on 2026-11-29. Their old values are in git history
-  (commit a55380d, `common/scripted_effects/leaders_school_scripted_effects.txt`).
-- **Old saves above level 5.** A save made before the cap keeps its level VI to X
-  bonuses, and those schools stay hidden. Decide whether to reset them to V.
+  (commit a55380d, `common/scripted_effects/leaders_school_scripted_effects.txt`,
+  now named `inl_scripted_effects.txt`).
 - **on_actions timing.** Check whether the startup event should fire at `days = 10` instead of 1 or 0.
 - **Overhaul compatibility.** Check the mod alongside the big overhaul mods.
 - **Custom icon.** Give the spirit its own icon instead of `GFX_idea_generic_research_bonus`.

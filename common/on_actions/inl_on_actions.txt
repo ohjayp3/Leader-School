@@ -6,14 +6,14 @@ on_actions = {
 				limit = {
 					is_ai = no
 				}
-				leaders_school_init_institute = yes
+				inl_init_institute = yes
 			}
 			every_possible_country = {
 				limit = {
 					is_ai = no
 				}
 				country_event = {
-					id = leaders_school.1
+					id = inl.1
 					days = 1
 				}
 			}
