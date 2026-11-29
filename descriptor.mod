@@ -4,5 +4,5 @@ tags={
 	"Utilities"
 }
 name="School for leaders Remastered"
-supported_version="1.17.*"
+supported_version="1.20.*"
 remote_file_id="3486241824"

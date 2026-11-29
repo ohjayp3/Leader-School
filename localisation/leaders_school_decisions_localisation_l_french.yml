@@ -139,6 +139,7 @@
  homeland_knowledge_school:0"Aller à l'école d'études sur la patrie"
  army_psychology_school:0"Aller à l'école de guerre psychologique"
  army_trainer_school:0"Aller à l'école pour les entraîneurs de l'armée"
+  supplier_school:0 "Aller à l'école du ravitaillement"
  amphibious_school:0"Aller à l'école du débarquement amphibie"
  
  #EASY
@@ -151,6 +152,7 @@
  homeland_knowledge_school_easy:0"Aller à l'école d'études sur la patrie"
  army_psychology_school_easy:0"Aller à l'école de guerre psychologique"
  army_trainer_school_easy:0"Aller à l'école pour les entraîneurs de l'armée"
+  supplier_school_easy:0 "Aller à l'école du ravitaillement"
  amphibious_school_easy:0"Aller à l'école du débarquement amphibie"
  
  #REALISTIC
@@ -163,6 +165,7 @@
  homeland_knowledge_school_realistic:0"Aller à l'école d'études sur la patrie"
  army_psychology_school_realistic:0"Aller à l'école de guerre psychologique"
  army_trainer_school_realistic:0"Aller à l'école pour les entraîneurs de l'armée"
+  supplier_school_realistic:0 "Aller à l'école du ravitaillement"
  amphibious_school_realistic:0"Aller à l'école du débarquement amphibie"
  
  #CHEATS
@@ -175,6 +178,7 @@
  homeland_knowledge_school_cheats:0"Aller à l'école d'études sur la patrie"
  army_psychology_school_cheats:0"Aller à l'école de guerre psychologique"
  army_trainer_school_cheats:0"Aller à l'école pour les entraîneurs de l'armée"
+  supplier_school_cheats:0 "Aller à l'école du ravitaillement"
  amphibious_school_cheats:0"Aller à l'école du débarquement amphibie"
  #CHEATS_MAX
  specialization_focus_school_cheats_max:0"Aller à l'Académie des forces spéciales" 
@@ -186,6 +190,7 @@
  homeland_knowledge_school_cheats_max:0"Aller à l'école d'études sur la patrie"
  army_psychology_school_cheats_max:0"Aller à l'école de guerre psychologique"
  army_trainer_school_cheats_max:0"Aller à l'école pour les entraîneurs de l'armée"
+  supplier_school_cheats_max:0 "Aller à l'école du ravitaillement"
  amphibious_school_cheats_max:0"Aller à l'école du débarquement amphibie"
  
  leaders_school_agency_category:0 "Écoles pour les leaders (Agence) " 

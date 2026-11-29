@@ -1,7 +1,7 @@
 ﻿l_spanish:
  
  leaders_school_country_category:0 "Escuelas para líder (país)" 
-leaders_school_educating:0 "Líder en la escuela"
+ leaders_school_educating:0 "Líder en la escuela"
  #Country Upgrades
  
  #NORMAL
@@ -140,6 +140,7 @@ leaders_school_educating:0 "Líder en la escuela"
  homeland_knowledge_school:0"Ir a la escuela de estudios de la patria"
  army_psychology_school:0"Ir a la escuela de guerra psicológica"
  army_trainer_school:0"Ir a la escuela para entrenadores del ejército"
+  supplier_school:0 "Ir a la escuela de suministros"
  amphibious_school:0"Ir a la Escuela de Desembarco Anfibio"
  
  #EASY
@@ -152,6 +153,7 @@ leaders_school_educating:0 "Líder en la escuela"
  homeland_knowledge_school_easy:0"Ir a la escuela de estudios de la patria"
  army_psychology_school_easy:0"Ir a la escuela de guerra psicológica"
  army_trainer_school_easy:0"Ir a la escuela para entrenadores del ejército"
+  supplier_school_easy:0 "Ir a la escuela de suministros"
  amphibious_school_easy:0"Ir a la Escuela de Desembarco Anfibio"
  
  #REALISTIC
@@ -164,6 +166,7 @@ leaders_school_educating:0 "Líder en la escuela"
  homeland_knowledge_school_realistic:0"Ir a la escuela de estudios de la patria"
  army_psychology_school_realistic:0"Ir a la escuela de guerra psicológica"
  army_trainer_school_realistic:0"Ir a la escuela para entrenadores del ejército"
+  supplier_school_realistic:0 "Ir a la escuela de suministros"
  amphibious_school_realistic:0"Ir a la Escuela de Desembarco Anfibio"
  
  #CHEATS
@@ -176,6 +179,7 @@ leaders_school_educating:0 "Líder en la escuela"
  homeland_knowledge_school_cheats:0"Ir a la escuela de estudios de la patria"
  army_psychology_school_cheats:0"Ir a la escuela de guerra psicológica"
  army_trainer_school_cheats:0"Ir a la escuela para entrenadores del ejército"
+  supplier_school_cheats:0 "Ir a la escuela de suministros"
  amphibious_school_cheats:0"Ir a la Escuela de Desembarco Anfibio"
  
   #CHEATS_MAX
@@ -188,6 +192,7 @@ leaders_school_educating:0 "Líder en la escuela"
  homeland_knowledge_school_cheats_max:0"Ir a la escuela de estudios de la patria"
  army_psychology_school_cheats_max:0"Ir a la escuela de guerra psicológica"
  army_trainer_school_cheats_max:0"Ir a la escuela para entrenadores del ejército"
+  supplier_school_cheats_max:0 "Ir a la escuela de suministros"
  amphibious_school_cheats_max:0"Ir a la Escuela de Desembarco Anfibio"
  
  leaders_school_agency_category:0 "escuelas para líder (Agencia)" 

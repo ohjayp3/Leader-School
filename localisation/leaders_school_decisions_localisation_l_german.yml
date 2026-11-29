@@ -139,6 +139,7 @@
  homeland_knowledge_school:0"Gehen Sie zur Schule für Heimatkunde"
  army_psychology_school:0"Gehe zur Schule für psychologische Kriegsführung"
  army_trainer_school:0"Gehe zur Schule für Armeetrainer"
+  supplier_school:0 "Gehe zur Versorgungsschule"
  amphibious_school:0"Gehen Sie zur Schule der amphibischen Landung"
  
  #EASY
@@ -151,6 +152,7 @@
  homeland_knowledge_school_easy:0"Gehen Sie zur Schule für Heimatkunde"
  army_psychology_school_easy:0"Gehe zur Schule für psychologische Kriegsführung"
  army_trainer_school_easy:0"Gehe zur Schule für Armeetrainer"
+  supplier_school_easy:0 "Gehe zur Versorgungsschule"
  amphibious_school_easy:0"Gehen Sie zur Schule der amphibischen Landung"
  
  #REALISTIC
@@ -163,6 +165,7 @@
  homeland_knowledge_school_realistic:0"Gehen Sie zur Schule für Heimatkunde"
  army_psychology_school_realistic:0"Gehe zur Schule für psychologische Kriegsführung"
  army_trainer_school_realistic:0"Gehe zur Schule für Armeetrainer"
+  supplier_school_realistic:0 "Gehe zur Versorgungsschule"
  amphibious_school_realistic:0"Gehen Sie zur Schule der amphibischen Landung"
  
  #CHEATS
@@ -175,6 +178,7 @@
  homeland_knowledge_school_cheats:0"Gehen Sie zur Schule für Heimatkunde"
  army_psychology_school_cheats:0"Gehe zur Schule für psychologische Kriegsführung"
  army_trainer_school_cheats:0"Gehe zur Schule für Armeetrainer"
+  supplier_school_cheats:0 "Gehe zur Versorgungsschule"
  amphibious_school_cheats:0"Gehen Sie zur Schule der amphibischen Landung"
   #CHEATS_MAX
  specialization_focus_school_cheats_max:0"Gehe zur Akademie der Spezialeinheiten" 
@@ -186,6 +190,7 @@
  homeland_knowledge_school_cheats_max:0"Gehen Sie zur Schule für Heimatkunde"
  army_psychology_school_cheats_max:0"Gehe zur Schule für psychologische Kriegsführung"
  army_trainer_school_cheats_max:0"Gehe zur Schule für Armeetrainer"
+  supplier_school_cheats_max:0 "Gehe zur Versorgungsschule"
  amphibious_school_cheats_max:0"Gehen Sie zur Schule der amphibischen Landung"
  
  

@@ -49,7 +49,7 @@ leaders_school_country_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_scientist_IX
@@ -159,7 +159,7 @@ leaders_school_country_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_productivity_IV
@@ -238,7 +238,7 @@ leaders_school_country_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_engineer_IV
@@ -322,7 +322,7 @@ leaders_school_country_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_persuasiveness_IV
@@ -399,7 +399,7 @@ leaders_school_country_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating 
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_ecologist_I
@@ -466,7 +466,7 @@ leaders_school_country_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_reliability_II
@@ -527,7 +527,7 @@ leaders_school_country_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_scrapping_IV
@@ -614,7 +614,7 @@ leaders_school_country_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_secureness_II
@@ -671,27 +671,27 @@ leaders_school_country_category = {
 			base = 1				
 			modifier= {
 			OR = {	
-			any_state = {has_resources_amount = {
+			any_owned_state = {has_resources_amount = {
 					resource = oil
 					amount < 1
 			}}
-				any_state = {has_resources_amount = {
+				any_owned_state = {has_resources_amount = {
 					resource = aluminium
 					amount < 1
 			}}
-				any_state = {has_resources_amount = {
+				any_owned_state = {has_resources_amount = {
 					resource = tungsten
 					amount < 1
 			}}
-				any_state = {has_resources_amount = {
+				any_owned_state = {has_resources_amount = {
 					resource = steel
 					amount < 1
 			}}
-				any_state = {has_resources_amount = {
+				any_owned_state = {has_resources_amount = {
 					resource = chromium
 					amount < 1
 			}}
-				any_state = {has_resources_amount = {
+				any_owned_state = {has_resources_amount = {
 					resource = rubber
 					amount < 1
 			}}
@@ -708,7 +708,7 @@ leaders_school_country_category = {
 			clr_country_flag = leaders_school_educating 
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_quality_mining_IV
@@ -794,7 +794,7 @@ leaders_school_country_category = {
 			clr_country_flag = leaders_school_educating 
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_endurance_III
@@ -873,7 +873,7 @@ leaders_school_country_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_fertility_III
@@ -948,7 +948,7 @@ leaders_school_country_category = {
 			clr_country_flag = leaders_school_educating 
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_puppet_master_IV
@@ -1019,6 +1019,7 @@ leaders_school_country_category = {
 			modifier = {
 				any_owned_state = {
 							free_building_slots = {
+								building = industrial_complex
 								size < 1
 								include_locked = no
 							}
@@ -1035,7 +1036,7 @@ leaders_school_country_category = {
 			clr_country_flag = leaders_school_educating 
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_compactness_IV
@@ -1121,7 +1122,7 @@ leaders_school_country_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_oil_magnate_III
@@ -1203,7 +1204,7 @@ leaders_school_country_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_scientist_IX
@@ -1313,7 +1314,7 @@ leaders_school_country_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_productivity_IV
@@ -1392,7 +1393,7 @@ leaders_school_country_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_engineer_IV
@@ -1476,7 +1477,7 @@ leaders_school_country_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_persuasiveness_IV
@@ -1553,7 +1554,7 @@ leaders_school_country_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating 
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_ecologist_I
@@ -1620,7 +1621,7 @@ leaders_school_country_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_reliability_II
@@ -1681,7 +1682,7 @@ leaders_school_country_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_scrapping_IV
@@ -1768,7 +1769,7 @@ leaders_school_country_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_secureness_II
@@ -1826,27 +1827,27 @@ leaders_school_country_category = {
 			base = 1				
 			modifier= {
 			OR = {	
-				any_state = {has_resources_amount = {
+				any_owned_state = {has_resources_amount = {
 					resource = oil
 					amount < 1
 			}}
-				any_state = {has_resources_amount = {
+				any_owned_state = {has_resources_amount = {
 					resource = aluminium
 					amount < 1
 			}}
-				any_state = {has_resources_amount = {
+				any_owned_state = {has_resources_amount = {
 					resource = tungsten
 					amount < 1
 			}}
-				any_state = {has_resources_amount = {
+				any_owned_state = {has_resources_amount = {
 					resource = steel
 					amount < 1
 			}}
-				any_state = {has_resources_amount = {
+				any_owned_state = {has_resources_amount = {
 					resource = chromium
 					amount < 1
 			}}
-				any_state = {has_resources_amount = {
+				any_owned_state = {has_resources_amount = {
 					resource = rubber
 					amount < 1
 			}}
@@ -1863,7 +1864,7 @@ leaders_school_country_category = {
 			clr_country_flag = leaders_school_educating 
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_quality_mining_IV
@@ -1949,7 +1950,7 @@ leaders_school_country_category = {
 			clr_country_flag = leaders_school_educating 
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_endurance_III
@@ -2028,7 +2029,7 @@ leaders_school_country_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_fertility_III
@@ -2103,7 +2104,7 @@ leaders_school_country_category = {
 			clr_country_flag = leaders_school_educating 
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_puppet_master_IV
@@ -2174,6 +2175,7 @@ leaders_school_country_category = {
 			modifier = {
 				any_owned_state = {
 							free_building_slots = {
+								building = industrial_complex
 								size < 1
 								include_locked = no
 							}
@@ -2190,7 +2192,7 @@ leaders_school_country_category = {
 			clr_country_flag = leaders_school_educating 
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_compactness_IV
@@ -2276,7 +2278,7 @@ leaders_school_country_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_oil_magnate_III
@@ -2359,7 +2361,7 @@ leaders_school_country_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_scientist_IX
@@ -2469,7 +2471,7 @@ leaders_school_country_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_productivity_IV
@@ -2548,7 +2550,7 @@ leaders_school_country_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_engineer_IV
@@ -2632,7 +2634,7 @@ leaders_school_country_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_persuasiveness_IV
@@ -2709,7 +2711,7 @@ leaders_school_country_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating 
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_ecologist_I
@@ -2776,7 +2778,7 @@ leaders_school_country_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_reliability_II
@@ -2837,7 +2839,7 @@ leaders_school_country_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_scrapping_IV
@@ -2923,7 +2925,7 @@ leaders_school_country_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_secureness_II
@@ -2982,27 +2984,27 @@ leaders_school_country_category = {
 			base = 1				
 			modifier= {
 			OR = {	
-				any_state = {has_resources_amount = {
+				any_owned_state = {has_resources_amount = {
 					resource = oil
 					amount < 1
 			}}
-				any_state = {has_resources_amount = {
+				any_owned_state = {has_resources_amount = {
 					resource = aluminium
 					amount < 1
 			}}
-				any_state = {has_resources_amount = {
+				any_owned_state = {has_resources_amount = {
 					resource = tungsten
 					amount < 1
 			}}
-				any_state = {has_resources_amount = {
+				any_owned_state = {has_resources_amount = {
 					resource = steel
 					amount < 1
 			}}
-				any_state = {has_resources_amount = {
+				any_owned_state = {has_resources_amount = {
 					resource = chromium
 					amount < 1
 			}}
-				any_state = {has_resources_amount = {
+				any_owned_state = {has_resources_amount = {
 					resource = rubber
 					amount < 1
 			}}
@@ -3019,7 +3021,7 @@ leaders_school_country_category = {
 			clr_country_flag = leaders_school_educating 
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_quality_mining_IV
@@ -3105,7 +3107,7 @@ leaders_school_country_category = {
 			clr_country_flag = leaders_school_educating 
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_endurance_III
@@ -3184,7 +3186,7 @@ leaders_school_country_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_fertility_III
@@ -3259,7 +3261,7 @@ leaders_school_country_category = {
 			clr_country_flag = leaders_school_educating 
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_puppet_master_IV
@@ -3330,6 +3332,7 @@ leaders_school_country_category = {
 			modifier = {
 				any_owned_state = {
 							free_building_slots = {
+								building = industrial_complex
 								size < 1
 								include_locked = no
 							}
@@ -3346,7 +3349,7 @@ leaders_school_country_category = {
 			clr_country_flag = leaders_school_educating 
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_compactness_IV
@@ -3432,7 +3435,7 @@ leaders_school_country_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_oil_magnate_III
@@ -3509,7 +3512,7 @@ leaders_school_country_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_scientist_IX
@@ -3614,7 +3617,7 @@ leaders_school_country_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_productivity_IV
@@ -3688,7 +3691,7 @@ leaders_school_country_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_engineer_IV
@@ -3768,7 +3771,7 @@ leaders_school_country_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_persuasiveness_IV
@@ -3841,7 +3844,7 @@ leaders_school_country_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating 
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_ecologist_I
@@ -3904,7 +3907,7 @@ leaders_school_country_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_reliability_II
@@ -3964,7 +3967,7 @@ leaders_school_country_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_scrapping_IV
@@ -4047,7 +4050,7 @@ leaders_school_country_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_secureness_II
@@ -4103,27 +4106,27 @@ leaders_school_country_category = {
 			base = 1				
 			modifier= {
 			OR = {	
-				any_state = {has_resources_amount = {
+				any_owned_state = {has_resources_amount = {
 					resource = oil
 					amount < 1
 			}}
-				any_state = {has_resources_amount = {
+				any_owned_state = {has_resources_amount = {
 					resource = aluminium
 					amount < 1
 			}}
-				any_state = {has_resources_amount = {
+				any_owned_state = {has_resources_amount = {
 					resource = tungsten
 					amount < 1
 			}}
-				any_state = {has_resources_amount = {
+				any_owned_state = {has_resources_amount = {
 					resource = steel
 					amount < 1
 			}}
-				any_state = {has_resources_amount = {
+				any_owned_state = {has_resources_amount = {
 					resource = chromium
 					amount < 1
 			}}
-				any_state = {has_resources_amount = {
+				any_owned_state = {has_resources_amount = {
 					resource = rubber
 					amount < 1
 			}}
@@ -4140,7 +4143,7 @@ leaders_school_country_category = {
 			clr_country_flag = leaders_school_educating 
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_quality_mining_IV
@@ -4221,7 +4224,7 @@ leaders_school_country_category = {
 			clr_country_flag = leaders_school_educating 
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_endurance_III
@@ -4295,7 +4298,7 @@ leaders_school_country_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_fertility_III
@@ -4366,7 +4369,7 @@ leaders_school_country_category = {
 			clr_country_flag = leaders_school_educating 
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_puppet_master_IV
@@ -4432,6 +4435,7 @@ leaders_school_country_category = {
 			modifier = {
 				any_owned_state = {
 							free_building_slots = {
+								building = industrial_complex
 								size < 1
 								include_locked = no
 							}
@@ -4448,7 +4452,7 @@ leaders_school_country_category = {
 			clr_country_flag = leaders_school_educating 
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_compactness_IV
@@ -4528,7 +4532,7 @@ leaders_school_country_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_oil_magnate_III
@@ -4607,7 +4611,7 @@ leaders_school_country_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_scientist_IX
@@ -4713,7 +4717,7 @@ leaders_school_country_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_productivity_IV
@@ -4788,7 +4792,7 @@ leaders_school_country_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_engineer_IV
@@ -4869,7 +4873,7 @@ leaders_school_country_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_persuasiveness_IV
@@ -4943,7 +4947,7 @@ leaders_school_country_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating 
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_ecologist_I
@@ -5007,7 +5011,7 @@ leaders_school_country_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_reliability_II
@@ -5067,7 +5071,7 @@ leaders_school_country_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_scrapping_IV
@@ -5150,7 +5154,7 @@ leaders_school_country_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_secureness_II
@@ -5207,27 +5211,27 @@ leaders_school_country_category = {
 			base = 1				
 			modifier= {
 			OR = {	
-				any_state = {has_resources_amount = {
+				any_owned_state = {has_resources_amount = {
 					resource = oil
 					amount < 1
 			}}
-				any_state = {has_resources_amount = {
+				any_owned_state = {has_resources_amount = {
 					resource = aluminium
 					amount < 1
 			}}
-				any_state = {has_resources_amount = {
+				any_owned_state = {has_resources_amount = {
 					resource = tungsten
 					amount < 1
 			}}
-				any_state = {has_resources_amount = {
+				any_owned_state = {has_resources_amount = {
 					resource = steel
 					amount < 1
 			}}
-				any_state = {has_resources_amount = {
+				any_owned_state = {has_resources_amount = {
 					resource = chromium
 					amount < 1
 			}}
-				any_state = {has_resources_amount = {
+				any_owned_state = {has_resources_amount = {
 					resource = rubber
 					amount < 1
 			}}
@@ -5244,7 +5248,7 @@ leaders_school_country_category = {
 			clr_country_flag = leaders_school_educating 
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_quality_mining_IV
@@ -5326,7 +5330,7 @@ leaders_school_country_category = {
 			clr_country_flag = leaders_school_educating 
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_endurance_III
@@ -5401,7 +5405,7 @@ leaders_school_country_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_fertility_III
@@ -5473,7 +5477,7 @@ leaders_school_country_category = {
 			clr_country_flag = leaders_school_educating 
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_puppet_master_IV
@@ -5540,6 +5544,7 @@ leaders_school_country_category = {
 			modifier = {
 				any_owned_state = {
 							free_building_slots = {
+								building = industrial_complex
 								size < 1
 								include_locked = no
 							}
@@ -5556,7 +5561,7 @@ leaders_school_country_category = {
 			clr_country_flag = leaders_school_educating 
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_compactness_IV
@@ -5637,7 +5642,7 @@ leaders_school_country_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_oil_magnate_III
@@ -5717,7 +5722,7 @@ leaders_school_warfare_category = {
 			clr_country_flag = leaders_school_educating 
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_warmonger_V
@@ -5806,7 +5811,7 @@ leaders_school_warfare_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_recruiter_IV
@@ -5883,7 +5888,7 @@ leaders_school_warfare_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_scavenger_III
@@ -5961,7 +5966,7 @@ leaders_school_warfare_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_inventor_IX
@@ -6080,7 +6085,7 @@ leaders_school_warfare_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_commander_V
@@ -6163,7 +6168,7 @@ leaders_school_warfare_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_helper_III
@@ -6238,7 +6243,7 @@ leaders_school_warfare_category = {
 			clr_country_flag = leaders_school_educating 
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_warmonger_V
@@ -6327,7 +6332,7 @@ leaders_school_warfare_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_recruiter_IV
@@ -6404,7 +6409,7 @@ leaders_school_warfare_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_scavenger_III
@@ -6482,7 +6487,7 @@ leaders_school_warfare_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_inventor_IX
@@ -6601,7 +6606,7 @@ leaders_school_warfare_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_commander_V
@@ -6684,7 +6689,7 @@ leaders_school_warfare_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_helper_III
@@ -6759,7 +6764,7 @@ leaders_school_warfare_category = {
 			clr_country_flag = leaders_school_educating 
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_warmonger_V
@@ -6848,7 +6853,7 @@ leaders_school_warfare_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_recruiter_IV
@@ -6925,7 +6930,7 @@ leaders_school_warfare_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_scavenger_III
@@ -7003,7 +7008,7 @@ leaders_school_warfare_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_inventor_IX
@@ -7122,7 +7127,7 @@ leaders_school_warfare_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_commander_V
@@ -7205,7 +7210,7 @@ leaders_school_warfare_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_helper_III
@@ -7274,7 +7279,7 @@ leaders_school_warfare_category = {
 			clr_country_flag = leaders_school_educating 
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_warmonger_V
@@ -7359,7 +7364,7 @@ leaders_school_warfare_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_recruiter_IV
@@ -7431,7 +7436,7 @@ leaders_school_warfare_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_scavenger_III
@@ -7504,7 +7509,7 @@ leaders_school_warfare_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_inventor_IX
@@ -7620,7 +7625,7 @@ leaders_school_warfare_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_commander_V
@@ -7698,7 +7703,7 @@ leaders_school_warfare_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_helper_III
@@ -7768,7 +7773,7 @@ leaders_school_warfare_category = {
 			clr_country_flag = leaders_school_educating 
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_warmonger_V
@@ -7854,7 +7859,7 @@ leaders_school_warfare_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_recruiter_IV
@@ -7927,7 +7932,7 @@ leaders_school_warfare_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_scavenger_III
@@ -8001,7 +8006,7 @@ leaders_school_warfare_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_inventor_IX
@@ -8118,7 +8123,7 @@ leaders_school_warfare_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_commander_V
@@ -8197,7 +8202,7 @@ leaders_school_warfare_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_helper_III
@@ -8271,7 +8276,7 @@ leaders_school_army_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_aggressiveness_IV
@@ -8347,7 +8352,7 @@ leaders_school_army_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_defensiveness_III
@@ -8418,7 +8423,7 @@ leaders_school_army_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_army_psychology_III
@@ -8486,7 +8491,7 @@ leaders_school_army_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_adaptability_IV
@@ -8560,7 +8565,7 @@ leaders_school_army_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_anti_separatism_IV
@@ -8636,7 +8641,7 @@ leaders_school_army_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_army_trainer_III
@@ -8725,7 +8730,7 @@ leaders_school_army_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_homeland_knowledge_III
@@ -8801,7 +8806,7 @@ leaders_school_army_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_specialization_focus_IV
@@ -8884,7 +8889,7 @@ leaders_school_army_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_land_air_education_III
@@ -8954,7 +8959,7 @@ leaders_school_army_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_supplier_IV
@@ -9036,7 +9041,7 @@ leaders_school_army_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_amphibious_IV
@@ -9114,7 +9119,7 @@ leaders_school_army_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_aggressiveness_IV
@@ -9190,7 +9195,7 @@ leaders_school_army_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_defensiveness_III
@@ -9261,7 +9266,7 @@ leaders_school_army_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_army_psychology_III
@@ -9329,7 +9334,7 @@ leaders_school_army_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_adaptability_IV
@@ -9403,7 +9408,7 @@ leaders_school_army_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_anti_separatism_IV
@@ -9479,7 +9484,7 @@ leaders_school_army_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_army_trainer_III
@@ -9568,7 +9573,7 @@ leaders_school_army_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_homeland_knowledge_III
@@ -9644,7 +9649,7 @@ leaders_school_army_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_specialization_focus_IV
@@ -9727,7 +9732,7 @@ leaders_school_army_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_land_air_education_III
@@ -9796,7 +9801,7 @@ leaders_school_army_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_supplier_IV
@@ -9877,7 +9882,7 @@ leaders_school_army_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_amphibious_IV
@@ -9956,7 +9961,7 @@ leaders_school_army_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_aggressiveness_IV
@@ -10032,7 +10037,7 @@ leaders_school_army_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_defensiveness_III
@@ -10103,7 +10108,7 @@ leaders_school_army_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_army_psychology_III
@@ -10171,7 +10176,7 @@ leaders_school_army_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_adaptability_IV
@@ -10245,7 +10250,7 @@ leaders_school_army_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_anti_separatism_IV
@@ -10321,7 +10326,7 @@ leaders_school_army_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_army_trainer_III
@@ -10410,7 +10415,7 @@ leaders_school_army_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_homeland_knowledge_III
@@ -10486,7 +10491,7 @@ leaders_school_army_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_specialization_focus_IV
@@ -10569,7 +10574,7 @@ leaders_school_army_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_land_air_education_III
@@ -10638,7 +10643,7 @@ leaders_school_army_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_supplier_IV
@@ -10720,7 +10725,7 @@ leaders_school_army_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_amphibious_IV
@@ -10795,7 +10800,7 @@ leaders_school_army_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_aggressiveness_IV
@@ -10867,7 +10872,7 @@ leaders_school_army_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_defensiveness_III
@@ -10933,7 +10938,7 @@ leaders_school_army_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_army_psychology_III
@@ -10998,7 +11003,7 @@ leaders_school_army_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_adaptability_IV
@@ -11069,7 +11074,7 @@ leaders_school_army_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_anti_separatism_IV
@@ -11141,7 +11146,7 @@ leaders_school_army_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_army_trainer_III
@@ -11225,7 +11230,7 @@ leaders_school_army_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_homeland_knowledge_III
@@ -11298,7 +11303,7 @@ leaders_school_army_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_specialization_focus_IV
@@ -11376,7 +11381,7 @@ leaders_school_army_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_land_air_education_III
@@ -11442,7 +11447,7 @@ leaders_school_army_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_supplier_IV
@@ -11521,7 +11526,7 @@ leaders_school_army_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_amphibious_IV
@@ -11597,7 +11602,7 @@ leaders_school_army_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_aggressiveness_IV
@@ -11670,7 +11675,7 @@ leaders_school_army_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_defensiveness_III
@@ -11737,7 +11742,7 @@ leaders_school_army_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_army_psychology_III
@@ -11803,7 +11808,7 @@ leaders_school_army_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_adaptability_IV
@@ -11875,7 +11880,7 @@ leaders_school_army_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_anti_separatism_IV
@@ -11948,7 +11953,7 @@ leaders_school_army_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_army_trainer_III
@@ -12033,7 +12038,7 @@ leaders_school_army_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_homeland_knowledge_III
@@ -12107,7 +12112,7 @@ leaders_school_army_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_specialization_focus_IV
@@ -12186,7 +12191,7 @@ leaders_school_army_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_land_air_education_III
@@ -12253,7 +12258,7 @@ leaders_school_army_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_supplier_IV
@@ -12333,7 +12338,7 @@ leaders_school_army_category = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
 			
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_amphibious_IV
@@ -12424,7 +12429,7 @@ leaders_school_agency_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_agents_quantity_IX
@@ -12542,7 +12547,7 @@ leaders_school_agency_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_cryptography_IV
@@ -12625,7 +12630,7 @@ leaders_school_agency_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_agents_training_IV
@@ -12708,7 +12713,7 @@ leaders_school_agency_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_operations_quality_VII
@@ -12804,7 +12809,7 @@ leaders_school_agency_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_counter_agency_IV
@@ -12880,7 +12885,7 @@ leaders_school_agency_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_iron_curtain_IV
@@ -12965,7 +12970,7 @@ leaders_school_agency_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_agents_quantity_IX
@@ -13083,7 +13088,7 @@ leaders_school_agency_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_cryptography_IV
@@ -13165,7 +13170,7 @@ leaders_school_agency_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_agents_training_IV
@@ -13248,7 +13253,7 @@ leaders_school_agency_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_operations_quality_VII
@@ -13344,7 +13349,7 @@ leaders_school_agency_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_counter_agency_IV
@@ -13420,7 +13425,7 @@ leaders_school_agency_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_iron_curtain_IV
@@ -13505,7 +13510,7 @@ leaders_school_agency_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_agents_quantity_IX
@@ -13623,7 +13628,7 @@ leaders_school_agency_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_cryptography_IV
@@ -13705,7 +13710,7 @@ leaders_school_agency_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_agents_training_IV
@@ -13788,7 +13793,7 @@ leaders_school_agency_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_operations_quality_VII
@@ -13884,7 +13889,7 @@ leaders_school_agency_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_counter_agency_IV
@@ -13960,7 +13965,7 @@ leaders_school_agency_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_iron_curtain_IV
@@ -14041,7 +14046,7 @@ leaders_school_agency_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_agents_quantity_IX
@@ -14154,7 +14159,7 @@ leaders_school_agency_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_cryptography_IV
@@ -14231,7 +14236,7 @@ leaders_school_agency_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_agents_training_IV
@@ -14309,7 +14314,7 @@ leaders_school_agency_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_operations_quality_VII
@@ -14401,7 +14406,7 @@ leaders_school_agency_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_counter_agency_IV
@@ -14470,7 +14475,7 @@ leaders_school_agency_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_iron_curtain_IV
@@ -14552,7 +14557,7 @@ leaders_school_agency_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_agents_quantity_IX
@@ -14666,7 +14671,7 @@ leaders_school_agency_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_cryptography_IV
@@ -14744,7 +14749,7 @@ leaders_school_agency_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_agents_training_IV
@@ -14823,7 +14828,7 @@ leaders_school_agency_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_operations_quality_VII
@@ -14916,7 +14921,7 @@ leaders_school_agency_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_counter_agency_IV
@@ -14986,7 +14991,7 @@ leaders_school_agency_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_iron_curtain_IV
@@ -15066,7 +15071,7 @@ leaders_school_air_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_aviation_alloy_IV
@@ -15140,7 +15145,7 @@ leaders_school_air_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_flying_carefulness_IV
@@ -15213,7 +15218,7 @@ leaders_school_air_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_avgas_efficiency_IV
@@ -15286,7 +15291,7 @@ leaders_school_air_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_bomber_precision_IV
@@ -15362,7 +15367,7 @@ leaders_school_air_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_aviation_alloy_IV
@@ -15436,7 +15441,7 @@ leaders_school_air_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_flying_carefulness_IV
@@ -15509,7 +15514,7 @@ leaders_school_air_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_avgas_efficiency_IV
@@ -15582,7 +15587,7 @@ leaders_school_air_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_bomber_precision_IV
@@ -15658,7 +15663,7 @@ leaders_school_air_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_aviation_alloy_IV
@@ -15732,7 +15737,7 @@ leaders_school_air_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_flying_carefulness_IV
@@ -15805,7 +15810,7 @@ leaders_school_air_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_avgas_efficiency_IV
@@ -15878,7 +15883,7 @@ leaders_school_air_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_bomber_precision_IV
@@ -15951,7 +15956,7 @@ leaders_school_air_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_aviation_alloy_IV
@@ -16021,7 +16026,7 @@ leaders_school_air_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_flying_carefulness_IV
@@ -16091,7 +16096,7 @@ leaders_school_air_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_avgas_efficiency_IV
@@ -16161,7 +16166,7 @@ leaders_school_air_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_bomber_precision_IV
@@ -16235,7 +16240,7 @@ leaders_school_air_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_aviation_alloy_IV
@@ -16306,7 +16311,7 @@ leaders_school_air_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_flying_carefulness_IV
@@ -16377,7 +16382,7 @@ leaders_school_air_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_avgas_efficiency_IV
@@ -16448,7 +16453,7 @@ leaders_school_air_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_bomber_precision_IV
@@ -16531,7 +16536,7 @@ leaders_school_naval_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_floating_airport_IV
@@ -16604,7 +16609,7 @@ leaders_school_naval_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_consolidated_fleet_IV
@@ -16677,7 +16682,7 @@ leaders_school_naval_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_navy_engineers_IV
@@ -16751,7 +16756,7 @@ leaders_school_naval_category = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_fleets_diligence_IV
@@ -16825,7 +16830,7 @@ promptitude_school  = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_promptitude_IV
@@ -16899,7 +16904,7 @@ promptitude_school  = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_convoys_practicality_IV
@@ -16972,7 +16977,7 @@ promptitude_school  = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_mine_usage_IV
@@ -17051,7 +17056,7 @@ promptitude_school  = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_floating_airport_IV
@@ -17124,7 +17129,7 @@ promptitude_school  = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_consolidated_fleet_IV
@@ -17197,7 +17202,7 @@ promptitude_school  = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_navy_engineers_IV
@@ -17271,7 +17276,7 @@ promptitude_school  = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_fleets_diligence_IV
@@ -17345,7 +17350,7 @@ promptitude_school  = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_promptitude_IV
@@ -17421,7 +17426,7 @@ promptitude_school  = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_convoys_practicality_IV
@@ -17494,7 +17499,7 @@ promptitude_school  = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_mine_usage_IV
@@ -17572,7 +17577,7 @@ promptitude_school  = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_floating_airport_IV
@@ -17645,7 +17650,7 @@ promptitude_school  = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_consolidated_fleet_IV
@@ -17718,7 +17723,7 @@ promptitude_school  = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_navy_engineers_IV
@@ -17792,7 +17797,7 @@ promptitude_school  = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_fleets_diligence_IV
@@ -17866,7 +17871,7 @@ promptitude_school_realistic  = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_promptitude_IV
@@ -17940,7 +17945,7 @@ promptitude_school_realistic  = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_convoys_practicality_IV
@@ -18013,7 +18018,7 @@ promptitude_school_realistic  = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_mine_usage_IV
@@ -18087,7 +18092,7 @@ promptitude_school_realistic  = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_floating_airport_IV
@@ -18157,7 +18162,7 @@ promptitude_school_realistic  = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_consolidated_fleet_IV
@@ -18227,7 +18232,7 @@ promptitude_school_realistic  = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_navy_engineers_IV
@@ -18300,7 +18305,7 @@ promptitude_school_realistic  = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_fleets_diligence_IV
@@ -18373,7 +18378,7 @@ promptitude_school_cheats  = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_promptitude_IV
@@ -18445,7 +18450,7 @@ promptitude_school_cheats  = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_convoys_practicality_IV
@@ -18515,7 +18520,7 @@ promptitude_school_cheats  = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_mine_usage_IV
@@ -18591,7 +18596,7 @@ promptitude_school_cheats  = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_floating_airport_IV
@@ -18662,7 +18667,7 @@ promptitude_school_cheats  = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_consolidated_fleet_IV
@@ -18733,7 +18738,7 @@ promptitude_school_cheats  = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_navy_engineers_IV
@@ -18806,7 +18811,7 @@ promptitude_school_cheats  = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_fleets_diligence_IV
@@ -18879,7 +18884,7 @@ promptitude_school_cheats  = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_promptitude_IV
@@ -18952,7 +18957,7 @@ promptitude_school_cheats  = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_convoys_practicality_IV
@@ -19023,7 +19028,7 @@ promptitude_school_cheats  = {
 		remove_effect = {
 			clr_country_flag = leaders_school_educating
 			ROOT = {if ={limit = {has_country_flag=leaders_school_notify}country_event = leaders_school.9}}
-			FROM = {
+ROOT = {
 			if = {
 				limit = {
 					has_country_flag = leaders_school_mine_usage_IV
