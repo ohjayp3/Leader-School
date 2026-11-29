@@ -591,8 +591,8 @@ leaders_school_grant_endurance_I = {
 		clr_country_flag = leaders_school_endurance_IV
 		clr_country_flag = leaders_school_endurance_V
 		set_country_flag = leaders_school_endurance_I
-		set_variable = { leaders_school_surrender_limit = 1 }
-		set_variable = { leaders_school_max_surrender_limit_offset = 0.15 }
+		set_variable = { leaders_school_surrender_limit = 0.2 }
+		set_variable = { leaders_school_max_surrender_limit_offset = 0.05 }
 		force_update_dynamic_modifier = yes
 	}
 }
@@ -607,8 +607,8 @@ leaders_school_grant_endurance_II = {
 		clr_country_flag = leaders_school_endurance_IV
 		clr_country_flag = leaders_school_endurance_V
 		set_country_flag = leaders_school_endurance_II
-		set_variable = { leaders_school_surrender_limit = 1 }
-		set_variable = { leaders_school_max_surrender_limit_offset = 0.10 }
+		set_variable = { leaders_school_surrender_limit = 0.4 }
+		set_variable = { leaders_school_max_surrender_limit_offset = 0.08 }
 		force_update_dynamic_modifier = yes
 	}
 }
@@ -623,8 +623,8 @@ leaders_school_grant_endurance_III = {
 		clr_country_flag = leaders_school_endurance_IV
 		clr_country_flag = leaders_school_endurance_V
 		set_country_flag = leaders_school_endurance_III
-		set_variable = { leaders_school_surrender_limit = 1 }
-		set_variable = { leaders_school_max_surrender_limit_offset = 0.08 }
+		set_variable = { leaders_school_surrender_limit = 0.6 }
+		set_variable = { leaders_school_max_surrender_limit_offset = 0.1 }
 		force_update_dynamic_modifier = yes
 	}
 }
@@ -639,8 +639,8 @@ leaders_school_grant_endurance_IV = {
 		clr_country_flag = leaders_school_endurance_IV
 		clr_country_flag = leaders_school_endurance_V
 		set_country_flag = leaders_school_endurance_IV
-		set_variable = { leaders_school_surrender_limit = 1 }
-		set_variable = { leaders_school_max_surrender_limit_offset = 0.05 }
+		set_variable = { leaders_school_surrender_limit = 0.8 }
+		set_variable = { leaders_school_max_surrender_limit_offset = 0.15 }
 		force_update_dynamic_modifier = yes
 	}
 }
@@ -656,7 +656,7 @@ leaders_school_grant_endurance_V = {
 		clr_country_flag = leaders_school_endurance_V
 		set_country_flag = leaders_school_endurance_V
 		set_variable = { leaders_school_surrender_limit = 1 }
-		set_variable = { leaders_school_max_surrender_limit_offset = 0.02 }
+		set_variable = { leaders_school_max_surrender_limit_offset = 0.2 }
 		force_update_dynamic_modifier = yes
 	}
 }

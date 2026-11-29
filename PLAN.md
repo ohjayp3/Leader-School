@@ -8,6 +8,9 @@
 - The ten 4-level schools raised to 5. Each level V value repeats that bonus's
   last step (V = IV + (IV - III)). Reliability (3), Secureness (3) and Ecologist (2)
   were left as they were.
+- Endurance fixed. The original gave +100% Surrender Limit at every level and a
+  Minimum Surrender Limit that shrank each level (15%, 10%, 8%, 5%). Now both grow:
+  +20/40/60/80/100% and +5/8/10/15/20%.
 
 ## Later
 
