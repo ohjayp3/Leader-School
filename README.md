@@ -10,6 +10,10 @@ decisions. Every school adds its bonuses to one national spirit, the
   organizations, needs *Arms Against Tyranny*), Grand Projects (special projects,
   needs *Götterdämmerung*) and Railways (railway and supply hub building). A school
   whose DLC you don't own is hidden.
+- The spirit's description lists every school you've graduated and its level.
+- Each school's description shows what its next level gives before you start it.
+- An **Unlearn schools** button lets you reset any school to level 0 for 50
+  political power (free in the Cheats modes), so you can change your build mid-game.
 - Most schools have 5 levels. Reliability and Secureness have 3, and Ecologist has 2.
 - Five difficulty modes: Easy, Normal, Realistic, Cheats and Cheats max level.
 - Only player countries can take the schools and get the spirit. AI countries never do.

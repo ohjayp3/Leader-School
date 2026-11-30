@@ -1,6 +1,15 @@
-**Institute of National Leadership** v2.5 for Hearts of Iron IV 1.20.
+**Institute of National Leadership** v2.6 for Hearts of Iron IV 1.20.
 
-## What's new in v2.5
+## What's new in v2.6
+
+- The spirit's description now lists every school you've graduated and its level.
+- Each school's description shows what its next level gives before you start it.
+- New **Show: Unlearn schools** button. It lists every school you have a level in;
+  unlearning one costs 50 political power, resets it to level 0 and removes its
+  bonuses. You can study it again from level I. Unlearning is free in the
+  Cheats and Cheats max level modes.
+
+## From v2.5
 
 Three new schools, each with 5 levels:
 

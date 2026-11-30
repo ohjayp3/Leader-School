@@ -27,11 +27,25 @@
   Arms Against Tyranny), Grand Projects (special project speed, facility supply use;
   needs Gotterdammerung) and Railways (railway and supply hub construction speed).
   Scientist XP gain was left out because it only works on the scientist, not the country.
+- Spirit description lists graduated schools and levels (`[inl_level_<school>]`
+  in `common/scripted_localisation/inl_scripted_localisation.txt`).
+- Each school decision has a description showing its next level (`[inl_next_<school>]`);
+  Cheats max level shows the top level.
+- Unlearn department (`inl_show_unlearn`, `common/decisions/inl_unlearn_decisions.txt`):
+  50 PP resets a school to level 0 via `inl_reset_<school>`, which also recomputes
+  the shared naval accident and convoy retreat totals. In the Cheats modes
+  (`inl_cheats` / `inl_cheats_max` flags) a free `inl_unlearn_<school>_free` copy shows instead.
+- error.log checked (2026-11-29, v2.4 with 19 other mods): no errors from this mod.
+- Compatibility checked against the 30 installed Workshop mods, including The Road to 56:
+  no file or name clashes, the vanilla sprites used are unchanged, and the railway and
+  supply hub buildings still exist. Big overhauls (Kaiserreich, Millennium Dawn, etc.)
+  are not installed, so they are untested.
 
 ## Later
 
-- **More new schools.** Ideas not built yet: Raiding (raids), World Trade
-  (international market), Diplomacy, Fortification, Field Command.
+- **More new schools.** Ideas not built yet: Factory Management, Doctrine, Submarine
+  Warfare, Aces, Licensing, Faction Leadership, Statecraft, Nuclear Research, World Trade,
+  Diplomacy, Fortification, Field Command. (Raiding dropped: almost no raid modifiers exist.)
 
 - **Raise school levels.** Look at taking schools above 5 again, picked one by one.
   Leave the capped ones alone (Reliability: stability, Secureness: war support,
