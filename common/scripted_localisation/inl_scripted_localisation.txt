@@ -48,27 +48,51 @@ defined_text = {
 	}
 }
 defined_text = {
-	name = inl_level_ecologist
+	name = inl_level_economist
 	text = {
-		trigger = { has_country_flag = inl_ecologist_II }
-		localization_key = inl_level_ecologist_II
+		trigger = { has_country_flag = inl_economist_V }
+		localization_key = inl_level_economist_V
 	}
 	text = {
-		trigger = { has_country_flag = inl_ecologist_I }
-		localization_key = inl_level_ecologist_I
+		trigger = { has_country_flag = inl_economist_IV }
+		localization_key = inl_level_economist_IV
+	}
+	text = {
+		trigger = { has_country_flag = inl_economist_III }
+		localization_key = inl_level_economist_III
+	}
+	text = {
+		trigger = { has_country_flag = inl_economist_II }
+		localization_key = inl_level_economist_II
+	}
+	text = {
+		trigger = { has_country_flag = inl_economist_I }
+		localization_key = inl_level_economist_I
 	}
 	text = {
 		localization_key = inl_level_none
 	}
 }
 defined_text = {
-	name = inl_next_ecologist
+	name = inl_next_economist
 	text = {
-		trigger = { has_country_flag = inl_ecologist_I }
-		localization_key = inl_grant_ecologist_II_tt
+		trigger = { has_country_flag = inl_economist_IV }
+		localization_key = inl_grant_economist_V_tt
 	}
 	text = {
-		localization_key = inl_grant_ecologist_I_tt
+		trigger = { has_country_flag = inl_economist_III }
+		localization_key = inl_grant_economist_IV_tt
+	}
+	text = {
+		trigger = { has_country_flag = inl_economist_II }
+		localization_key = inl_grant_economist_III_tt
+	}
+	text = {
+		trigger = { has_country_flag = inl_economist_I }
+		localization_key = inl_grant_economist_II_tt
+	}
+	text = {
+		localization_key = inl_grant_economist_I_tt
 	}
 }
 defined_text = {

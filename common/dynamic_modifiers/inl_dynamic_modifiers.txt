@@ -10,7 +10,7 @@ inl_institute_of_national_leadership = {
 	production_speed_buildings_factor = inl_production_speed_buildings_factor
 	industry_repair_factor = inl_industry_repair_factor
 
-	# ecologist
+	# economist
 	consumer_goods_factor = inl_consumer_goods_factor
 
 	# compactness
