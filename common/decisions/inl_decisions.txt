@@ -763,8 +763,8 @@ ROOT = {
 		days_remove = 50
 #days80
 		modifier = {
-			surrender_limit=1
-			max_surrender_limit_offset=0.40
+			surrender_limit=-1
+			max_surrender_limit_offset=-0.40
 			political_power_gain=-0.2
 	
 		}
@@ -1934,8 +1934,8 @@ ROOT = {
 		days_remove = 20
 #days80
 		modifier = {
-			surrender_limit=1
-			max_surrender_limit_offset=0.40
+			surrender_limit=-1
+			max_surrender_limit_offset=-0.40
 			political_power_gain=-0.2
 	
 		}
@@ -3106,8 +3106,8 @@ ROOT = {
 		days_remove = 60
 #days80
 		modifier = {
-			surrender_limit=1
-			max_surrender_limit_offset=0.40
+			surrender_limit=-1
+			max_surrender_limit_offset=-0.40
 			political_power_gain=-0.2
 	
 		}
@@ -16439,7 +16439,7 @@ ROOT = {
 #days60
 		modifier = {			
 			political_power_gain=-0.2
-			carrier_capacity_penalty_reduction=0.5 
+			carrier_capacity_penalty_reduction=-0.5 
 			navy_carrier_air_agility_factor =-0.4
 		}
 
@@ -16813,7 +16813,7 @@ ROOT = {
 #days80
 		modifier = {			
 			political_power_gain=-0.2
-			transport_capacity=0.5
+			transport_capacity=-0.5
 		}
 
 		ai_will_do = {
@@ -16966,7 +16966,7 @@ ROOT = {
 #days60
 		modifier = {			
 			political_power_gain=-0.1
-			carrier_capacity_penalty_reduction=0.25 
+			carrier_capacity_penalty_reduction=-0.25 
 			navy_carrier_air_agility_factor =-0.2
 		}
 
@@ -17342,7 +17342,7 @@ ROOT = {
 #days80
 		modifier = {			
 			political_power_gain=-0.15
-			transport_capacity=0.35
+			transport_capacity=-0.35
 		}
 
 		ai_will_do = {
@@ -17494,7 +17494,7 @@ ROOT = {
 #days60
 		modifier = {			
 			political_power_gain=-0.3
-			carrier_capacity_penalty_reduction=0.6
+			carrier_capacity_penalty_reduction=-0.6
 			navy_carrier_air_agility_factor =-0.5
 		}
 
@@ -17868,7 +17868,7 @@ ROOT = {
 #days80
 		modifier = {			
 			political_power_gain=-0.3
-			transport_capacity=0.7
+			transport_capacity=-0.7
 		}
 
 		ai_will_do = {
