@@ -789,3 +789,5 @@
  inl_unlearn_visionary_free_desc:0 "$inl_unlearn_visionary_desc$"
  inl_unlearn_railwayman_free:0 "$inl_unlearn_railwayman$"
  inl_unlearn_railwayman_free_desc:0 "$inl_unlearn_railwayman_desc$"
+ inl_usual_schools:0 "Meine üblichen Schulen"
+ inl_usual_schools_desc:0 "Bringt diese Schulen auf Ihre üblichen Stufen: Compactness V, Economist V, Engineer V, Hoarding Resources V, Industrialist V, Oil Magnate V, Persuasiveness II, Railwayman V, Scientist V, Secureness I, Reliability I, Visionary V, Recruiter II, Amphibious V.\nSchulen, die schon auf oder über der Stufe sind, werden übersprungen. Industrialist und Visionary brauchen ihr DLC.\n\n§YFehlende Stufen:§! [?inl_bundle_missing]\n§YKosten:§! [?inl_bundle_cost] politische Macht\n§YDauer:§! [?inl_bundle_days] Tage"

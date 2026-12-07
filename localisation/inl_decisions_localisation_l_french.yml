@@ -788,3 +788,5 @@
  inl_unlearn_visionary_free_desc:0 "$inl_unlearn_visionary_desc$"
  inl_unlearn_railwayman_free:0 "$inl_unlearn_railwayman$"
  inl_unlearn_railwayman_free_desc:0 "$inl_unlearn_railwayman_desc$"
+ inl_usual_schools:0 "Mes écoles habituelles"
+ inl_usual_schools_desc:0 "Amène ces écoles à vos niveaux habituels : Compactness V, Economist V, Engineer V, Hoarding Resources V, Industrialist V, Oil Magnate V, Persuasiveness II, Railwayman V, Scientist V, Secureness I, Reliability I, Visionary V, Recruiter II, Amphibious V.\nLes écoles déjà à ce niveau ou plus sont ignorées. Industrialist et Visionary demandent leur DLC.\n\n§YNiveaux restants :§! [?inl_bundle_missing]\n§YCoût :§! [?inl_bundle_cost] pouvoir politique\n§YDurée :§! [?inl_bundle_days] jours"

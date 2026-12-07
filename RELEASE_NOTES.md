@@ -1,6 +1,18 @@
-**Institute of National Leadership** v2.7 for Hearts of Iron IV 1.20.
+**Institute of National Leadership** v2.8 for Hearts of Iron IV 1.20.
 
-## What's new in v2.7
+## What's new in v2.8
+
+- New **My usual schools** button in the decision tab (in no department). One click takes
+  14 schools to set levels: Compactness, Economist, Engineer, Hoarding Resources,
+  Industrialist, Oil Magnate, Railwayman, Scientist, Visionary and Amphibious to V;
+  Persuasiveness and Recruiter to II; Secureness and Reliability to I.
+- Schools already at or above their level are skipped and cost nothing. Industrialist and
+  Visionary are skipped without their DLC.
+- Cost and time add up the per-level values of the missing levels, capped at 500 political
+  power and 365 days in Easy, Normal and Realistic. Free and instant in the Cheats modes.
+- Includes everything from v2.7 below (v2.7 was never released separately).
+
+## From v2.7
 
 - **School Of Economy** now has 5 levels instead of 2. The consumer goods
   bonus grows in even steps: -4%, -8%, -12%, -16%, -20% (was -5% and -10%).

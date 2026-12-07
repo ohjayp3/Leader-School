@@ -44,9 +44,19 @@
 - Economist (formerly Ecologist) raised from 2 to 5 levels in v2.7: consumer goods
   -4/-8/-12/-16/-20% (was -5/-10%). Renamed `ecologist` to `economist` and
   `ecology_school` to `economy_school` in all files and text keys.
-- Department check (2026-12-07): all 54 schools compared with their department. Endurance
+- Department check (2026-12-07): all 51 schools compared with their department. Endurance
   and Anti-Separatism moved to Warfare, Railways to Country. Borderline ones left alone:
   Army Trainer, Land-Air Education, Amphibious, Scrapping, Puppet Master.
+- **My usual schools** (v2.8, needs an in-game test, issue #12): one
+  decision in the tab, in no department, that takes 14 schools to set levels: Compactness,
+  Economist, Engineer, Hoarding Resources, Industrialist, Oil Magnate, Railwayman, Scientist,
+  Visionary, Amphibious at V; Persuasiveness and Recruiter at II; Secureness and Reliability at I.
+  Skips schools already at the level. Cost and days are the sum of the per-level values for the
+  missing levels, capped at 500 PP and 365 days in Easy, Normal and Realistic; free and instant in
+  the Cheats modes. A fresh start would add up to 6135 PP / 2475 days (Normal), 3485 / 1270 (Easy),
+  8885 / 3135 (Realistic) before the caps. Code: `common/decisions/inl_bundle_decisions.txt`,
+  `common/scripted_effects/inl_bundle_effects.txt` (recalc runs daily from `on_daily`).
+  Unverified: `cost` and `days_remove` taking a variable. Industrialist and Visionary skip without their DLC.
 
 ## Later
 
