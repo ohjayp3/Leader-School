@@ -1,6 +1,13 @@
-**Institute of National Leadership** v2.6 for Hearts of Iron IV 1.20.
+**Institute of National Leadership** v2.7 for Hearts of Iron IV 1.20.
 
-## What's new in v2.6
+## What's new in v2.7
+
+- **School Of Economy** now has 5 levels instead of 2. The consumer goods
+  bonus grows in even steps: -4%, -8%, -12%, -16%, -20% (was -5% and -10%).
+- The school is called Economist everywhere in the files (it was `ecologist`).
+  Saves made with v2.6 or earlier will not carry the old Economy levels. Start a new game.
+
+## From v2.6
 
 - The spirit's description now lists every school you've graduated and its level.
 - Each school's description shows what its next level gives before you start it.
@@ -38,7 +45,7 @@ Start a new game.
 - Schools no longer give your leader traits. Every school adds its bonuses to one
   national spirit, the Institute of National Leadership.
 - Only player countries can take the schools and get the spirit.
-- Every school has 5 levels, except Reliability and Secureness (3) and Ecologist (2).
+- Every school has 5 levels, except Reliability and Secureness (3).
 - Bonuses grow in even steps from level to level.
 - Uses its own names throughout, so it doesn't clash with *School for leaders Remastered*.
 

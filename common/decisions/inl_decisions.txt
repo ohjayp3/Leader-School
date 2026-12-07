@@ -328,7 +328,7 @@ ROOT = {
 			}
 		}
 	}
-	inl_ecology_school  = {
+	inl_economy_school  = {
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -337,12 +337,12 @@ ROOT = {
 
 		available = {
 			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_ecologist_II}
+			NOT = { has_country_flag = inl_economist_V }
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_ecology_school }
-			NOT = {has_country_flag = inl_ecologist_II}
+			OR = { has_country_flag = inl_dept_country has_decision = inl_economy_school }
+			NOT = { has_country_flag = inl_economist_V }
 			has_country_flag=inl_normal
 		}
 
@@ -374,16 +374,33 @@ ROOT = {
 ROOT = {
 			if = {
 				limit = {
-					has_country_flag = inl_ecologist_I
+					has_country_flag = inl_economist_IV
 				}
-				inl_grant_ecologist_II = yes				
+				inl_grant_economist_V = yes
 			}
-			
 			else_if = {
 				limit = {
-					NOT = {has_country_flag = inl_ecologist_II}
+					has_country_flag = inl_economist_III
 				}
-				inl_grant_ecologist_I = yes			
+				inl_grant_economist_IV = yes
+			}
+			else_if = {
+				limit = {
+					has_country_flag = inl_economist_II
+				}
+				inl_grant_economist_III = yes
+			}
+			else_if = {
+				limit = {
+					has_country_flag = inl_economist_I
+				}
+				inl_grant_economist_II = yes
+			}
+			else_if = {
+				limit = {
+					NOT = {has_country_flag = inl_economist_V}
+				}
+				inl_grant_economist_I = yes
 			}
 			}
 		}
@@ -1481,7 +1498,7 @@ ROOT = {
 			}
 		}
 	}
-	inl_ecology_school_easy  = {
+	inl_economy_school_easy  = {
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -1490,12 +1507,12 @@ ROOT = {
 
 		available = {
 			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_ecologist_II}
+			NOT = { has_country_flag = inl_economist_V }
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_ecology_school_easy }
-			NOT = {has_country_flag = inl_ecologist_II}
+			OR = { has_country_flag = inl_dept_country has_decision = inl_economy_school_easy }
+			NOT = { has_country_flag = inl_economist_V }
 			has_country_flag = inl_easy
 		}
 
@@ -1527,16 +1544,33 @@ ROOT = {
 ROOT = {
 			if = {
 				limit = {
-					has_country_flag = inl_ecologist_I
+					has_country_flag = inl_economist_IV
 				}
-				inl_grant_ecologist_II = yes				
+				inl_grant_economist_V = yes
 			}
-			
 			else_if = {
 				limit = {
-					NOT = {has_country_flag = inl_ecologist_II}
+					has_country_flag = inl_economist_III
 				}
-				inl_grant_ecologist_I = yes			
+				inl_grant_economist_IV = yes
+			}
+			else_if = {
+				limit = {
+					has_country_flag = inl_economist_II
+				}
+				inl_grant_economist_III = yes
+			}
+			else_if = {
+				limit = {
+					has_country_flag = inl_economist_I
+				}
+				inl_grant_economist_II = yes
+			}
+			else_if = {
+				limit = {
+					NOT = {has_country_flag = inl_economist_V}
+				}
+				inl_grant_economist_I = yes
 			}
 			}
 		}
@@ -2636,7 +2670,7 @@ ROOT = {
 			}
 		}
 	}
-	inl_ecology_school_realistic  = {
+	inl_economy_school_realistic  = {
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -2645,12 +2679,12 @@ ROOT = {
 
 		available = {
 			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_ecologist_II}
+			NOT = { has_country_flag = inl_economist_V }
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_ecology_school_realistic }
-			NOT = {has_country_flag = inl_ecologist_II}
+			OR = { has_country_flag = inl_dept_country has_decision = inl_economy_school_realistic }
+			NOT = { has_country_flag = inl_economist_V }
 			has_country_flag = inl_realistic
 		}
 
@@ -2682,16 +2716,33 @@ ROOT = {
 ROOT = {
 			if = {
 				limit = {
-					has_country_flag = inl_ecologist_I
+					has_country_flag = inl_economist_IV
 				}
-				inl_grant_ecologist_II = yes				
+				inl_grant_economist_V = yes
 			}
-			
 			else_if = {
 				limit = {
-					NOT = {has_country_flag = inl_ecologist_II}
+					has_country_flag = inl_economist_III
 				}
-				inl_grant_ecologist_I = yes			
+				inl_grant_economist_IV = yes
+			}
+			else_if = {
+				limit = {
+					has_country_flag = inl_economist_II
+				}
+				inl_grant_economist_III = yes
+			}
+			else_if = {
+				limit = {
+					has_country_flag = inl_economist_I
+				}
+				inl_grant_economist_II = yes
+			}
+			else_if = {
+				limit = {
+					NOT = {has_country_flag = inl_economist_V}
+				}
+				inl_grant_economist_I = yes
 			}
 			}
 		}
@@ -3771,7 +3822,7 @@ ROOT = {
 			}
 		}
 	}
-	inl_ecology_school_cheats  = {
+	inl_economy_school_cheats  = {
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -3779,12 +3830,12 @@ ROOT = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_ecologist_II}
+			NOT = { has_country_flag = inl_economist_V }
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_ecology_school_cheats }
-			NOT = {has_country_flag = inl_ecologist_II}
+			OR = { has_country_flag = inl_dept_country has_decision = inl_economy_school_cheats }
+			NOT = { has_country_flag = inl_economist_V }
 			has_country_flag = inl_cheats
 		}
 
@@ -3813,16 +3864,33 @@ ROOT = {
 ROOT = {
 			if = {
 				limit = {
-					has_country_flag = inl_ecologist_I
+					has_country_flag = inl_economist_IV
 				}
-				inl_grant_ecologist_II = yes				
+				inl_grant_economist_V = yes
 			}
-			
 			else_if = {
 				limit = {
-					NOT = {has_country_flag = inl_ecologist_II}
+					has_country_flag = inl_economist_III
 				}
-				inl_grant_ecologist_I = yes			
+				inl_grant_economist_IV = yes
+			}
+			else_if = {
+				limit = {
+					has_country_flag = inl_economist_II
+				}
+				inl_grant_economist_III = yes
+			}
+			else_if = {
+				limit = {
+					has_country_flag = inl_economist_I
+				}
+				inl_grant_economist_II = yes
+			}
+			else_if = {
+				limit = {
+					NOT = {has_country_flag = inl_economist_V}
+				}
+				inl_grant_economist_I = yes
 			}
 			}
 		}
@@ -4871,7 +4939,7 @@ ROOT = {
 			}
 		}
 	}
-	inl_ecology_school_cheats_max  = {
+	inl_economy_school_cheats_max  = {
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -4879,12 +4947,12 @@ ROOT = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_ecologist_II}
+			NOT = { has_country_flag = inl_economist_V }
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_ecology_school_cheats_max }
-			NOT = {has_country_flag = inl_ecologist_II}
+			OR = { has_country_flag = inl_dept_country has_decision = inl_economy_school_cheats_max }
+			NOT = { has_country_flag = inl_economist_V }
 			has_country_flag = inl_cheats_max
 		}
 
@@ -4914,16 +4982,33 @@ ROOT = {
 ROOT = {
 			if = {
 				limit = {
-					has_country_flag = inl_ecologist_I
+					has_country_flag = inl_economist_IV
 				}
-				inl_grant_ecologist_II = yes				
+				inl_grant_economist_V = yes
 			}
-			
 			else_if = {
 				limit = {
-					NOT = {has_country_flag = inl_ecologist_II}
+					has_country_flag = inl_economist_III
 				}
-				inl_grant_ecologist_II = yes			
+				inl_grant_economist_V = yes
+			}
+			else_if = {
+				limit = {
+					has_country_flag = inl_economist_II
+				}
+				inl_grant_economist_V = yes
+			}
+			else_if = {
+				limit = {
+					has_country_flag = inl_economist_I
+				}
+				inl_grant_economist_V = yes
+			}
+			else_if = {
+				limit = {
+					NOT = {has_country_flag = inl_economist_V}
+				}
+				inl_grant_economist_V = yes
 			}
 			}
 		}
