@@ -1,0 +1,43 @@
+# My usual schools: one decision that takes a fixed list of schools to chosen levels.
+# Cost and days are worked out daily by inl_bundle_recalc (see inl_bundle_effects.txt):
+# the normal per-level cost of every level still missing, capped at 500 political power
+# and 365 days. Free and instant in the Cheats modes. Schools already at or above
+# their target are skipped.
+inl_institute_category = {
+	inl_usual_schools = {
+		icon = GFX_inl_decision_icon_default
+		priority = 102
+		allowed = {
+		}
+		available = {
+			NOT = { has_country_flag = inl_educating }
+			check_variable = { inl_bundle_missing > 0 }
+		}
+		visible = {
+			OR = {
+				has_decision = inl_usual_schools
+				check_variable = { inl_bundle_missing > 0 }
+			}
+		}
+		fire_only_once = no
+		cost = inl_bundle_cost
+		days_remove = inl_bundle_days
+		modifier = {
+			political_power_gain = -0.2
+		}
+		ai_will_do = {
+			base = 0
+		}
+		complete_effect = {
+			set_country_flag = inl_educating
+		}
+		remove_effect = {
+			clr_country_flag = inl_educating
+			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
+			ROOT = {
+				inl_bundle_grant = yes
+				inl_bundle_recalc = yes
+			}
+		}
+	}
+}
