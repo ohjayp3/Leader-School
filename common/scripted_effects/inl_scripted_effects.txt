@@ -162,6 +162,7 @@ inl_grant_engineer_I = {
 		set_variable = { inl_production_speed_buildings_factor = 0.1 }
 		set_variable = { inl_industry_repair_factor = 0.1 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -178,6 +179,7 @@ inl_grant_engineer_II = {
 		set_variable = { inl_production_speed_buildings_factor = 0.2 }
 		set_variable = { inl_industry_repair_factor = 0.2 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -194,6 +196,7 @@ inl_grant_engineer_III = {
 		set_variable = { inl_production_speed_buildings_factor = 0.3 }
 		set_variable = { inl_industry_repair_factor = 0.3 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -210,6 +213,7 @@ inl_grant_engineer_IV = {
 		set_variable = { inl_production_speed_buildings_factor = 0.4 }
 		set_variable = { inl_industry_repair_factor = 0.4 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -226,6 +230,7 @@ inl_grant_engineer_V = {
 		set_variable = { inl_production_speed_buildings_factor = 0.5 }
 		set_variable = { inl_industry_repair_factor = 0.5 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -241,6 +246,7 @@ inl_grant_economist_I = {
 		set_country_flag = inl_economist_I
 		set_variable = { inl_consumer_goods_factor = -0.04 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -256,6 +262,7 @@ inl_grant_economist_II = {
 		set_country_flag = inl_economist_II
 		set_variable = { inl_consumer_goods_factor = -0.08 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -271,6 +278,7 @@ inl_grant_economist_III = {
 		set_country_flag = inl_economist_III
 		set_variable = { inl_consumer_goods_factor = -0.12 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -286,6 +294,7 @@ inl_grant_economist_IV = {
 		set_country_flag = inl_economist_IV
 		set_variable = { inl_consumer_goods_factor = -0.16 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -301,6 +310,7 @@ inl_grant_economist_V = {
 		set_country_flag = inl_economist_V
 		set_variable = { inl_consumer_goods_factor = -0.2 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -316,6 +326,7 @@ inl_grant_compactness_I = {
 		set_country_flag = inl_compactness_I
 		set_variable = { inl_global_building_slots_factor = 0.1 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -331,6 +342,7 @@ inl_grant_compactness_II = {
 		set_country_flag = inl_compactness_II
 		set_variable = { inl_global_building_slots_factor = 0.2 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -346,6 +358,7 @@ inl_grant_compactness_III = {
 		set_country_flag = inl_compactness_III
 		set_variable = { inl_global_building_slots_factor = 0.3 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -361,6 +374,7 @@ inl_grant_compactness_IV = {
 		set_country_flag = inl_compactness_IV
 		set_variable = { inl_global_building_slots_factor = 0.4 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -376,6 +390,7 @@ inl_grant_compactness_V = {
 		set_country_flag = inl_compactness_V
 		set_variable = { inl_global_building_slots_factor = 0.5 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -392,6 +407,7 @@ inl_grant_productivity_I = {
 		set_variable = { inl_industrial_capacity_dockyard = 0.1 }
 		set_variable = { inl_industrial_capacity_factory = 0.1 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -408,6 +424,7 @@ inl_grant_productivity_II = {
 		set_variable = { inl_industrial_capacity_dockyard = 0.2 }
 		set_variable = { inl_industrial_capacity_factory = 0.2 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -424,6 +441,7 @@ inl_grant_productivity_III = {
 		set_variable = { inl_industrial_capacity_dockyard = 0.3 }
 		set_variable = { inl_industrial_capacity_factory = 0.3 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -440,6 +458,7 @@ inl_grant_productivity_IV = {
 		set_variable = { inl_industrial_capacity_dockyard = 0.4 }
 		set_variable = { inl_industrial_capacity_factory = 0.4 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -456,6 +475,7 @@ inl_grant_productivity_V = {
 		set_variable = { inl_industrial_capacity_dockyard = 0.5 }
 		set_variable = { inl_industrial_capacity_factory = 0.5 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -472,6 +492,7 @@ inl_grant_oil_magnate_I = {
 		set_variable = { inl_base_fuel_gain_factor = 0.1 }
 		set_variable = { inl_max_fuel_factor = 0.1 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -488,6 +509,7 @@ inl_grant_oil_magnate_II = {
 		set_variable = { inl_base_fuel_gain_factor = 0.2 }
 		set_variable = { inl_max_fuel_factor = 0.2 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -504,6 +526,7 @@ inl_grant_oil_magnate_III = {
 		set_variable = { inl_base_fuel_gain_factor = 0.3 }
 		set_variable = { inl_max_fuel_factor = 0.3 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -520,6 +543,7 @@ inl_grant_oil_magnate_IV = {
 		set_variable = { inl_base_fuel_gain_factor = 0.4 }
 		set_variable = { inl_max_fuel_factor = 0.4 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -536,6 +560,7 @@ inl_grant_oil_magnate_V = {
 		set_variable = { inl_base_fuel_gain_factor = 0.5 }
 		set_variable = { inl_max_fuel_factor = 0.5 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -551,6 +576,7 @@ inl_grant_scientist_I = {
 		set_country_flag = inl_scientist_I
 		set_variable = { inl_research_speed_factor = 0.1 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -566,6 +592,7 @@ inl_grant_scientist_II = {
 		set_country_flag = inl_scientist_II
 		set_variable = { inl_research_speed_factor = 0.2 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -581,6 +608,7 @@ inl_grant_scientist_III = {
 		set_country_flag = inl_scientist_III
 		set_variable = { inl_research_speed_factor = 0.3 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -596,6 +624,7 @@ inl_grant_scientist_IV = {
 		set_country_flag = inl_scientist_IV
 		set_variable = { inl_research_speed_factor = 0.4 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -611,6 +640,7 @@ inl_grant_scientist_V = {
 		set_country_flag = inl_scientist_V
 		set_variable = { inl_research_speed_factor = 0.5 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -627,6 +657,7 @@ inl_grant_endurance_I = {
 		set_variable = { inl_surrender_limit = 0.2 }
 		set_variable = { inl_max_surrender_limit_offset = 0.05 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -643,6 +674,7 @@ inl_grant_endurance_II = {
 		set_variable = { inl_surrender_limit = 0.4 }
 		set_variable = { inl_max_surrender_limit_offset = 0.08 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -659,6 +691,7 @@ inl_grant_endurance_III = {
 		set_variable = { inl_surrender_limit = 0.6 }
 		set_variable = { inl_max_surrender_limit_offset = 0.1 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -675,6 +708,7 @@ inl_grant_endurance_IV = {
 		set_variable = { inl_surrender_limit = 0.8 }
 		set_variable = { inl_max_surrender_limit_offset = 0.15 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -691,6 +725,7 @@ inl_grant_endurance_V = {
 		set_variable = { inl_surrender_limit = 1 }
 		set_variable = { inl_max_surrender_limit_offset = 0.2 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -707,6 +742,7 @@ inl_grant_persuasiveness_I = {
 		set_variable = { inl_political_power_factor = 0.15 }
 		set_variable = { inl_political_power_gain = 0.2 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -723,6 +759,7 @@ inl_grant_persuasiveness_II = {
 		set_variable = { inl_political_power_factor = 0.25 }
 		set_variable = { inl_political_power_gain = 0.4 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -739,6 +776,7 @@ inl_grant_persuasiveness_III = {
 		set_variable = { inl_political_power_factor = 0.4 }
 		set_variable = { inl_political_power_gain = 0.6 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -755,6 +793,7 @@ inl_grant_persuasiveness_IV = {
 		set_variable = { inl_political_power_factor = 0.55 }
 		set_variable = { inl_political_power_gain = 0.8 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -771,6 +810,7 @@ inl_grant_persuasiveness_V = {
 		set_variable = { inl_political_power_factor = 0.75 }
 		set_variable = { inl_political_power_gain = 1 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -784,6 +824,7 @@ inl_grant_reliability_I = {
 		set_country_flag = inl_reliability_I
 		set_variable = { inl_stability_weekly = 0.001 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -797,6 +838,7 @@ inl_grant_reliability_II = {
 		set_country_flag = inl_reliability_II
 		set_variable = { inl_stability_weekly = 0.005 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -810,6 +852,7 @@ inl_grant_reliability_III = {
 		set_country_flag = inl_reliability_III
 		set_variable = { inl_stability_weekly = 0.01 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -823,6 +866,7 @@ inl_grant_secureness_I = {
 		set_country_flag = inl_secureness_I
 		set_variable = { inl_war_support_weekly = 0.001 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -836,6 +880,7 @@ inl_grant_secureness_II = {
 		set_country_flag = inl_secureness_II
 		set_variable = { inl_war_support_weekly = 0.005 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -849,6 +894,7 @@ inl_grant_secureness_III = {
 		set_country_flag = inl_secureness_III
 		set_variable = { inl_war_support_weekly = 0.01 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -864,6 +910,7 @@ inl_grant_warmonger_I = {
 		set_country_flag = inl_warmonger_I
 		set_variable = { inl_justify_war_goal_time = -0.2 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -879,6 +926,7 @@ inl_grant_warmonger_II = {
 		set_country_flag = inl_warmonger_II
 		set_variable = { inl_justify_war_goal_time = -0.3 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -894,6 +942,7 @@ inl_grant_warmonger_III = {
 		set_country_flag = inl_warmonger_III
 		set_variable = { inl_justify_war_goal_time = -0.4 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -909,6 +958,7 @@ inl_grant_warmonger_IV = {
 		set_country_flag = inl_warmonger_IV
 		set_variable = { inl_justify_war_goal_time = -0.5 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -924,6 +974,7 @@ inl_grant_warmonger_V = {
 		set_country_flag = inl_warmonger_V
 		set_variable = { inl_justify_war_goal_time = -0.6 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -941,6 +992,7 @@ inl_grant_helper_I = {
 		set_variable = { inl_air_volunteer_cap = 10 }
 		set_variable = { inl_send_volunteer_size = 3 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -958,6 +1010,7 @@ inl_grant_helper_II = {
 		set_variable = { inl_air_volunteer_cap = 100 }
 		set_variable = { inl_send_volunteer_size = 6 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -975,6 +1028,7 @@ inl_grant_helper_III = {
 		set_variable = { inl_air_volunteer_cap = 200 }
 		set_variable = { inl_send_volunteer_size = 12 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -992,6 +1046,7 @@ inl_grant_helper_IV = {
 		set_variable = { inl_air_volunteer_cap = 500 }
 		set_variable = { inl_send_volunteer_size = 14 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -1009,6 +1064,7 @@ inl_grant_helper_V = {
 		set_variable = { inl_air_volunteer_cap = 800 }
 		set_variable = { inl_send_volunteer_size = 16 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -1024,6 +1080,7 @@ inl_grant_fertility_I = {
 		set_country_flag = inl_fertility_I
 		set_variable = { inl_monthly_population = 0.2 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -1039,6 +1096,7 @@ inl_grant_fertility_II = {
 		set_country_flag = inl_fertility_II
 		set_variable = { inl_monthly_population = 0.4 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -1054,6 +1112,7 @@ inl_grant_fertility_III = {
 		set_country_flag = inl_fertility_III
 		set_variable = { inl_monthly_population = 0.8 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -1069,6 +1128,7 @@ inl_grant_fertility_IV = {
 		set_country_flag = inl_fertility_IV
 		set_variable = { inl_monthly_population = 1.2 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -1084,6 +1144,7 @@ inl_grant_fertility_V = {
 		set_country_flag = inl_fertility_V
 		set_variable = { inl_monthly_population = 1.6 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -1099,6 +1160,7 @@ inl_grant_scavenger_I = {
 		set_country_flag = inl_scavenger_I
 		set_variable = { inl_equipment_capture = 0.2 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -1114,6 +1176,7 @@ inl_grant_scavenger_II = {
 		set_country_flag = inl_scavenger_II
 		set_variable = { inl_equipment_capture = 0.4 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -1129,6 +1192,7 @@ inl_grant_scavenger_III = {
 		set_country_flag = inl_scavenger_III
 		set_variable = { inl_equipment_capture = 0.6 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -1144,6 +1208,7 @@ inl_grant_scavenger_IV = {
 		set_country_flag = inl_scavenger_IV
 		set_variable = { inl_equipment_capture = 0.8 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -1159,6 +1224,7 @@ inl_grant_scavenger_V = {
 		set_country_flag = inl_scavenger_V
 		set_variable = { inl_equipment_capture = 1 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -1174,6 +1240,7 @@ inl_grant_inventor_I = {
 		set_country_flag = inl_inventor_I
 		set_variable = { inl_equipment_upgrade_xp_cost = -0.1 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -1189,6 +1256,7 @@ inl_grant_inventor_II = {
 		set_country_flag = inl_inventor_II
 		set_variable = { inl_equipment_upgrade_xp_cost = -0.2 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -1204,6 +1272,7 @@ inl_grant_inventor_III = {
 		set_country_flag = inl_inventor_III
 		set_variable = { inl_equipment_upgrade_xp_cost = -0.25 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -1219,6 +1288,7 @@ inl_grant_inventor_IV = {
 		set_country_flag = inl_inventor_IV
 		set_variable = { inl_equipment_upgrade_xp_cost = -0.35 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -1234,6 +1304,7 @@ inl_grant_inventor_V = {
 		set_country_flag = inl_inventor_V
 		set_variable = { inl_equipment_upgrade_xp_cost = -0.4 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -1250,6 +1321,7 @@ inl_grant_commander_I = {
 		set_variable = { inl_command_power_gain_mult = 0.15 }
 		set_variable = { inl_max_command_power_mult = 0.1 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -1266,6 +1338,7 @@ inl_grant_commander_II = {
 		set_variable = { inl_command_power_gain_mult = 0.25 }
 		set_variable = { inl_max_command_power_mult = 0.2 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -1282,6 +1355,7 @@ inl_grant_commander_III = {
 		set_variable = { inl_command_power_gain_mult = 0.35 }
 		set_variable = { inl_max_command_power_mult = 0.3 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -1298,6 +1372,7 @@ inl_grant_commander_IV = {
 		set_variable = { inl_command_power_gain_mult = 0.4 }
 		set_variable = { inl_max_command_power_mult = 0.4 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -1314,6 +1389,7 @@ inl_grant_commander_V = {
 		set_variable = { inl_command_power_gain_mult = 0.45 }
 		set_variable = { inl_max_command_power_mult = 0.5 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -1330,6 +1406,7 @@ inl_grant_recruiter_I = {
 		set_variable = { inl_conscription = 0.01 }
 		set_variable = { inl_weekly_manpower = 500 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -1346,6 +1423,7 @@ inl_grant_recruiter_II = {
 		set_variable = { inl_conscription = 0.02 }
 		set_variable = { inl_weekly_manpower = 1000 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -1362,6 +1440,7 @@ inl_grant_recruiter_III = {
 		set_variable = { inl_conscription = 0.06 }
 		set_variable = { inl_weekly_manpower = 1500 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -1378,6 +1457,7 @@ inl_grant_recruiter_IV = {
 		set_variable = { inl_conscription = 0.08 }
 		set_variable = { inl_weekly_manpower = 2000 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -1394,6 +1474,7 @@ inl_grant_recruiter_V = {
 		set_variable = { inl_conscription = 0.1 }
 		set_variable = { inl_weekly_manpower = 2500 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -1411,6 +1492,7 @@ inl_grant_puppet_master_I = {
 		set_variable = { inl_subjects_autonomy_gain = -1 }
 		set_variable = { inl_autonomy_gain = 1 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -1428,6 +1510,7 @@ inl_grant_puppet_master_II = {
 		set_variable = { inl_subjects_autonomy_gain = -2 }
 		set_variable = { inl_autonomy_gain = 2 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -1445,6 +1528,7 @@ inl_grant_puppet_master_III = {
 		set_variable = { inl_subjects_autonomy_gain = -4 }
 		set_variable = { inl_autonomy_gain = 4 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -1462,6 +1546,7 @@ inl_grant_puppet_master_IV = {
 		set_variable = { inl_subjects_autonomy_gain = -6 }
 		set_variable = { inl_autonomy_gain = 6 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -1479,6 +1564,7 @@ inl_grant_puppet_master_V = {
 		set_variable = { inl_subjects_autonomy_gain = -10 }
 		set_variable = { inl_autonomy_gain = 10 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -1496,6 +1582,7 @@ inl_grant_specialization_focus_I = {
 		set_variable = { inl_special_forces_out_of_supply_factor = -0.1 }
 		set_variable = { inl_special_forces_training_time_factor = -0.1 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -1513,6 +1600,7 @@ inl_grant_specialization_focus_II = {
 		set_variable = { inl_special_forces_out_of_supply_factor = -0.2 }
 		set_variable = { inl_special_forces_training_time_factor = -0.2 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -1530,6 +1618,7 @@ inl_grant_specialization_focus_III = {
 		set_variable = { inl_special_forces_out_of_supply_factor = -0.3 }
 		set_variable = { inl_special_forces_training_time_factor = -0.3 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -1547,6 +1636,7 @@ inl_grant_specialization_focus_IV = {
 		set_variable = { inl_special_forces_out_of_supply_factor = -0.4 }
 		set_variable = { inl_special_forces_training_time_factor = -0.4 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -1564,6 +1654,7 @@ inl_grant_specialization_focus_V = {
 		set_variable = { inl_special_forces_out_of_supply_factor = -0.5 }
 		set_variable = { inl_special_forces_training_time_factor = -0.5 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -1582,6 +1673,7 @@ inl_grant_adaptability_I = {
 		set_variable = { inl_winter_attrition_factor = -0.15 }
 		set_variable = { inl_heat_attrition_factor = -0.15 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -1600,6 +1692,7 @@ inl_grant_adaptability_II = {
 		set_variable = { inl_winter_attrition_factor = -0.3 }
 		set_variable = { inl_heat_attrition_factor = -0.3 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -1618,6 +1711,7 @@ inl_grant_adaptability_III = {
 		set_variable = { inl_winter_attrition_factor = -0.45 }
 		set_variable = { inl_heat_attrition_factor = -0.45 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -1636,6 +1730,7 @@ inl_grant_adaptability_IV = {
 		set_variable = { inl_winter_attrition_factor = -0.6 }
 		set_variable = { inl_heat_attrition_factor = -0.6 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -1654,6 +1749,7 @@ inl_grant_adaptability_V = {
 		set_variable = { inl_winter_attrition_factor = -0.75 }
 		set_variable = { inl_heat_attrition_factor = -0.75 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -1670,6 +1766,7 @@ inl_grant_land_air_education_I = {
 		set_variable = { inl_air_superiority_bonus_in_combat = 0.2 }
 		set_variable = { inl_cas_damage_reduction = 0.15 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -1686,6 +1783,7 @@ inl_grant_land_air_education_II = {
 		set_variable = { inl_air_superiority_bonus_in_combat = 0.4 }
 		set_variable = { inl_cas_damage_reduction = 0.3 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -1702,6 +1800,7 @@ inl_grant_land_air_education_III = {
 		set_variable = { inl_air_superiority_bonus_in_combat = 0.6 }
 		set_variable = { inl_cas_damage_reduction = 0.45 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -1718,6 +1817,7 @@ inl_grant_land_air_education_IV = {
 		set_variable = { inl_air_superiority_bonus_in_combat = 0.8 }
 		set_variable = { inl_cas_damage_reduction = 0.6 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -1734,6 +1834,7 @@ inl_grant_land_air_education_V = {
 		set_variable = { inl_air_superiority_bonus_in_combat = 1 }
 		set_variable = { inl_cas_damage_reduction = 0.75 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -1751,6 +1852,7 @@ inl_grant_aggressiveness_I = {
 		set_variable = { inl_breakthrough_factor = 0.07 }
 		set_variable = { inl_army_speed_factor = 0.09 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -1768,6 +1870,7 @@ inl_grant_aggressiveness_II = {
 		set_variable = { inl_breakthrough_factor = 0.14 }
 		set_variable = { inl_army_speed_factor = 0.18 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -1785,6 +1888,7 @@ inl_grant_aggressiveness_III = {
 		set_variable = { inl_breakthrough_factor = 0.21 }
 		set_variable = { inl_army_speed_factor = 0.27 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -1802,6 +1906,7 @@ inl_grant_aggressiveness_IV = {
 		set_variable = { inl_breakthrough_factor = 0.28 }
 		set_variable = { inl_army_speed_factor = 0.36 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -1819,6 +1924,7 @@ inl_grant_aggressiveness_V = {
 		set_variable = { inl_breakthrough_factor = 0.35 }
 		set_variable = { inl_army_speed_factor = 0.45 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -1836,6 +1942,7 @@ inl_grant_defensiveness_I = {
 		set_variable = { inl_dig_in_speed_factor = 0.2 }
 		set_variable = { inl_max_dig_in_factor = 0.15 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -1853,6 +1960,7 @@ inl_grant_defensiveness_II = {
 		set_variable = { inl_dig_in_speed_factor = 0.4 }
 		set_variable = { inl_max_dig_in_factor = 0.3 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -1870,6 +1978,7 @@ inl_grant_defensiveness_III = {
 		set_variable = { inl_dig_in_speed_factor = 0.6 }
 		set_variable = { inl_max_dig_in_factor = 0.45 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -1887,6 +1996,7 @@ inl_grant_defensiveness_IV = {
 		set_variable = { inl_dig_in_speed_factor = 0.8 }
 		set_variable = { inl_max_dig_in_factor = 0.6 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -1904,6 +2014,7 @@ inl_grant_defensiveness_V = {
 		set_variable = { inl_dig_in_speed_factor = 1 }
 		set_variable = { inl_max_dig_in_factor = 0.75 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -1920,6 +2031,7 @@ inl_grant_homeland_knowledge_I = {
 		set_variable = { inl_army_core_attack_factor = 0.1 }
 		set_variable = { inl_army_core_defence_factor = 0.1 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -1936,6 +2048,7 @@ inl_grant_homeland_knowledge_II = {
 		set_variable = { inl_army_core_attack_factor = 0.2 }
 		set_variable = { inl_army_core_defence_factor = 0.2 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -1952,6 +2065,7 @@ inl_grant_homeland_knowledge_III = {
 		set_variable = { inl_army_core_attack_factor = 0.3 }
 		set_variable = { inl_army_core_defence_factor = 0.3 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -1968,6 +2082,7 @@ inl_grant_homeland_knowledge_IV = {
 		set_variable = { inl_army_core_attack_factor = 0.4 }
 		set_variable = { inl_army_core_defence_factor = 0.4 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -1984,6 +2099,7 @@ inl_grant_homeland_knowledge_V = {
 		set_variable = { inl_army_core_attack_factor = 0.5 }
 		set_variable = { inl_army_core_defence_factor = 0.5 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -2001,6 +2117,7 @@ inl_grant_army_psychology_I = {
 		set_variable = { inl_land_reinforce_rate = 0.15 }
 		set_variable = { inl_army_org_regain = 0.1 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -2018,6 +2135,7 @@ inl_grant_army_psychology_II = {
 		set_variable = { inl_land_reinforce_rate = 0.3 }
 		set_variable = { inl_army_org_regain = 0.2 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -2035,6 +2153,7 @@ inl_grant_army_psychology_III = {
 		set_variable = { inl_land_reinforce_rate = 0.45 }
 		set_variable = { inl_army_org_regain = 0.3 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -2052,6 +2171,7 @@ inl_grant_army_psychology_IV = {
 		set_variable = { inl_land_reinforce_rate = 0.6 }
 		set_variable = { inl_army_org_regain = 0.4 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -2069,6 +2189,7 @@ inl_grant_army_psychology_V = {
 		set_variable = { inl_land_reinforce_rate = 0.75 }
 		set_variable = { inl_army_org_regain = 0.5 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -2088,6 +2209,7 @@ inl_grant_army_trainer_I = {
 		set_variable = { inl_experience_gain_air = 0.3 }
 		set_variable = { inl_experience_gain_navy = 0.1 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -2107,6 +2229,7 @@ inl_grant_army_trainer_II = {
 		set_variable = { inl_experience_gain_air = 0.6 }
 		set_variable = { inl_experience_gain_navy = 0.2 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -2126,6 +2249,7 @@ inl_grant_army_trainer_III = {
 		set_variable = { inl_experience_gain_air = 0.9 }
 		set_variable = { inl_experience_gain_navy = 0.3 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -2145,6 +2269,7 @@ inl_grant_army_trainer_IV = {
 		set_variable = { inl_experience_gain_air = 1 }
 		set_variable = { inl_experience_gain_navy = 0.5 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -2164,6 +2289,7 @@ inl_grant_army_trainer_V = {
 		set_variable = { inl_experience_gain_air = 1.1 }
 		set_variable = { inl_experience_gain_navy = 0.7 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -2182,6 +2308,7 @@ inl_grant_anti_separatism_I = {
 		set_variable = { inl_resistance_growth = -0.16 }
 		set_variable = { inl_starting_compliance = 0.05 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -2200,6 +2327,7 @@ inl_grant_anti_separatism_II = {
 		set_variable = { inl_resistance_growth = -0.32 }
 		set_variable = { inl_starting_compliance = 0.1 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -2218,6 +2346,7 @@ inl_grant_anti_separatism_III = {
 		set_variable = { inl_resistance_growth = -0.48 }
 		set_variable = { inl_starting_compliance = 0.15 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -2236,6 +2365,7 @@ inl_grant_anti_separatism_IV = {
 		set_variable = { inl_resistance_growth = -0.64 }
 		set_variable = { inl_starting_compliance = 0.2 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -2254,6 +2384,7 @@ inl_grant_anti_separatism_V = {
 		set_variable = { inl_resistance_growth = -0.8 }
 		set_variable = { inl_starting_compliance = 0.25 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -2271,6 +2402,7 @@ inl_grant_supplier_I = {
 		set_variable = { inl_supply_node_range = 0.12 }
 		set_variable = { inl_truck_attrition_factor = -0.1 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -2288,6 +2420,7 @@ inl_grant_supplier_II = {
 		set_variable = { inl_supply_node_range = 0.24 }
 		set_variable = { inl_truck_attrition_factor = -0.2 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -2305,6 +2438,7 @@ inl_grant_supplier_III = {
 		set_variable = { inl_supply_node_range = 0.36 }
 		set_variable = { inl_truck_attrition_factor = -0.4 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -2322,6 +2456,7 @@ inl_grant_supplier_IV = {
 		set_variable = { inl_supply_node_range = 0.48 }
 		set_variable = { inl_truck_attrition_factor = -0.6 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -2339,6 +2474,7 @@ inl_grant_supplier_V = {
 		set_variable = { inl_supply_node_range = 0.6 }
 		set_variable = { inl_truck_attrition_factor = -0.8 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -2356,6 +2492,7 @@ inl_grant_agents_quantity_I = {
 		set_variable = { inl_new_operative_slot_bonus = 2 }
 		set_variable = { inl_operative_slot = 1 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -2373,6 +2510,7 @@ inl_grant_agents_quantity_II = {
 		set_variable = { inl_new_operative_slot_bonus = 3 }
 		set_variable = { inl_operative_slot = 2 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -2390,6 +2528,7 @@ inl_grant_agents_quantity_III = {
 		set_variable = { inl_new_operative_slot_bonus = 4 }
 		set_variable = { inl_operative_slot = 3 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -2407,6 +2546,7 @@ inl_grant_agents_quantity_IV = {
 		set_variable = { inl_new_operative_slot_bonus = 5 }
 		set_variable = { inl_operative_slot = 4 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -2424,6 +2564,7 @@ inl_grant_agents_quantity_V = {
 		set_variable = { inl_new_operative_slot_bonus = 6 }
 		set_variable = { inl_operative_slot = 5 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -2441,6 +2582,7 @@ inl_grant_iron_curtain_I = {
 		set_variable = { inl_civilian_intel_to_others = -5 }
 		set_variable = { inl_navy_intel_to_others = -5 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -2458,6 +2600,7 @@ inl_grant_iron_curtain_II = {
 		set_variable = { inl_civilian_intel_to_others = -10 }
 		set_variable = { inl_navy_intel_to_others = -10 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -2475,6 +2618,7 @@ inl_grant_iron_curtain_III = {
 		set_variable = { inl_civilian_intel_to_others = -15 }
 		set_variable = { inl_navy_intel_to_others = -15 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -2492,6 +2636,7 @@ inl_grant_iron_curtain_IV = {
 		set_variable = { inl_civilian_intel_to_others = -20 }
 		set_variable = { inl_navy_intel_to_others = -20 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -2509,6 +2654,7 @@ inl_grant_iron_curtain_V = {
 		set_variable = { inl_civilian_intel_to_others = -25 }
 		set_variable = { inl_navy_intel_to_others = -25 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -2525,6 +2671,7 @@ inl_grant_cryptography_I = {
 		set_variable = { inl_decryption_factor = 0.1 }
 		set_variable = { inl_encryption_factor = 0.1 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -2541,6 +2688,7 @@ inl_grant_cryptography_II = {
 		set_variable = { inl_decryption_factor = 0.2 }
 		set_variable = { inl_encryption_factor = 0.2 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -2557,6 +2705,7 @@ inl_grant_cryptography_III = {
 		set_variable = { inl_decryption_factor = 0.3 }
 		set_variable = { inl_encryption_factor = 0.3 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -2573,6 +2722,7 @@ inl_grant_cryptography_IV = {
 		set_variable = { inl_decryption_factor = 0.4 }
 		set_variable = { inl_encryption_factor = 0.4 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -2589,6 +2739,7 @@ inl_grant_cryptography_V = {
 		set_variable = { inl_decryption_factor = 0.5 }
 		set_variable = { inl_encryption_factor = 0.5 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -2605,6 +2756,7 @@ inl_grant_counter_agency_I = {
 		set_variable = { inl_enemy_operative_detection_chance_factor = 0.1 }
 		set_variable = { inl_foreign_subversive_activites = -0.1 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -2621,6 +2773,7 @@ inl_grant_counter_agency_II = {
 		set_variable = { inl_enemy_operative_detection_chance_factor = 0.2 }
 		set_variable = { inl_foreign_subversive_activites = -0.2 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -2637,6 +2790,7 @@ inl_grant_counter_agency_III = {
 		set_variable = { inl_enemy_operative_detection_chance_factor = 0.3 }
 		set_variable = { inl_foreign_subversive_activites = -0.3 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -2653,6 +2807,7 @@ inl_grant_counter_agency_IV = {
 		set_variable = { inl_enemy_operative_detection_chance_factor = 0.4 }
 		set_variable = { inl_foreign_subversive_activites = -0.4 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -2669,6 +2824,7 @@ inl_grant_counter_agency_V = {
 		set_variable = { inl_enemy_operative_detection_chance_factor = 0.5 }
 		set_variable = { inl_foreign_subversive_activites = -0.5 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -2687,6 +2843,7 @@ inl_grant_agents_training_I = {
 		set_variable = { inl_own_operative_detection_chance_factor = -0.1 }
 		set_variable = { inl_own_operative_harmed_time_factor = -0.1 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -2705,6 +2862,7 @@ inl_grant_agents_training_II = {
 		set_variable = { inl_own_operative_detection_chance_factor = -0.2 }
 		set_variable = { inl_own_operative_harmed_time_factor = -0.2 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -2723,6 +2881,7 @@ inl_grant_agents_training_III = {
 		set_variable = { inl_own_operative_detection_chance_factor = -0.3 }
 		set_variable = { inl_own_operative_harmed_time_factor = -0.3 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -2741,6 +2900,7 @@ inl_grant_agents_training_IV = {
 		set_variable = { inl_own_operative_detection_chance_factor = -0.4 }
 		set_variable = { inl_own_operative_harmed_time_factor = -0.4 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -2759,6 +2919,7 @@ inl_grant_agents_training_V = {
 		set_variable = { inl_own_operative_detection_chance_factor = -0.5 }
 		set_variable = { inl_own_operative_harmed_time_factor = -0.5 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -2775,6 +2936,7 @@ inl_grant_operations_quality_I = {
 		set_variable = { inl_operation_cost = -0.1 }
 		set_variable = { inl_operation_outcome = 0.1 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -2791,6 +2953,7 @@ inl_grant_operations_quality_II = {
 		set_variable = { inl_operation_cost = -0.2 }
 		set_variable = { inl_operation_outcome = 0.2 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -2807,6 +2970,7 @@ inl_grant_operations_quality_III = {
 		set_variable = { inl_operation_cost = -0.3 }
 		set_variable = { inl_operation_outcome = 0.3 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -2823,6 +2987,7 @@ inl_grant_operations_quality_IV = {
 		set_variable = { inl_operation_cost = -0.4 }
 		set_variable = { inl_operation_outcome = 0.4 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -2839,6 +3004,7 @@ inl_grant_operations_quality_V = {
 		set_variable = { inl_operation_cost = -0.5 }
 		set_variable = { inl_operation_outcome = 0.5 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -2855,6 +3021,7 @@ inl_grant_quality_mining_I = {
 		set_variable = { inl_local_resources_factor = 0.1 }
 		set_variable = { inl_min_export = -0.1 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -2871,6 +3038,7 @@ inl_grant_quality_mining_II = {
 		set_variable = { inl_local_resources_factor = 0.2 }
 		set_variable = { inl_min_export = -0.2 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -2887,6 +3055,7 @@ inl_grant_quality_mining_III = {
 		set_variable = { inl_local_resources_factor = 0.3 }
 		set_variable = { inl_min_export = -0.3 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -2903,6 +3072,7 @@ inl_grant_quality_mining_IV = {
 		set_variable = { inl_local_resources_factor = 0.4 }
 		set_variable = { inl_min_export = -0.4 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -2919,6 +3089,7 @@ inl_grant_quality_mining_V = {
 		set_variable = { inl_local_resources_factor = 0.5 }
 		set_variable = { inl_min_export = -0.5 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -2938,6 +3109,7 @@ inl_grant_amphibious_I = {
 		set_variable = { inl_naval_invasion_capacity = 6 }
 		set_variable = { inl_naval_invasion_penalty = -0.12 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -2957,6 +3129,7 @@ inl_grant_amphibious_II = {
 		set_variable = { inl_naval_invasion_capacity = 12 }
 		set_variable = { inl_naval_invasion_penalty = -0.24 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -2976,6 +3149,7 @@ inl_grant_amphibious_III = {
 		set_variable = { inl_naval_invasion_capacity = 18 }
 		set_variable = { inl_naval_invasion_penalty = -0.36 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -2995,6 +3169,7 @@ inl_grant_amphibious_IV = {
 		set_variable = { inl_naval_invasion_capacity = 24 }
 		set_variable = { inl_naval_invasion_penalty = -0.48 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -3014,6 +3189,7 @@ inl_grant_amphibious_V = {
 		set_variable = { inl_naval_invasion_capacity = 30 }
 		set_variable = { inl_naval_invasion_penalty = -0.6 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -3032,6 +3208,7 @@ inl_grant_flying_carefulness_I = {
 		set_variable = { inl_air_night_penalty = -0.05 }
 		set_variable = { inl_air_weather_penalty = -0.1 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -3050,6 +3227,7 @@ inl_grant_flying_carefulness_II = {
 		set_variable = { inl_air_night_penalty = -0.15 }
 		set_variable = { inl_air_weather_penalty = -0.2 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -3068,6 +3246,7 @@ inl_grant_flying_carefulness_III = {
 		set_variable = { inl_air_night_penalty = -0.3 }
 		set_variable = { inl_air_weather_penalty = -0.25 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -3086,6 +3265,7 @@ inl_grant_flying_carefulness_IV = {
 		set_variable = { inl_air_night_penalty = -0.5 }
 		set_variable = { inl_air_weather_penalty = -0.4 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -3104,6 +3284,7 @@ inl_grant_flying_carefulness_V = {
 		set_variable = { inl_air_night_penalty = -0.8 }
 		set_variable = { inl_air_weather_penalty = -0.5 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -3121,6 +3302,7 @@ inl_grant_aviation_alloy_I = {
 		set_variable = { inl_air_agility_factor = 0.05 }
 		set_variable = { inl_air_detection = 0.07 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -3138,6 +3320,7 @@ inl_grant_aviation_alloy_II = {
 		set_variable = { inl_air_agility_factor = 0.10 }
 		set_variable = { inl_air_detection = 0.18 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -3155,6 +3338,7 @@ inl_grant_aviation_alloy_III = {
 		set_variable = { inl_air_agility_factor = 0.25 }
 		set_variable = { inl_air_detection = 0.3 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -3172,6 +3356,7 @@ inl_grant_aviation_alloy_IV = {
 		set_variable = { inl_air_agility_factor = 0.4 }
 		set_variable = { inl_air_detection = 0.45 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -3189,6 +3374,7 @@ inl_grant_aviation_alloy_V = {
 		set_variable = { inl_air_agility_factor = 0.5 }
 		set_variable = { inl_air_detection = 0.5 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -3206,6 +3392,7 @@ inl_grant_avgas_efficiency_I = {
 		set_variable = { inl_air_maximum_speed_factor = 0.12 }
 		set_variable = { inl_air_range_factor = 0.15 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -3223,6 +3410,7 @@ inl_grant_avgas_efficiency_II = {
 		set_variable = { inl_air_maximum_speed_factor = 0.24 }
 		set_variable = { inl_air_range_factor = 0.3 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -3240,6 +3428,7 @@ inl_grant_avgas_efficiency_III = {
 		set_variable = { inl_air_maximum_speed_factor = 0.36 }
 		set_variable = { inl_air_range_factor = 0.40 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -3257,6 +3446,7 @@ inl_grant_avgas_efficiency_IV = {
 		set_variable = { inl_air_maximum_speed_factor = 0.48 }
 		set_variable = { inl_air_range_factor = 0.45 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -3274,6 +3464,7 @@ inl_grant_avgas_efficiency_V = {
 		set_variable = { inl_air_maximum_speed_factor = 0.6 }
 		set_variable = { inl_air_range_factor = 0.5 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -3292,6 +3483,7 @@ inl_grant_bomber_precision_I = {
 		set_variable = { inl_air_strategic_bomber_night_penalty = -0.1 }
 		set_variable = { inl_strategic_bomb_visibility = -0.1 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -3310,6 +3502,7 @@ inl_grant_bomber_precision_II = {
 		set_variable = { inl_air_strategic_bomber_night_penalty = -0.2 }
 		set_variable = { inl_strategic_bomb_visibility = -0.15 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -3328,6 +3521,7 @@ inl_grant_bomber_precision_III = {
 		set_variable = { inl_air_strategic_bomber_night_penalty = -0.3 }
 		set_variable = { inl_strategic_bomb_visibility = -0.2 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -3346,6 +3540,7 @@ inl_grant_bomber_precision_IV = {
 		set_variable = { inl_air_strategic_bomber_night_penalty = -0.45 }
 		set_variable = { inl_strategic_bomb_visibility = -0.3 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -3364,6 +3559,7 @@ inl_grant_bomber_precision_V = {
 		set_variable = { inl_air_strategic_bomber_night_penalty = -0.6 }
 		set_variable = { inl_strategic_bomb_visibility = -0.4 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -3383,6 +3579,7 @@ inl_grant_navy_engineers_I = {
 		set_variable = { inl_naval_accidents_chance = inl_navy_engineers_naval_accidents_chance }
 		add_to_variable = { inl_naval_accidents_chance = inl_fleets_diligence_naval_accidents_chance }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -3402,6 +3599,7 @@ inl_grant_navy_engineers_II = {
 		set_variable = { inl_naval_accidents_chance = inl_navy_engineers_naval_accidents_chance }
 		add_to_variable = { inl_naval_accidents_chance = inl_fleets_diligence_naval_accidents_chance }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -3421,6 +3619,7 @@ inl_grant_navy_engineers_III = {
 		set_variable = { inl_naval_accidents_chance = inl_navy_engineers_naval_accidents_chance }
 		add_to_variable = { inl_naval_accidents_chance = inl_fleets_diligence_naval_accidents_chance }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -3440,6 +3639,7 @@ inl_grant_navy_engineers_IV = {
 		set_variable = { inl_naval_accidents_chance = inl_navy_engineers_naval_accidents_chance }
 		add_to_variable = { inl_naval_accidents_chance = inl_fleets_diligence_naval_accidents_chance }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -3459,6 +3659,7 @@ inl_grant_navy_engineers_V = {
 		set_variable = { inl_naval_accidents_chance = inl_navy_engineers_naval_accidents_chance }
 		add_to_variable = { inl_naval_accidents_chance = inl_fleets_diligence_naval_accidents_chance }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -3478,6 +3679,7 @@ inl_grant_convoys_practicality_I = {
 		set_variable = { inl_convoy_retreat_speed = inl_convoys_practicality_convoy_retreat_speed }
 		add_to_variable = { inl_convoy_retreat_speed = inl_fleets_diligence_convoy_retreat_speed }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -3497,6 +3699,7 @@ inl_grant_convoys_practicality_II = {
 		set_variable = { inl_convoy_retreat_speed = inl_convoys_practicality_convoy_retreat_speed }
 		add_to_variable = { inl_convoy_retreat_speed = inl_fleets_diligence_convoy_retreat_speed }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -3516,6 +3719,7 @@ inl_grant_convoys_practicality_III = {
 		set_variable = { inl_convoy_retreat_speed = inl_convoys_practicality_convoy_retreat_speed }
 		add_to_variable = { inl_convoy_retreat_speed = inl_fleets_diligence_convoy_retreat_speed }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -3535,6 +3739,7 @@ inl_grant_convoys_practicality_IV = {
 		set_variable = { inl_convoy_retreat_speed = inl_convoys_practicality_convoy_retreat_speed }
 		add_to_variable = { inl_convoy_retreat_speed = inl_fleets_diligence_convoy_retreat_speed }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -3554,6 +3759,7 @@ inl_grant_convoys_practicality_V = {
 		set_variable = { inl_convoy_retreat_speed = inl_convoys_practicality_convoy_retreat_speed }
 		add_to_variable = { inl_convoy_retreat_speed = inl_fleets_diligence_convoy_retreat_speed }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -3571,6 +3777,7 @@ inl_grant_consolidated_fleet_I = {
 		set_variable = { inl_naval_morale_factor = 0.2 }
 		set_variable = { inl_naval_coordination = 0.1 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -3588,6 +3795,7 @@ inl_grant_consolidated_fleet_II = {
 		set_variable = { inl_naval_morale_factor = 0.25 }
 		set_variable = { inl_naval_coordination = 0.15 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -3605,6 +3813,7 @@ inl_grant_consolidated_fleet_III = {
 		set_variable = { inl_naval_morale_factor = 0.3 }
 		set_variable = { inl_naval_coordination = 0.25 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -3622,6 +3831,7 @@ inl_grant_consolidated_fleet_IV = {
 		set_variable = { inl_naval_morale_factor = 0.4 }
 		set_variable = { inl_naval_coordination = 0.3 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -3639,6 +3849,7 @@ inl_grant_consolidated_fleet_V = {
 		set_variable = { inl_naval_morale_factor = 0.5 }
 		set_variable = { inl_naval_coordination = 0.4 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -3658,6 +3869,7 @@ inl_grant_floating_airport_I = {
 		set_variable = { inl_navy_carrier_air_attack_factor = 0.1 }
 		set_variable = { inl_navy_carrier_air_targetting_factor = 0.1 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -3677,6 +3889,7 @@ inl_grant_floating_airport_II = {
 		set_variable = { inl_navy_carrier_air_attack_factor = 0.2 }
 		set_variable = { inl_navy_carrier_air_targetting_factor = 0.2 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -3696,6 +3909,7 @@ inl_grant_floating_airport_III = {
 		set_variable = { inl_navy_carrier_air_attack_factor = 0.3 }
 		set_variable = { inl_navy_carrier_air_targetting_factor = 0.3 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -3715,6 +3929,7 @@ inl_grant_floating_airport_IV = {
 		set_variable = { inl_navy_carrier_air_attack_factor = 0.35 }
 		set_variable = { inl_navy_carrier_air_targetting_factor = 0.45 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -3734,6 +3949,7 @@ inl_grant_floating_airport_V = {
 		set_variable = { inl_navy_carrier_air_attack_factor = 0.4 }
 		set_variable = { inl_navy_carrier_air_targetting_factor = 0.5 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -3752,6 +3968,7 @@ inl_grant_mine_usage_I = {
 		set_variable = { inl_mines_planting_by_air_factor = 0.1 }
 		set_variable = { inl_mines_sweeping_by_air_factor = 0.05 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -3770,6 +3987,7 @@ inl_grant_mine_usage_II = {
 		set_variable = { inl_mines_planting_by_air_factor = 0.2 }
 		set_variable = { inl_mines_sweeping_by_air_factor = 0.10 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -3788,6 +4006,7 @@ inl_grant_mine_usage_III = {
 		set_variable = { inl_mines_planting_by_air_factor = 0.25 }
 		set_variable = { inl_mines_sweeping_by_air_factor = 0.2 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -3806,6 +4025,7 @@ inl_grant_mine_usage_IV = {
 		set_variable = { inl_mines_planting_by_air_factor = 0.4 }
 		set_variable = { inl_mines_sweeping_by_air_factor = 0.3 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -3824,6 +4044,7 @@ inl_grant_mine_usage_V = {
 		set_variable = { inl_mines_planting_by_air_factor = 0.5 }
 		set_variable = { inl_mines_sweeping_by_air_factor = 0.4 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -3846,6 +4067,7 @@ inl_grant_fleets_diligence_I = {
 		set_variable = { inl_convoy_retreat_speed = inl_convoys_practicality_convoy_retreat_speed }
 		add_to_variable = { inl_convoy_retreat_speed = inl_fleets_diligence_convoy_retreat_speed }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -3868,6 +4090,7 @@ inl_grant_fleets_diligence_II = {
 		set_variable = { inl_convoy_retreat_speed = inl_convoys_practicality_convoy_retreat_speed }
 		add_to_variable = { inl_convoy_retreat_speed = inl_fleets_diligence_convoy_retreat_speed }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -3890,6 +4113,7 @@ inl_grant_fleets_diligence_III = {
 		set_variable = { inl_convoy_retreat_speed = inl_convoys_practicality_convoy_retreat_speed }
 		add_to_variable = { inl_convoy_retreat_speed = inl_fleets_diligence_convoy_retreat_speed }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -3912,6 +4136,7 @@ inl_grant_fleets_diligence_IV = {
 		set_variable = { inl_convoy_retreat_speed = inl_convoys_practicality_convoy_retreat_speed }
 		add_to_variable = { inl_convoy_retreat_speed = inl_fleets_diligence_convoy_retreat_speed }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -3934,6 +4159,7 @@ inl_grant_fleets_diligence_V = {
 		set_variable = { inl_convoy_retreat_speed = inl_convoys_practicality_convoy_retreat_speed }
 		add_to_variable = { inl_convoy_retreat_speed = inl_fleets_diligence_convoy_retreat_speed }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -3951,6 +4177,7 @@ inl_grant_promptitude_I = {
 		set_variable = { inl_repair_speed_factor = 0.15 }
 		set_variable = { inl_naval_speed_factor = 0.1 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -3968,6 +4195,7 @@ inl_grant_promptitude_II = {
 		set_variable = { inl_repair_speed_factor = 0.25 }
 		set_variable = { inl_naval_speed_factor = 0.2 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -3985,6 +4213,7 @@ inl_grant_promptitude_III = {
 		set_variable = { inl_repair_speed_factor = 0.35 }
 		set_variable = { inl_naval_speed_factor = 0.3 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -4002,6 +4231,7 @@ inl_grant_promptitude_IV = {
 		set_variable = { inl_repair_speed_factor = 0.45 }
 		set_variable = { inl_naval_speed_factor = 0.4 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -4019,6 +4249,7 @@ inl_grant_promptitude_V = {
 		set_variable = { inl_repair_speed_factor = 0.6 }
 		set_variable = { inl_naval_speed_factor = 0.5 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -4035,6 +4266,7 @@ inl_grant_scrapping_I = {
 		set_variable = { inl_equipment_conversion_speed = 0.2 }
 		set_variable = { inl_production_lack_of_resource_penalty_factor = -0.1 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -4051,6 +4283,7 @@ inl_grant_scrapping_II = {
 		set_variable = { inl_equipment_conversion_speed = 0.4 }
 		set_variable = { inl_production_lack_of_resource_penalty_factor = -0.25 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -4067,6 +4300,7 @@ inl_grant_scrapping_III = {
 		set_variable = { inl_equipment_conversion_speed = 0.6 }
 		set_variable = { inl_production_lack_of_resource_penalty_factor = -0.35 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -4083,6 +4317,7 @@ inl_grant_scrapping_IV = {
 		set_variable = { inl_equipment_conversion_speed = 0.7 }
 		set_variable = { inl_production_lack_of_resource_penalty_factor = -0.45 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -4099,6 +4334,7 @@ inl_grant_scrapping_V = {
 		set_variable = { inl_equipment_conversion_speed = 0.8 }
 		set_variable = { inl_production_lack_of_resource_penalty_factor = -0.6 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -4116,6 +4352,7 @@ inl_grant_industrialist_I = {
 		set_variable = { inl_mio_size_up_requirement = -0.05 }
 		set_variable = { inl_mio_research_bonus = 0.05 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -4133,6 +4370,7 @@ inl_grant_industrialist_II = {
 		set_variable = { inl_mio_size_up_requirement = -0.1 }
 		set_variable = { inl_mio_research_bonus = 0.1 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -4150,6 +4388,7 @@ inl_grant_industrialist_III = {
 		set_variable = { inl_mio_size_up_requirement = -0.15 }
 		set_variable = { inl_mio_research_bonus = 0.15 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -4167,6 +4406,7 @@ inl_grant_industrialist_IV = {
 		set_variable = { inl_mio_size_up_requirement = -0.2 }
 		set_variable = { inl_mio_research_bonus = 0.2 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -4184,6 +4424,7 @@ inl_grant_industrialist_V = {
 		set_variable = { inl_mio_size_up_requirement = -0.25 }
 		set_variable = { inl_mio_research_bonus = 0.25 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -4200,6 +4441,7 @@ inl_grant_visionary_I = {
 		set_variable = { inl_special_project_speed_factor = 0.05 }
 		set_variable = { inl_special_project_facility_supply_consumption_factor = -0.1 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -4216,6 +4458,7 @@ inl_grant_visionary_II = {
 		set_variable = { inl_special_project_speed_factor = 0.1 }
 		set_variable = { inl_special_project_facility_supply_consumption_factor = -0.2 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -4232,6 +4475,7 @@ inl_grant_visionary_III = {
 		set_variable = { inl_special_project_speed_factor = 0.15 }
 		set_variable = { inl_special_project_facility_supply_consumption_factor = -0.3 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -4248,6 +4492,7 @@ inl_grant_visionary_IV = {
 		set_variable = { inl_special_project_speed_factor = 0.2 }
 		set_variable = { inl_special_project_facility_supply_consumption_factor = -0.4 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -4264,6 +4509,7 @@ inl_grant_visionary_V = {
 		set_variable = { inl_special_project_speed_factor = 0.25 }
 		set_variable = { inl_special_project_facility_supply_consumption_factor = -0.5 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -4280,6 +4526,7 @@ inl_grant_railwayman_I = {
 		set_variable = { inl_production_speed_rail_way_factor = 0.1 }
 		set_variable = { inl_production_speed_supply_node_factor = 0.1 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -4296,6 +4543,7 @@ inl_grant_railwayman_II = {
 		set_variable = { inl_production_speed_rail_way_factor = 0.2 }
 		set_variable = { inl_production_speed_supply_node_factor = 0.2 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -4312,6 +4560,7 @@ inl_grant_railwayman_III = {
 		set_variable = { inl_production_speed_rail_way_factor = 0.3 }
 		set_variable = { inl_production_speed_supply_node_factor = 0.3 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -4328,6 +4577,7 @@ inl_grant_railwayman_IV = {
 		set_variable = { inl_production_speed_rail_way_factor = 0.4 }
 		set_variable = { inl_production_speed_supply_node_factor = 0.4 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -4344,6 +4594,7 @@ inl_grant_railwayman_V = {
 		set_variable = { inl_production_speed_rail_way_factor = 0.5 }
 		set_variable = { inl_production_speed_supply_node_factor = 0.5 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 
@@ -4360,6 +4611,7 @@ inl_reset_engineer = {
 		set_variable = { inl_production_speed_buildings_factor = 0 }
 		set_variable = { inl_industry_repair_factor = 0 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 inl_reset_economist = {
@@ -4373,6 +4625,7 @@ inl_reset_economist = {
 		clr_country_flag = inl_economist_V
 		set_variable = { inl_consumer_goods_factor = 0 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 inl_reset_compactness = {
@@ -4386,6 +4639,7 @@ inl_reset_compactness = {
 		clr_country_flag = inl_compactness_V
 		set_variable = { inl_global_building_slots_factor = 0 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 inl_reset_productivity = {
@@ -4400,6 +4654,7 @@ inl_reset_productivity = {
 		set_variable = { inl_industrial_capacity_dockyard = 0 }
 		set_variable = { inl_industrial_capacity_factory = 0 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 inl_reset_oil_magnate = {
@@ -4414,6 +4669,7 @@ inl_reset_oil_magnate = {
 		set_variable = { inl_base_fuel_gain_factor = 0 }
 		set_variable = { inl_max_fuel_factor = 0 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 inl_reset_scientist = {
@@ -4427,6 +4683,7 @@ inl_reset_scientist = {
 		clr_country_flag = inl_scientist_V
 		set_variable = { inl_research_speed_factor = 0 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 inl_reset_endurance = {
@@ -4441,6 +4698,7 @@ inl_reset_endurance = {
 		set_variable = { inl_surrender_limit = 0 }
 		set_variable = { inl_max_surrender_limit_offset = 0 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 inl_reset_persuasiveness = {
@@ -4455,6 +4713,7 @@ inl_reset_persuasiveness = {
 		set_variable = { inl_political_power_factor = 0 }
 		set_variable = { inl_political_power_gain = 0 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 inl_reset_reliability = {
@@ -4468,6 +4727,7 @@ inl_reset_reliability = {
 		clr_country_flag = inl_reliability_V
 		set_variable = { inl_stability_weekly = 0 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 inl_reset_secureness = {
@@ -4481,6 +4741,7 @@ inl_reset_secureness = {
 		clr_country_flag = inl_secureness_V
 		set_variable = { inl_war_support_weekly = 0 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 inl_reset_warmonger = {
@@ -4494,6 +4755,7 @@ inl_reset_warmonger = {
 		clr_country_flag = inl_warmonger_V
 		set_variable = { inl_justify_war_goal_time = 0 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 inl_reset_helper = {
@@ -4509,6 +4771,7 @@ inl_reset_helper = {
 		set_variable = { inl_air_volunteer_cap = 0 }
 		set_variable = { inl_send_volunteer_size = 0 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 inl_reset_fertility = {
@@ -4522,6 +4785,7 @@ inl_reset_fertility = {
 		clr_country_flag = inl_fertility_V
 		set_variable = { inl_monthly_population = 0 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 inl_reset_scavenger = {
@@ -4535,6 +4799,7 @@ inl_reset_scavenger = {
 		clr_country_flag = inl_scavenger_V
 		set_variable = { inl_equipment_capture = 0 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 inl_reset_inventor = {
@@ -4548,6 +4813,7 @@ inl_reset_inventor = {
 		clr_country_flag = inl_inventor_V
 		set_variable = { inl_equipment_upgrade_xp_cost = 0 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 inl_reset_commander = {
@@ -4562,6 +4828,7 @@ inl_reset_commander = {
 		set_variable = { inl_command_power_gain_mult = 0 }
 		set_variable = { inl_max_command_power_mult = 0 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 inl_reset_recruiter = {
@@ -4576,6 +4843,7 @@ inl_reset_recruiter = {
 		set_variable = { inl_conscription = 0 }
 		set_variable = { inl_weekly_manpower = 0 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 inl_reset_puppet_master = {
@@ -4591,6 +4859,7 @@ inl_reset_puppet_master = {
 		set_variable = { inl_subjects_autonomy_gain = 0 }
 		set_variable = { inl_autonomy_gain = 0 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 inl_reset_specialization_focus = {
@@ -4606,6 +4875,7 @@ inl_reset_specialization_focus = {
 		set_variable = { inl_special_forces_out_of_supply_factor = 0 }
 		set_variable = { inl_special_forces_training_time_factor = 0 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 inl_reset_adaptability = {
@@ -4622,6 +4892,7 @@ inl_reset_adaptability = {
 		set_variable = { inl_winter_attrition_factor = 0 }
 		set_variable = { inl_heat_attrition_factor = 0 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 inl_reset_land_air_education = {
@@ -4636,6 +4907,7 @@ inl_reset_land_air_education = {
 		set_variable = { inl_air_superiority_bonus_in_combat = 0 }
 		set_variable = { inl_cas_damage_reduction = 0 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 inl_reset_aggressiveness = {
@@ -4651,6 +4923,7 @@ inl_reset_aggressiveness = {
 		set_variable = { inl_breakthrough_factor = 0 }
 		set_variable = { inl_army_speed_factor = 0 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 inl_reset_defensiveness = {
@@ -4666,6 +4939,7 @@ inl_reset_defensiveness = {
 		set_variable = { inl_dig_in_speed_factor = 0 }
 		set_variable = { inl_max_dig_in_factor = 0 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 inl_reset_homeland_knowledge = {
@@ -4680,6 +4954,7 @@ inl_reset_homeland_knowledge = {
 		set_variable = { inl_army_core_attack_factor = 0 }
 		set_variable = { inl_army_core_defence_factor = 0 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 inl_reset_army_psychology = {
@@ -4695,6 +4970,7 @@ inl_reset_army_psychology = {
 		set_variable = { inl_land_reinforce_rate = 0 }
 		set_variable = { inl_army_org_regain = 0 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 inl_reset_army_trainer = {
@@ -4712,6 +4988,7 @@ inl_reset_army_trainer = {
 		set_variable = { inl_experience_gain_air = 0 }
 		set_variable = { inl_experience_gain_navy = 0 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 inl_reset_anti_separatism = {
@@ -4728,6 +5005,7 @@ inl_reset_anti_separatism = {
 		set_variable = { inl_resistance_growth = 0 }
 		set_variable = { inl_starting_compliance = 0 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 inl_reset_supplier = {
@@ -4743,6 +5021,7 @@ inl_reset_supplier = {
 		set_variable = { inl_supply_node_range = 0 }
 		set_variable = { inl_truck_attrition_factor = 0 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 inl_reset_agents_quantity = {
@@ -4758,6 +5037,7 @@ inl_reset_agents_quantity = {
 		set_variable = { inl_new_operative_slot_bonus = 0 }
 		set_variable = { inl_operative_slot = 0 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 inl_reset_iron_curtain = {
@@ -4773,6 +5053,7 @@ inl_reset_iron_curtain = {
 		set_variable = { inl_civilian_intel_to_others = 0 }
 		set_variable = { inl_navy_intel_to_others = 0 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 inl_reset_cryptography = {
@@ -4787,6 +5068,7 @@ inl_reset_cryptography = {
 		set_variable = { inl_decryption_factor = 0 }
 		set_variable = { inl_encryption_factor = 0 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 inl_reset_counter_agency = {
@@ -4801,6 +5083,7 @@ inl_reset_counter_agency = {
 		set_variable = { inl_enemy_operative_detection_chance_factor = 0 }
 		set_variable = { inl_foreign_subversive_activites = 0 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 inl_reset_agents_training = {
@@ -4817,6 +5100,7 @@ inl_reset_agents_training = {
 		set_variable = { inl_own_operative_detection_chance_factor = 0 }
 		set_variable = { inl_own_operative_harmed_time_factor = 0 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 inl_reset_operations_quality = {
@@ -4831,6 +5115,7 @@ inl_reset_operations_quality = {
 		set_variable = { inl_operation_cost = 0 }
 		set_variable = { inl_operation_outcome = 0 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 inl_reset_quality_mining = {
@@ -4845,6 +5130,7 @@ inl_reset_quality_mining = {
 		set_variable = { inl_local_resources_factor = 0 }
 		set_variable = { inl_min_export = 0 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 inl_reset_amphibious = {
@@ -4862,6 +5148,7 @@ inl_reset_amphibious = {
 		set_variable = { inl_naval_invasion_capacity = 0 }
 		set_variable = { inl_naval_invasion_penalty = 0 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 inl_reset_flying_carefulness = {
@@ -4878,6 +5165,7 @@ inl_reset_flying_carefulness = {
 		set_variable = { inl_air_night_penalty = 0 }
 		set_variable = { inl_air_weather_penalty = 0 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 inl_reset_aviation_alloy = {
@@ -4893,6 +5181,7 @@ inl_reset_aviation_alloy = {
 		set_variable = { inl_air_agility_factor = 0 }
 		set_variable = { inl_air_detection = 0 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 inl_reset_avgas_efficiency = {
@@ -4908,6 +5197,7 @@ inl_reset_avgas_efficiency = {
 		set_variable = { inl_air_maximum_speed_factor = 0 }
 		set_variable = { inl_air_range_factor = 0 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 inl_reset_bomber_precision = {
@@ -4924,6 +5214,7 @@ inl_reset_bomber_precision = {
 		set_variable = { inl_air_strategic_bomber_night_penalty = 0 }
 		set_variable = { inl_strategic_bomb_visibility = 0 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 inl_reset_navy_engineers = {
@@ -4941,6 +5232,7 @@ inl_reset_navy_engineers = {
 		set_variable = { inl_naval_accidents_chance = inl_navy_engineers_naval_accidents_chance }
 		add_to_variable = { inl_naval_accidents_chance = inl_fleets_diligence_naval_accidents_chance }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 inl_reset_convoys_practicality = {
@@ -4958,6 +5250,7 @@ inl_reset_convoys_practicality = {
 		set_variable = { inl_convoy_retreat_speed = inl_convoys_practicality_convoy_retreat_speed }
 		add_to_variable = { inl_convoy_retreat_speed = inl_fleets_diligence_convoy_retreat_speed }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 inl_reset_consolidated_fleet = {
@@ -4973,6 +5266,7 @@ inl_reset_consolidated_fleet = {
 		set_variable = { inl_naval_morale_factor = 0 }
 		set_variable = { inl_naval_coordination = 0 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 inl_reset_floating_airport = {
@@ -4990,6 +5284,7 @@ inl_reset_floating_airport = {
 		set_variable = { inl_navy_carrier_air_attack_factor = 0 }
 		set_variable = { inl_navy_carrier_air_targetting_factor = 0 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 inl_reset_mine_usage = {
@@ -5006,6 +5301,7 @@ inl_reset_mine_usage = {
 		set_variable = { inl_mines_planting_by_air_factor = 0 }
 		set_variable = { inl_mines_sweeping_by_air_factor = 0 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 inl_reset_fleets_diligence = {
@@ -5026,6 +5322,7 @@ inl_reset_fleets_diligence = {
 		set_variable = { inl_convoy_retreat_speed = inl_convoys_practicality_convoy_retreat_speed }
 		add_to_variable = { inl_convoy_retreat_speed = inl_fleets_diligence_convoy_retreat_speed }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 inl_reset_promptitude = {
@@ -5041,6 +5338,7 @@ inl_reset_promptitude = {
 		set_variable = { inl_repair_speed_factor = 0 }
 		set_variable = { inl_naval_speed_factor = 0 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 inl_reset_scrapping = {
@@ -5055,6 +5353,7 @@ inl_reset_scrapping = {
 		set_variable = { inl_equipment_conversion_speed = 0 }
 		set_variable = { inl_production_lack_of_resource_penalty_factor = 0 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 inl_reset_industrialist = {
@@ -5070,6 +5369,7 @@ inl_reset_industrialist = {
 		set_variable = { inl_mio_size_up_requirement = 0 }
 		set_variable = { inl_mio_research_bonus = 0 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 inl_reset_visionary = {
@@ -5084,6 +5384,7 @@ inl_reset_visionary = {
 		set_variable = { inl_special_project_speed_factor = 0 }
 		set_variable = { inl_special_project_facility_supply_consumption_factor = 0 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
 inl_reset_railwayman = {
@@ -5098,5 +5399,6 @@ inl_reset_railwayman = {
 		set_variable = { inl_production_speed_rail_way_factor = 0 }
 		set_variable = { inl_production_speed_supply_node_factor = 0 }
 		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
 	}
 }
