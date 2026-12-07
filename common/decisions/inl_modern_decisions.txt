@@ -119,7 +119,7 @@ inl_institute_category = {
 			NOT = { has_country_flag = inl_railwayman_V }
 		}
 		visible = {
-			OR = { has_country_flag = inl_dept_army has_decision = inl_railways_school }
+			OR = { has_country_flag = inl_dept_country has_decision = inl_railways_school }
 			NOT = { has_country_flag = inl_railwayman_V }
 			has_country_flag = inl_normal
 		}
@@ -282,7 +282,7 @@ inl_institute_category = {
 			NOT = { has_country_flag = inl_railwayman_V }
 		}
 		visible = {
-			OR = { has_country_flag = inl_dept_army has_decision = inl_railways_school_easy }
+			OR = { has_country_flag = inl_dept_country has_decision = inl_railways_school_easy }
 			NOT = { has_country_flag = inl_railwayman_V }
 			has_country_flag = inl_easy
 		}
@@ -445,7 +445,7 @@ inl_institute_category = {
 			NOT = { has_country_flag = inl_railwayman_V }
 		}
 		visible = {
-			OR = { has_country_flag = inl_dept_army has_decision = inl_railways_school_realistic }
+			OR = { has_country_flag = inl_dept_country has_decision = inl_railways_school_realistic }
 			NOT = { has_country_flag = inl_railwayman_V }
 			has_country_flag = inl_realistic
 		}
@@ -601,7 +601,7 @@ inl_institute_category = {
 			NOT = { has_country_flag = inl_railwayman_V }
 		}
 		visible = {
-			OR = { has_country_flag = inl_dept_army has_decision = inl_railways_school_cheats }
+			OR = { has_country_flag = inl_dept_country has_decision = inl_railways_school_cheats }
 			NOT = { has_country_flag = inl_railwayman_V }
 			has_country_flag = inl_cheats
 		}
@@ -754,7 +754,7 @@ inl_institute_category = {
 			NOT = { has_country_flag = inl_railwayman_V }
 		}
 		visible = {
-			OR = { has_country_flag = inl_dept_army has_decision = inl_railways_school_cheats_max }
+			OR = { has_country_flag = inl_dept_country has_decision = inl_railways_school_cheats_max }
 			NOT = { has_country_flag = inl_railwayman_V }
 			has_country_flag = inl_cheats_max
 		}

@@ -4,6 +4,8 @@
 
 - **School Of Economy** now has 5 levels instead of 2. The consumer goods
   bonus grows in even steps: -4%, -8%, -12%, -16%, -20% (was -5% and -10%).
+- Three schools moved to a department that fits them better: **Endurance** (Country to
+  Warfare), **Anti-Separatism** (Army to Warfare) and **Railways** (Army to Country).
 - The school is called Economist everywhere in the files (it was `ecologist`).
   Saves from v2.6 or earlier are not supported. Their old Economy bonus can stay
   active without a level, can't be unlearned, and a school being studied can get
@@ -27,7 +29,7 @@ Three new schools, each with 5 levels:
   a bigger research bonus (+5% to +25%). Needs *Arms Against Tyranny*.
 - **School Of Grand Projects** (Country). Special projects finish faster (+5% to +25%)
   and their facilities use less supply (-10% to -50%). Needs *Götterdämmerung*.
-- **School Of Railways** (Army). Railways and supply hubs are built faster
+- **School Of Railways** (Country, was Army before v2.7). Railways and supply hubs are built faster
   (+10% to +50% each).
 
 A school whose DLC you don't own is hidden. Also fixed the Scrapping IV tooltip,
