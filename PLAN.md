@@ -43,6 +43,8 @@
 
 ## Later
 
+Each item below has a GitHub issue: #2 more schools, #3 raise levels, #4 on_actions timing, #5 overhaul compatibility, #6 custom icon.
+
 - **More new schools.** Ideas not built yet: Factory Management, Doctrine, Submarine
   Warfare, Aces, Licensing, Faction Leadership, Statecraft, Nuclear Research, World Trade,
   Diplomacy, Fortification, Field Command. (Raiding dropped: almost no raid modifiers exist.)
