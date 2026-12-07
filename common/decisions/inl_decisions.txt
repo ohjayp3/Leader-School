@@ -763,8 +763,8 @@ ROOT = {
 		days_remove = 50
 #days80
 		modifier = {
-			surrender_limit=-1
-			max_surrender_limit_offset=-0.40
+			surrender_limit=-0.5
+			max_surrender_limit_offset=-0.2
 			political_power_gain=-0.2
 	
 		}
@@ -1934,8 +1934,8 @@ ROOT = {
 		days_remove = 20
 #days80
 		modifier = {
-			surrender_limit=-1
-			max_surrender_limit_offset=-0.40
+			surrender_limit=-0.5
+			max_surrender_limit_offset=-0.2
 			political_power_gain=-0.2
 	
 		}
@@ -3106,8 +3106,8 @@ ROOT = {
 		days_remove = 60
 #days80
 		modifier = {
-			surrender_limit=-1
-			max_surrender_limit_offset=-0.40
+			surrender_limit=-0.5
+			max_surrender_limit_offset=-0.2
 			political_power_gain=-0.2
 	
 		}
