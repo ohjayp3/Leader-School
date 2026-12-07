@@ -44,6 +44,9 @@
 - Economist (formerly Ecologist) raised from 2 to 5 levels in v2.7: consumer goods
   -4/-8/-12/-16/-20% (was -5/-10%). Renamed `ecologist` to `economist` and
   `ecology_school` to `economy_school` in all files and text keys.
+- Department check (2026-12-07): all 54 schools compared with their department. Endurance
+  and Anti-Separatism moved to Warfare, Railways to Country. Borderline ones left alone:
+  Army Trainer, Land-Air Education, Amphibious, Scrapping, Puppet Master.
 
 ## Later
 

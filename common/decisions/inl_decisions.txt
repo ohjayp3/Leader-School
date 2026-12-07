@@ -750,7 +750,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_endurance_training }
+			OR = { has_country_flag = inl_dept_warfare has_decision = inl_endurance_training }
 			NOT = {has_country_flag = inl_endurance_V}
 			has_country_flag=inl_normal
 		}
@@ -1921,7 +1921,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_endurance_training_easy }
+			OR = { has_country_flag = inl_dept_warfare has_decision = inl_endurance_training_easy }
 			NOT = {has_country_flag = inl_endurance_V}
 			has_country_flag = inl_easy
 		}
@@ -3093,7 +3093,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_endurance_training_realistic }
+			OR = { has_country_flag = inl_dept_warfare has_decision = inl_endurance_training_realistic }
 			NOT = {has_country_flag = inl_endurance_V}
 			has_country_flag = inl_realistic
 		}
@@ -4229,7 +4229,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_endurance_training_cheats }
+			OR = { has_country_flag = inl_dept_warfare has_decision = inl_endurance_training_cheats }
 			NOT = {has_country_flag = inl_endurance_V}
 			has_country_flag = inl_cheats
 		}
@@ -5349,7 +5349,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_endurance_training_cheats_max }
+			OR = { has_country_flag = inl_dept_warfare has_decision = inl_endurance_training_cheats_max }
 			NOT = {has_country_flag = inl_endurance_V}
 			has_country_flag = inl_cheats_max
 		}
@@ -8491,7 +8491,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_army has_decision = inl_anti_separatism_school }
+			OR = { has_country_flag = inl_dept_warfare has_decision = inl_anti_separatism_school }
 			NOT = {has_country_flag = inl_anti_separatism_V}
 			has_country_flag=inl_normal
 		}
@@ -9375,7 +9375,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_army has_decision = inl_anti_separatism_school_easy }
+			OR = { has_country_flag = inl_dept_warfare has_decision = inl_anti_separatism_school_easy }
 			NOT = {has_country_flag = inl_anti_separatism_V}
 			has_country_flag=inl_easy
 		}
@@ -10258,7 +10258,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_army has_decision = inl_anti_separatism_school_realistic }
+			OR = { has_country_flag = inl_dept_warfare has_decision = inl_anti_separatism_school_realistic }
 			NOT = {has_country_flag = inl_anti_separatism_V}
 			has_country_flag=inl_realistic
 		}
@@ -11125,7 +11125,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_army has_decision = inl_anti_separatism_school_cheats }
+			OR = { has_country_flag = inl_dept_warfare has_decision = inl_anti_separatism_school_cheats }
 			NOT = {has_country_flag = inl_anti_separatism_V}
 			has_country_flag=inl_cheats
 		}
@@ -11971,7 +11971,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_army has_decision = inl_anti_separatism_school_cheats_max }
+			OR = { has_country_flag = inl_dept_warfare has_decision = inl_anti_separatism_school_cheats_max }
 			NOT = {has_country_flag = inl_anti_separatism_V}
 			has_country_flag=inl_cheats_max
 		}
