@@ -5,7 +5,9 @@
 - **School Of Economy** now has 5 levels instead of 2. The consumer goods
   bonus grows in even steps: -4%, -8%, -12%, -16%, -20% (was -5% and -10%).
 - The school is called Economist everywhere in the files (it was `ecologist`).
-  Saves made with v2.6 or earlier will not carry the old Economy levels. Start a new game.
+  Saves from v2.6 or earlier are not supported. Their old Economy bonus can stay
+  active without a level, can't be unlearned, and a school being studied can get
+  stuck. Start a new game.
 
 ## From v2.6
 
