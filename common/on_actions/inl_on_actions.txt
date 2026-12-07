@@ -7,6 +7,7 @@ on_actions = {
 					is_ai = no
 				}
 				inl_init_institute = yes
+				inl_bundle_recalc = yes
 			}
 			every_possible_country = {
 				limit = {
