@@ -47,7 +47,7 @@
 - Department check (2026-12-07): all 51 schools compared with their department. Endurance
   and Anti-Separatism moved to Warfare, Railways to Country. Borderline ones left alone:
   Army Trainer, Land-Air Education, Amphibious, Scrapping, Puppet Master.
-- **My usual schools** (built on a branch, not released, needs an in-game test, issue #12): one
+- **My usual schools** (v2.8, needs an in-game test, issue #12): one
   decision in the tab, in no department, that takes 14 schools to set levels: Compactness,
   Economist, Engineer, Hoarding Resources, Industrialist, Oil Magnate, Railwayman, Scientist,
   Visionary, Amphibious at V; Persuasiveness and Recruiter at II; Secureness and Reliability at I.
