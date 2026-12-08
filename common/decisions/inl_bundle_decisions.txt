@@ -29,7 +29,20 @@ inl_institute_category = {
 			base = 0
 		}
 		complete_effect = {
-			set_country_flag = inl_educating
+			# Cheats modes: apply every school right now, don't wait for the timer
+			if = {
+				limit = {
+					OR = {
+						has_country_flag = inl_cheats
+						has_country_flag = inl_cheats_max
+					}
+				}
+				inl_bundle_grant = yes
+				inl_bundle_recalc = yes
+			}
+			else = {
+				set_country_flag = inl_educating
+			}
 		}
 		remove_effect = {
 			clr_country_flag = inl_educating

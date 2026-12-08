@@ -1,6 +1,12 @@
-**Institute of National Leadership** v2.8 for Hearts of Iron IV 1.20.
+**Institute of National Leadership** v2.8.1 for Hearts of Iron IV 1.20.
 
-## What's new in v2.8
+## What's new in v2.8.1
+
+- **My usual schools** now applies every school at once in the Cheats and Cheats max modes.
+  It no longer waits for a timer. This is untested in game.
+- Nothing else changed from v2.8.
+
+## From v2.8
 
 - New **My usual schools** button in the decision tab (in no department). One click takes
   14 schools to set levels: Compactness, Economist, Engineer, Hoarding Resources,
