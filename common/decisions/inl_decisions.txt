@@ -3,6 +3,7 @@ inl_institute_category = {
 	#Country Upgrades
 #NORMAL
 	inl_science_school  = {
+		priority = 32
 		icon = GFX_inl_decision_icon_default
 
 		allowed = {			
@@ -14,7 +15,7 @@ inl_institute_category = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_science_school }
+			OR = { has_country_flag = inl_dept_research has_decision = inl_science_school }
 			NOT = { has_country_flag = inl_scientist_V }
 			has_country_flag=inl_normal
 		}
@@ -89,6 +90,7 @@ ROOT = {
 		}
 	}
 	inl_industrial_school  = {
+		priority = 51
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -101,7 +103,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_industrial_school }
+			OR = { has_country_flag = inl_dept_industry has_decision = inl_industrial_school }
 			NOT = {has_country_flag = inl_productivity_V}
 			has_country_flag=inl_normal
 		}
@@ -164,6 +166,7 @@ ROOT = {
 		}
 	}
 	inl_engineer_school  = {
+		priority = 68
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -176,7 +179,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_engineer_school }
+			OR = { has_country_flag = inl_dept_industry has_decision = inl_engineer_school }
 			NOT = {has_country_flag = inl_engineer_V}
 			has_country_flag=inl_normal
 		}
@@ -244,6 +247,7 @@ ROOT = {
 		}
 	}
 	inl_train_persuasiveness  = {
+		priority = 39
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -256,7 +260,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_train_persuasiveness }
+			OR = { has_country_flag = inl_dept_government has_decision = inl_train_persuasiveness }
 			NOT = {has_country_flag = inl_persuasiveness_V}
 			has_country_flag=inl_normal
 		}
@@ -329,6 +333,7 @@ ROOT = {
 		}
 	}
 	inl_economy_school  = {
+		priority = 67
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -341,7 +346,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_economy_school }
+			OR = { has_country_flag = inl_dept_industry has_decision = inl_economy_school }
 			NOT = { has_country_flag = inl_economist_V }
 			has_country_flag=inl_normal
 		}
@@ -406,6 +411,7 @@ ROOT = {
 		}
 	}
 	inl_read_about_reliability  = {
+		priority = 37
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -418,7 +424,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_read_about_reliability }
+			OR = { has_country_flag = inl_dept_government has_decision = inl_read_about_reliability }
 			NOT = {has_country_flag = inl_reliability_V}
 			has_country_flag=inl_normal
 		}
@@ -482,6 +488,7 @@ ROOT = {
 	}
 	
 	inl_scrapper_school  = {
+		priority = 34
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -494,7 +501,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_scrapper_school }
+			OR = { has_country_flag = inl_dept_industry has_decision = inl_scrapper_school }
 			NOT = {has_country_flag = inl_scrapping_V}
 			has_country_flag=inl_normal
 		}
@@ -557,6 +564,7 @@ ROOT = {
 
 	
 	inl_secureness_school  = {
+		priority = 45
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -569,7 +577,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_secureness_school }
+			OR = { has_country_flag = inl_dept_government has_decision = inl_secureness_school }
 			NOT = {has_country_flag = inl_secureness_V}
 			has_country_flag=inl_normal
 		}
@@ -632,6 +640,7 @@ ROOT = {
 		}
 	}
 	inl_resources_school = {
+		priority = 33
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -644,7 +653,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_resources_school }
+			OR = { has_country_flag = inl_dept_industry has_decision = inl_resources_school }
 			NOT = {has_country_flag = inl_quality_mining_V}
 			has_country_flag=inl_normal
 		}
@@ -740,6 +749,7 @@ ROOT = {
 		}
 	}
 	inl_endurance_training = {
+		priority = 46
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -752,7 +762,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_warfare has_decision = inl_endurance_training }
+			OR = { has_country_flag = inl_dept_government has_decision = inl_endurance_training }
 			NOT = {has_country_flag = inl_endurance_V}
 			has_country_flag=inl_normal
 		}
@@ -826,6 +836,7 @@ ROOT = {
 		}
 	}
 	inl_fertility_school  = {
+		priority = 38
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -838,7 +849,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_fertility_school }
+			OR = { has_country_flag = inl_dept_government has_decision = inl_fertility_school }
 			NOT = {has_country_flag = inl_fertility_V}
 			has_country_flag=inl_normal
 		}
@@ -912,6 +923,7 @@ ROOT = {
 		}
 	}
 	inl_puppet_master_school  = {
+		priority = 36
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -924,7 +936,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_puppet_master_school }
+			OR = { has_country_flag = inl_dept_government has_decision = inl_puppet_master_school }
 			NOT = {has_country_flag = inl_puppet_master_V}
 			has_country_flag=inl_normal
 		}
@@ -994,6 +1006,7 @@ ROOT = {
 		}
 	}
 	inl_play_tetris  = {
+		priority = 23
 
 		
 		icon = GFX_inl_decision_icon_default
@@ -1007,7 +1020,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_play_tetris }
+			OR = { has_country_flag = inl_dept_industry has_decision = inl_play_tetris }
 			NOT = {has_country_flag = inl_compactness_V}
 			has_country_flag=inl_normal
 		}
@@ -1083,6 +1096,7 @@ ROOT = {
 		}
 	}
 	inl_oil_tycoon_school  = {
+		priority = 55
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -1095,7 +1109,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_oil_tycoon_school }
+			OR = { has_country_flag = inl_dept_industry has_decision = inl_oil_tycoon_school }
 			NOT = {has_country_flag = inl_oil_magnate_V}
 			has_country_flag=inl_normal
 		}
@@ -1174,6 +1188,7 @@ ROOT = {
 ####
 #EASY
 	inl_science_school_easy = {
+		priority = 32
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -1186,7 +1201,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_science_school_easy }
+			OR = { has_country_flag = inl_dept_research has_decision = inl_science_school_easy }
 			NOT = { has_country_flag = inl_scientist_V }
 			has_country_flag = inl_easy
 		}
@@ -1261,6 +1276,7 @@ ROOT = {
 		}
 	}
 	inl_industrial_school_easy  = {
+		priority = 51
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -1273,7 +1289,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_industrial_school_easy }
+			OR = { has_country_flag = inl_dept_industry has_decision = inl_industrial_school_easy }
 			NOT = {has_country_flag = inl_productivity_V}
 			has_country_flag = inl_easy
 		}
@@ -1336,6 +1352,7 @@ ROOT = {
 		}
 	}
 	inl_engineer_school_easy  = {
+		priority = 68
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -1348,7 +1365,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_engineer_school_easy }
+			OR = { has_country_flag = inl_dept_industry has_decision = inl_engineer_school_easy }
 			NOT = {has_country_flag = inl_engineer_V}
 			has_country_flag = inl_easy
 		}
@@ -1416,6 +1433,7 @@ ROOT = {
 		}
 	}
 	inl_train_persuasiveness_easy  = {
+		priority = 39
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -1428,7 +1446,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_train_persuasiveness_easy }
+			OR = { has_country_flag = inl_dept_government has_decision = inl_train_persuasiveness_easy }
 			NOT = {has_country_flag = inl_persuasiveness_V}
 			has_country_flag = inl_easy
 		}
@@ -1501,6 +1519,7 @@ ROOT = {
 		}
 	}
 	inl_economy_school_easy  = {
+		priority = 67
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -1513,7 +1532,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_economy_school_easy }
+			OR = { has_country_flag = inl_dept_industry has_decision = inl_economy_school_easy }
 			NOT = { has_country_flag = inl_economist_V }
 			has_country_flag = inl_easy
 		}
@@ -1578,6 +1597,7 @@ ROOT = {
 		}
 	}
 	inl_read_about_reliability_easy  = {
+		priority = 37
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -1590,7 +1610,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_read_about_reliability_easy }
+			OR = { has_country_flag = inl_dept_government has_decision = inl_read_about_reliability_easy }
 			NOT = {has_country_flag = inl_reliability_V}
 			has_country_flag = inl_easy
 		}
@@ -1654,6 +1674,7 @@ ROOT = {
 	}
 	
 	inl_scrapper_school_easy  = {
+		priority = 34
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -1666,7 +1687,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_scrapper_school_easy }
+			OR = { has_country_flag = inl_dept_industry has_decision = inl_scrapper_school_easy }
 			NOT = {has_country_flag = inl_scrapping_V}
 			has_country_flag=inl_easy
 		}
@@ -1729,6 +1750,7 @@ ROOT = {
 	
 	
 	inl_secureness_school_easy  = {
+		priority = 45
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -1741,7 +1763,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_secureness_school_easy }
+			OR = { has_country_flag = inl_dept_government has_decision = inl_secureness_school_easy }
 			NOT = {has_country_flag = inl_secureness_V}
 			has_country_flag = inl_easy
 		}
@@ -1805,6 +1827,7 @@ ROOT = {
 	}
 	
 	inl_resources_school_easy = {
+		priority = 33
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -1817,7 +1840,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_resources_school_easy }
+			OR = { has_country_flag = inl_dept_industry has_decision = inl_resources_school_easy }
 			NOT = {has_country_flag = inl_quality_mining_V}
 			has_country_flag=inl_easy
 		}
@@ -1913,6 +1936,7 @@ ROOT = {
 		}
 	}
 	inl_endurance_training_easy = {
+		priority = 46
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -1925,7 +1949,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_warfare has_decision = inl_endurance_training_easy }
+			OR = { has_country_flag = inl_dept_government has_decision = inl_endurance_training_easy }
 			NOT = {has_country_flag = inl_endurance_V}
 			has_country_flag = inl_easy
 		}
@@ -1999,6 +2023,7 @@ ROOT = {
 		}
 	}
 	inl_fertility_school_easy  = {
+		priority = 38
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -2011,7 +2036,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_fertility_school_easy }
+			OR = { has_country_flag = inl_dept_government has_decision = inl_fertility_school_easy }
 			NOT = {has_country_flag = inl_fertility_V}
 			has_country_flag = inl_easy
 		}
@@ -2085,6 +2110,7 @@ ROOT = {
 		}
 	}
 	inl_puppet_master_school_easy  = {
+		priority = 36
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -2097,7 +2123,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_puppet_master_school_easy }
+			OR = { has_country_flag = inl_dept_government has_decision = inl_puppet_master_school_easy }
 			NOT = {has_country_flag = inl_puppet_master_V}
 			has_country_flag = inl_easy
 		}
@@ -2167,6 +2193,7 @@ ROOT = {
 		}
 	}
 	inl_play_tetris_easy  = {
+		priority = 23
 
 		
 		icon = GFX_inl_decision_icon_default
@@ -2180,7 +2207,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_play_tetris_easy }
+			OR = { has_country_flag = inl_dept_industry has_decision = inl_play_tetris_easy }
 			NOT = {has_country_flag = inl_compactness_V}
 			has_country_flag = inl_easy
 		}
@@ -2256,6 +2283,7 @@ ROOT = {
 		}
 	}
 	inl_oil_tycoon_school_easy  = {
+		priority = 55
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -2268,7 +2296,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_oil_tycoon_school_easy }
+			OR = { has_country_flag = inl_dept_industry has_decision = inl_oil_tycoon_school_easy }
 			NOT = {has_country_flag = inl_oil_magnate_V}
 			has_country_flag = inl_easy
 		}
@@ -2348,6 +2376,7 @@ ROOT = {
 ####
 #REALISTIC
 	inl_science_school_realistic  = {
+		priority = 32
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -2360,7 +2389,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_science_school_realistic }
+			OR = { has_country_flag = inl_dept_research has_decision = inl_science_school_realistic }
 			NOT = { has_country_flag = inl_scientist_V }
 			has_country_flag = inl_realistic
 		}
@@ -2435,6 +2464,7 @@ ROOT = {
 		}
 	}
 	inl_industrial_school_realistic  = {
+		priority = 51
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -2447,7 +2477,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_industrial_school_realistic }
+			OR = { has_country_flag = inl_dept_industry has_decision = inl_industrial_school_realistic }
 			NOT = {has_country_flag = inl_productivity_V}
 			has_country_flag = inl_realistic
 		}
@@ -2510,6 +2540,7 @@ ROOT = {
 		}
 	}
 	inl_engineer_school_realistic  = {
+		priority = 68
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -2522,7 +2553,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_engineer_school_realistic }
+			OR = { has_country_flag = inl_dept_industry has_decision = inl_engineer_school_realistic }
 			NOT = {has_country_flag = inl_engineer_V}
 			has_country_flag = inl_realistic
 		}
@@ -2590,6 +2621,7 @@ ROOT = {
 		}
 	}
 	inl_train_persuasiveness_realistic  = {
+		priority = 39
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -2602,7 +2634,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_train_persuasiveness_realistic }
+			OR = { has_country_flag = inl_dept_government has_decision = inl_train_persuasiveness_realistic }
 			NOT = {has_country_flag = inl_persuasiveness_V}
 			has_country_flag = inl_realistic
 		}
@@ -2675,6 +2707,7 @@ ROOT = {
 		}
 	}
 	inl_economy_school_realistic  = {
+		priority = 67
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -2687,7 +2720,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_economy_school_realistic }
+			OR = { has_country_flag = inl_dept_industry has_decision = inl_economy_school_realistic }
 			NOT = { has_country_flag = inl_economist_V }
 			has_country_flag = inl_realistic
 		}
@@ -2752,6 +2785,7 @@ ROOT = {
 		}
 	}
 	inl_read_about_reliability_realistic  = {
+		priority = 37
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -2764,7 +2798,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_read_about_reliability_realistic }
+			OR = { has_country_flag = inl_dept_government has_decision = inl_read_about_reliability_realistic }
 			NOT = {has_country_flag = inl_reliability_V}
 			has_country_flag = inl_realistic
 		}
@@ -2828,6 +2862,7 @@ ROOT = {
 	}
 	
 	inl_scrapper_school_realistic  = {
+		priority = 34
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -2840,7 +2875,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_scrapper_school_realistic }
+			OR = { has_country_flag = inl_dept_industry has_decision = inl_scrapper_school_realistic }
 			NOT = {has_country_flag = inl_scrapping_V}
 			has_country_flag=inl_realistic
 		}
@@ -2902,6 +2937,7 @@ ROOT = {
 	}
 	
 	inl_secureness_school_realistic  = {
+		priority = 45
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -2914,7 +2950,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_secureness_school_realistic }
+			OR = { has_country_flag = inl_dept_government has_decision = inl_secureness_school_realistic }
 			NOT = {has_country_flag = inl_secureness_V}
 			has_country_flag = inl_realistic
 		}
@@ -2979,6 +3015,7 @@ ROOT = {
 	
 	
 	inl_resources_school_realistic = {
+		priority = 33
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -2991,7 +3028,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_resources_school_realistic }
+			OR = { has_country_flag = inl_dept_industry has_decision = inl_resources_school_realistic }
 			NOT = {has_country_flag = inl_quality_mining_V}
 			has_country_flag=inl_realistic
 		}
@@ -3087,6 +3124,7 @@ ROOT = {
 		}
 	}
 	inl_endurance_training_realistic = {
+		priority = 46
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -3099,7 +3137,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_warfare has_decision = inl_endurance_training_realistic }
+			OR = { has_country_flag = inl_dept_government has_decision = inl_endurance_training_realistic }
 			NOT = {has_country_flag = inl_endurance_V}
 			has_country_flag = inl_realistic
 		}
@@ -3173,6 +3211,7 @@ ROOT = {
 		}
 	}
 	inl_fertility_school_realistic  = {
+		priority = 38
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -3185,7 +3224,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_fertility_school_realistic }
+			OR = { has_country_flag = inl_dept_government has_decision = inl_fertility_school_realistic }
 			NOT = {has_country_flag = inl_fertility_V}
 			has_country_flag = inl_realistic
 		}
@@ -3259,6 +3298,7 @@ ROOT = {
 		}
 	}
 	inl_puppet_master_school_realistic  = {
+		priority = 36
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -3271,7 +3311,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_puppet_master_school_realistic }
+			OR = { has_country_flag = inl_dept_government has_decision = inl_puppet_master_school_realistic }
 			NOT = {has_country_flag = inl_puppet_master_V}
 			has_country_flag = inl_realistic
 		}
@@ -3341,6 +3381,7 @@ ROOT = {
 		}
 	}
 	inl_play_tetris_realistic  = {
+		priority = 23
 
 		
 		icon = GFX_inl_decision_icon_default
@@ -3354,7 +3395,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_play_tetris_realistic }
+			OR = { has_country_flag = inl_dept_industry has_decision = inl_play_tetris_realistic }
 			NOT = {has_country_flag = inl_compactness_V}
 			has_country_flag = inl_realistic
 		}
@@ -3430,6 +3471,7 @@ ROOT = {
 		}
 	}
 	inl_oil_tycoon_school_realistic  = {
+		priority = 55
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -3442,7 +3484,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_oil_tycoon_school_realistic }
+			OR = { has_country_flag = inl_dept_industry has_decision = inl_oil_tycoon_school_realistic }
 			NOT = {has_country_flag = inl_oil_magnate_V}
 			has_country_flag = inl_realistic
 		}
@@ -3521,6 +3563,7 @@ ROOT = {
 ###
 #CHEATS
 	inl_science_school_cheats  = {
+		priority = 32
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -3532,7 +3575,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_science_school_cheats }
+			OR = { has_country_flag = inl_dept_research has_decision = inl_science_school_cheats }
 			NOT = { has_country_flag = inl_scientist_V }
 			has_country_flag = inl_cheats
 		}
@@ -3603,6 +3646,7 @@ ROOT = {
 		}
 	}
 	inl_industrial_school_cheats  = {
+		priority = 51
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -3614,7 +3658,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_industrial_school_cheats }
+			OR = { has_country_flag = inl_dept_industry has_decision = inl_industrial_school_cheats }
 			NOT = {has_country_flag = inl_productivity_V}
 			has_country_flag = inl_cheats
 		}
@@ -3673,6 +3717,7 @@ ROOT = {
 		}
 	}
 	inl_engineer_school_cheats  = {
+		priority = 68
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -3684,7 +3729,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_engineer_school_cheats }
+			OR = { has_country_flag = inl_dept_industry has_decision = inl_engineer_school_cheats }
 			NOT = {has_country_flag = inl_engineer_V}
 			has_country_flag = inl_cheats
 		}
@@ -3748,6 +3793,7 @@ ROOT = {
 		}
 	}
 	inl_train_persuasiveness_cheats  = {
+		priority = 39
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -3759,7 +3805,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_train_persuasiveness_cheats }
+			OR = { has_country_flag = inl_dept_government has_decision = inl_train_persuasiveness_cheats }
 			NOT = {has_country_flag = inl_persuasiveness_V}
 			has_country_flag = inl_cheats
 		}
@@ -3829,6 +3875,7 @@ ROOT = {
 		}
 	}
 	inl_economy_school_cheats  = {
+		priority = 67
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -3840,7 +3887,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_economy_school_cheats }
+			OR = { has_country_flag = inl_dept_industry has_decision = inl_economy_school_cheats }
 			NOT = { has_country_flag = inl_economist_V }
 			has_country_flag = inl_cheats
 		}
@@ -3902,6 +3949,7 @@ ROOT = {
 		}
 	}
 	inl_read_about_reliability_cheats  = {
+		priority = 37
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -3913,7 +3961,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_read_about_reliability_cheats }
+			OR = { has_country_flag = inl_dept_government has_decision = inl_read_about_reliability_cheats }
 			NOT = {has_country_flag = inl_reliability_V}
 			has_country_flag = inl_cheats
 		}
@@ -3974,6 +4022,7 @@ ROOT = {
 	}
 	
 	inl_scrapper_school_cheats  = {
+		priority = 34
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -3985,7 +4034,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_scrapper_school_cheats }
+			OR = { has_country_flag = inl_dept_industry has_decision = inl_scrapper_school_cheats }
 			NOT = {has_country_flag = inl_scrapping_V}
 			has_country_flag=inl_cheats
 		}
@@ -4047,6 +4096,7 @@ ROOT = {
 	
 	
 	inl_secureness_school_cheats  = {
+		priority = 45
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -4058,7 +4108,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_secureness_school_cheats }
+			OR = { has_country_flag = inl_dept_government has_decision = inl_secureness_school_cheats }
 			NOT = {has_country_flag = inl_secureness_V}
 			has_country_flag = inl_cheats
 		}
@@ -4120,6 +4170,7 @@ ROOT = {
 	
 	
 	inl_resources_school_cheats = {
+		priority = 33
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -4131,7 +4182,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_resources_school_cheats }
+			OR = { has_country_flag = inl_dept_industry has_decision = inl_resources_school_cheats }
 			NOT = {has_country_flag = inl_quality_mining_V}
 			has_country_flag=inl_cheats
 		}
@@ -4225,6 +4276,7 @@ ROOT = {
 		}
 	}	
 	inl_endurance_training_cheats = {
+		priority = 46
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -4236,7 +4288,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_warfare has_decision = inl_endurance_training_cheats }
+			OR = { has_country_flag = inl_dept_government has_decision = inl_endurance_training_cheats }
 			NOT = {has_country_flag = inl_endurance_V}
 			has_country_flag = inl_cheats
 		}
@@ -4306,6 +4358,7 @@ ROOT = {
 		}
 	}
 	inl_fertility_school_cheats  = {
+		priority = 38
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -4317,7 +4370,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_fertility_school_cheats }
+			OR = { has_country_flag = inl_dept_government has_decision = inl_fertility_school_cheats }
 			NOT = {has_country_flag = inl_fertility_V}
 			has_country_flag = inl_cheats
 		}
@@ -4387,6 +4440,7 @@ ROOT = {
 		}
 	}
 	inl_puppet_master_school_cheats  = {
+		priority = 36
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -4398,7 +4452,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_puppet_master_school_cheats }
+			OR = { has_country_flag = inl_dept_government has_decision = inl_puppet_master_school_cheats }
 			NOT = {has_country_flag = inl_puppet_master_V}
 			has_country_flag = inl_cheats
 		}
@@ -4465,6 +4519,7 @@ ROOT = {
 		}
 	}
 	inl_play_tetris_cheats  = {
+		priority = 23
 
 		
 		icon = GFX_inl_decision_icon_default
@@ -4477,7 +4532,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_play_tetris_cheats }
+			OR = { has_country_flag = inl_dept_industry has_decision = inl_play_tetris_cheats }
 			NOT = {has_country_flag = inl_compactness_V}
 			has_country_flag = inl_cheats
 		}
@@ -4549,6 +4604,7 @@ ROOT = {
 		}
 	}
 	inl_oil_tycoon_school_cheats  = {
+		priority = 55
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -4560,7 +4616,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_oil_tycoon_school_cheats }
+			OR = { has_country_flag = inl_dept_industry has_decision = inl_oil_tycoon_school_cheats }
 			NOT = {has_country_flag = inl_oil_magnate_V}
 			has_country_flag = inl_cheats
 		}
@@ -4635,6 +4691,7 @@ ROOT = {
 #CHEATS_MAX
 
 	inl_science_school_cheats_max  = {
+		priority = 32
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -4646,7 +4703,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_science_school_cheats_max }
+			OR = { has_country_flag = inl_dept_research has_decision = inl_science_school_cheats_max }
 			NOT = { has_country_flag = inl_scientist_V }
 			has_country_flag = inl_cheats_max
 		}
@@ -4718,6 +4775,7 @@ ROOT = {
 		}
 	}
 	inl_industrial_school_cheats_max  = {
+		priority = 51
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -4729,7 +4787,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_industrial_school_cheats_max }
+			OR = { has_country_flag = inl_dept_industry has_decision = inl_industrial_school_cheats_max }
 			NOT = {has_country_flag = inl_productivity_V}
 			has_country_flag = inl_cheats_max
 		}
@@ -4789,6 +4847,7 @@ ROOT = {
 		}
 	}
 	inl_engineer_school_cheats_max  = {
+		priority = 68
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -4800,7 +4859,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_engineer_school_cheats_max }
+			OR = { has_country_flag = inl_dept_industry has_decision = inl_engineer_school_cheats_max }
 			NOT = {has_country_flag = inl_engineer_V}
 			has_country_flag = inl_cheats_max
 		}
@@ -4865,6 +4924,7 @@ ROOT = {
 		}
 	}
 	inl_train_persuasiveness_cheats_max  = {
+		priority = 39
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -4876,7 +4936,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_train_persuasiveness_cheats_max }
+			OR = { has_country_flag = inl_dept_government has_decision = inl_train_persuasiveness_cheats_max }
 			NOT = {has_country_flag = inl_persuasiveness_V}
 			has_country_flag = inl_cheats_max
 		}
@@ -4947,6 +5007,7 @@ ROOT = {
 		}
 	}
 	inl_economy_school_cheats_max  = {
+		priority = 67
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -4958,7 +5019,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_economy_school_cheats_max }
+			OR = { has_country_flag = inl_dept_industry has_decision = inl_economy_school_cheats_max }
 			NOT = { has_country_flag = inl_economist_V }
 			has_country_flag = inl_cheats_max
 		}
@@ -5021,6 +5082,7 @@ ROOT = {
 		}
 	}
 	inl_read_about_reliability_cheats_max  = {
+		priority = 37
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -5032,7 +5094,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_read_about_reliability_cheats_max }
+			OR = { has_country_flag = inl_dept_government has_decision = inl_read_about_reliability_cheats_max }
 			NOT = {has_country_flag = inl_reliability_V}
 			has_country_flag = inl_cheats_max
 		}
@@ -5094,6 +5156,7 @@ ROOT = {
 	}
 	
 	inl_scrapper_school_cheats_max  = {
+		priority = 34
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -5105,7 +5168,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_scrapper_school_cheats_max }
+			OR = { has_country_flag = inl_dept_industry has_decision = inl_scrapper_school_cheats_max }
 			NOT = {has_country_flag = inl_scrapping_V}
 			has_country_flag=inl_cheats_max
 		}
@@ -5166,6 +5229,7 @@ ROOT = {
 	}
 	
 	inl_secureness_school_cheats_max  = {
+		priority = 45
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -5177,7 +5241,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_secureness_school_cheats_max }
+			OR = { has_country_flag = inl_dept_government has_decision = inl_secureness_school_cheats_max }
 			NOT = {has_country_flag = inl_secureness_V}
 			has_country_flag = inl_cheats_max
 		}
@@ -5240,6 +5304,7 @@ ROOT = {
 	
 	
 	inl_resources_school_cheats_max = {
+		priority = 33
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -5251,7 +5316,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_resources_school_cheats_max }
+			OR = { has_country_flag = inl_dept_industry has_decision = inl_resources_school_cheats_max }
 			NOT = {has_country_flag = inl_quality_mining_V}
 			has_country_flag=inl_cheats_max
 		}
@@ -5346,6 +5411,7 @@ ROOT = {
 		}
 	}	
 	inl_endurance_training_cheats_max = {
+		priority = 46
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -5357,7 +5423,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_warfare has_decision = inl_endurance_training_cheats_max }
+			OR = { has_country_flag = inl_dept_government has_decision = inl_endurance_training_cheats_max }
 			NOT = {has_country_flag = inl_endurance_V}
 			has_country_flag = inl_cheats_max
 		}
@@ -5428,6 +5494,7 @@ ROOT = {
 		}
 	}
 	inl_fertility_school_cheats_max  = {
+		priority = 38
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -5439,7 +5506,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_fertility_school_cheats_max }
+			OR = { has_country_flag = inl_dept_government has_decision = inl_fertility_school_cheats_max }
 			NOT = {has_country_flag = inl_fertility_V}
 			has_country_flag = inl_cheats_max
 		}
@@ -5510,6 +5577,7 @@ ROOT = {
 		}
 	}
 	inl_puppet_master_school_cheats_max  = {
+		priority = 36
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -5521,7 +5589,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_puppet_master_school_cheats_max }
+			OR = { has_country_flag = inl_dept_government has_decision = inl_puppet_master_school_cheats_max }
 			NOT = {has_country_flag = inl_puppet_master_V}
 			has_country_flag = inl_cheats_max
 		}
@@ -5589,6 +5657,7 @@ ROOT = {
 		}
 	}
 	inl_play_tetris_cheats_max  = {
+		priority = 23
 
 		
 		icon = GFX_inl_decision_icon_default
@@ -5601,7 +5670,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_play_tetris_cheats_max }
+			OR = { has_country_flag = inl_dept_industry has_decision = inl_play_tetris_cheats_max }
 			NOT = {has_country_flag = inl_compactness_V}
 			has_country_flag = inl_cheats_max
 		}
@@ -5674,6 +5743,7 @@ ROOT = {
 		}
 	}
 	inl_oil_tycoon_school_cheats_max  = {
+		priority = 55
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -5685,7 +5755,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_oil_tycoon_school_cheats_max }
+			OR = { has_country_flag = inl_dept_industry has_decision = inl_oil_tycoon_school_cheats_max }
 			NOT = {has_country_flag = inl_oil_magnate_V}
 			has_country_flag = inl_cheats_max
 		}
@@ -5764,6 +5834,7 @@ ROOT = {
 	#Warfare Upgrades
 #NORMAL
 	inl_warmonger_school  = {
+		priority = 21
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -5776,7 +5847,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_warfare has_decision = inl_warmonger_school }
+			OR = { has_country_flag = inl_dept_government has_decision = inl_warmonger_school }
 			NOT = { has_country_flag = inl_warmonger_V }
 			has_country_flag=inl_normal
 		}
@@ -5843,6 +5914,7 @@ ROOT = {
 		}
 	}
 	inl_recruiter_school  = {
+		priority = 48
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -5855,7 +5927,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_warfare has_decision = inl_recruiter_school }
+			OR = { has_country_flag = inl_dept_government has_decision = inl_recruiter_school }
 			NOT = {has_country_flag = inl_recruiter_V}
 			has_country_flag=inl_normal
 		}
@@ -5927,6 +5999,7 @@ ROOT = {
 		}
 	}
 	inl_scavenger_school  = {
+		priority = 72
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -5939,7 +6012,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_warfare has_decision = inl_scavenger_school }
+			OR = { has_country_flag = inl_dept_army_combat has_decision = inl_scavenger_school }
 			NOT = {has_country_flag = inl_scavenger_V}
 			has_country_flag=inl_normal
 		}
@@ -6005,6 +6078,7 @@ ROOT = {
 		}
 	}
 	inl_inventor_school  = {
+		priority = 60
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -6017,7 +6091,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_warfare has_decision = inl_inventor_school }
+			OR = { has_country_flag = inl_dept_research has_decision = inl_inventor_school }
 			NOT = { has_country_flag = inl_inventor_V }
 			has_country_flag=inl_normal
 		}
@@ -6092,6 +6166,7 @@ ROOT = {
 		}
 	}
 	inl_commander_school  = {
+		priority = 69
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -6104,7 +6179,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_warfare has_decision = inl_commander_school }
+			OR = { has_country_flag = inl_dept_army_command has_decision = inl_commander_school }
 			NOT = { has_country_flag = inl_commander_V }
 			has_country_flag=inl_normal
 		}
@@ -6176,6 +6251,7 @@ ROOT = {
 		}
 	}
 	inl_helper_school  = {
+		priority = 22
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -6188,7 +6264,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_warfare has_decision = inl_helper_school }
+			OR = { has_country_flag = inl_dept_government has_decision = inl_helper_school }
 			NOT = {has_country_flag = inl_helper_V}
 			has_country_flag=inl_normal
 		}
@@ -6257,6 +6333,7 @@ ROOT = {
 ####
 #EASY
 	inl_warmonger_school_easy  = {
+		priority = 21
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -6269,7 +6346,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_warfare has_decision = inl_warmonger_school_easy }
+			OR = { has_country_flag = inl_dept_government has_decision = inl_warmonger_school_easy }
 			NOT = { has_country_flag = inl_warmonger_V }
 			has_country_flag= inl_easy
 		}
@@ -6336,6 +6413,7 @@ ROOT = {
 		}
 	}
 	inl_recruiter_school_easy  = {
+		priority = 48
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -6348,7 +6426,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_warfare has_decision = inl_recruiter_school_easy }
+			OR = { has_country_flag = inl_dept_government has_decision = inl_recruiter_school_easy }
 			NOT = {has_country_flag = inl_recruiter_V}
 			has_country_flag= inl_easy
 		}
@@ -6420,6 +6498,7 @@ ROOT = {
 		}
 	}
 	inl_scavenger_school_easy  = {
+		priority = 72
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -6432,7 +6511,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_warfare has_decision = inl_scavenger_school_easy }
+			OR = { has_country_flag = inl_dept_army_combat has_decision = inl_scavenger_school_easy }
 			NOT = {has_country_flag = inl_scavenger_V}
 			has_country_flag= inl_easy
 		}
@@ -6498,6 +6577,7 @@ ROOT = {
 		}
 	}
 	inl_inventor_school_easy  = {
+		priority = 60
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -6510,7 +6590,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_warfare has_decision = inl_inventor_school_easy }
+			OR = { has_country_flag = inl_dept_research has_decision = inl_inventor_school_easy }
 			NOT = { has_country_flag = inl_inventor_V }
 			has_country_flag= inl_easy
 		}
@@ -6585,6 +6665,7 @@ ROOT = {
 		}
 	}
 	inl_commander_school_easy  = {
+		priority = 69
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -6597,7 +6678,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_warfare has_decision = inl_commander_school_easy }
+			OR = { has_country_flag = inl_dept_army_command has_decision = inl_commander_school_easy }
 			NOT = { has_country_flag = inl_commander_V }
 			has_country_flag= inl_easy
 		}
@@ -6669,6 +6750,7 @@ ROOT = {
 		}
 	}
 	inl_helper_school_easy  = {
+		priority = 22
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -6681,7 +6763,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_warfare has_decision = inl_helper_school_easy }
+			OR = { has_country_flag = inl_dept_government has_decision = inl_helper_school_easy }
 			NOT = {has_country_flag = inl_helper_V}
 			has_country_flag= inl_easy
 		}
@@ -6750,6 +6832,7 @@ ROOT = {
 ####
 #REALISTIC
 	inl_warmonger_school_realistic  = {
+		priority = 21
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -6762,7 +6845,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_warfare has_decision = inl_warmonger_school_realistic }
+			OR = { has_country_flag = inl_dept_government has_decision = inl_warmonger_school_realistic }
 			NOT = { has_country_flag = inl_warmonger_V }
 			has_country_flag= inl_realistic
 		}
@@ -6829,6 +6912,7 @@ ROOT = {
 		}
 	}
 	inl_recruiter_school_realistic = {
+		priority = 48
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -6841,7 +6925,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_warfare has_decision = inl_recruiter_school_realistic }
+			OR = { has_country_flag = inl_dept_government has_decision = inl_recruiter_school_realistic }
 			NOT = {has_country_flag = inl_recruiter_V}
 			has_country_flag= inl_realistic
 		}
@@ -6913,6 +6997,7 @@ ROOT = {
 		}
 	}
 	inl_scavenger_school_realistic  = {
+		priority = 72
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -6925,7 +7010,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_warfare has_decision = inl_scavenger_school_realistic }
+			OR = { has_country_flag = inl_dept_army_combat has_decision = inl_scavenger_school_realistic }
 			NOT = {has_country_flag = inl_scavenger_V}
 			has_country_flag= inl_realistic
 		}
@@ -6991,6 +7076,7 @@ ROOT = {
 		}
 	}
 	inl_inventor_school_realistic  = {
+		priority = 60
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -7003,7 +7089,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_warfare has_decision = inl_inventor_school_realistic }
+			OR = { has_country_flag = inl_dept_research has_decision = inl_inventor_school_realistic }
 			NOT = { has_country_flag = inl_inventor_V }
 			has_country_flag= inl_realistic
 		}
@@ -7078,6 +7164,7 @@ ROOT = {
 		}
 	}
 	inl_commander_school_realistic  = {
+		priority = 69
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -7090,7 +7177,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_warfare has_decision = inl_commander_school_realistic }
+			OR = { has_country_flag = inl_dept_army_command has_decision = inl_commander_school_realistic }
 			NOT = { has_country_flag = inl_commander_V }
 			has_country_flag= inl_realistic
 		}
@@ -7162,6 +7249,7 @@ ROOT = {
 		}
 	}
 	inl_helper_school_realistic = {
+		priority = 22
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -7174,7 +7262,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_warfare has_decision = inl_helper_school_realistic }
+			OR = { has_country_flag = inl_dept_government has_decision = inl_helper_school_realistic }
 			NOT = {has_country_flag = inl_helper_V}
 			has_country_flag= inl_realistic
 		}
@@ -7243,6 +7331,7 @@ ROOT = {
 ###
 #CHEATS
 	inl_warmonger_school_cheats  = {
+		priority = 21
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -7254,7 +7343,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_warfare has_decision = inl_warmonger_school_cheats }
+			OR = { has_country_flag = inl_dept_government has_decision = inl_warmonger_school_cheats }
 			NOT = { has_country_flag = inl_warmonger_V }
 			has_country_flag= inl_cheats
 		}
@@ -7316,6 +7405,7 @@ ROOT = {
 		}
 	}
 	inl_recruiter_school_cheats = {
+		priority = 48
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -7327,7 +7417,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_warfare has_decision = inl_recruiter_school_cheats }
+			OR = { has_country_flag = inl_dept_government has_decision = inl_recruiter_school_cheats }
 			NOT = {has_country_flag = inl_recruiter_V}
 			has_country_flag= inl_cheats
 		}
@@ -7396,6 +7486,7 @@ ROOT = {
 		}
 	}
 	inl_scavenger_school_cheats  = {
+		priority = 72
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -7407,7 +7498,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_warfare has_decision = inl_scavenger_school_cheats }
+			OR = { has_country_flag = inl_dept_army_combat has_decision = inl_scavenger_school_cheats }
 			NOT = {has_country_flag = inl_scavenger_V}
 			has_country_flag= inl_cheats
 		}
@@ -7469,6 +7560,7 @@ ROOT = {
 		}
 	}
 	inl_inventor_school_cheats  = {
+		priority = 60
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -7480,7 +7572,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_warfare has_decision = inl_inventor_school_cheats }
+			OR = { has_country_flag = inl_dept_research has_decision = inl_inventor_school_cheats }
 			NOT = { has_country_flag = inl_inventor_V }
 			has_country_flag= inl_cheats
 		}
@@ -7551,6 +7643,7 @@ ROOT = {
 		}
 	}
 	inl_commander_school_cheats  = {
+		priority = 69
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -7562,7 +7655,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_warfare has_decision = inl_commander_school_cheats }
+			OR = { has_country_flag = inl_dept_army_command has_decision = inl_commander_school_cheats }
 			NOT = { has_country_flag = inl_commander_V }
 			has_country_flag= inl_cheats
 		}
@@ -7632,6 +7725,7 @@ ROOT = {
 		}
 	}
 	inl_helper_school_cheats = {
+		priority = 22
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -7643,7 +7737,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_warfare has_decision = inl_helper_school_cheats }
+			OR = { has_country_flag = inl_dept_government has_decision = inl_helper_school_cheats }
 			NOT = {has_country_flag = inl_helper_V}
 			has_country_flag= inl_cheats
 		}
@@ -7708,6 +7802,7 @@ ROOT = {
 
 #CHEATS_MAX
 	inl_warmonger_school_cheats_max  = {
+		priority = 21
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -7719,7 +7814,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_warfare has_decision = inl_warmonger_school_cheats_max }
+			OR = { has_country_flag = inl_dept_government has_decision = inl_warmonger_school_cheats_max }
 			NOT = { has_country_flag = inl_warmonger_V }
 			has_country_flag= inl_cheats_max
 		}
@@ -7782,6 +7877,7 @@ ROOT = {
 		}
 	}
 	inl_recruiter_school_cheats_max = {
+		priority = 48
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -7793,7 +7889,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_warfare has_decision = inl_recruiter_school_cheats_max }
+			OR = { has_country_flag = inl_dept_government has_decision = inl_recruiter_school_cheats_max }
 			NOT = {has_country_flag = inl_recruiter_V}
 			has_country_flag= inl_cheats_max
 		}
@@ -7863,6 +7959,7 @@ ROOT = {
 		}
 	}
 	inl_scavenger_school_cheats_max  = {
+		priority = 72
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -7874,7 +7971,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_warfare has_decision = inl_scavenger_school_cheats_max }
+			OR = { has_country_flag = inl_dept_army_combat has_decision = inl_scavenger_school_cheats_max }
 			NOT = {has_country_flag = inl_scavenger_V}
 			has_country_flag= inl_cheats_max
 		}
@@ -7937,6 +8034,7 @@ ROOT = {
 		}
 	}
 	inl_inventor_school_cheats_max  = {
+		priority = 60
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -7948,7 +8046,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_warfare has_decision = inl_inventor_school_cheats_max }
+			OR = { has_country_flag = inl_dept_research has_decision = inl_inventor_school_cheats_max }
 			NOT = { has_country_flag = inl_inventor_V }
 			has_country_flag= inl_cheats_max
 		}
@@ -8020,6 +8118,7 @@ ROOT = {
 		}
 	}
 	inl_commander_school_cheats_max  = {
+		priority = 69
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -8031,7 +8130,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_warfare has_decision = inl_commander_school_cheats_max }
+			OR = { has_country_flag = inl_dept_army_command has_decision = inl_commander_school_cheats_max }
 			NOT = { has_country_flag = inl_commander_V }
 			has_country_flag= inl_cheats_max
 		}
@@ -8102,6 +8201,7 @@ ROOT = {
 		}
 	}
 	inl_helper_school_cheats_max = {
+		priority = 22
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -8113,7 +8213,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_warfare has_decision = inl_helper_school_cheats_max }
+			OR = { has_country_flag = inl_dept_government has_decision = inl_helper_school_cheats_max }
 			NOT = {has_country_flag = inl_helper_V}
 			has_country_flag= inl_cheats_max
 		}
@@ -8182,6 +8282,7 @@ ROOT = {
 	#Army Upgrades
 #NORMAL
 	inl_aggressiveness_school  = {
+		priority = 71
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -8194,7 +8295,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_army has_decision = inl_aggressiveness_school }
+			OR = { has_country_flag = inl_dept_army_combat has_decision = inl_aggressiveness_school }
 			NOT = {has_country_flag = inl_aggressiveness_V}
 			has_country_flag=inl_normal
 		}
@@ -8257,6 +8358,7 @@ ROOT = {
 		}
 	}
 	inl_defensiveness_school  = {
+		priority = 63
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -8269,7 +8371,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_army has_decision = inl_defensiveness_school }
+			OR = { has_country_flag = inl_dept_army_combat has_decision = inl_defensiveness_school }
 			NOT = {has_country_flag = inl_defensiveness_V}
 			has_country_flag=inl_normal
 		}
@@ -8334,6 +8436,7 @@ ROOT = {
 		}
 	}
 	inl_army_psychology_school  = {
+		priority = 47
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -8346,7 +8449,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_army has_decision = inl_army_psychology_school }
+			OR = { has_country_flag = inl_dept_army_command has_decision = inl_army_psychology_school }
 			NOT = {has_country_flag = inl_army_psychology_V}
 			has_country_flag=inl_normal
 		}
@@ -8412,6 +8515,7 @@ ROOT = {
 		}
 	}
 	inl_adaptability_school  = {
+		priority = 80
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -8424,7 +8528,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_army has_decision = inl_adaptability_school }
+			OR = { has_country_flag = inl_dept_army_combat has_decision = inl_adaptability_school }
 			NOT = {has_country_flag = inl_adaptability_V}
 			has_country_flag=inl_normal
 		}
@@ -8487,6 +8591,7 @@ ROOT = {
 		}
 	}
 	inl_anti_separatism_school  = {
+		priority = 41
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -8499,7 +8604,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_warfare has_decision = inl_anti_separatism_school }
+			OR = { has_country_flag = inl_dept_government has_decision = inl_anti_separatism_school }
 			NOT = {has_country_flag = inl_anti_separatism_V}
 			has_country_flag=inl_normal
 		}
@@ -8562,6 +8667,7 @@ ROOT = {
 		}
 	}
 	inl_army_trainer_school  = {
+		priority = 74
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -8574,7 +8680,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_army has_decision = inl_army_trainer_school }
+			OR = { has_country_flag = inl_dept_army_command has_decision = inl_army_trainer_school }
 			NOT = {has_country_flag = inl_army_trainer_V}
 			has_country_flag=inl_normal
 		}
@@ -8639,6 +8745,7 @@ ROOT = {
 		}
 	}
 	inl_homeland_knowledge_school  = {
+		priority = 53
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -8651,7 +8758,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_army has_decision = inl_homeland_knowledge_school }
+			OR = { has_country_flag = inl_dept_army_combat has_decision = inl_homeland_knowledge_school }
 			NOT = {has_country_flag = inl_homeland_knowledge_V}
 			has_country_flag=inl_normal
 		}
@@ -8735,6 +8842,7 @@ ROOT = {
 		}
 	}
 	inl_specialization_focus_school  = {
+		priority = 29
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -8747,7 +8855,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_army has_decision = inl_specialization_focus_school }
+			OR = { has_country_flag = inl_dept_army_combat has_decision = inl_specialization_focus_school }
 			NOT = {has_country_flag = inl_specialization_focus_V}
 			has_country_flag=inl_normal
 		}
@@ -8818,6 +8926,7 @@ ROOT = {
 		}
 	}	
 	inl_land_air_education_school  = {
+		priority = 54
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -8830,7 +8939,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_army has_decision = inl_land_air_education_school }
+			OR = { has_country_flag = inl_dept_air has_decision = inl_land_air_education_school }
 			NOT = {has_country_flag = inl_land_air_education_V}
 			has_country_flag=inl_normal
 		}
@@ -8904,6 +9013,7 @@ ROOT = {
 #DODÌLAT modifier
 
 	inl_supplier_school  = {
+		priority = 24
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -8916,7 +9026,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_army has_decision = inl_supplier_school }
+			OR = { has_country_flag = inl_dept_army_command has_decision = inl_supplier_school }
 			NOT = {has_country_flag = inl_supplier_V}
 			has_country_flag=inl_normal
 		}
@@ -8981,6 +9091,7 @@ ROOT = {
 
 
 	inl_amphibious_school  = {
+		priority = 75
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -8993,7 +9104,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_army has_decision = inl_amphibious_school }
+			OR = { has_country_flag = inl_dept_army_combat has_decision = inl_amphibious_school }
 			NOT = {has_country_flag = inl_amphibious_V}
 			has_country_flag=inl_normal
 		}
@@ -9066,6 +9177,7 @@ ROOT = {
 ####
 #EASY
 	inl_aggressiveness_school_easy  = {
+		priority = 71
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -9078,7 +9190,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_army has_decision = inl_aggressiveness_school_easy }
+			OR = { has_country_flag = inl_dept_army_combat has_decision = inl_aggressiveness_school_easy }
 			NOT = {has_country_flag = inl_aggressiveness_V}
 			has_country_flag=inl_easy
 		}
@@ -9141,6 +9253,7 @@ ROOT = {
 		}
 	}
 	inl_defensiveness_school_easy  = {
+		priority = 63
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -9153,7 +9266,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_army has_decision = inl_defensiveness_school_easy }
+			OR = { has_country_flag = inl_dept_army_combat has_decision = inl_defensiveness_school_easy }
 			NOT = {has_country_flag = inl_defensiveness_V}
 			has_country_flag=inl_easy
 		}
@@ -9218,6 +9331,7 @@ ROOT = {
 		}
 	}
 	inl_army_psychology_school_easy  = {
+		priority = 47
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -9230,7 +9344,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_army has_decision = inl_army_psychology_school_easy }
+			OR = { has_country_flag = inl_dept_army_command has_decision = inl_army_psychology_school_easy }
 			NOT = {has_country_flag = inl_army_psychology_V}
 			has_country_flag=inl_easy
 		}
@@ -9296,6 +9410,7 @@ ROOT = {
 		}
 	}
 	inl_adaptability_school_easy  = {
+		priority = 80
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -9308,7 +9423,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_army has_decision = inl_adaptability_school_easy }
+			OR = { has_country_flag = inl_dept_army_combat has_decision = inl_adaptability_school_easy }
 			NOT = {has_country_flag = inl_adaptability_V}
 			has_country_flag=inl_easy
 		}
@@ -9371,6 +9486,7 @@ ROOT = {
 		}
 	}
 	inl_anti_separatism_school_easy  = {
+		priority = 41
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -9383,7 +9499,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_warfare has_decision = inl_anti_separatism_school_easy }
+			OR = { has_country_flag = inl_dept_government has_decision = inl_anti_separatism_school_easy }
 			NOT = {has_country_flag = inl_anti_separatism_V}
 			has_country_flag=inl_easy
 		}
@@ -9446,6 +9562,7 @@ ROOT = {
 		}
 	}
 	inl_army_trainer_school_easy  = {
+		priority = 74
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -9458,7 +9575,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_army has_decision = inl_army_trainer_school_easy }
+			OR = { has_country_flag = inl_dept_army_command has_decision = inl_army_trainer_school_easy }
 			NOT = {has_country_flag = inl_army_trainer_V}
 			has_country_flag=inl_easy
 		}
@@ -9523,6 +9640,7 @@ ROOT = {
 		}
 	}
 	inl_homeland_knowledge_school_easy  = {
+		priority = 53
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -9535,7 +9653,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_army has_decision = inl_homeland_knowledge_school_easy }
+			OR = { has_country_flag = inl_dept_army_combat has_decision = inl_homeland_knowledge_school_easy }
 			NOT = {has_country_flag = inl_homeland_knowledge_V}
 			has_country_flag=inl_easy
 		}
@@ -9619,6 +9737,7 @@ ROOT = {
 		}
 	}
 	inl_specialization_focus_school_easy  = {
+		priority = 29
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -9631,7 +9750,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_army has_decision = inl_specialization_focus_school_easy }
+			OR = { has_country_flag = inl_dept_army_combat has_decision = inl_specialization_focus_school_easy }
 			NOT = {has_country_flag = inl_specialization_focus_V}
 			has_country_flag=inl_easy
 		}
@@ -9702,6 +9821,7 @@ ROOT = {
 		}
 	}	
 	inl_land_air_education_school_easy  = {
+		priority = 54
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -9714,7 +9834,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_army has_decision = inl_land_air_education_school_easy }
+			OR = { has_country_flag = inl_dept_air has_decision = inl_land_air_education_school_easy }
 			NOT = {has_country_flag = inl_land_air_education_V}
 			has_country_flag=inl_easy
 		}
@@ -9787,6 +9907,7 @@ ROOT = {
 	}
 	
 	inl_supplier_school_easy  = {
+		priority = 24
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -9799,7 +9920,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_army has_decision = inl_supplier_school_easy }
+			OR = { has_country_flag = inl_dept_army_command has_decision = inl_supplier_school_easy }
 			NOT = {has_country_flag = inl_supplier_V}
 			has_country_flag=inl_easy
 		}
@@ -9863,6 +9984,7 @@ ROOT = {
 	}
 	
 	inl_amphibious_school_easy  = {
+		priority = 75
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -9875,7 +9997,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_army has_decision = inl_amphibious_school_easy }
+			OR = { has_country_flag = inl_dept_army_combat has_decision = inl_amphibious_school_easy }
 			NOT = {has_country_flag = inl_amphibious_V}
 			has_country_flag=inl_easy
 		}
@@ -9949,6 +10071,7 @@ ROOT = {
 ####
 #REALISTIC
 	inl_aggressiveness_school_realistic  = {
+		priority = 71
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -9961,7 +10084,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_army has_decision = inl_aggressiveness_school_realistic }
+			OR = { has_country_flag = inl_dept_army_combat has_decision = inl_aggressiveness_school_realistic }
 			NOT = {has_country_flag = inl_aggressiveness_V}
 			has_country_flag=inl_realistic
 		}
@@ -10024,6 +10147,7 @@ ROOT = {
 		}
 	}
 	inl_defensiveness_school_realistic  = {
+		priority = 63
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -10036,7 +10160,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_army has_decision = inl_defensiveness_school_realistic }
+			OR = { has_country_flag = inl_dept_army_combat has_decision = inl_defensiveness_school_realistic }
 			NOT = {has_country_flag = inl_defensiveness_V}
 			has_country_flag=inl_realistic
 		}
@@ -10101,6 +10225,7 @@ ROOT = {
 		}
 	}
 	inl_army_psychology_school_realistic  = {
+		priority = 47
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -10113,7 +10238,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_army has_decision = inl_army_psychology_school_realistic }
+			OR = { has_country_flag = inl_dept_army_command has_decision = inl_army_psychology_school_realistic }
 			NOT = {has_country_flag = inl_army_psychology_V}
 			has_country_flag=inl_realistic
 		}
@@ -10179,6 +10304,7 @@ ROOT = {
 		}
 	}
 	inl_adaptability_school_realistic  = {
+		priority = 80
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -10191,7 +10317,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_army has_decision = inl_adaptability_school_realistic }
+			OR = { has_country_flag = inl_dept_army_combat has_decision = inl_adaptability_school_realistic }
 			NOT = {has_country_flag = inl_adaptability_V}
 			has_country_flag=inl_realistic
 		}
@@ -10254,6 +10380,7 @@ ROOT = {
 		}
 	}
 	inl_anti_separatism_school_realistic  = {
+		priority = 41
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -10266,7 +10393,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_warfare has_decision = inl_anti_separatism_school_realistic }
+			OR = { has_country_flag = inl_dept_government has_decision = inl_anti_separatism_school_realistic }
 			NOT = {has_country_flag = inl_anti_separatism_V}
 			has_country_flag=inl_realistic
 		}
@@ -10329,6 +10456,7 @@ ROOT = {
 		}
 	}
 	inl_army_trainer_school_realistic  = {
+		priority = 74
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -10341,7 +10469,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_army has_decision = inl_army_trainer_school_realistic }
+			OR = { has_country_flag = inl_dept_army_command has_decision = inl_army_trainer_school_realistic }
 			NOT = {has_country_flag = inl_army_trainer_V}
 			has_country_flag=inl_realistic
 		}
@@ -10406,6 +10534,7 @@ ROOT = {
 		}
 	}
 	inl_homeland_knowledge_school_realistic  = {
+		priority = 53
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -10418,7 +10547,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_army has_decision = inl_homeland_knowledge_school_realistic }
+			OR = { has_country_flag = inl_dept_army_combat has_decision = inl_homeland_knowledge_school_realistic }
 			NOT = {has_country_flag = inl_homeland_knowledge_V}
 			has_country_flag=inl_realistic
 		}
@@ -10502,6 +10631,7 @@ ROOT = {
 		}
 	}
 	inl_specialization_focus_school_realistic  = {
+		priority = 29
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -10514,7 +10644,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_army has_decision = inl_specialization_focus_school_realistic }
+			OR = { has_country_flag = inl_dept_army_combat has_decision = inl_specialization_focus_school_realistic }
 			NOT = {has_country_flag = inl_specialization_focus_V}
 			has_country_flag=inl_realistic
 		}
@@ -10585,6 +10715,7 @@ ROOT = {
 		}
 	}	
 	inl_land_air_education_school_realistic  = {
+		priority = 54
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -10597,7 +10728,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_army has_decision = inl_land_air_education_school_realistic }
+			OR = { has_country_flag = inl_dept_air has_decision = inl_land_air_education_school_realistic }
 			NOT = {has_country_flag = inl_land_air_education_V}
 			has_country_flag=inl_realistic
 		}
@@ -10670,6 +10801,7 @@ ROOT = {
 	}
 	
 	inl_supplier_school_realistic  = {
+		priority = 24
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -10682,7 +10814,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_army has_decision = inl_supplier_school_realistic }
+			OR = { has_country_flag = inl_dept_army_command has_decision = inl_supplier_school_realistic }
 			NOT = {has_country_flag = inl_supplier_V}
 			has_country_flag=inl_realistic
 		}
@@ -10747,6 +10879,7 @@ ROOT = {
 
 	
 			inl_amphibious_school_realistic  = {
+		priority = 75
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -10759,7 +10892,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_army has_decision = inl_amphibious_school_realistic }
+			OR = { has_country_flag = inl_dept_army_combat has_decision = inl_amphibious_school_realistic }
 			NOT = {has_country_flag = inl_amphibious_V}
 			has_country_flag=inl_realistic
 		}
@@ -10832,6 +10965,7 @@ ROOT = {
 ###
 #CHEATS
 	inl_aggressiveness_school_cheats  = {
+		priority = 71
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -10843,7 +10977,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_army has_decision = inl_aggressiveness_school_cheats }
+			OR = { has_country_flag = inl_dept_army_combat has_decision = inl_aggressiveness_school_cheats }
 			NOT = {has_country_flag = inl_aggressiveness_V}
 			has_country_flag=inl_cheats
 		}
@@ -10904,6 +11038,7 @@ ROOT = {
 		}
 	}
 	inl_defensiveness_school_cheats  = {
+		priority = 63
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -10915,7 +11050,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_army has_decision = inl_defensiveness_school_cheats }
+			OR = { has_country_flag = inl_dept_army_combat has_decision = inl_defensiveness_school_cheats }
 			NOT = {has_country_flag = inl_defensiveness_V}
 			has_country_flag=inl_cheats
 		}
@@ -10977,6 +11112,7 @@ ROOT = {
 		}
 	}
 	inl_army_psychology_school_cheats  = {
+		priority = 47
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -10988,7 +11124,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_army has_decision = inl_army_psychology_school_cheats }
+			OR = { has_country_flag = inl_dept_army_command has_decision = inl_army_psychology_school_cheats }
 			NOT = {has_country_flag = inl_army_psychology_V}
 			has_country_flag=inl_cheats
 		}
@@ -11050,6 +11186,7 @@ ROOT = {
 		}
 	}
 	inl_adaptability_school_cheats  = {
+		priority = 80
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -11061,7 +11198,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_army has_decision = inl_adaptability_school_cheats }
+			OR = { has_country_flag = inl_dept_army_combat has_decision = inl_adaptability_school_cheats }
 			NOT = {has_country_flag = inl_adaptability_V}
 			has_country_flag=inl_cheats
 		}
@@ -11122,6 +11259,7 @@ ROOT = {
 		}
 	}
 	inl_anti_separatism_school_cheats  = {
+		priority = 41
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -11133,7 +11271,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_warfare has_decision = inl_anti_separatism_school_cheats }
+			OR = { has_country_flag = inl_dept_government has_decision = inl_anti_separatism_school_cheats }
 			NOT = {has_country_flag = inl_anti_separatism_V}
 			has_country_flag=inl_cheats
 		}
@@ -11194,6 +11332,7 @@ ROOT = {
 		}
 	}
 	inl_army_trainer_school_cheats  = {
+		priority = 74
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -11205,7 +11344,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_army has_decision = inl_army_trainer_school_cheats }
+			OR = { has_country_flag = inl_dept_army_command has_decision = inl_army_trainer_school_cheats }
 			NOT = {has_country_flag = inl_army_trainer_V}
 			has_country_flag=inl_cheats
 		}
@@ -11267,6 +11406,7 @@ ROOT = {
 		}
 	}
 	inl_homeland_knowledge_school_cheats  = {
+		priority = 53
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -11278,7 +11418,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_army has_decision = inl_homeland_knowledge_school_cheats }
+			OR = { has_country_flag = inl_dept_army_combat has_decision = inl_homeland_knowledge_school_cheats }
 			NOT = {has_country_flag = inl_homeland_knowledge_V}
 			has_country_flag=inl_cheats
 		}
@@ -11358,6 +11498,7 @@ ROOT = {
 		}
 	}
 	inl_specialization_focus_school_cheats  = {
+		priority = 29
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -11369,7 +11510,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_army has_decision = inl_specialization_focus_school_cheats }
+			OR = { has_country_flag = inl_dept_army_combat has_decision = inl_specialization_focus_school_cheats }
 			NOT = {has_country_flag = inl_specialization_focus_V}
 			has_country_flag=inl_cheats
 		}
@@ -11438,6 +11579,7 @@ ROOT = {
 		}
 	}	
 	inl_land_air_education_school_cheats  = {
+		priority = 54
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -11449,7 +11591,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_army has_decision = inl_land_air_education_school_cheats }
+			OR = { has_country_flag = inl_dept_air has_decision = inl_land_air_education_school_cheats }
 			NOT = {has_country_flag = inl_land_air_education_V}
 			has_country_flag=inl_cheats
 		}
@@ -11518,6 +11660,7 @@ ROOT = {
 	}
 	
 	inl_supplier_school_cheats  = {
+		priority = 24
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -11529,7 +11672,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_army has_decision = inl_supplier_school_cheats }
+			OR = { has_country_flag = inl_dept_army_command has_decision = inl_supplier_school_cheats }
 			NOT = {has_country_flag = inl_supplier_V}
 			has_country_flag=inl_cheats
 		}
@@ -11592,6 +11735,7 @@ ROOT = {
 	
 	
 		inl_amphibious_school_cheats  = {
+		priority = 75
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -11603,7 +11747,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_army has_decision = inl_amphibious_school_cheats }
+			OR = { has_country_flag = inl_dept_army_combat has_decision = inl_amphibious_school_cheats }
 			NOT = {has_country_flag = inl_amphibious_V}
 			has_country_flag=inl_cheats
 		}
@@ -11674,6 +11818,7 @@ ROOT = {
 
 #CHEATS_MAX
 	inl_aggressiveness_school_cheats_max  = {
+		priority = 71
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -11685,7 +11830,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_army has_decision = inl_aggressiveness_school_cheats_max }
+			OR = { has_country_flag = inl_dept_army_combat has_decision = inl_aggressiveness_school_cheats_max }
 			NOT = {has_country_flag = inl_aggressiveness_V}
 			has_country_flag=inl_cheats_max
 		}
@@ -11747,6 +11892,7 @@ ROOT = {
 		}
 	}
 	inl_defensiveness_school_cheats_max  = {
+		priority = 63
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -11758,7 +11904,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_army has_decision = inl_defensiveness_school_cheats_max }
+			OR = { has_country_flag = inl_dept_army_combat has_decision = inl_defensiveness_school_cheats_max }
 			NOT = {has_country_flag = inl_defensiveness_V}
 			has_country_flag=inl_cheats_max
 		}
@@ -11821,6 +11967,7 @@ ROOT = {
 		}
 	}
 	inl_army_psychology_school_cheats_max  = {
+		priority = 47
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -11832,7 +11979,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_army has_decision = inl_army_psychology_school_cheats_max }
+			OR = { has_country_flag = inl_dept_army_command has_decision = inl_army_psychology_school_cheats_max }
 			NOT = {has_country_flag = inl_army_psychology_V}
 			has_country_flag=inl_cheats_max
 		}
@@ -11895,6 +12042,7 @@ ROOT = {
 		}
 	}
 	inl_adaptability_school_cheats_max  = {
+		priority = 80
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -11906,7 +12054,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_army has_decision = inl_adaptability_school_cheats_max }
+			OR = { has_country_flag = inl_dept_army_combat has_decision = inl_adaptability_school_cheats_max }
 			NOT = {has_country_flag = inl_adaptability_V}
 			has_country_flag=inl_cheats_max
 		}
@@ -11968,6 +12116,7 @@ ROOT = {
 		}
 	}
 	inl_anti_separatism_school_cheats_max  = {
+		priority = 41
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -11979,7 +12128,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_warfare has_decision = inl_anti_separatism_school_cheats_max }
+			OR = { has_country_flag = inl_dept_government has_decision = inl_anti_separatism_school_cheats_max }
 			NOT = {has_country_flag = inl_anti_separatism_V}
 			has_country_flag=inl_cheats_max
 		}
@@ -12041,6 +12190,7 @@ ROOT = {
 		}
 	}
 	inl_army_trainer_school_cheats_max  = {
+		priority = 74
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -12052,7 +12202,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_army has_decision = inl_army_trainer_school_cheats_max }
+			OR = { has_country_flag = inl_dept_army_command has_decision = inl_army_trainer_school_cheats_max }
 			NOT = {has_country_flag = inl_army_trainer_V}
 			has_country_flag=inl_cheats_max
 		}
@@ -12115,6 +12265,7 @@ ROOT = {
 		}
 	}
 	inl_homeland_knowledge_school_cheats_max  = {
+		priority = 53
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -12126,7 +12277,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_army has_decision = inl_homeland_knowledge_school_cheats_max }
+			OR = { has_country_flag = inl_dept_army_combat has_decision = inl_homeland_knowledge_school_cheats_max }
 			NOT = {has_country_flag = inl_homeland_knowledge_V}
 			has_country_flag=inl_cheats_max
 		}
@@ -12207,6 +12358,7 @@ ROOT = {
 		}
 	}
 	inl_specialization_focus_school_cheats_max  = {
+		priority = 29
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -12218,7 +12370,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_army has_decision = inl_specialization_focus_school_cheats_max }
+			OR = { has_country_flag = inl_dept_army_combat has_decision = inl_specialization_focus_school_cheats_max }
 			NOT = {has_country_flag = inl_specialization_focus_V}
 			has_country_flag=inl_cheats_max
 		}
@@ -12288,6 +12440,7 @@ ROOT = {
 		}
 	}	
 	inl_land_air_education_school_cheats_max  = {
+		priority = 54
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -12299,7 +12452,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_army has_decision = inl_land_air_education_school_cheats_max }
+			OR = { has_country_flag = inl_dept_air has_decision = inl_land_air_education_school_cheats_max }
 			NOT = {has_country_flag = inl_land_air_education_V}
 			has_country_flag=inl_cheats_max
 		}
@@ -12369,6 +12522,7 @@ ROOT = {
 	}
 	
 	inl_supplier_school_cheats_max  = {
+		priority = 24
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -12380,7 +12534,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_army has_decision = inl_supplier_school_cheats_max }
+			OR = { has_country_flag = inl_dept_army_command has_decision = inl_supplier_school_cheats_max }
 			NOT = {has_country_flag = inl_supplier_V}
 			has_country_flag=inl_cheats_max
 		}
@@ -12444,6 +12598,7 @@ ROOT = {
 	
 	
 		inl_amphibious_school_cheats_max  = {
+		priority = 75
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -12455,7 +12610,7 @@ ROOT = {
 		}
 
 		visible = {
-			OR = { has_country_flag = inl_dept_army has_decision = inl_amphibious_school_cheats_max }
+			OR = { has_country_flag = inl_dept_army_combat has_decision = inl_amphibious_school_cheats_max }
 			NOT = {has_country_flag = inl_amphibious_V}
 			has_country_flag=inl_cheats_max
 		}
@@ -12531,6 +12686,7 @@ ROOT = {
 	#Agency Upgrades
 #NORMAL
 	inl_agents_quantity_school  = {
+		priority = 79
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -12617,6 +12773,7 @@ ROOT = {
 		}
 	}
 	inl_cryptography_school  = {
+		priority = 64
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -12700,6 +12857,7 @@ ROOT = {
 		}
 	}
 	inl_agents_training_school  = {
+		priority = 78
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -12784,6 +12942,7 @@ ROOT = {
 		}
 	}
 	inl_operations_quality_school  = {
+		priority = 40
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -12870,6 +13029,7 @@ ROOT = {
 		}
 	}
 	inl_counter_agency_school  = {
+		priority = 65
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -12944,6 +13104,7 @@ ROOT = {
 		}
 	}
 	inl_iron_curtain_school  = {
+		priority = 31
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -13024,6 +13185,7 @@ ROOT = {
 ####
 #EASY
 	inl_agents_quantity_school_easy  = {
+		priority = 79
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -13109,6 +13271,7 @@ ROOT = {
 		}
 	}
 	inl_cryptography_school_easy   = {
+		priority = 64
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -13192,6 +13355,7 @@ ROOT = {
 		}
 	}
 	inl_agents_training_school_easy   = {
+		priority = 78
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -13275,6 +13439,7 @@ ROOT = {
 		}
 	}
 	inl_operations_quality_school_easy   = {
+		priority = 40
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -13361,6 +13526,7 @@ ROOT = {
 		}
 	}
 	inl_counter_agency_school_easy   = {
+		priority = 65
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -13435,6 +13601,7 @@ ROOT = {
 		}
 	}
 	inl_iron_curtain_school_easy  = {
+		priority = 31
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -13515,6 +13682,7 @@ ROOT = {
 ####
 #REALISTIC
 	inl_agents_quantity_school_realistic  = {
+		priority = 79
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -13600,6 +13768,7 @@ ROOT = {
 		}
 	}
 	inl_cryptography_school_realistic  = {
+		priority = 64
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -13683,6 +13852,7 @@ ROOT = {
 		}
 	}
 	inl_agents_training_school_realistic  = {
+		priority = 78
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -13766,6 +13936,7 @@ ROOT = {
 		}
 	}
 	inl_operations_quality_school_realistic  = {
+		priority = 40
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -13852,6 +14023,7 @@ ROOT = {
 		}
 	}
 	inl_counter_agency_school_realistic  = {
+		priority = 65
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -13926,6 +14098,7 @@ ROOT = {
 		}
 	}
 	inl_iron_curtain_school_realistic  = {
+		priority = 31
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -14006,6 +14179,7 @@ ROOT = {
 ###
 #CHEATS
 	inl_agents_quantity_school_cheats  = {
+		priority = 79
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -14087,6 +14261,7 @@ ROOT = {
 		}
 	}
 	inl_cryptography_school_cheats  = {
+		priority = 64
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -14165,6 +14340,7 @@ ROOT = {
 		}
 	}
 	inl_agents_training_school_cheats  = {
+		priority = 78
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -14243,6 +14419,7 @@ ROOT = {
 		}
 	}
 	inl_operations_quality_school_cheats  = {
+		priority = 40
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -14324,6 +14501,7 @@ ROOT = {
 		}
 	}
 	inl_counter_agency_school_cheats  = {
+		priority = 65
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -14394,6 +14572,7 @@ ROOT = {
 		}
 	}
 	inl_iron_curtain_school_cheats  = {
+		priority = 31
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -14467,6 +14646,7 @@ ROOT = {
 
 #CHEATS_MAX
 	inl_agents_quantity_school_cheats_max  = {
+		priority = 79
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -14549,6 +14729,7 @@ ROOT = {
 		}
 	}
 	inl_cryptography_school_cheats_max  = {
+		priority = 64
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -14628,6 +14809,7 @@ ROOT = {
 		}
 	}
 	inl_agents_training_school_cheats_max  = {
+		priority = 78
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -14707,6 +14889,7 @@ ROOT = {
 		}
 	}
 	inl_operations_quality_school_cheats_max  = {
+		priority = 40
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -14789,6 +14972,7 @@ ROOT = {
 		}
 	}
 	inl_counter_agency_school_cheats_max  = {
+		priority = 65
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -14860,6 +15044,7 @@ ROOT = {
 		}
 	}
 	inl_iron_curtain_school_cheats_max  = {
+		priority = 31
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -14938,6 +15123,7 @@ ROOT = {
 #DODÌLAT ai_will_do
 #NORMAL
 	inl_aviation_alloy_school  = {
+		priority = 76
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -15012,6 +15198,7 @@ ROOT = {
 		}
 	}
 	inl_flying_carefulness_school  = {
+		priority = 56
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -15087,6 +15274,7 @@ ROOT = {
 		}
 	}
 	inl_avgas_efficiency_school  = {
+		priority = 73
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -15161,6 +15349,7 @@ ROOT = {
 		}
 	}
 	inl_bomber_precision_school  = {
+		priority = 26
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -15238,6 +15427,7 @@ ROOT = {
 
 #EASY
 	inl_aviation_alloy_school_easy  = {
+		priority = 76
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -15312,6 +15502,7 @@ ROOT = {
 		}
 	}
 	inl_flying_carefulness_school_easy  = {
+		priority = 56
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -15387,6 +15578,7 @@ ROOT = {
 		}
 	}
 	inl_avgas_efficiency_school_easy  = {
+		priority = 73
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -15461,6 +15653,7 @@ ROOT = {
 		}
 	}
 	inl_bomber_precision_school_easy  = {
+		priority = 26
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -15538,6 +15731,7 @@ ROOT = {
 
 #REALISTIC
 	inl_aviation_alloy_school_realistic  = {
+		priority = 76
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -15612,6 +15806,7 @@ ROOT = {
 		}
 	}
 	inl_flying_carefulness_school_realistic  = {
+		priority = 56
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -15687,6 +15882,7 @@ ROOT = {
 		}
 	}
 	inl_avgas_efficiency_school_realistic  = {
+		priority = 73
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -15761,6 +15957,7 @@ ROOT = {
 		}
 	}
 	inl_bomber_precision_school_realistic  = {
+		priority = 26
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -15838,6 +16035,7 @@ ROOT = {
 
 #CHEATS
 	inl_aviation_alloy_school_cheats  = {
+		priority = 76
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -15909,6 +16107,7 @@ ROOT = {
 		}
 	}
 	inl_flying_carefulness_school_cheats  = {
+		priority = 56
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -15980,6 +16179,7 @@ ROOT = {
 		}
 	}
 	inl_avgas_efficiency_school_cheats = {
+		priority = 73
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -16051,6 +16251,7 @@ ROOT = {
 		}
 	}
 	inl_bomber_precision_school_cheats  = {
+		priority = 26
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -16125,6 +16326,7 @@ ROOT = {
 
 #CHEATS_MAX
 	inl_aviation_alloy_school_cheats_max  = {
+		priority = 76
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -16197,6 +16399,7 @@ ROOT = {
 		}
 	}
 	inl_flying_carefulness_school_cheats_max  = {
+		priority = 56
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -16269,6 +16472,7 @@ ROOT = {
 		}
 	}
 	inl_avgas_efficiency_school_cheats_max = {
+		priority = 73
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -16341,6 +16545,7 @@ ROOT = {
 		}
 	}
 	inl_bomber_precision_school_cheats_max  = {
+		priority = 26
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -16422,6 +16627,7 @@ ROOT = {
 #DODÌLAT ai_will_do
 #NORMAL
 	inl_floating_airport_school  = {
+		priority = 70
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -16497,6 +16703,7 @@ ROOT = {
 		}
 	}
 	inl_consolidated_fleet_school  = {
+		priority = 58
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -16571,6 +16778,7 @@ ROOT = {
 		}
 	}
 	inl_navy_engineers_school  = {
+		priority = 44
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -16646,6 +16854,7 @@ ROOT = {
 	}
 	
 		inl_fleets_diligence_school  = {
+		priority = 57
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -16721,6 +16930,7 @@ ROOT = {
 	}
 
 inl_promptitude_school  = {
+		priority = 30
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -16796,6 +17006,7 @@ ROOT = {
 	}
 	
 	inl_convoys_practicality_school  = {
+		priority = 66
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -16870,6 +17081,7 @@ ROOT = {
 		}
 	}
 	inl_mine_usage_school  = {
+		priority = 49
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -16949,6 +17161,7 @@ ROOT = {
 
 #EASY
 	inl_floating_airport_school_easy  = {
+		priority = 70
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -17024,6 +17237,7 @@ ROOT = {
 		}
 	}
 	inl_consolidated_fleet_school_easy  = {
+		priority = 58
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -17098,6 +17312,7 @@ ROOT = {
 		}
 	}
 	inl_navy_engineers_school_easy  = {
+		priority = 44
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -17173,6 +17388,7 @@ ROOT = {
 	}
 	
 		inl_fleets_diligence_school_easy  = {
+		priority = 57
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -17248,6 +17464,7 @@ ROOT = {
 	}
 
 	inl_promptitude_school_easy  = {
+		priority = 30
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -17325,6 +17542,7 @@ ROOT = {
 	
 	
 	inl_convoys_practicality_school_easy  = {
+		priority = 66
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -17399,6 +17617,7 @@ ROOT = {
 		}
 	}
 	inl_mine_usage_school_easy  = {
+		priority = 49
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -17477,6 +17696,7 @@ ROOT = {
 
 #REALISTIC
 	inl_floating_airport_school_realistic  = {
+		priority = 70
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -17552,6 +17772,7 @@ ROOT = {
 		}
 	}
 	inl_consolidated_fleet_school_realistic  = {
+		priority = 58
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -17626,6 +17847,7 @@ ROOT = {
 		}
 	}
 	inl_navy_engineers_school_realistic  = {
+		priority = 44
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -17701,6 +17923,7 @@ ROOT = {
 	}
 	
 		inl_fleets_diligence_school_realistic  = {
+		priority = 57
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -17776,6 +17999,7 @@ ROOT = {
 	}
 
 inl_promptitude_school_realistic  = {
+		priority = 30
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -17851,6 +18075,7 @@ ROOT = {
 	}
 	
 	inl_convoys_practicality_school_realistic  = {
+		priority = 66
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -17925,6 +18150,7 @@ ROOT = {
 		}
 	}
 	inl_mine_usage_school_realistic  = {
+		priority = 49
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -18003,6 +18229,7 @@ ROOT = {
 
 #CHEATS
 	inl_floating_airport_school_cheats  = {
+		priority = 70
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -18074,6 +18301,7 @@ ROOT = {
 		}
 	}
 	inl_consolidated_fleet_school_cheats  = {
+		priority = 58
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -18145,6 +18373,7 @@ ROOT = {
 		}
 	}
 	inl_navy_engineers_school_cheats  = {
+		priority = 44
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -18217,6 +18446,7 @@ ROOT = {
 	}
 	
 		inl_fleets_diligence_school_cheats = {
+		priority = 57
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -18290,6 +18520,7 @@ ROOT = {
 	}
 
 inl_promptitude_school_cheats  = {
+		priority = 30
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -18364,6 +18595,7 @@ ROOT = {
 	
 	
 	inl_convoys_practicality_school_cheats  = {
+		priority = 66
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -18435,6 +18667,7 @@ ROOT = {
 		}
 	}
 	inl_mine_usage_school_cheats  = {
+		priority = 49
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -18511,6 +18744,7 @@ ROOT = {
 
 #CHEATS_MAX
 	inl_floating_airport_school_cheats_max  = {
+		priority = 70
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -18583,6 +18817,7 @@ ROOT = {
 		}
 	}
 	inl_consolidated_fleet_school_cheats_max  = {
+		priority = 58
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -18655,6 +18890,7 @@ ROOT = {
 		}
 	}
 	inl_navy_engineers_school_cheats_max  = {
+		priority = 44
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -18728,6 +18964,7 @@ ROOT = {
 	}
 	
 		inl_fleets_diligence_school_cheats_max  = {
+		priority = 57
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -18801,6 +19038,7 @@ ROOT = {
 	}
 
 	inl_promptitude_school_cheats_max  = {
+		priority = 30
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -18875,6 +19113,7 @@ ROOT = {
 	
 	
 	inl_convoys_practicality_school_cheats_max  = {
+		priority = 66
 		
 		icon = GFX_inl_decision_icon_default
 
@@ -18947,6 +19186,7 @@ ROOT = {
 		}
 	}
 	inl_mine_usage_school_cheats_max  = {
+		priority = 49
 		
 		icon = GFX_inl_decision_icon_default
 

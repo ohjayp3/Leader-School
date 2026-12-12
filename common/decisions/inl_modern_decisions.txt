@@ -3,6 +3,7 @@
 inl_institute_category = {
 	# ---- normal ----
 	inl_partnership_school = {
+		priority = 52
 		icon = GFX_inl_decision_icon_default
 		allowed = {
 		}
@@ -11,7 +12,7 @@ inl_institute_category = {
 			NOT = { has_country_flag = inl_industrialist_V }
 		}
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_partnership_school }
+			OR = { has_country_flag = inl_dept_industry has_decision = inl_partnership_school }
 			NOT = { has_country_flag = inl_industrialist_V }
 			has_country_flag = inl_normal
 			has_dlc = "Arms Against Tyranny"
@@ -57,6 +58,7 @@ inl_institute_category = {
 		}
 	}
 	inl_grand_projects_school = {
+		priority = 28
 		icon = GFX_inl_decision_icon_default
 		allowed = {
 		}
@@ -65,7 +67,7 @@ inl_institute_category = {
 			NOT = { has_country_flag = inl_visionary_V }
 		}
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_grand_projects_school }
+			OR = { has_country_flag = inl_dept_research has_decision = inl_grand_projects_school }
 			NOT = { has_country_flag = inl_visionary_V }
 			has_country_flag = inl_normal
 			has_dlc = "Gotterdammerung"
@@ -111,6 +113,7 @@ inl_institute_category = {
 		}
 	}
 	inl_railways_school = {
+		priority = 35
 		icon = GFX_inl_decision_icon_default
 		allowed = {
 		}
@@ -119,7 +122,7 @@ inl_institute_category = {
 			NOT = { has_country_flag = inl_railwayman_V }
 		}
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_railways_school }
+			OR = { has_country_flag = inl_dept_industry has_decision = inl_railways_school }
 			NOT = { has_country_flag = inl_railwayman_V }
 			has_country_flag = inl_normal
 		}
@@ -166,6 +169,7 @@ inl_institute_category = {
 	}
 	# ---- easy ----
 	inl_partnership_school_easy = {
+		priority = 52
 		icon = GFX_inl_decision_icon_default
 		allowed = {
 		}
@@ -174,7 +178,7 @@ inl_institute_category = {
 			NOT = { has_country_flag = inl_industrialist_V }
 		}
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_partnership_school_easy }
+			OR = { has_country_flag = inl_dept_industry has_decision = inl_partnership_school_easy }
 			NOT = { has_country_flag = inl_industrialist_V }
 			has_country_flag = inl_easy
 			has_dlc = "Arms Against Tyranny"
@@ -220,6 +224,7 @@ inl_institute_category = {
 		}
 	}
 	inl_grand_projects_school_easy = {
+		priority = 28
 		icon = GFX_inl_decision_icon_default
 		allowed = {
 		}
@@ -228,7 +233,7 @@ inl_institute_category = {
 			NOT = { has_country_flag = inl_visionary_V }
 		}
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_grand_projects_school_easy }
+			OR = { has_country_flag = inl_dept_research has_decision = inl_grand_projects_school_easy }
 			NOT = { has_country_flag = inl_visionary_V }
 			has_country_flag = inl_easy
 			has_dlc = "Gotterdammerung"
@@ -274,6 +279,7 @@ inl_institute_category = {
 		}
 	}
 	inl_railways_school_easy = {
+		priority = 35
 		icon = GFX_inl_decision_icon_default
 		allowed = {
 		}
@@ -282,7 +288,7 @@ inl_institute_category = {
 			NOT = { has_country_flag = inl_railwayman_V }
 		}
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_railways_school_easy }
+			OR = { has_country_flag = inl_dept_industry has_decision = inl_railways_school_easy }
 			NOT = { has_country_flag = inl_railwayman_V }
 			has_country_flag = inl_easy
 		}
@@ -329,6 +335,7 @@ inl_institute_category = {
 	}
 	# ---- realistic ----
 	inl_partnership_school_realistic = {
+		priority = 52
 		icon = GFX_inl_decision_icon_default
 		allowed = {
 		}
@@ -337,7 +344,7 @@ inl_institute_category = {
 			NOT = { has_country_flag = inl_industrialist_V }
 		}
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_partnership_school_realistic }
+			OR = { has_country_flag = inl_dept_industry has_decision = inl_partnership_school_realistic }
 			NOT = { has_country_flag = inl_industrialist_V }
 			has_country_flag = inl_realistic
 			has_dlc = "Arms Against Tyranny"
@@ -383,6 +390,7 @@ inl_institute_category = {
 		}
 	}
 	inl_grand_projects_school_realistic = {
+		priority = 28
 		icon = GFX_inl_decision_icon_default
 		allowed = {
 		}
@@ -391,7 +399,7 @@ inl_institute_category = {
 			NOT = { has_country_flag = inl_visionary_V }
 		}
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_grand_projects_school_realistic }
+			OR = { has_country_flag = inl_dept_research has_decision = inl_grand_projects_school_realistic }
 			NOT = { has_country_flag = inl_visionary_V }
 			has_country_flag = inl_realistic
 			has_dlc = "Gotterdammerung"
@@ -437,6 +445,7 @@ inl_institute_category = {
 		}
 	}
 	inl_railways_school_realistic = {
+		priority = 35
 		icon = GFX_inl_decision_icon_default
 		allowed = {
 		}
@@ -445,7 +454,7 @@ inl_institute_category = {
 			NOT = { has_country_flag = inl_railwayman_V }
 		}
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_railways_school_realistic }
+			OR = { has_country_flag = inl_dept_industry has_decision = inl_railways_school_realistic }
 			NOT = { has_country_flag = inl_railwayman_V }
 			has_country_flag = inl_realistic
 		}
@@ -492,6 +501,7 @@ inl_institute_category = {
 	}
 	# ---- cheats ----
 	inl_partnership_school_cheats = {
+		priority = 52
 		icon = GFX_inl_decision_icon_default
 		allowed = {
 		}
@@ -499,7 +509,7 @@ inl_institute_category = {
 			NOT = { has_country_flag = inl_industrialist_V }
 		}
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_partnership_school_cheats }
+			OR = { has_country_flag = inl_dept_industry has_decision = inl_partnership_school_cheats }
 			NOT = { has_country_flag = inl_industrialist_V }
 			has_country_flag = inl_cheats
 			has_dlc = "Arms Against Tyranny"
@@ -543,6 +553,7 @@ inl_institute_category = {
 		}
 	}
 	inl_grand_projects_school_cheats = {
+		priority = 28
 		icon = GFX_inl_decision_icon_default
 		allowed = {
 		}
@@ -550,7 +561,7 @@ inl_institute_category = {
 			NOT = { has_country_flag = inl_visionary_V }
 		}
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_grand_projects_school_cheats }
+			OR = { has_country_flag = inl_dept_research has_decision = inl_grand_projects_school_cheats }
 			NOT = { has_country_flag = inl_visionary_V }
 			has_country_flag = inl_cheats
 			has_dlc = "Gotterdammerung"
@@ -594,6 +605,7 @@ inl_institute_category = {
 		}
 	}
 	inl_railways_school_cheats = {
+		priority = 35
 		icon = GFX_inl_decision_icon_default
 		allowed = {
 		}
@@ -601,7 +613,7 @@ inl_institute_category = {
 			NOT = { has_country_flag = inl_railwayman_V }
 		}
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_railways_school_cheats }
+			OR = { has_country_flag = inl_dept_industry has_decision = inl_railways_school_cheats }
 			NOT = { has_country_flag = inl_railwayman_V }
 			has_country_flag = inl_cheats
 		}
@@ -645,6 +657,7 @@ inl_institute_category = {
 	}
 	# ---- cheats_max ----
 	inl_partnership_school_cheats_max = {
+		priority = 52
 		icon = GFX_inl_decision_icon_default
 		allowed = {
 		}
@@ -652,7 +665,7 @@ inl_institute_category = {
 			NOT = { has_country_flag = inl_industrialist_V }
 		}
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_partnership_school_cheats_max }
+			OR = { has_country_flag = inl_dept_industry has_decision = inl_partnership_school_cheats_max }
 			NOT = { has_country_flag = inl_industrialist_V }
 			has_country_flag = inl_cheats_max
 			has_dlc = "Arms Against Tyranny"
@@ -696,6 +709,7 @@ inl_institute_category = {
 		}
 	}
 	inl_grand_projects_school_cheats_max = {
+		priority = 28
 		icon = GFX_inl_decision_icon_default
 		allowed = {
 		}
@@ -703,7 +717,7 @@ inl_institute_category = {
 			NOT = { has_country_flag = inl_visionary_V }
 		}
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_grand_projects_school_cheats_max }
+			OR = { has_country_flag = inl_dept_research has_decision = inl_grand_projects_school_cheats_max }
 			NOT = { has_country_flag = inl_visionary_V }
 			has_country_flag = inl_cheats_max
 			has_dlc = "Gotterdammerung"
@@ -747,6 +761,7 @@ inl_institute_category = {
 		}
 	}
 	inl_railways_school_cheats_max = {
+		priority = 35
 		icon = GFX_inl_decision_icon_default
 		allowed = {
 		}
@@ -754,7 +769,7 @@ inl_institute_category = {
 			NOT = { has_country_flag = inl_railwayman_V }
 		}
 		visible = {
-			OR = { has_country_flag = inl_dept_country has_decision = inl_railways_school_cheats_max }
+			OR = { has_country_flag = inl_dept_industry has_decision = inl_railways_school_cheats_max }
 			NOT = { has_country_flag = inl_railwayman_V }
 			has_country_flag = inl_cheats_max
 		}

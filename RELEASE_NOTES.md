@@ -1,6 +1,18 @@
-**Institute of National Leadership** v2.12 for Hearts of Iron IV 1.20.
+**Institute of National Leadership** v2.13 for Hearts of Iron IV 1.20.
 
-## What's new in v2.12
+## What's new in v2.13
+
+- **New sections.** Schools are now split into Air, Army Combat, Army Command, Government,
+  Industry, Intelligence, Naval and Research.
+- **New names.** Every school is now "School of ...", named after what it boosts.
+- **Alphabetical order** (by the English names) for sections, schools and Unlearn schools.
+- **Amphibious Landing** now also raises naval invasion plans (+1 per level) and divisions
+  per invasion (+2 per level). If you learned it before this version, unlearn it and study
+  it again to get these.
+- Older entries below use the old school names.
+- This is untested in game.
+
+## From v2.12
 
 Three new schools, each with 5 levels:
 

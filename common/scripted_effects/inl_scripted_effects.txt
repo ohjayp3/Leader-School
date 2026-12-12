@@ -115,6 +115,8 @@ inl_init_institute = {
 		set_variable = { inl_amphibious_invasion_defence = 0 }
 		set_variable = { inl_invasion_preparation = 0 }
 		set_variable = { inl_naval_invasion_capacity = 0 }
+		set_variable = { inl_naval_invasion_plan_cap = 0 }
+		set_variable = { inl_naval_invasion_division_cap = 0 }
 		set_variable = { inl_naval_invasion_penalty = 0 }
 		set_variable = { inl_air_escort_efficiency = 0 }
 		set_variable = { inl_air_accidents_factor = 0 }
@@ -3210,6 +3212,8 @@ inl_grant_amphibious_I = {
 		set_variable = { inl_amphibious_invasion_defence = 0.15 }
 		set_variable = { inl_invasion_preparation = -0.1 }
 		set_variable = { inl_naval_invasion_capacity = 6 }
+		set_variable = { inl_naval_invasion_plan_cap = 1 }
+		set_variable = { inl_naval_invasion_division_cap = 2 }
 		set_variable = { inl_naval_invasion_penalty = -0.12 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
@@ -3230,6 +3234,8 @@ inl_grant_amphibious_II = {
 		set_variable = { inl_amphibious_invasion_defence = 0.3 }
 		set_variable = { inl_invasion_preparation = -0.2 }
 		set_variable = { inl_naval_invasion_capacity = 12 }
+		set_variable = { inl_naval_invasion_plan_cap = 2 }
+		set_variable = { inl_naval_invasion_division_cap = 4 }
 		set_variable = { inl_naval_invasion_penalty = -0.24 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
@@ -3250,6 +3256,8 @@ inl_grant_amphibious_III = {
 		set_variable = { inl_amphibious_invasion_defence = 0.45 }
 		set_variable = { inl_invasion_preparation = -0.5 }
 		set_variable = { inl_naval_invasion_capacity = 18 }
+		set_variable = { inl_naval_invasion_plan_cap = 3 }
+		set_variable = { inl_naval_invasion_division_cap = 6 }
 		set_variable = { inl_naval_invasion_penalty = -0.36 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
@@ -3270,6 +3278,8 @@ inl_grant_amphibious_IV = {
 		set_variable = { inl_amphibious_invasion_defence = 0.6 }
 		set_variable = { inl_invasion_preparation = -0.6 }
 		set_variable = { inl_naval_invasion_capacity = 24 }
+		set_variable = { inl_naval_invasion_plan_cap = 4 }
+		set_variable = { inl_naval_invasion_division_cap = 8 }
 		set_variable = { inl_naval_invasion_penalty = -0.48 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
@@ -3290,6 +3300,8 @@ inl_grant_amphibious_V = {
 		set_variable = { inl_amphibious_invasion_defence = 0.75 }
 		set_variable = { inl_invasion_preparation = -0.80 }
 		set_variable = { inl_naval_invasion_capacity = 30 }
+		set_variable = { inl_naval_invasion_plan_cap = 5 }
+		set_variable = { inl_naval_invasion_division_cap = 10 }
 		set_variable = { inl_naval_invasion_penalty = -0.6 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
@@ -5249,6 +5261,8 @@ inl_reset_amphibious = {
 		set_variable = { inl_amphibious_invasion_defence = 0 }
 		set_variable = { inl_invasion_preparation = 0 }
 		set_variable = { inl_naval_invasion_capacity = 0 }
+		set_variable = { inl_naval_invasion_plan_cap = 0 }
+		set_variable = { inl_naval_invasion_division_cap = 0 }
 		set_variable = { inl_naval_invasion_penalty = 0 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes

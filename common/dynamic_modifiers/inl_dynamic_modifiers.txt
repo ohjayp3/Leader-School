@@ -160,6 +160,8 @@ inl_institute_of_national_leadership = {
 	amphibious_invasion_defence = inl_amphibious_invasion_defence
 	invasion_preparation = inl_invasion_preparation
 	naval_invasion_capacity = inl_naval_invasion_capacity
+	naval_invasion_plan_cap = inl_naval_invasion_plan_cap
+	naval_invasion_division_cap = inl_naval_invasion_division_cap
 	naval_invasion_penalty = inl_naval_invasion_penalty
 
 	# flying_carefulness

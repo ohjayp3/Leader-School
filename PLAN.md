@@ -41,6 +41,8 @@
   supply hub buildings still exist. Big overhauls (Kaiserreich, Millennium Dawn, etc.)
   are not installed, so they are untested.
 
+- v2.13: renamed all schools to "School of X", regrouped into 8 sections, alphabetical order
+  via `priority` (redo the ranks when adding a school), Amphibious Landing invasion caps.
 - v2.12: added Air Combat, Naval Gunnery and Submarine Warfare schools (files
   `inl_air_naval_submarine_*`). Later ideas: Fortification, Officer Training, Licensing.
 - v2.11: added Staff Planning, Diplomacy and Nuclear Research schools (files
