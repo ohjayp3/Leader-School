@@ -3974,7 +3974,6 @@ ROOT = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_educating}
 			NOT = { has_country_flag = inl_scrapping_V}
 		}
 
@@ -5093,7 +5092,6 @@ ROOT = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_educating}
 			NOT = { has_country_flag = inl_scrapping_V}
 		}
 
@@ -7672,26 +7670,26 @@ ROOT = {
 				limit = {
 					has_country_flag = inl_helper_III
 				}
-				inl_grant_helper_V = yes 				
+				inl_grant_helper_IV = yes 				
 			}
 			else_if = {
 				limit = {
 					has_country_flag = inl_helper_II
 				}
-				inl_grant_helper_V = yes 				
+				inl_grant_helper_III = yes 				
 			}
 			else_if = {
 				limit = {
 					has_country_flag = inl_helper_I
 				}
-				inl_grant_helper_V = yes 		
+				inl_grant_helper_II = yes 		
 			}
 			
 			else_if = {
 				limit = {
 					NOT = {has_country_flag = inl_helper_V}
 				}
-				inl_grant_helper_V = yes			
+				inl_grant_helper_I = yes			
 				}
 			}
 		}
@@ -18216,7 +18214,6 @@ ROOT = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_educating}
 			NOT = { has_country_flag = inl_fleets_diligence_V}
 		}
 
@@ -18290,7 +18287,6 @@ inl_promptitude_school_cheats  = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_educating}
 			NOT = { has_country_flag = inl_promptitude_V}
 		}
 
@@ -18729,7 +18725,6 @@ ROOT = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_educating}
 			NOT = { has_country_flag = inl_fleets_diligence_V}
 		}
 
@@ -18803,7 +18798,6 @@ ROOT = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_educating}
 			NOT = { has_country_flag = inl_promptitude_V}
 		}
 

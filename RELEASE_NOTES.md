@@ -1,6 +1,14 @@
-**Institute of National Leadership** v2.8.2 for Hearts of Iron IV 1.20.
+**Institute of National Leadership** v2.8.3 for Hearts of Iron IV 1.20.
 
-## What's new in v2.8.2
+## What's new in v2.8.3
+
+- **Go To Pioneers School** in Cheats mode now goes up one level per click. It used to jump
+  straight to level V. Cheats max still does.
+- The Scrapping, Fleets Diligence and Promptitude schools can now be used in the Cheats
+  modes while another school is being studied, like the other schools.
+- Both changes are untested in game.
+
+## From v2.8.2
 
 - **School Of Economy** is stronger: the consumer goods factor now grows -6%, -12%, -18%,
   -24%, -30% (was -4% to -20%). A save that already has a level keeps the old value until
