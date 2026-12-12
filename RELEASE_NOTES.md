@@ -1,6 +1,15 @@
-**Institute of National Leadership** v3.3 for Hearts of Iron IV 1.20.
+**Institute of National Leadership** v3.4 for Hearts of Iron IV 1.20.
 
-## What's new in v3.3
+## What's new in v3.4
+
+**Untested in game.** Text only; no bonuses or prices change.
+
+- Every school's description now opens with a line of wartime flavour text, above the numbers.
+- New text for unlearning, the tab header, the national spirit and the graduation message.
+- In all six languages (Russian in English). The translations have not been checked by a
+  native speaker, so corrections are welcome.
+
+## From v3.3
 
 **Untested in game.** This release changes how the decision tab looks.
 

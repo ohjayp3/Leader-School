@@ -13,6 +13,7 @@ Only work that is still to do. Finished work is in `RELEASE_NOTES.md`, `docs/han
 - Economist V is -30% consumer goods. Check it does not hit the floor (#9). -20% is the fallback.
 - The v3.3 tab: levels show as numbers in the names, long names fit (German especially), the
   header picture appears and is not too tall.
+- The v3.4 flavour text: line sits above the numbers, tooltips are not too wide.
 - Afterwards, check `error.log`.
 
 ## Open bugs
