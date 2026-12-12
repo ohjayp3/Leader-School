@@ -21,10 +21,11 @@ decisions. Every school adds its bonuses to one national spirit, the
 - The spirit's description lists every school you've graduated and its level.
 - Each school's description shows what its next level gives before you start it.
 - A **My usual schools** button takes a fixed list of 14 schools to set levels in one go
-  (capped at 500 political power and 365 days; free and instant in the Cheats modes).
+  (capped at 750 political power and 730 days; free and instant in the Cheats modes).
 - An **Unlearn schools** button lets you reset any school to level 0 for 50
   political power (free in the Cheats modes), so you can change your build mid-game.
-- Every school has 5 levels.
+- Every school has 5 levels and costs the same per level: 75 political power and 35 days on
+  Easy, 150 and 70 on Normal, 225 and 140 on Realistic.
 - Five difficulty modes: Easy, Normal, Realistic, Cheats and Cheats max level.
 - Only player countries can take the schools and get the spirit. AI countries never do.
 - Text in English, French, German, Polish, Russian and Spanish.

@@ -20,27 +20,27 @@ inl_bundle_recalc = {
 		if = {
 			limit = { has_country_flag = inl_easy }
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 30 }
+			multiply_variable = { inl_bundle_tmp = 75 }
 			add_to_variable = { inl_bundle_cost = inl_bundle_tmp }
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 20 }
+			multiply_variable = { inl_bundle_tmp = 35 }
 			add_to_variable = { inl_bundle_days = inl_bundle_tmp }
 		}
 		else_if = {
 			limit = { has_country_flag = inl_realistic }
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 130 }
+			multiply_variable = { inl_bundle_tmp = 225 }
 			add_to_variable = { inl_bundle_cost = inl_bundle_tmp }
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 40 }
+			multiply_variable = { inl_bundle_tmp = 140 }
 			add_to_variable = { inl_bundle_days = inl_bundle_tmp }
 		}
 		else = {
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 80 }
+			multiply_variable = { inl_bundle_tmp = 150 }
 			add_to_variable = { inl_bundle_cost = inl_bundle_tmp }
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 30 }
+			multiply_variable = { inl_bundle_tmp = 70 }
 			add_to_variable = { inl_bundle_days = inl_bundle_tmp }
 		}
 		# economist
@@ -57,27 +57,27 @@ inl_bundle_recalc = {
 		if = {
 			limit = { has_country_flag = inl_easy }
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 50 }
+			multiply_variable = { inl_bundle_tmp = 75 }
 			add_to_variable = { inl_bundle_cost = inl_bundle_tmp }
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 20 }
+			multiply_variable = { inl_bundle_tmp = 35 }
 			add_to_variable = { inl_bundle_days = inl_bundle_tmp }
 		}
 		else_if = {
 			limit = { has_country_flag = inl_realistic }
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 150 }
+			multiply_variable = { inl_bundle_tmp = 225 }
 			add_to_variable = { inl_bundle_cost = inl_bundle_tmp }
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 60 }
+			multiply_variable = { inl_bundle_tmp = 140 }
 			add_to_variable = { inl_bundle_days = inl_bundle_tmp }
 		}
 		else = {
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 100 }
+			multiply_variable = { inl_bundle_tmp = 150 }
 			add_to_variable = { inl_bundle_cost = inl_bundle_tmp }
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 50 }
+			multiply_variable = { inl_bundle_tmp = 70 }
 			add_to_variable = { inl_bundle_days = inl_bundle_tmp }
 		}
 		# engineer
@@ -94,27 +94,27 @@ inl_bundle_recalc = {
 		if = {
 			limit = { has_country_flag = inl_easy }
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 90 }
+			multiply_variable = { inl_bundle_tmp = 75 }
 			add_to_variable = { inl_bundle_cost = inl_bundle_tmp }
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 20 }
+			multiply_variable = { inl_bundle_tmp = 35 }
 			add_to_variable = { inl_bundle_days = inl_bundle_tmp }
 		}
 		else_if = {
 			limit = { has_country_flag = inl_realistic }
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 190 }
+			multiply_variable = { inl_bundle_tmp = 225 }
 			add_to_variable = { inl_bundle_cost = inl_bundle_tmp }
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 70 }
+			multiply_variable = { inl_bundle_tmp = 140 }
 			add_to_variable = { inl_bundle_days = inl_bundle_tmp }
 		}
 		else = {
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 140 }
+			multiply_variable = { inl_bundle_tmp = 150 }
 			add_to_variable = { inl_bundle_cost = inl_bundle_tmp }
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 60 }
+			multiply_variable = { inl_bundle_tmp = 70 }
 			add_to_variable = { inl_bundle_days = inl_bundle_tmp }
 		}
 		# quality_mining
@@ -131,27 +131,27 @@ inl_bundle_recalc = {
 		if = {
 			limit = { has_country_flag = inl_easy }
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 30 }
+			multiply_variable = { inl_bundle_tmp = 75 }
 			add_to_variable = { inl_bundle_cost = inl_bundle_tmp }
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 20 }
+			multiply_variable = { inl_bundle_tmp = 35 }
 			add_to_variable = { inl_bundle_days = inl_bundle_tmp }
 		}
 		else_if = {
 			limit = { has_country_flag = inl_realistic }
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 130 }
+			multiply_variable = { inl_bundle_tmp = 225 }
 			add_to_variable = { inl_bundle_cost = inl_bundle_tmp }
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 40 }
+			multiply_variable = { inl_bundle_tmp = 140 }
 			add_to_variable = { inl_bundle_days = inl_bundle_tmp }
 		}
 		else = {
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 80 }
+			multiply_variable = { inl_bundle_tmp = 150 }
 			add_to_variable = { inl_bundle_cost = inl_bundle_tmp }
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 40 }
+			multiply_variable = { inl_bundle_tmp = 70 }
 			add_to_variable = { inl_bundle_days = inl_bundle_tmp }
 		}
 		# industrialist
@@ -170,27 +170,27 @@ inl_bundle_recalc = {
 			if = {
 				limit = { has_country_flag = inl_easy }
 				set_variable = { inl_bundle_tmp = inl_bundle_miss }
-				multiply_variable = { inl_bundle_tmp = 70 }
+				multiply_variable = { inl_bundle_tmp = 75 }
 				add_to_variable = { inl_bundle_cost = inl_bundle_tmp }
 				set_variable = { inl_bundle_tmp = inl_bundle_miss }
-				multiply_variable = { inl_bundle_tmp = 25 }
+				multiply_variable = { inl_bundle_tmp = 35 }
 				add_to_variable = { inl_bundle_days = inl_bundle_tmp }
 			}
 			else_if = {
 				limit = { has_country_flag = inl_realistic }
 				set_variable = { inl_bundle_tmp = inl_bundle_miss }
-				multiply_variable = { inl_bundle_tmp = 170 }
+				multiply_variable = { inl_bundle_tmp = 225 }
 				add_to_variable = { inl_bundle_cost = inl_bundle_tmp }
 				set_variable = { inl_bundle_tmp = inl_bundle_miss }
-				multiply_variable = { inl_bundle_tmp = 55 }
+				multiply_variable = { inl_bundle_tmp = 140 }
 				add_to_variable = { inl_bundle_days = inl_bundle_tmp }
 			}
 			else = {
 				set_variable = { inl_bundle_tmp = inl_bundle_miss }
-				multiply_variable = { inl_bundle_tmp = 120 }
+				multiply_variable = { inl_bundle_tmp = 150 }
 				add_to_variable = { inl_bundle_cost = inl_bundle_tmp }
 				set_variable = { inl_bundle_tmp = inl_bundle_miss }
-				multiply_variable = { inl_bundle_tmp = 40 }
+				multiply_variable = { inl_bundle_tmp = 70 }
 				add_to_variable = { inl_bundle_days = inl_bundle_tmp }
 			}
 		}
@@ -208,27 +208,27 @@ inl_bundle_recalc = {
 		if = {
 			limit = { has_country_flag = inl_easy }
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 25 }
+			multiply_variable = { inl_bundle_tmp = 75 }
 			add_to_variable = { inl_bundle_cost = inl_bundle_tmp }
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 20 }
+			multiply_variable = { inl_bundle_tmp = 35 }
 			add_to_variable = { inl_bundle_days = inl_bundle_tmp }
 		}
 		else_if = {
 			limit = { has_country_flag = inl_realistic }
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 125 }
+			multiply_variable = { inl_bundle_tmp = 225 }
 			add_to_variable = { inl_bundle_cost = inl_bundle_tmp }
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 70 }
+			multiply_variable = { inl_bundle_tmp = 140 }
 			add_to_variable = { inl_bundle_days = inl_bundle_tmp }
 		}
 		else = {
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 75 }
+			multiply_variable = { inl_bundle_tmp = 150 }
 			add_to_variable = { inl_bundle_cost = inl_bundle_tmp }
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 60 }
+			multiply_variable = { inl_bundle_tmp = 70 }
 			add_to_variable = { inl_bundle_days = inl_bundle_tmp }
 		}
 		# persuasiveness
@@ -245,27 +245,27 @@ inl_bundle_recalc = {
 		if = {
 			limit = { has_country_flag = inl_easy }
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 70 }
+			multiply_variable = { inl_bundle_tmp = 75 }
 			add_to_variable = { inl_bundle_cost = inl_bundle_tmp }
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 20 }
+			multiply_variable = { inl_bundle_tmp = 35 }
 			add_to_variable = { inl_bundle_days = inl_bundle_tmp }
 		}
 		else_if = {
 			limit = { has_country_flag = inl_realistic }
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 170 }
+			multiply_variable = { inl_bundle_tmp = 225 }
 			add_to_variable = { inl_bundle_cost = inl_bundle_tmp }
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 50 }
+			multiply_variable = { inl_bundle_tmp = 140 }
 			add_to_variable = { inl_bundle_days = inl_bundle_tmp }
 		}
 		else = {
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 120 }
+			multiply_variable = { inl_bundle_tmp = 150 }
 			add_to_variable = { inl_bundle_cost = inl_bundle_tmp }
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 40 }
+			multiply_variable = { inl_bundle_tmp = 70 }
 			add_to_variable = { inl_bundle_days = inl_bundle_tmp }
 		}
 		# railwayman
@@ -282,27 +282,27 @@ inl_bundle_recalc = {
 		if = {
 			limit = { has_country_flag = inl_easy }
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 60 }
+			multiply_variable = { inl_bundle_tmp = 75 }
 			add_to_variable = { inl_bundle_cost = inl_bundle_tmp }
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 30 }
+			multiply_variable = { inl_bundle_tmp = 35 }
 			add_to_variable = { inl_bundle_days = inl_bundle_tmp }
 		}
 		else_if = {
 			limit = { has_country_flag = inl_realistic }
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 150 }
+			multiply_variable = { inl_bundle_tmp = 225 }
 			add_to_variable = { inl_bundle_cost = inl_bundle_tmp }
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 65 }
+			multiply_variable = { inl_bundle_tmp = 140 }
 			add_to_variable = { inl_bundle_days = inl_bundle_tmp }
 		}
 		else = {
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 100 }
+			multiply_variable = { inl_bundle_tmp = 150 }
 			add_to_variable = { inl_bundle_cost = inl_bundle_tmp }
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 45 }
+			multiply_variable = { inl_bundle_tmp = 70 }
 			add_to_variable = { inl_bundle_days = inl_bundle_tmp }
 		}
 		# scientist
@@ -319,27 +319,27 @@ inl_bundle_recalc = {
 		if = {
 			limit = { has_country_flag = inl_easy }
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 130 }
+			multiply_variable = { inl_bundle_tmp = 75 }
 			add_to_variable = { inl_bundle_cost = inl_bundle_tmp }
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 20 }
+			multiply_variable = { inl_bundle_tmp = 35 }
 			add_to_variable = { inl_bundle_days = inl_bundle_tmp }
 		}
 		else_if = {
 			limit = { has_country_flag = inl_realistic }
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 230 }
+			multiply_variable = { inl_bundle_tmp = 225 }
 			add_to_variable = { inl_bundle_cost = inl_bundle_tmp }
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 30 }
+			multiply_variable = { inl_bundle_tmp = 140 }
 			add_to_variable = { inl_bundle_days = inl_bundle_tmp }
 		}
 		else = {
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 180 }
+			multiply_variable = { inl_bundle_tmp = 150 }
 			add_to_variable = { inl_bundle_cost = inl_bundle_tmp }
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 20 }
+			multiply_variable = { inl_bundle_tmp = 70 }
 			add_to_variable = { inl_bundle_days = inl_bundle_tmp }
 		}
 		# secureness
@@ -356,27 +356,27 @@ inl_bundle_recalc = {
 		if = {
 			limit = { has_country_flag = inl_easy }
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 35 }
+			multiply_variable = { inl_bundle_tmp = 75 }
 			add_to_variable = { inl_bundle_cost = inl_bundle_tmp }
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 20 }
+			multiply_variable = { inl_bundle_tmp = 35 }
 			add_to_variable = { inl_bundle_days = inl_bundle_tmp }
 		}
 		else_if = {
 			limit = { has_country_flag = inl_realistic }
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 135 }
+			multiply_variable = { inl_bundle_tmp = 225 }
 			add_to_variable = { inl_bundle_cost = inl_bundle_tmp }
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 60 }
+			multiply_variable = { inl_bundle_tmp = 140 }
 			add_to_variable = { inl_bundle_days = inl_bundle_tmp }
 		}
 		else = {
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 85 }
+			multiply_variable = { inl_bundle_tmp = 150 }
 			add_to_variable = { inl_bundle_cost = inl_bundle_tmp }
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 50 }
+			multiply_variable = { inl_bundle_tmp = 70 }
 			add_to_variable = { inl_bundle_days = inl_bundle_tmp }
 		}
 		# reliability
@@ -393,24 +393,24 @@ inl_bundle_recalc = {
 		if = {
 			limit = { has_country_flag = inl_easy }
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 50 }
+			multiply_variable = { inl_bundle_tmp = 75 }
 			add_to_variable = { inl_bundle_cost = inl_bundle_tmp }
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 20 }
+			multiply_variable = { inl_bundle_tmp = 35 }
 			add_to_variable = { inl_bundle_days = inl_bundle_tmp }
 		}
 		else_if = {
 			limit = { has_country_flag = inl_realistic }
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 150 }
+			multiply_variable = { inl_bundle_tmp = 225 }
 			add_to_variable = { inl_bundle_cost = inl_bundle_tmp }
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 80 }
+			multiply_variable = { inl_bundle_tmp = 140 }
 			add_to_variable = { inl_bundle_days = inl_bundle_tmp }
 		}
 		else = {
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 100 }
+			multiply_variable = { inl_bundle_tmp = 150 }
 			add_to_variable = { inl_bundle_cost = inl_bundle_tmp }
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
 			multiply_variable = { inl_bundle_tmp = 70 }
@@ -432,27 +432,27 @@ inl_bundle_recalc = {
 			if = {
 				limit = { has_country_flag = inl_easy }
 				set_variable = { inl_bundle_tmp = inl_bundle_miss }
-				multiply_variable = { inl_bundle_tmp = 90 }
+				multiply_variable = { inl_bundle_tmp = 75 }
 				add_to_variable = { inl_bundle_cost = inl_bundle_tmp }
 				set_variable = { inl_bundle_tmp = inl_bundle_miss }
-				multiply_variable = { inl_bundle_tmp = 30 }
+				multiply_variable = { inl_bundle_tmp = 35 }
 				add_to_variable = { inl_bundle_days = inl_bundle_tmp }
 			}
 			else_if = {
 				limit = { has_country_flag = inl_realistic }
 				set_variable = { inl_bundle_tmp = inl_bundle_miss }
-				multiply_variable = { inl_bundle_tmp = 190 }
+				multiply_variable = { inl_bundle_tmp = 225 }
 				add_to_variable = { inl_bundle_cost = inl_bundle_tmp }
 				set_variable = { inl_bundle_tmp = inl_bundle_miss }
-				multiply_variable = { inl_bundle_tmp = 60 }
+				multiply_variable = { inl_bundle_tmp = 140 }
 				add_to_variable = { inl_bundle_days = inl_bundle_tmp }
 			}
 			else = {
 				set_variable = { inl_bundle_tmp = inl_bundle_miss }
-				multiply_variable = { inl_bundle_tmp = 140 }
+				multiply_variable = { inl_bundle_tmp = 150 }
 				add_to_variable = { inl_bundle_cost = inl_bundle_tmp }
 				set_variable = { inl_bundle_tmp = inl_bundle_miss }
-				multiply_variable = { inl_bundle_tmp = 45 }
+				multiply_variable = { inl_bundle_tmp = 70 }
 				add_to_variable = { inl_bundle_days = inl_bundle_tmp }
 			}
 		}
@@ -470,27 +470,27 @@ inl_bundle_recalc = {
 		if = {
 			limit = { has_country_flag = inl_easy }
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 80 }
+			multiply_variable = { inl_bundle_tmp = 75 }
 			add_to_variable = { inl_bundle_cost = inl_bundle_tmp }
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 20 }
+			multiply_variable = { inl_bundle_tmp = 35 }
 			add_to_variable = { inl_bundle_days = inl_bundle_tmp }
 		}
 		else_if = {
 			limit = { has_country_flag = inl_realistic }
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 180 }
+			multiply_variable = { inl_bundle_tmp = 225 }
 			add_to_variable = { inl_bundle_cost = inl_bundle_tmp }
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 85 }
+			multiply_variable = { inl_bundle_tmp = 140 }
 			add_to_variable = { inl_bundle_days = inl_bundle_tmp }
 		}
 		else = {
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 130 }
+			multiply_variable = { inl_bundle_tmp = 150 }
 			add_to_variable = { inl_bundle_cost = inl_bundle_tmp }
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 75 }
+			multiply_variable = { inl_bundle_tmp = 70 }
 			add_to_variable = { inl_bundle_days = inl_bundle_tmp }
 		}
 		# amphibious
@@ -507,31 +507,31 @@ inl_bundle_recalc = {
 		if = {
 			limit = { has_country_flag = inl_easy }
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 45 }
-			add_to_variable = { inl_bundle_cost = inl_bundle_tmp }
-			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 25 }
-			add_to_variable = { inl_bundle_days = inl_bundle_tmp }
-		}
-		else_if = {
-			limit = { has_country_flag = inl_realistic }
-			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 115 }
-			add_to_variable = { inl_bundle_cost = inl_bundle_tmp }
-			set_variable = { inl_bundle_tmp = inl_bundle_miss }
-			multiply_variable = { inl_bundle_tmp = 55 }
-			add_to_variable = { inl_bundle_days = inl_bundle_tmp }
-		}
-		else = {
-			set_variable = { inl_bundle_tmp = inl_bundle_miss }
 			multiply_variable = { inl_bundle_tmp = 75 }
 			add_to_variable = { inl_bundle_cost = inl_bundle_tmp }
 			set_variable = { inl_bundle_tmp = inl_bundle_miss }
 			multiply_variable = { inl_bundle_tmp = 35 }
 			add_to_variable = { inl_bundle_days = inl_bundle_tmp }
 		}
-		clamp_variable = { var = inl_bundle_cost max = 500 }
-		clamp_variable = { var = inl_bundle_days max = 365 }
+		else_if = {
+			limit = { has_country_flag = inl_realistic }
+			set_variable = { inl_bundle_tmp = inl_bundle_miss }
+			multiply_variable = { inl_bundle_tmp = 225 }
+			add_to_variable = { inl_bundle_cost = inl_bundle_tmp }
+			set_variable = { inl_bundle_tmp = inl_bundle_miss }
+			multiply_variable = { inl_bundle_tmp = 140 }
+			add_to_variable = { inl_bundle_days = inl_bundle_tmp }
+		}
+		else = {
+			set_variable = { inl_bundle_tmp = inl_bundle_miss }
+			multiply_variable = { inl_bundle_tmp = 150 }
+			add_to_variable = { inl_bundle_cost = inl_bundle_tmp }
+			set_variable = { inl_bundle_tmp = inl_bundle_miss }
+			multiply_variable = { inl_bundle_tmp = 70 }
+			add_to_variable = { inl_bundle_days = inl_bundle_tmp }
+		}
+		clamp_variable = { var = inl_bundle_cost max = 750 }
+		clamp_variable = { var = inl_bundle_days max = 730 }
 		if = {
 			limit = {
 				OR = {

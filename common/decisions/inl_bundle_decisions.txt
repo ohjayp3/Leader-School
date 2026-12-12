@@ -1,7 +1,7 @@
 # My usual schools: one decision that takes a fixed list of schools to chosen levels.
 # Cost and days are worked out daily by inl_bundle_recalc (see inl_bundle_effects.txt):
-# the normal per-level cost of every level still missing, capped at 500 political power
-# and 365 days. Schools already at or above their target are skipped.
+# the normal per-level cost of every level still missing, capped at 750 political power
+# and 730 days. Schools already at or above their target are skipped.
 # In the Cheats modes a second decision (inl_usual_schools_cheats) does it instantly and
 # free, with no timer, like the department buttons.
 inl_institute_category = {

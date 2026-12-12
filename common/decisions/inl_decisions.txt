@@ -21,10 +21,8 @@ inl_institute_category = {
 		}
 
 		fire_only_once = no
-#cost180
-		cost = 	180
-		days_remove = 20
-#days20
+		cost = 	150
+		days_remove = 70
 		modifier = {
 			research_speed_factor=-0.4
 			political_power_gain=-0.2
@@ -109,10 +107,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost160
-		cost = 160
-		days_remove = 60
-#days80
+		cost = 150
+		days_remove = 70
 		modifier = {
 			industrial_capacity_dockyard = -0.3
 			industrial_capacity_factory = -0.3
@@ -186,10 +182,8 @@ ROOT = {
 
 
 		fire_only_once = no
-#cost140
-		cost = 140
-		days_remove = 60
-#days60
+		cost = 150
+		days_remove = 70
 		modifier = {		
 			production_speed_buildings_factor		= -0.3
 			industry_repair_factor  				= -0.3		
@@ -266,10 +260,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost120
-		cost = 120
-		days_remove = 40
-#days40
+		cost = 150
+		days_remove = 70
 		modifier = {
 			political_power_factor=-0.2
 			political_power_gain=-0.5
@@ -352,10 +344,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost100
-		cost = 100
-		days_remove = 50
-#days50
+		cost = 150
+		days_remove = 70
 		modifier = {
 			consumer_goods_factor = 0.1
 			political_power_gain=-0.2
@@ -430,10 +420,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost100
-		cost = 100
+		cost = 150
 		days_remove = 70
-#days70
 		modifier = {
 			political_power_gain=-0.2
 			stability_factor=-0.25
@@ -507,10 +495,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost90
-		cost = 90
-		days_remove = 40
-#days40
+		cost = 150
+		days_remove = 70
 		modifier = {
 			production_lack_of_resource_penalty_factor = 0.4
 			political_power_gain=-0.1			
@@ -583,10 +569,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost85
-		cost = 85
-		days_remove = 50
-#days80
+		cost = 150
+		days_remove = 70
 		modifier = {
 			political_power_gain=-0.2
 			war_support_factor=-0.25
@@ -661,10 +645,8 @@ ROOT = {
 		fire_only_once = no
 
 
-#cost80
-		cost =  80
-		days_remove = 40
-#days80
+		cost =  150
+		days_remove = 70
 		modifier = {			
 			political_power_gain=-0.2
 			state_resources_factor = -0.25	
@@ -770,10 +752,8 @@ ROOT = {
 		fire_only_once = no
 
 
-#cost80
-		cost =  80
-		days_remove = 50
-#days80
+		cost =  150
+		days_remove = 70
 		modifier = {
 			surrender_limit=-0.5
 			max_surrender_limit_offset=-0.2
@@ -855,10 +835,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost80
-		cost = 80
-		days_remove = 35
-#days35
+		cost = 150
+		days_remove = 70
 		modifier = {
 			political_power_gain=-0.2
 			monthly_population=-0.5
@@ -942,10 +920,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost80
-		cost = 80
-		days_remove = 30
-#days30
+		cost = 150
+		days_remove = 70
 		modifier = {
 			subjects_autonomy_gain=5
 			political_power_gain=-0.2
@@ -1026,10 +1002,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost80
-		cost = 80
-		days_remove = 30
-#days80
+		cost = 150
+		days_remove = 70
 		modifier = {
 			global_building_slots_factor=-0.2
 			political_power_gain=-0.2
@@ -1115,10 +1089,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost75
-		cost = 75
-		days_remove = 60
-#days80
+		cost = 150
+		days_remove = 70
 		modifier = {	
 			base_fuel_gain_factor = -0.1
 			max_fuel_factor = -0.2
@@ -1207,10 +1179,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost180
-		cost = 	130
-		days_remove = 20
-#days20
+		cost = 	75
+		days_remove = 35
 		modifier = {
 			research_speed_factor=-0.4
 			political_power_gain=-0.2
@@ -1295,10 +1265,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost160
-		cost = 110
-		days_remove = 20
-#days80
+		cost = 75
+		days_remove = 35
 		modifier = {
 			industrial_capacity_dockyard = -0.3
 			industrial_capacity_factory = -0.3
@@ -1372,10 +1340,8 @@ ROOT = {
 
 
 		fire_only_once = no
-#cost140
-		cost = 90
-		days_remove = 20
-#days60
+		cost = 75
+		days_remove = 35
 		modifier = {		
 			production_speed_buildings_factor		= -0.3
 			industry_repair_factor  				= -0.3		
@@ -1452,10 +1418,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost120
-		cost = 70
-		days_remove = 20
-#days40
+		cost = 75
+		days_remove = 35
 		modifier = {
 			political_power_factor=-0.2
 			political_power_gain=-0.5
@@ -1538,10 +1502,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost100
-		cost = 50
-		days_remove = 20
-#days50
+		cost = 75
+		days_remove = 35
 		modifier = {
 			consumer_goods_factor = 0.1
 			political_power_gain=-0.2
@@ -1616,10 +1578,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost100
-		cost = 50
-		days_remove = 20
-#days70
+		cost = 75
+		days_remove = 35
 		modifier = {
 			political_power_gain=-0.2
 			stability_factor=-0.25
@@ -1693,10 +1653,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost40
-		cost = 40
-		days_remove = 20
-#days20
+		cost = 75
+		days_remove = 35
 		modifier = {
 			production_lack_of_resource_penalty_factor = 0.4
 			political_power_gain=-0.1			
@@ -1769,10 +1727,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost85
-		cost = 35
-		days_remove = 20
-#days80
+		cost = 75
+		days_remove = 35
 		modifier = {
 			political_power_gain=-0.2
 			war_support_factor=-0.25
@@ -1848,10 +1804,8 @@ ROOT = {
 		fire_only_once = no
 
 
-#cost80
-		cost =  30
-		days_remove = 20
-#days80
+		cost =  75
+		days_remove = 35
 		modifier = {			
 			political_power_gain=-0.2
 			state_resources_factor = -0.25	
@@ -1957,10 +1911,8 @@ ROOT = {
 		fire_only_once = no
 
 
-#cost80
-		cost =  30
-		days_remove = 20
-#days80
+		cost =  75
+		days_remove = 35
 		modifier = {
 			surrender_limit=-0.5
 			max_surrender_limit_offset=-0.2
@@ -2042,10 +1994,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost80
-		cost = 30
-		days_remove = 20
-#days35
+		cost = 75
+		days_remove = 35
 		modifier = {
 			political_power_gain=-0.2
 			monthly_population=-0.5
@@ -2129,10 +2079,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost80
-		cost = 30
-		days_remove = 20
-#days30
+		cost = 75
+		days_remove = 35
 		modifier = {
 			subjects_autonomy_gain=5
 			political_power_gain=-0.2
@@ -2213,10 +2161,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost80
-		cost = 30
-		days_remove = 20
-#days80
+		cost = 75
+		days_remove = 35
 		modifier = {
 			global_building_slots_factor=-0.2
 			political_power_gain=-0.2
@@ -2302,10 +2248,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost75
-		cost = 25
-		days_remove = 20
-#days80
+		cost = 75
+		days_remove = 35
 		modifier = {	
 			base_fuel_gain_factor = -0.1
 			max_fuel_factor = -0.2
@@ -2395,10 +2339,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost180
-		cost = 	230
-		days_remove = 30
-#days20
+		cost = 	225
+		days_remove = 140
 		modifier = {
 			research_speed_factor=-0.4
 			political_power_gain=-0.2
@@ -2483,10 +2425,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost160
-		cost = 210
-		days_remove = 70
-#days80
+		cost = 225
+		days_remove = 140
 		modifier = {
 			industrial_capacity_dockyard = -0.3
 			industrial_capacity_factory = -0.3
@@ -2560,10 +2500,8 @@ ROOT = {
 
 
 		fire_only_once = no
-#cost140
-		cost = 190
-		days_remove = 70
-#days60
+		cost = 225
+		days_remove = 140
 		modifier = {		
 			production_speed_buildings_factor		= -0.3
 			industry_repair_factor  				= -0.3		
@@ -2640,10 +2578,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost120
-		cost = 170
-		days_remove = 50
-#days40
+		cost = 225
+		days_remove = 140
 		modifier = {
 			political_power_factor=-0.2
 			political_power_gain=-0.5
@@ -2726,10 +2662,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost100
-		cost = 150
-		days_remove = 60
-#days50
+		cost = 225
+		days_remove = 140
 		modifier = {
 			consumer_goods_factor = 0.1
 			political_power_gain=-0.2
@@ -2804,10 +2738,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost100
-		cost = 150
-		days_remove = 80
-#days70
+		cost = 225
+		days_remove = 140
 		modifier = {
 			political_power_gain=-0.2
 			stability_factor=-0.25
@@ -2881,10 +2813,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost90
-		cost = 140
-		days_remove = 55
-#days40
+		cost = 225
+		days_remove = 140
 		modifier = {
 			production_lack_of_resource_penalty_factor = 0.4
 			political_power_gain=-0.1			
@@ -2956,10 +2886,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost85
-		cost = 135
-		days_remove = 60
-#days80
+		cost = 225
+		days_remove = 140
 		modifier = {
 			political_power_gain=-0.2
 			war_support_factor=-0.25
@@ -3036,10 +2964,8 @@ ROOT = {
 		fire_only_once = no
 
 
-#cost80
-		cost =  130
-		days_remove = 40
-#days80
+		cost =  225
+		days_remove = 140
 		modifier = {			
 			political_power_gain=-0.2
 			state_resources_factor = -0.25	
@@ -3145,10 +3071,8 @@ ROOT = {
 		fire_only_once = no
 
 
-#cost80
-		cost =  130
-		days_remove = 60
-#days80
+		cost =  225
+		days_remove = 140
 		modifier = {
 			surrender_limit=-0.5
 			max_surrender_limit_offset=-0.2
@@ -3230,10 +3154,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost80
-		cost = 130
-		days_remove = 45
-#days35
+		cost = 225
+		days_remove = 140
 		modifier = {
 			political_power_gain=-0.2
 			monthly_population=-0.5
@@ -3317,10 +3239,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost80
-		cost = 130
-		days_remove = 40
-#days30
+		cost = 225
+		days_remove = 140
 		modifier = {
 			subjects_autonomy_gain=5
 			political_power_gain=-0.2
@@ -3401,10 +3321,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost80
-		cost = 130
-		days_remove = 40
-#days80
+		cost = 225
+		days_remove = 140
 		modifier = {
 			global_building_slots_factor=-0.2
 			political_power_gain=-0.2
@@ -3490,10 +3408,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost75
-		cost = 125
-		days_remove = 70
-#days80
+		cost = 225
+		days_remove = 140
 		modifier = {	
 			base_fuel_gain_factor = -0.1
 			max_fuel_factor = -0.2
@@ -3581,10 +3497,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost180
 		cost = 	0
 		days_remove = 0
-#days20
 		modifier = {			
 		}
 		
@@ -3664,10 +3578,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost160
 		cost = 0
 		days_remove = 0
-#days80
 		modifier = {			
 		}
 
@@ -3736,10 +3648,8 @@ ROOT = {
 
 
 		fire_only_once = no
-#cost140
 		cost = 0
 		days_remove = 0
-#days60
 		modifier = {	
 		}
 
@@ -3811,10 +3721,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost120
 		cost = 0
 		days_remove = 0
-#days40
 		modifier = {		
 		}
 		
@@ -3893,10 +3801,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost100
 		cost = 0
 		days_remove = 0
-#days50
 		modifier = {
 		}
 
@@ -3967,10 +3873,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost100
 		cost = 0
 		days_remove = 0
-#days70
 		modifier = {
 		}
 
@@ -4040,10 +3944,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost90
 		cost = 0
 		days_remove = 0
-#days40
 		modifier = {
 			political_power_gain=0
 		}
@@ -4114,10 +4016,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost85
 		cost = 0
 		days_remove = 0
-#days80
 		modifier = {
 		}
 
@@ -4190,10 +4090,8 @@ ROOT = {
 		fire_only_once = no
 
 
-#cost80
 		cost =  0
 		days_remove = 0
-#days80
 		modifier = {
 		}
 		
@@ -4296,10 +4194,8 @@ ROOT = {
 		fire_only_once = no
 
 
-#cost80
 		cost =  0
 		days_remove = 0
-#days80
 		modifier = {
 		}
 		
@@ -4376,10 +4272,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost80
 		cost = 0
 		days_remove = 0
-#days35
 		modifier = {
 		}
 		
@@ -4458,10 +4352,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost80
 		cost = 0
 		days_remove = 0
-#days30
 		modifier = {
 		}		
 		
@@ -4538,10 +4430,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost80
 		cost = 0
 		days_remove = 0
-#days80
 		modifier = {
 		}
 		
@@ -4622,10 +4512,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost75
 		cost = 0
 		days_remove = 0
-#days80
 		modifier = {
 		}
 		
@@ -4709,10 +4597,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost180
 		cost = 	0
 		days_remove = 0
-#days20
 		modifier = {		
 			political_power_gain=0
 		}
@@ -4793,10 +4679,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost160
 		cost = 0
 		days_remove = 0
-#days80
 		modifier = {				
 			political_power_gain=0
 		}
@@ -4866,10 +4750,8 @@ ROOT = {
 
 
 		fire_only_once = no
-#cost140
 		cost = 0
 		days_remove = 0
-#days60
 		modifier = {	
 		political_power_gain=0
 		}
@@ -4942,10 +4824,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost120
 		cost = 0
 		days_remove = 0
-#days40
 		modifier = {			
 		political_power_gain=0
 		}
@@ -5025,10 +4905,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost100
 		cost = 0
 		days_remove = 0
-#days50
 		modifier = {	
 		political_power_gain=0
 		}
@@ -5100,10 +4978,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost100
 		cost = 0
 		days_remove = 0
-#days70
 		modifier = {	
 		political_power_gain=0
 		}
@@ -5174,10 +5050,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost90
 		cost = 0
 		days_remove = 0
-#days40
 		modifier = {
 			political_power_gain=0
 		}
@@ -5247,10 +5121,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost85
 		cost = 0
 		days_remove = 0
-#days80
 		modifier = {	
 		political_power_gain=0
 		}
@@ -5324,10 +5196,8 @@ ROOT = {
 		fire_only_once = no
 
 
-#cost80
 		cost =  0
 		days_remove = 0
-#days80
 		modifier = {	
 		political_power_gain=0
 		}
@@ -5431,10 +5301,8 @@ ROOT = {
 		fire_only_once = no
 
 
-#cost80
 		cost =  0
 		days_remove = 0
-#days80
 		modifier = {	
 		political_power_gain=0
 		}
@@ -5512,10 +5380,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost80
 		cost = 0
 		days_remove = 0
-#days35
 		modifier = {	
 		political_power_gain=0
 		}
@@ -5595,10 +5461,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost80
 		cost = 0
 		days_remove = 0
-#days30
 		modifier = {	
 		political_power_gain=0
 		}		
@@ -5676,10 +5540,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost80
 		cost = 0
 		days_remove = 0
-#days80
 		modifier = {	
 		political_power_gain=0
 		}
@@ -5761,10 +5623,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost75
 		cost = 0
 		days_remove = 0
-#days80
 		modifier = {	
 		political_power_gain=0
 		}
@@ -5853,10 +5713,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost150
 		cost = 150
-		days_remove = 50
-#days50
+		days_remove = 70
 		modifier = {
 			enemy_justify_war_goal_time=-0.8	
 			justify_war_goal_time=0.6
@@ -5933,10 +5791,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost130
-		cost = 130
-		days_remove = 75
-#days75
+		cost = 150
+		days_remove = 70
 		modifier = {
 			conscription_factor=-0.1			
 			political_power_gain=-0.2
@@ -6018,10 +5874,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost110
-		cost =110 
-		days_remove = 60
-#days80
+		cost =150 
+		days_remove = 70
 		modifier = {
 			equipment_capture=-0.8	
 			political_power_gain=-0.2
@@ -6097,10 +5951,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost90
-		cost = 90
-		days_remove = 35
-#days50
+		cost = 150
+		days_remove = 70
 		modifier = {
 			equipment_upgrade_xp_cost=0.6
 			political_power_gain=-0.2
@@ -6185,10 +6037,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost60
-		cost = 60
-		days_remove = 25
-#days25
+		cost = 150
+		days_remove = 70
 		modifier = {
 			command_power_gain_mult=-0.6
 			political_power_gain=-0.2				
@@ -6270,10 +6120,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost60
-		cost = 60
-		days_remove = 20
-#days20
+		cost = 150
+		days_remove = 70
 		modifier = {
 			send_volunteer_factor=-0.6			
 			send_volunteers_tension=0.2	
@@ -6352,10 +6200,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost150
-		cost = 100
-		days_remove = 20
-#days50
+		cost = 75
+		days_remove = 35
 		modifier = {
 			enemy_justify_war_goal_time=-0.8	
 			justify_war_goal_time=0.6
@@ -6432,10 +6278,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost130
-		cost = 80
-		days_remove = 20
-#days75
+		cost = 75
+		days_remove = 35
 		modifier = {
 			conscription_factor=-0.1			
 			political_power_gain=-0.2
@@ -6517,10 +6361,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost110
-		cost =60 
-		days_remove = 20
-#days80
+		cost =75 
+		days_remove = 35
 		modifier = {
 			equipment_capture=-0.8	
 			political_power_gain=-0.2
@@ -6596,10 +6438,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost90
-		cost = 40
-		days_remove = 20
-#days50
+		cost = 75
+		days_remove = 35
 		modifier = {
 			equipment_upgrade_xp_cost=0.6
 			political_power_gain=-0.2
@@ -6684,10 +6524,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost60
-		cost = 10
-		days_remove = 20
-#days25
+		cost = 75
+		days_remove = 35
 		modifier = {
 			command_power_gain_mult=-0.6
 			political_power_gain=-0.2				
@@ -6769,10 +6607,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost60
-		cost = 10
-		days_remove = 20
-#days20
+		cost = 75
+		days_remove = 35
 		modifier = {
 			send_volunteer_factor=-0.6			
 			send_volunteers_tension=0.2	
@@ -6851,10 +6687,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost150
-		cost = 200
-		days_remove = 60
-#days50
+		cost = 225
+		days_remove = 140
 		modifier = {
 			enemy_justify_war_goal_time=-0.8	
 			justify_war_goal_time=0.6
@@ -6931,10 +6765,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost130
-		cost = 180
-		days_remove = 85
-#days75
+		cost = 225
+		days_remove = 140
 		modifier = {
 			conscription_factor=-0.1			
 			political_power_gain=-0.2
@@ -7016,10 +6848,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost110
-		cost =160 
-		days_remove = 70
-#days80
+		cost =225 
+		days_remove = 140
 		modifier = {
 			equipment_capture=-0.8	
 			political_power_gain=-0.2
@@ -7095,10 +6925,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost90
-		cost = 140
-		days_remove = 45
-#days50
+		cost = 225
+		days_remove = 140
 		modifier = {
 			equipment_upgrade_xp_cost=0.6
 			political_power_gain=-0.2
@@ -7183,10 +7011,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost60
-		cost = 110
-		days_remove = 35
-#days25
+		cost = 225
+		days_remove = 140
 		modifier = {
 			command_power_gain_mult=-0.6
 			political_power_gain=-0.2				
@@ -7268,10 +7094,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost60
-		cost = 110
-		days_remove = 30
-#days20
+		cost = 225
+		days_remove = 140
 		modifier = {
 			send_volunteer_factor=-0.6			
 			send_volunteers_tension=0.2	
@@ -7349,10 +7173,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost150
 		cost = 0
 		days_remove = 0
-#days50
 		modifier = {
 		}
 		
@@ -7423,10 +7245,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost130
 		cost = 0
 		days_remove = 0
-#days75
 		modifier = {
 		}		
 		
@@ -7504,10 +7324,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost110
 		cost = 0
 		days_remove = 0
-#days80
 		modifier = {			
 		}
 		
@@ -7578,10 +7396,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost90
 		cost = 0
 		days_remove = 0
-#days50
 		modifier = {		
 		}
 		
@@ -7661,10 +7477,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost60
 		cost = 0
 		days_remove = 0
-#days25
 		modifier = {				
 		}
 		
@@ -7743,10 +7557,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost60
 		cost = 0
 		days_remove = 0
-#days20
 		modifier = {
 		}
 		
@@ -7820,10 +7632,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost150
 		cost = 0
 		days_remove = 0
-#days50
 		modifier = {
 		political_power_gain=0
 		}
@@ -7895,10 +7705,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost130
 		cost = 0
 		days_remove = 0
-#days75
 		modifier = {
 		political_power_gain=0
 		}		
@@ -7977,10 +7785,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost110
 		cost = 0
 		days_remove = 0
-#days80
 		modifier = {	
 		political_power_gain=0		
 		}
@@ -8052,10 +7858,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost90
 		cost = 0
 		days_remove = 0
-#days50
 		modifier = {	
 		political_power_gain=0	
 		}
@@ -8136,10 +7940,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost60
 		cost = 0
 		days_remove = 0
-#days25
 		modifier = {	
 		political_power_gain=0			
 		}
@@ -8219,10 +8021,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost60
 		cost = 0
 		days_remove = 0
-#days20
 		modifier = {
 		political_power_gain=0
 		}
@@ -8301,10 +8101,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost175
-		cost = 175
-		days_remove = 90
-#days90
+		cost = 150
+		days_remove = 70
 		modifier = {
 			army_attack_factor=-0.3
 			political_power_gain=-0.2	
@@ -8377,10 +8175,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost165
-		cost = 165
+		cost = 150
 		days_remove = 70
-#days70
 		modifier = {
 			army_defence_factor=-0.2
 			political_power_gain=-0.2
@@ -8455,10 +8251,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost155
-		cost = 155
-		days_remove = 80
-#days100
+		cost = 150
+		days_remove = 70
 		modifier = {
 			army_morale_factor=-0.4
 			army_org_regain=-0.6
@@ -8534,10 +8328,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost145
-		cost = 145
-		days_remove = 65
-#days65
+		cost = 150
+		days_remove = 70
 		modifier = {
 			attrition=0.2
 			political_power_gain=-0.2
@@ -8610,10 +8402,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost135
-		cost = 135
+		cost = 150
 		days_remove = 70
-#days75
 		modifier = {
 			resistance_growth=0.3
 			political_power_gain=-0.2
@@ -8686,10 +8476,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost135
-		cost = 135
-		days_remove = 35
-#days35
+		cost = 150
+		days_remove = 70
 		modifier = {
 			experience_loss_factor=0.25
 			political_power_gain=-0.2
@@ -8764,10 +8552,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost125
-		cost = 125
-		days_remove = 50
-#days55
+		cost = 150
+		days_remove = 70
 		modifier = {
 			army_core_attack_factor=-0.2
 			army_core_defence_factor=-0.3
@@ -8861,10 +8647,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost95
-		cost = 95
-		days_remove = 55
-#days55
+		cost = 150
+		days_remove = 70
 		modifier = {
 			special_forces_training_time_factor=0.6
 			political_power_gain=-0.2
@@ -8945,10 +8729,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost85
-		cost = 85
-		days_remove =45
-#days45
+		cost = 150
+		days_remove =70
 		modifier = {
 			air_superiority_bonus_in_combat=-0.35
 			cas_damage_reduction=-0.2
@@ -9032,10 +8814,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost70
-		cost = 80
-		days_remove = 50
-#days50
+		cost = 150
+		days_remove = 70
 		modifier = {
 			political_power_gain=-0.2
 			supply_factor=-0.15
@@ -9110,10 +8890,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost75
-		cost = 75
-		days_remove = 35
-#days35
+		cost = 150
+		days_remove = 70
 		modifier = {
 			political_power_gain=-0.2
 			invasion_preparation =0.5
@@ -9196,10 +8974,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost175
-		cost = 125
-		days_remove = 20
-#days90
+		cost = 75
+		days_remove = 35
 		modifier = {
 			army_attack_factor=-0.3
 			political_power_gain=-0.2	
@@ -9272,10 +9048,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost165
-		cost = 115
-		days_remove = 20
-#days70
+		cost = 75
+		days_remove = 35
 		modifier = {
 			army_defence_factor=-0.2
 			political_power_gain=-0.2
@@ -9350,10 +9124,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost155
-		cost = 105
-		days_remove = 20
-#days100
+		cost = 75
+		days_remove = 35
 		modifier = {
 			army_morale_factor=-0.4
 			army_org_regain=-0.6
@@ -9429,10 +9201,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost145
-		cost = 95
-		days_remove = 20
-#days65
+		cost = 75
+		days_remove = 35
 		modifier = {
 			attrition=0.2
 			political_power_gain=-0.2
@@ -9505,10 +9275,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost135
-		cost = 85
-		days_remove = 20
-#days75
+		cost = 75
+		days_remove = 35
 		modifier = {
 			resistance_growth=0.3
 			political_power_gain=-0.2
@@ -9581,10 +9349,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost135
-		cost = 85
-		days_remove = 20
-#days35
+		cost = 75
+		days_remove = 35
 		modifier = {
 			experience_loss_factor=0.25
 			political_power_gain=-0.2
@@ -9659,10 +9425,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost125
 		cost = 75
-		days_remove = 20
-#days55
+		days_remove = 35
 		modifier = {
 			army_core_attack_factor=-0.2
 			army_core_defence_factor=-0.3
@@ -9756,10 +9520,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost95
-		cost = 45
-		days_remove = 20
-#days55
+		cost = 75
+		days_remove = 35
 		modifier = {
 			special_forces_training_time_factor=0.6
 			political_power_gain=-0.2
@@ -9840,10 +9602,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost85
-		cost = 35
-		days_remove =20
-#days45
+		cost = 75
+		days_remove =35
 		modifier = {
 			air_superiority_bonus_in_combat=-0.35
 			cas_damage_reduction=-0.2
@@ -9926,10 +9686,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost70
-		cost = 50
-		days_remove = 30
-#days50
+		cost = 75
+		days_remove = 35
 		modifier = {
 			political_power_gain=-0.2
 			supply_factor=-0.1
@@ -10003,10 +9761,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost75
-		cost = 45
-		days_remove = 25
-#days35
+		cost = 75
+		days_remove = 35
 		modifier = {
 			political_power_gain=-0.1
 			invasion_preparation =0.25
@@ -10090,10 +9846,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost175
 		cost = 225
-		days_remove = 100
-#days90
+		days_remove = 140
 		modifier = {
 			army_attack_factor=-0.3
 			political_power_gain=-0.2	
@@ -10166,10 +9920,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost165
-		cost = 215
-		days_remove = 80
-#days70
+		cost = 225
+		days_remove = 140
 		modifier = {
 			army_defence_factor=-0.2
 			political_power_gain=-0.2
@@ -10244,10 +9996,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost155
-		cost = 205
-		days_remove = 90
-#days100
+		cost = 225
+		days_remove = 140
 		modifier = {
 			army_morale_factor=-0.4
 			army_org_regain=-0.6
@@ -10323,10 +10073,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost145
-		cost = 195
-		days_remove = 75
-#days65
+		cost = 225
+		days_remove = 140
 		modifier = {
 			attrition=0.2
 			political_power_gain=-0.2
@@ -10399,10 +10147,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost135
-		cost = 185
-		days_remove = 80
-#days75
+		cost = 225
+		days_remove = 140
 		modifier = {
 			resistance_growth=0.3
 			political_power_gain=-0.2
@@ -10475,10 +10221,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost135
-		cost = 185
-		days_remove = 45
-#days35
+		cost = 225
+		days_remove = 140
 		modifier = {
 			experience_loss_factor=0.25
 			political_power_gain=-0.2
@@ -10553,10 +10297,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost125
-		cost = 175
-		days_remove = 60
-#days55
+		cost = 225
+		days_remove = 140
 		modifier = {
 			army_core_attack_factor=-0.2
 			army_core_defence_factor=-0.3
@@ -10650,10 +10392,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost95
-		cost = 145
-		days_remove = 65
-#days55
+		cost = 225
+		days_remove = 140
 		modifier = {
 			special_forces_training_time_factor=0.6
 			political_power_gain=-0.2
@@ -10734,10 +10474,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost85
-		cost = 135
-		days_remove =55
-#days45
+		cost = 225
+		days_remove =140
 		modifier = {
 			air_superiority_bonus_in_combat=-0.35
 			cas_damage_reduction=-0.2
@@ -10820,10 +10558,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost80
-		cost = 125
-		days_remove = 70
-#days50
+		cost = 225
+		days_remove = 140
 		modifier = {
 			political_power_gain=-0.2
 			supply_factor=-0.18
@@ -10898,10 +10634,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost75
-		cost = 115
-		days_remove = 55
-#days35
+		cost = 225
+		days_remove = 140
 		modifier = {
 			political_power_gain=-0.3
 			invasion_preparation =0.7
@@ -10983,10 +10717,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost175
 		cost = 0
 		days_remove = 0
-#days90
 		modifier = {
 		}		
 		
@@ -11056,10 +10788,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost165
 		cost = 0
 		days_remove = 0
-#days70
 		modifier = {			
 		}
 		
@@ -11130,10 +10860,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost155
 		cost = 0
 		days_remove = 0
-#days100
 		modifier = {
 		}
 		
@@ -11204,10 +10932,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost145
 		cost = 0
 		days_remove = 0
-#days65
 		modifier = {
 		}		
 		
@@ -11277,10 +11003,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost135
 		cost = 0
 		days_remove = 0
-#days75
 		modifier = {
 		}		
 		
@@ -11350,10 +11074,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost135
 		cost = 0
 		days_remove = 0
-#days35
 		modifier = {
 		}
 		
@@ -11424,10 +11146,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost125
 		cost = 0
 		days_remove = 0
-#days55
 		modifier = {
 		}
 		
@@ -11516,10 +11236,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost95
 		cost = 0
 		days_remove = 0
-#days55
 		modifier = {
 		}		
 		
@@ -11597,10 +11315,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost85
 		cost = 0
 		days_remove = 0
-#days45
 		modifier = {			
 		}
 		
@@ -11678,10 +11394,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost75
 		cost = 0
 		days_remove = 0
-#days35
 		modifier = {
 		}		
 		
@@ -11753,10 +11467,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost75
 		cost = 0
 		days_remove = 0
-#days35
 		modifier = {
 		}		
 		
@@ -11836,10 +11548,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost175
 		cost = 0
 		days_remove = 0
-#days90
 		modifier = {
 		political_power_gain=0
 		}		
@@ -11910,10 +11620,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost165
 		cost = 0
 		days_remove = 0
-#days70
 		modifier = {	
 		political_power_gain=0		
 		}
@@ -11985,10 +11693,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost155
 		cost = 0
 		days_remove = 0
-#days100
 		modifier = {
 		political_power_gain=0
 		}
@@ -12060,10 +11766,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost145
 		cost = 0
 		days_remove = 0
-#days65
 		modifier = {
 		political_power_gain=0
 		}		
@@ -12134,10 +11838,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost135
 		cost = 0
 		days_remove = 0
-#days75
 		modifier = {
 		political_power_gain=0
 		}		
@@ -12208,10 +11910,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost135
 		cost = 0
 		days_remove = 0
-#days35
 		modifier = {
 		political_power_gain=0
 		}
@@ -12283,10 +11983,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost125
 		cost = 0
 		days_remove = 0
-#days55
 		modifier = {
 		political_power_gain=0
 		}
@@ -12376,10 +12074,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost95
 		cost = 0
 		days_remove = 0
-#days55
 		modifier = {
 		political_power_gain=0
 		}		
@@ -12458,10 +12154,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost85
 		cost = 0
 		days_remove = 0
-#days45
 		modifier = {	
 		political_power_gain=0		
 		}
@@ -12540,10 +12234,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost75
 		cost = 0
 		days_remove = 0
-#days35
 		modifier = {
 		political_power_gain=0
 		}		
@@ -12616,10 +12308,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost75
 		cost = 0
 		days_remove = 0
-#days35
 		modifier = {
 		political_power_gain=0
 		}		
@@ -12705,10 +12395,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost175
-		cost = 175
-		days_remove = 65
-#days65
+		cost = 150
+		days_remove = 70
 		modifier = {
 			agency_upgrade_time=0.6
 			new_operative_slot_bonus=-4			
@@ -12792,10 +12480,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost140
-		cost = 140
-		days_remove = 40
-#days40
+		cost = 150
+		days_remove = 70
 		modifier = {
 			decryption_factor=-0.2
 			encryption_factor=-0.2
@@ -12876,10 +12562,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost130
-		cost = 130
-		days_remove = 40
-#days40
+		cost = 150
+		days_remove = 70
 		modifier = {
 			subversive_activites_upkeep=0.5
 			own_operative_detection_chance_factor=0.5
@@ -12961,10 +12645,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost120
-		cost = 120
-		days_remove = 50
-#days50
+		cost = 150
+		days_remove = 70
 		modifier = {
 			operation_cost=1
 			operation_outcome=-0.2
@@ -13048,10 +12730,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost115
-		cost = 115
-		days_remove =55
-#days55
+		cost = 150
+		days_remove =70
 		modifier = {
 			enemy_operative_detection_chance_factor=-0.5
 			foreign_subversive_activites=0.5
@@ -13123,10 +12803,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost110
-		cost = 110
-		days_remove = 25
-#days25
+		cost = 150
+		days_remove = 70
 		modifier = {		
 			airforce_intel_to_others=20
 			civilian_intel_to_others=20
@@ -13204,10 +12882,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost175
-		cost = 125
-		days_remove = 20
-#days65
+		cost = 75
+		days_remove = 35
 		modifier = {
 			agency_upgrade_time=0.6
 			new_operative_slot_bonus=-4			
@@ -13290,10 +12966,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost140
-		cost = 90
-		days_remove = 20
-#days40
+		cost = 75
+		days_remove = 35
 		modifier = {
 			decryption_factor=-0.2
 			encryption_factor=-0.2
@@ -13374,10 +13048,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost130
-		cost = 80
-		days_remove = 20
-#days40
+		cost = 75
+		days_remove = 35
 		modifier = {
 			subversive_activites_upkeep=0.5
 			own_operative_detection_chance_factor=0.5
@@ -13458,10 +13130,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost120
-		cost = 70
-		days_remove = 20
-#days50
+		cost = 75
+		days_remove = 35
 		modifier = {
 			operation_cost=1
 			operation_outcome=-0.2
@@ -13545,10 +13215,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost115
-		cost = 65
-		days_remove =20
-#days55
+		cost = 75
+		days_remove =35
 		modifier = {
 			enemy_operative_detection_chance_factor=-0.5
 			foreign_subversive_activites=0.5
@@ -13620,10 +13288,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost110
-		cost = 60
-		days_remove = 20
-#days25
+		cost = 75
+		days_remove = 35
 		modifier = {		
 			airforce_intel_to_others=20
 			civilian_intel_to_others=20
@@ -13701,10 +13367,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost175
 		cost = 225
-		days_remove = 75
-#days65
+		days_remove = 140
 		modifier = {
 			agency_upgrade_time=0.6
 			new_operative_slot_bonus=-4			
@@ -13787,10 +13451,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost140
-		cost = 190
-		days_remove = 50
-#days40
+		cost = 225
+		days_remove = 140
 		modifier = {
 			decryption_factor=-0.2
 			encryption_factor=-0.2
@@ -13871,10 +13533,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost130
-		cost = 180
-		days_remove = 50
-#days40
+		cost = 225
+		days_remove = 140
 		modifier = {
 			subversive_activites_upkeep=0.5
 			own_operative_detection_chance_factor=0.5
@@ -13955,10 +13615,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost120
-		cost = 170
-		days_remove = 60
-#days50
+		cost = 225
+		days_remove = 140
 		modifier = {
 			operation_cost=1
 			operation_outcome=-0.2
@@ -14042,10 +13700,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost115
-		cost = 165
-		days_remove =65
-#days55
+		cost = 225
+		days_remove =140
 		modifier = {
 			enemy_operative_detection_chance_factor=-0.5
 			foreign_subversive_activites=0.5
@@ -14117,10 +13773,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost110
-		cost = 160
-		days_remove = 35
-#days25
+		cost = 225
+		days_remove = 140
 		modifier = {		
 			airforce_intel_to_others=20
 			civilian_intel_to_others=20
@@ -14197,10 +13851,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost175
 		cost = 0
 		days_remove = 0
-#days65
 		modifier = {		
 		}
 		
@@ -14279,10 +13931,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost140
 		cost = 0
 		days_remove = 0
-#days40
 		modifier = {
 		}
 
@@ -14358,10 +14008,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost130
 		cost = 0
 		days_remove = 0
-#days40
 		modifier = {
 		}
 
@@ -14437,10 +14085,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost120
 		cost = 0
 		days_remove = 0
-#days50
 		modifier = {
 		}
 		
@@ -14519,10 +14165,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost115
 		cost = 0
 		days_remove = 0
-#days55
 		modifier = {		
 		}
 
@@ -14590,10 +14234,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost110
 		cost = 0
 		days_remove = 0
-#days25
 		modifier = {
 		}
 
@@ -14664,10 +14306,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost175
 		cost = 0
 		days_remove = 0
-#days65
 		modifier = {	
 		political_power_gain=0	
 		}
@@ -14747,10 +14387,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost140
 		cost = 0
 		days_remove = 0
-#days40
 		modifier = {
 		political_power_gain=0
 		}
@@ -14827,10 +14465,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost130
 		cost = 0
 		days_remove = 0
-#days40
 		modifier = {
 		political_power_gain=0
 		}
@@ -14907,10 +14543,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost120
 		cost = 0
 		days_remove = 0
-#days50
 		modifier = {
 		political_power_gain=0
 		}
@@ -14990,10 +14624,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost115
 		cost = 0
 		days_remove = 0
-#days55
 		modifier = {	
 		political_power_gain=0	
 		}
@@ -15062,10 +14694,8 @@ ROOT = {
 		}
 
 		fire_only_once = no
-#cost110
 		cost = 0
 		days_remove = 0
-#days25
 		modifier = {
 		political_power_gain=0
 		}
@@ -15143,10 +14773,8 @@ ROOT = {
 
 
 		fire_only_once = no
-#cost115
-		cost = 115
-		days_remove = 50
-#days50
+		cost = 150
+		days_remove = 70
 		modifier = {			
 			political_power_gain=-0.2
 			air_agility_factor=-0.4
@@ -15218,10 +14846,8 @@ ROOT = {
 
 
 		fire_only_once = no
-#cost90
-		cost = 90
-		days_remove = 40
-#days40
+		cost = 150
+		days_remove = 70
 		modifier = {			
 			political_power_gain=-0.3
 			air_night_penalty =0.2
@@ -15294,10 +14920,8 @@ ROOT = {
 
 
 		fire_only_once = no
-#cost80
-		cost = 80
-		days_remove = 40
-#days40
+		cost = 150
+		days_remove = 70
 		modifier = {			
 			political_power_gain=-0.4
 			air_fuel_consumption_factor =0.3
@@ -15369,10 +14993,8 @@ ROOT = {
 
 
 		fire_only_once = no
-#cost70
-		cost = 70
-		days_remove = 50
-#days50
+		cost = 150
+		days_remove = 70
 		modifier = {			
 			political_power_gain=-0.2
 			air_bombing_targetting=-0.5
@@ -15447,10 +15069,8 @@ ROOT = {
 
 
 		fire_only_once = no
-#cost115
-		cost = 65
-		days_remove = 20
-#days50
+		cost = 75
+		days_remove = 35
 		modifier = {			
 			political_power_gain=-0.1
 			air_agility_factor=-0.3
@@ -15522,10 +15142,8 @@ ROOT = {
 
 
 		fire_only_once = no
-#cost90
-		cost = 40
-		days_remove = 20
-#days40
+		cost = 75
+		days_remove = 35
 		modifier = {			
 			political_power_gain=-0.15
 			air_night_penalty =0.1
@@ -15598,10 +15216,8 @@ ROOT = {
 
 
 		fire_only_once = no
-#cost80
-		cost = 30
-		days_remove = 20
-#days40
+		cost = 75
+		days_remove = 35
 		modifier = {			
 			political_power_gain=-0.2
 			air_fuel_consumption_factor =0.2
@@ -15673,10 +15289,8 @@ ROOT = {
 
 
 		fire_only_once = no
-#cost70
-		cost = 25
-		days_remove = 20
-#days50
+		cost = 75
+		days_remove = 35
 		modifier = {			
 			political_power_gain=-0.1
 			air_bombing_targetting=-0.25
@@ -15751,10 +15365,8 @@ ROOT = {
 
 
 		fire_only_once = no
-#cost115
-		cost = 165
-		days_remove = 70
-#days50
+		cost = 225
+		days_remove = 140
 		modifier = {			
 			political_power_gain=-0.4
 			air_agility_factor=-0.5
@@ -15826,10 +15438,8 @@ ROOT = {
 
 
 		fire_only_once = no
-#cost90
-		cost = 140
-		days_remove = 70
-#days40
+		cost = 225
+		days_remove = 140
 		modifier = {			
 			political_power_gain=-0.45
 			air_night_penalty =0.35
@@ -15902,10 +15512,8 @@ ROOT = {
 
 
 		fire_only_once = no
-#cost80
-		cost = 130
-		days_remove = 70
-#days40
+		cost = 225
+		days_remove = 140
 		modifier = {			
 			political_power_gain=-0.5
 			air_fuel_consumption_factor =0.4
@@ -15977,10 +15585,8 @@ ROOT = {
 
 
 		fire_only_once = no
-#cost70
-		cost = 130
-		days_remove = 80
-#days50
+		cost = 225
+		days_remove = 140
 		modifier = {			
 			political_power_gain=-0.3
 			air_bombing_targetting=-0.6
@@ -16054,10 +15660,8 @@ ROOT = {
 
 
 		fire_only_once = no
-#cost115
 		cost = 0
 		days_remove = 0
-#days50
 		modifier = {			
 		}
 
@@ -16126,10 +15730,8 @@ ROOT = {
 
 
 		fire_only_once = no
-#cost90
 		cost = 0
 		days_remove = 0
-#days40
 		modifier = {			
 		}
 
@@ -16198,10 +15800,8 @@ ROOT = {
 
 
 		fire_only_once = no
-#cost80
 		cost = 0
 		days_remove = 0
-#days40
 		modifier = {			
 		}
 
@@ -16270,10 +15870,8 @@ ROOT = {
 
 
 		fire_only_once = no
-#cost70
 		cost = 0
 		days_remove = 0
-#days50
 		modifier = {			
 		}
 
@@ -16345,10 +15943,8 @@ ROOT = {
 
 
 		fire_only_once = no
-#cost115
 		cost = 0
 		days_remove = 0
-#days50
 		modifier = {
 		political_power_gain=0			
 		}
@@ -16418,10 +16014,8 @@ ROOT = {
 
 
 		fire_only_once = no
-#cost90
 		cost = 0
 		days_remove = 0
-#days40
 		modifier = {	
 		political_power_gain=0		
 		}
@@ -16491,10 +16085,8 @@ ROOT = {
 
 
 		fire_only_once = no
-#cost80
 		cost = 0
 		days_remove = 0
-#days40
 		modifier = {	
 		political_power_gain=0		
 		}
@@ -16564,10 +16156,8 @@ ROOT = {
 
 
 		fire_only_once = no
-#cost70
 		cost = 0
 		days_remove = 0
-#days50
 		modifier = {	
 		political_power_gain=0		
 		}
@@ -16647,10 +16237,8 @@ ROOT = {
 
 
 		fire_only_once = no
-#cost110
-		cost = 110
-		days_remove = 60
-#days60
+		cost = 150
+		days_remove = 70
 		modifier = {			
 			political_power_gain=-0.2
 			carrier_capacity_penalty_reduction=-0.5 
@@ -16723,10 +16311,8 @@ ROOT = {
 
 
 		fire_only_once = no
-#cost90
-		cost = 90
+		cost = 150
 		days_remove = 70
-#days70
 		modifier = {			
 			political_power_gain=-0.2
 			naval_morale_factor=-0.3
@@ -16798,10 +16384,8 @@ ROOT = {
 
 
 		fire_only_once = no
-#cost85
-		cost = 85
-		days_remove = 65
-#days65
+		cost = 150
+		days_remove = 70
 		modifier = {			
 			political_power_gain=-0.2
 			naval_attrition=0.35
@@ -16874,10 +16458,8 @@ ROOT = {
 
 
 		fire_only_once = no
-#cost85
-		cost = 85
-		days_remove = 55
-#days55
+		cost = 150
+		days_remove = 70
 		modifier = {			
 			political_power_gain=-0.25
 			naval_accidents_chance=0.6
@@ -16950,10 +16532,8 @@ inl_promptitude_school  = {
 
 
 		fire_only_once = no
-#cost70
-		cost = 70
-		days_remove = 40
-#days40
+		cost = 150
+		days_remove = 70
 		modifier = {			
 			political_power_gain=-0.15
 			naval_speed_factor=-0.4
@@ -17026,10 +16606,8 @@ ROOT = {
 
 
 		fire_only_once = no
-#cost60
-		cost = 60
-		days_remove = 80
-#days80
+		cost = 150
+		days_remove = 70
 		modifier = {			
 			political_power_gain=-0.2
 			transport_capacity=-0.5
@@ -17101,10 +16679,8 @@ ROOT = {
 
 
 		fire_only_once = no
-#cost60
-		cost = 60
-		days_remove = 40
-#days40
+		cost = 150
+		days_remove = 70
 		modifier = {			
 			political_power_gain=-0.2
 			naval_accidents_chance=0.5
@@ -17181,10 +16757,8 @@ ROOT = {
 
 
 		fire_only_once = no
-#cost110
-		cost = 60
-		days_remove = 30
-#days60
+		cost = 75
+		days_remove = 35
 		modifier = {			
 			political_power_gain=-0.1
 			carrier_capacity_penalty_reduction=-0.25 
@@ -17257,10 +16831,8 @@ ROOT = {
 
 
 		fire_only_once = no
-#cost90
-		cost = 40
-		days_remove = 40
-#days70
+		cost = 75
+		days_remove = 35
 		modifier = {			
 			political_power_gain=-0.1
 			naval_morale_factor=-0.15
@@ -17332,10 +16904,8 @@ ROOT = {
 
 
 		fire_only_once = no
-#cost85
-		cost = 35
+		cost = 75
 		days_remove = 35
-#days65
 		modifier = {			
 			political_power_gain=-0.15
 			naval_attrition=0.2
@@ -17408,10 +16978,8 @@ ROOT = {
 
 
 		fire_only_once = no
-#cost85
-		cost = 35
-		days_remove = 25
-#days55
+		cost = 75
+		days_remove = 35
 		modifier = {			
 			political_power_gain=-0.2
 			naval_accidents_chance=0.5
@@ -17484,10 +17052,8 @@ ROOT = {
 
 
 		fire_only_once = no
-#cost70
-		cost = 20
-		days_remove = 20
-#days40
+		cost = 75
+		days_remove = 35
 		modifier = {			
 			political_power_gain=-0.1
 			naval_speed_factor=-0.4
@@ -17562,10 +17128,8 @@ ROOT = {
 
 
 		fire_only_once = no
-#cost60
-		cost = 20
-		days_remove = 50
-#days80
+		cost = 75
+		days_remove = 35
 		modifier = {			
 			political_power_gain=-0.15
 			transport_capacity=-0.35
@@ -17637,10 +17201,8 @@ ROOT = {
 
 
 		fire_only_once = no
-#cost60
-		cost = 20
-		days_remove = 20
-#days40
+		cost = 75
+		days_remove = 35
 		modifier = {			
 			political_power_gain=-0.1
 			naval_accidents_chance=0.3
@@ -17716,10 +17278,8 @@ ROOT = {
 
 
 		fire_only_once = no
-#cost110
-		cost = 160
-		days_remove = 70
-#days60
+		cost = 225
+		days_remove = 140
 		modifier = {			
 			political_power_gain=-0.3
 			carrier_capacity_penalty_reduction=-0.6
@@ -17792,10 +17352,8 @@ ROOT = {
 
 
 		fire_only_once = no
-#cost90
-		cost = 140
-		days_remove = 80
-#days70
+		cost = 225
+		days_remove = 140
 		modifier = {			
 			political_power_gain=-0.3
 			naval_morale_factor=-0.5
@@ -17867,10 +17425,8 @@ ROOT = {
 
 
 		fire_only_once = no
-#cost85
-		cost = 135
-		days_remove = 85
-#days65
+		cost = 225
+		days_remove = 140
 		modifier = {			
 			political_power_gain=-0.35
 			naval_attrition=0.5
@@ -17943,10 +17499,8 @@ ROOT = {
 
 
 		fire_only_once = no
-#cost85
-		cost = 135
-		days_remove = 80
-#days55
+		cost = 225
+		days_remove = 140
 		modifier = {			
 			political_power_gain=-0.3
 			naval_accidents_chance=0.6
@@ -18019,10 +17573,8 @@ inl_promptitude_school_realistic  = {
 
 
 		fire_only_once = no
-#cost70
-		cost = 120
-		days_remove = 80
-#days40
+		cost = 225
+		days_remove = 140
 		modifier = {			
 			political_power_gain=-0.25
 			naval_speed_factor=-0.4
@@ -18095,10 +17647,8 @@ ROOT = {
 
 
 		fire_only_once = no
-#cost60
-		cost = 110
-		days_remove = 90
-#days80
+		cost = 225
+		days_remove = 140
 		modifier = {			
 			political_power_gain=-0.3
 			transport_capacity=-0.7
@@ -18170,10 +17720,8 @@ ROOT = {
 
 
 		fire_only_once = no
-#cost60
-		cost = 110
-		days_remove = 60
-#days40
+		cost = 225
+		days_remove = 140
 		modifier = {			
 			political_power_gain=-0.3
 			naval_accidents_chance=0.6
@@ -18248,10 +17796,8 @@ ROOT = {
 
 
 		fire_only_once = no
-#cost110
 		cost = 0
 		days_remove = 0
-#days60
 		modifier = {			
 		}
 
@@ -18320,10 +17866,8 @@ ROOT = {
 
 
 		fire_only_once = no
-#cost90
 		cost = 0
 		days_remove = 0
-#days70
 		modifier = {			
 		}
 
@@ -18392,10 +17936,8 @@ ROOT = {
 
 
 		fire_only_once = no
-#cost85
 		cost = 0
 		days_remove = 0
-#days65
 		modifier = {			
 		}
 
@@ -18465,10 +18007,8 @@ ROOT = {
 
 
 		fire_only_once = no
-#cost85
 		cost = 0
 		days_remove = 0
-#days55
 		modifier = {			
 			political_power_gain=0
 		}
@@ -18539,10 +18079,8 @@ inl_promptitude_school_cheats  = {
 
 
 		fire_only_once = no
-#cost70
 		cost = 0
 		days_remove = 0
-#days40
 		modifier = {			
 			political_power_gain=0
 		}
@@ -18614,10 +18152,8 @@ ROOT = {
 
 
 		fire_only_once = no
-#cost60
 		cost = 0
 		days_remove = 0
-#days80
 		modifier = {			
 		}
 
@@ -18686,10 +18222,8 @@ ROOT = {
 
 
 		fire_only_once = no
-#cost60
 		cost = 0
 		days_remove = 0
-#days40
 		modifier = {			
 		}
 
@@ -18763,10 +18297,8 @@ ROOT = {
 
 
 		fire_only_once = no
-#cost110
 		cost = 0
 		days_remove = 0
-#days60
 		modifier = {		
 		political_power_gain=0	
 		}
@@ -18836,10 +18368,8 @@ ROOT = {
 
 
 		fire_only_once = no
-#cost90
 		cost = 0
 		days_remove = 0
-#days70
 		modifier = {		
 		political_power_gain=0	
 		}
@@ -18909,10 +18439,8 @@ ROOT = {
 
 
 		fire_only_once = no
-#cost85
 		cost = 0
 		days_remove = 0
-#days65
 		modifier = {	
 		political_power_gain=0		
 		}
@@ -18983,10 +18511,8 @@ ROOT = {
 
 
 		fire_only_once = no
-#cost85
 		cost = 0
 		days_remove = 0
-#days55
 		modifier = {			
 			political_power_gain=0
 		}
@@ -19057,10 +18583,8 @@ ROOT = {
 
 
 		fire_only_once = no
-#cost70
 		cost = 0
 		days_remove = 0
-#days40
 		modifier = {			
 			political_power_gain=0
 		}
@@ -19132,10 +18656,8 @@ ROOT = {
 
 
 		fire_only_once = no
-#cost60
 		cost = 0
 		days_remove = 0
-#days80
 		modifier = {
 		political_power_gain=0			
 		}
@@ -19205,10 +18727,8 @@ ROOT = {
 
 
 		fire_only_once = no
-#cost60
 		cost = 0
 		days_remove = 0
-#days40
 		modifier = {	
 		political_power_gain=0		
 		}

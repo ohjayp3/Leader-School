@@ -41,6 +41,8 @@
   supply hub buildings still exist. Big overhauls (Kaiserreich, Millennium Dawn, etc.)
   are not installed, so they are untested.
 
+- v3.1: one price for every school (75/35, 150/70, 225/140 political power and days), My usual
+  schools capped at 750 and 730. No higher price tier wanted.
 - v3.0: fuel, scientist and invasion planning bonuses; milestone release, untested in game.
   The user does not want schools merged.
 - v2.13: renamed all schools to "School of X", regrouped into 8 sections, alphabetical order

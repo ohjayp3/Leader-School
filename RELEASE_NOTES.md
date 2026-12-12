@@ -1,6 +1,23 @@
-**Institute of National Leadership** v3.0 for Hearts of Iron IV 1.20.
+**Institute of National Leadership** v3.1 for Hearts of Iron IV 1.20.
 
-## What's new in v3.0
+## What's new in v3.1
+
+**Untested in game.**
+
+Every school now costs the same per level, and costs more political power and time:
+
+| Mode | Political power | Days |
+|------|-----------------|------|
+| Easy | 75 | 35 |
+| Normal | 150 | 70 |
+| Realistic | 225 | 140 |
+| Cheats and Cheats max | free | instant |
+
+- **My usual schools** uses the same numbers and is now capped at 750 political power and
+  730 days (was 500 and 365).
+- Unlearning a school is still 50 political power.
+
+## From v3.0
 
 **Untested in game.** Please report anything that looks wrong. Everything below is new since v2.9.
 
