@@ -1,0 +1,30 @@
+# Institute of National Leadership settings, chosen by the host before the game starts
+inl_difficulty = {
+	name = "INL_RULE_DIFFICULTY"
+	group = "RULE_GROUP_GAME_SETUP"
+	option = {
+		name = inl_opt_easy
+		text = "INL_OPT_EASY"
+		desc = "INL_OPT_EASY_DESC"
+	}
+	default = {
+		name = inl_opt_normal
+		text = "INL_OPT_NORMAL"
+		desc = "INL_OPT_NORMAL_DESC"
+	}
+	option = {
+		name = inl_opt_realistic
+		text = "INL_OPT_REALISTIC"
+		desc = "INL_OPT_REALISTIC_DESC"
+	}
+	option = {
+		name = inl_opt_cheats
+		text = "INL_OPT_CHEATS"
+		desc = "INL_OPT_CHEATS_DESC"
+	}
+	option = {
+		name = inl_opt_cheats_max
+		text = "INL_OPT_CHEATS_MAX"
+		desc = "INL_OPT_CHEATS_MAX_DESC"
+	}
+}

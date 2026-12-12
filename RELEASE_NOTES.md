@@ -1,6 +1,19 @@
-**Institute of National Leadership** v3.7 for Hearts of Iron IV 1.20.
+**Institute of National Leadership** v3.8 for Hearts of Iron IV 1.20.
 
-## What's new in v3.7
+## What's new in v3.8
+
+**Untested in game.** The way you set up the mod has changed.
+
+- **No more pop-ups at the start.** The host picks **Institute difficulty** on the game rules
+  screen before starting. Normal is the default.
+- Graduation messages are now off by default. A button at the bottom of the tab turns them on
+  or off, separately for each player.
+- Saved games keep the choices made with the old pop-ups.
+- Convoy retreat speed now comes only from **Convoy Management**, not also from Fleet
+  Discipline. In a saved game, press **Refresh school bonuses**.
+- If the decision tab is missing, or your difficulty was not applied, please report it.
+
+## From v3.7
 
 **Untested in game.** Balance changes. In a saved game, press **Refresh school bonuses**.
 

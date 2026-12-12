@@ -4245,7 +4245,7 @@ inl_grant_fleets_diligence_I = {
 		clr_country_flag = inl_fleets_diligence_V
 		set_country_flag = inl_fleets_diligence_I
 		set_variable = { inl_naval_retreat_speed = 0.12 }
-		set_variable = { inl_fleets_diligence_convoy_retreat_speed = 0.12 }
+		set_variable = { inl_fleets_diligence_convoy_retreat_speed = 0 }
 		set_variable = { inl_sub_retreat_speed = 0.12 }
 		set_variable = { inl_naval_accidents_chance = inl_navy_engineers_naval_accidents_chance }
 		set_variable = { inl_convoy_retreat_speed = inl_convoys_practicality_convoy_retreat_speed }
@@ -4266,7 +4266,7 @@ inl_grant_fleets_diligence_II = {
 		clr_country_flag = inl_fleets_diligence_V
 		set_country_flag = inl_fleets_diligence_II
 		set_variable = { inl_naval_retreat_speed = 0.24 }
-		set_variable = { inl_fleets_diligence_convoy_retreat_speed = 0.24 }
+		set_variable = { inl_fleets_diligence_convoy_retreat_speed = 0 }
 		set_variable = { inl_sub_retreat_speed = 0.24 }
 		set_variable = { inl_naval_accidents_chance = inl_navy_engineers_naval_accidents_chance }
 		set_variable = { inl_convoy_retreat_speed = inl_convoys_practicality_convoy_retreat_speed }
@@ -4287,7 +4287,7 @@ inl_grant_fleets_diligence_III = {
 		clr_country_flag = inl_fleets_diligence_V
 		set_country_flag = inl_fleets_diligence_III
 		set_variable = { inl_naval_retreat_speed = 0.36 }
-		set_variable = { inl_fleets_diligence_convoy_retreat_speed = 0.36 }
+		set_variable = { inl_fleets_diligence_convoy_retreat_speed = 0 }
 		set_variable = { inl_sub_retreat_speed = 0.36 }
 		set_variable = { inl_naval_accidents_chance = inl_navy_engineers_naval_accidents_chance }
 		set_variable = { inl_convoy_retreat_speed = inl_convoys_practicality_convoy_retreat_speed }
@@ -4308,7 +4308,7 @@ inl_grant_fleets_diligence_IV = {
 		clr_country_flag = inl_fleets_diligence_V
 		set_country_flag = inl_fleets_diligence_IV
 		set_variable = { inl_naval_retreat_speed = 0.48 }
-		set_variable = { inl_fleets_diligence_convoy_retreat_speed = 0.48 }
+		set_variable = { inl_fleets_diligence_convoy_retreat_speed = 0 }
 		set_variable = { inl_sub_retreat_speed = 0.48 }
 		set_variable = { inl_naval_accidents_chance = inl_navy_engineers_naval_accidents_chance }
 		set_variable = { inl_convoy_retreat_speed = inl_convoys_practicality_convoy_retreat_speed }
@@ -4329,7 +4329,7 @@ inl_grant_fleets_diligence_V = {
 		clr_country_flag = inl_fleets_diligence_V
 		set_country_flag = inl_fleets_diligence_V
 		set_variable = { inl_naval_retreat_speed = 0.6 }
-		set_variable = { inl_fleets_diligence_convoy_retreat_speed = 0.6 }
+		set_variable = { inl_fleets_diligence_convoy_retreat_speed = 0 }
 		set_variable = { inl_sub_retreat_speed = 0.6 }
 		set_variable = { inl_naval_accidents_chance = inl_navy_engineers_naval_accidents_chance }
 		set_variable = { inl_convoy_retreat_speed = inl_convoys_practicality_convoy_retreat_speed }

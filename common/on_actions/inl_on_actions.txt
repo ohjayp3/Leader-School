@@ -6,22 +6,24 @@ on_actions = {
 				limit = {
 					is_ai = no
 				}
+				if = {
+					limit = { NOT = { has_country_flag = inl_institute_initialised } }
+					inl_apply_rules = yes
+				}
 				inl_init_institute = yes
 				inl_bundle_recalc = yes
-			}
-			every_possible_country = {
-				limit = {
-					is_ai = no
-				}
-				country_event = {
-					id = inl.1
-					days = 1
-				}
 			}
 		}
 	}
 	on_daily = {
 		effect = {
+			# A player country not set up yet (joined late or switched country)
+			if = {
+				limit = { is_ai = no NOT = { has_country_flag = inl_institute_initialised } }
+				inl_apply_rules = yes
+				inl_init_institute = yes
+				inl_bundle_recalc = yes
+			}
 			# Saves from before Reliability and Secureness had five levels: old III was the maximum
 			if = {
 				limit = {

@@ -1,0 +1,37 @@
+# Per-player switch for the graduation pop-up (inl.9)
+inl_institute_category = {
+	inl_messages_turn_on = {
+		icon = GFX_decision_generic_speech
+		priority = 1
+		allowed = {
+		}
+		visible = {
+			NOT = { has_country_flag = inl_notify }
+		}
+		fire_only_once = no
+		cost = 0
+		complete_effect = {
+			set_country_flag = inl_notify
+		}
+		ai_will_do = {
+			base = 0
+		}
+	}
+	inl_messages_turn_off = {
+		icon = GFX_decision_generic_speech
+		priority = 1
+		allowed = {
+		}
+		visible = {
+			has_country_flag = inl_notify
+		}
+		fire_only_once = no
+		cost = 0
+		complete_effect = {
+			clr_country_flag = inl_notify
+		}
+		ai_will_do = {
+			base = 0
+		}
+	}
+}

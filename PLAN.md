@@ -19,6 +19,8 @@ Only work that is still to do. Finished work is in `RELEASE_NOTES.md`, `docs/han
   empties it; the new spirit icon shows.
 - v3.7 balance: in a saved game, Refresh school bonuses changes the spirit to the new values;
   Equipment Design and Secrecy show their new lines.
+- v3.8 setup: the game rule appears and shows Normal; choosing Cheats gives free schools; no
+  pop-ups; the tab is there before unpausing; the messages button switches both ways.
 - Afterwards, check `error.log`.
 
 ## Open bugs
@@ -33,11 +35,11 @@ Only work that is still to do. Finished work is in `RELEASE_NOTES.md`, `docs/han
 
 - More schools (#2): Faction Leadership, World Trade, Statecraft, Field Command.
 - Test alongside the big overhaul mods (#5). None are installed so far.
-- Check whether the startup event should fire at `days = 10` instead of 1 (#4).
 
 ## Decisions to keep
 
 - Schools stay separate. No merging.
+- No extra buffs or awards, no AI access, no school limit, no specialisations.
 - One price for every school, no higher tier.
 - Every school has 5 levels.
 - Similar bonuses within a school share one level V value.

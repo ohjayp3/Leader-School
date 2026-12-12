@@ -1,0 +1,29 @@
+# Applies the game rule to a player country that has not been set up yet.
+# Saves made with the old startup questions are already initialised and keep their answers.
+inl_apply_rules = {
+	set_country_flag = inl_player
+	clr_country_flag = inl_easy
+	clr_country_flag = inl_normal
+	clr_country_flag = inl_realistic
+	clr_country_flag = inl_cheats
+	clr_country_flag = inl_cheats_max
+	if = {
+		limit = { has_game_rule = { rule = inl_difficulty option = inl_opt_easy } }
+		set_country_flag = inl_easy
+	}
+	else_if = {
+		limit = { has_game_rule = { rule = inl_difficulty option = inl_opt_realistic } }
+		set_country_flag = inl_realistic
+	}
+	else_if = {
+		limit = { has_game_rule = { rule = inl_difficulty option = inl_opt_cheats } }
+		set_country_flag = inl_cheats
+	}
+	else_if = {
+		limit = { has_game_rule = { rule = inl_difficulty option = inl_opt_cheats_max } }
+		set_country_flag = inl_cheats_max
+	}
+	else = {
+		set_country_flag = inl_normal
+	}
+}
