@@ -267,4 +267,14 @@ inl_institute_of_national_leadership = {
 	# nuclear
 	nuclear_production_factor = inl_nuclear_production_factor
 	thermonuclear_production_factor = inl_thermonuclear_production_factor
+
+	# air_combat
+	air_attack_factor = inl_air_attack_factor
+	air_cas_efficiency = inl_air_cas_efficiency
+	# naval_gunnery
+	naval_damage_factor = inl_naval_damage_factor
+	navy_capital_ship_attack_factor = inl_navy_capital_ship_attack_factor
+	# submarine_warfare
+	convoy_raiding_efficiency_factor = inl_convoy_raiding_efficiency_factor
+	navy_submarine_attack_factor = inl_navy_submarine_attack_factor
 }

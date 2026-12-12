@@ -1,0 +1,144 @@
+defined_text = {
+	name = inl_level_air_combat
+	text = {
+		trigger = { has_country_flag = inl_air_combat_V }
+		localization_key = inl_level_air_combat_V
+	}
+	text = {
+		trigger = { has_country_flag = inl_air_combat_IV }
+		localization_key = inl_level_air_combat_IV
+	}
+	text = {
+		trigger = { has_country_flag = inl_air_combat_III }
+		localization_key = inl_level_air_combat_III
+	}
+	text = {
+		trigger = { has_country_flag = inl_air_combat_II }
+		localization_key = inl_level_air_combat_II
+	}
+	text = {
+		trigger = { has_country_flag = inl_air_combat_I }
+		localization_key = inl_level_air_combat_I
+	}
+	text = {
+		localization_key = inl_level_none
+	}
+}
+defined_text = {
+	name = inl_next_air_combat
+	text = {
+		trigger = { has_country_flag = inl_air_combat_IV }
+		localization_key = inl_grant_air_combat_V_tt
+	}
+	text = {
+		trigger = { has_country_flag = inl_air_combat_III }
+		localization_key = inl_grant_air_combat_IV_tt
+	}
+	text = {
+		trigger = { has_country_flag = inl_air_combat_II }
+		localization_key = inl_grant_air_combat_III_tt
+	}
+	text = {
+		trigger = { has_country_flag = inl_air_combat_I }
+		localization_key = inl_grant_air_combat_II_tt
+	}
+	text = {
+		localization_key = inl_grant_air_combat_I_tt
+	}
+}
+defined_text = {
+	name = inl_level_naval_gunnery
+	text = {
+		trigger = { has_country_flag = inl_naval_gunnery_V }
+		localization_key = inl_level_naval_gunnery_V
+	}
+	text = {
+		trigger = { has_country_flag = inl_naval_gunnery_IV }
+		localization_key = inl_level_naval_gunnery_IV
+	}
+	text = {
+		trigger = { has_country_flag = inl_naval_gunnery_III }
+		localization_key = inl_level_naval_gunnery_III
+	}
+	text = {
+		trigger = { has_country_flag = inl_naval_gunnery_II }
+		localization_key = inl_level_naval_gunnery_II
+	}
+	text = {
+		trigger = { has_country_flag = inl_naval_gunnery_I }
+		localization_key = inl_level_naval_gunnery_I
+	}
+	text = {
+		localization_key = inl_level_none
+	}
+}
+defined_text = {
+	name = inl_next_naval_gunnery
+	text = {
+		trigger = { has_country_flag = inl_naval_gunnery_IV }
+		localization_key = inl_grant_naval_gunnery_V_tt
+	}
+	text = {
+		trigger = { has_country_flag = inl_naval_gunnery_III }
+		localization_key = inl_grant_naval_gunnery_IV_tt
+	}
+	text = {
+		trigger = { has_country_flag = inl_naval_gunnery_II }
+		localization_key = inl_grant_naval_gunnery_III_tt
+	}
+	text = {
+		trigger = { has_country_flag = inl_naval_gunnery_I }
+		localization_key = inl_grant_naval_gunnery_II_tt
+	}
+	text = {
+		localization_key = inl_grant_naval_gunnery_I_tt
+	}
+}
+defined_text = {
+	name = inl_level_submarine_warfare
+	text = {
+		trigger = { has_country_flag = inl_submarine_warfare_V }
+		localization_key = inl_level_submarine_warfare_V
+	}
+	text = {
+		trigger = { has_country_flag = inl_submarine_warfare_IV }
+		localization_key = inl_level_submarine_warfare_IV
+	}
+	text = {
+		trigger = { has_country_flag = inl_submarine_warfare_III }
+		localization_key = inl_level_submarine_warfare_III
+	}
+	text = {
+		trigger = { has_country_flag = inl_submarine_warfare_II }
+		localization_key = inl_level_submarine_warfare_II
+	}
+	text = {
+		trigger = { has_country_flag = inl_submarine_warfare_I }
+		localization_key = inl_level_submarine_warfare_I
+	}
+	text = {
+		localization_key = inl_level_none
+	}
+}
+defined_text = {
+	name = inl_next_submarine_warfare
+	text = {
+		trigger = { has_country_flag = inl_submarine_warfare_IV }
+		localization_key = inl_grant_submarine_warfare_V_tt
+	}
+	text = {
+		trigger = { has_country_flag = inl_submarine_warfare_III }
+		localization_key = inl_grant_submarine_warfare_IV_tt
+	}
+	text = {
+		trigger = { has_country_flag = inl_submarine_warfare_II }
+		localization_key = inl_grant_submarine_warfare_III_tt
+	}
+	text = {
+		trigger = { has_country_flag = inl_submarine_warfare_I }
+		localization_key = inl_grant_submarine_warfare_II_tt
+	}
+	text = {
+		localization_key = inl_grant_submarine_warfare_I_tt
+	}
+}

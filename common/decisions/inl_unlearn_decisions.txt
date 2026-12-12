@@ -2109,4 +2109,115 @@ inl_institute_category = {
 			base = 0
 		}
 	}
+	inl_unlearn_air_combat = {
+		icon = GFX_inl_decision_icon_default
+		allowed = {
+		}
+		visible = {
+			has_country_flag = inl_dept_unlearn
+			NOT = { has_country_flag = inl_cheats }
+			NOT = { has_country_flag = inl_cheats_max }
+			OR = { has_country_flag = inl_air_combat_I has_country_flag = inl_air_combat_II has_country_flag = inl_air_combat_III has_country_flag = inl_air_combat_IV has_country_flag = inl_air_combat_V }
+		}
+		fire_only_once = no
+		cost = 50
+		complete_effect = {
+			inl_reset_air_combat = yes
+		}
+		ai_will_do = {
+			base = 0
+		}
+	}
+	inl_unlearn_air_combat_free = {
+		icon = GFX_inl_decision_icon_default
+		allowed = {
+		}
+		visible = {
+			has_country_flag = inl_dept_unlearn
+			OR = { has_country_flag = inl_cheats has_country_flag = inl_cheats_max }
+			OR = { has_country_flag = inl_air_combat_I has_country_flag = inl_air_combat_II has_country_flag = inl_air_combat_III has_country_flag = inl_air_combat_IV has_country_flag = inl_air_combat_V }
+		}
+		fire_only_once = no
+		cost = 0
+		complete_effect = {
+			inl_reset_air_combat = yes
+		}
+		ai_will_do = {
+			base = 0
+		}
+	}
+	inl_unlearn_naval_gunnery = {
+		icon = GFX_inl_decision_icon_default
+		allowed = {
+		}
+		visible = {
+			has_country_flag = inl_dept_unlearn
+			NOT = { has_country_flag = inl_cheats }
+			NOT = { has_country_flag = inl_cheats_max }
+			OR = { has_country_flag = inl_naval_gunnery_I has_country_flag = inl_naval_gunnery_II has_country_flag = inl_naval_gunnery_III has_country_flag = inl_naval_gunnery_IV has_country_flag = inl_naval_gunnery_V }
+		}
+		fire_only_once = no
+		cost = 50
+		complete_effect = {
+			inl_reset_naval_gunnery = yes
+		}
+		ai_will_do = {
+			base = 0
+		}
+	}
+	inl_unlearn_naval_gunnery_free = {
+		icon = GFX_inl_decision_icon_default
+		allowed = {
+		}
+		visible = {
+			has_country_flag = inl_dept_unlearn
+			OR = { has_country_flag = inl_cheats has_country_flag = inl_cheats_max }
+			OR = { has_country_flag = inl_naval_gunnery_I has_country_flag = inl_naval_gunnery_II has_country_flag = inl_naval_gunnery_III has_country_flag = inl_naval_gunnery_IV has_country_flag = inl_naval_gunnery_V }
+		}
+		fire_only_once = no
+		cost = 0
+		complete_effect = {
+			inl_reset_naval_gunnery = yes
+		}
+		ai_will_do = {
+			base = 0
+		}
+	}
+	inl_unlearn_submarine_warfare = {
+		icon = GFX_inl_decision_icon_default
+		allowed = {
+		}
+		visible = {
+			has_country_flag = inl_dept_unlearn
+			NOT = { has_country_flag = inl_cheats }
+			NOT = { has_country_flag = inl_cheats_max }
+			OR = { has_country_flag = inl_submarine_warfare_I has_country_flag = inl_submarine_warfare_II has_country_flag = inl_submarine_warfare_III has_country_flag = inl_submarine_warfare_IV has_country_flag = inl_submarine_warfare_V }
+		}
+		fire_only_once = no
+		cost = 50
+		complete_effect = {
+			inl_reset_submarine_warfare = yes
+		}
+		ai_will_do = {
+			base = 0
+		}
+	}
+	inl_unlearn_submarine_warfare_free = {
+		icon = GFX_inl_decision_icon_default
+		allowed = {
+		}
+		visible = {
+			has_country_flag = inl_dept_unlearn
+			OR = { has_country_flag = inl_cheats has_country_flag = inl_cheats_max }
+			OR = { has_country_flag = inl_submarine_warfare_I has_country_flag = inl_submarine_warfare_II has_country_flag = inl_submarine_warfare_III has_country_flag = inl_submarine_warfare_IV has_country_flag = inl_submarine_warfare_V }
+		}
+		fire_only_once = no
+		cost = 0
+		complete_effect = {
+			inl_reset_submarine_warfare = yes
+		}
+		ai_will_do = {
+			base = 0
+		}
+	}
 }

@@ -41,6 +41,8 @@
   supply hub buildings still exist. Big overhauls (Kaiserreich, Millennium Dawn, etc.)
   are not installed, so they are untested.
 
+- v2.12: added Air Combat, Naval Gunnery and Submarine Warfare schools (files
+  `inl_air_naval_submarine_*`). Later ideas: Fortification, Officer Training, Licensing.
 - v2.11: added Staff Planning, Diplomacy and Nuclear Research schools (files
   `inl_staff_diplomacy_nuclear_*`). Possible next: Submarine Warfare.
 - v2.10: added Factory Management, Military Doctrine and Energy schools (files

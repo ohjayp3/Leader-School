@@ -1,6 +1,18 @@
-**Institute of National Leadership** v2.11 for Hearts of Iron IV 1.20.
+**Institute of National Leadership** v2.12 for Hearts of Iron IV 1.20.
 
-## What's new in v2.11
+## What's new in v2.12
+
+Three new schools, each with 5 levels:
+
+- **Air Combat** (Air): at level V, +25% air attack and +25% close air support efficiency.
+- **Naval Gunnery** (Naval): at level V, +25% naval damage and +25% capital ship attack.
+- **Submarine Warfare** (Naval): at level V, +50% convoy raiding efficiency and +25%
+  submarine attack.
+- Cost and time per level are the same as School Of Economy. They are not part of
+  My usual schools.
+- This is untested in game.
+
+## From v2.11
 
 Three new schools, each with 5 levels:
 
