@@ -1,6 +1,7 @@
 	inl_institute_category = {
 	priority = 999
 	icon = GFX_inl_institute_category_icon
+	picture = GFX_decision_cat_picture_soviet_national_academy_of_sciences
 
 	allowed = {
 		always = yes

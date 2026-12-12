@@ -6,7 +6,7 @@
 # free, with no timer, like the department buttons.
 inl_institute_category = {
 	inl_usual_schools = {
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_fundraising
 		priority = 102
 		allowed = {
 		}
@@ -45,7 +45,7 @@ inl_institute_category = {
 	}
 
 	inl_usual_schools_cheats = {
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_fundraising
 		priority = 102
 		allowed = {
 		}

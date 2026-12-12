@@ -1,6 +1,16 @@
-**Institute of National Leadership** v3.2 for Hearts of Iron IV 1.20.
+**Institute of National Leadership** v3.3 for Hearts of Iron IV 1.20.
 
-## What's new in v3.2
+## What's new in v3.3
+
+**Untested in game.** This release changes how the decision tab looks.
+
+- Every school has its own base game icon (some are shared), as do the section buttons.
+- School and unlearn buttons show your level, from (0/5) to (5/5).
+- The tab has a header picture and a short description naming the open section.
+- Section buttons are coloured so they stand apart from schools.
+- If a name shows as `[inl_rank_...]` or is cut off, please report it.
+
+## From v3.2
 
 **Untested in game.**
 

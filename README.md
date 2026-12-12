@@ -18,6 +18,7 @@ decisions. Every school adds its bonuses to one national spirit, the
 - Air Combat, Naval Gunnery and Submarine Warfare schools for air and naval attack.
 - Amphibious Landing also raises how many naval invasions you can plan and their size.
 - Fuel Production covers oil and refinery fuel, and Special Projects also boosts scientists.
+- Each school has an icon and shows your level next to its name.
 - The spirit's description lists every school you've graduated and its level.
 - Each school's description shows what its next level gives before you start it.
 - A **My usual schools** button takes a fixed list of 14 schools to set levels in one go

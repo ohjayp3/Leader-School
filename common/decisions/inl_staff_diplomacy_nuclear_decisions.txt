@@ -2,7 +2,7 @@
 inl_institute_category = {
 	inl_staff_planning_school_easy = {
 		priority = 27
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_operation
 		allowed = {
 		}
 		available = {
@@ -56,7 +56,7 @@ inl_institute_category = {
 	}
 	inl_staff_planning_school = {
 		priority = 27
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_operation
 		allowed = {
 		}
 		available = {
@@ -110,7 +110,7 @@ inl_institute_category = {
 	}
 	inl_staff_planning_school_realistic = {
 		priority = 27
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_operation
 		allowed = {
 		}
 		available = {
@@ -164,7 +164,7 @@ inl_institute_category = {
 	}
 	inl_staff_planning_school_cheats = {
 		priority = 27
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_operation
 		allowed = {
 		}
 		available = {
@@ -215,7 +215,7 @@ inl_institute_category = {
 	}
 	inl_staff_planning_school_cheats_max = {
 		priority = 27
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_operation
 		allowed = {
 		}
 		available = {
@@ -267,7 +267,7 @@ inl_institute_category = {
 	}
 	inl_diplomacy_school_easy = {
 		priority = 62
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_speech
 		allowed = {
 		}
 		available = {
@@ -321,7 +321,7 @@ inl_institute_category = {
 	}
 	inl_diplomacy_school = {
 		priority = 62
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_speech
 		allowed = {
 		}
 		available = {
@@ -375,7 +375,7 @@ inl_institute_category = {
 	}
 	inl_diplomacy_school_realistic = {
 		priority = 62
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_speech
 		allowed = {
 		}
 		available = {
@@ -429,7 +429,7 @@ inl_institute_category = {
 	}
 	inl_diplomacy_school_cheats = {
 		priority = 62
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_speech
 		allowed = {
 		}
 		available = {
@@ -480,7 +480,7 @@ inl_institute_category = {
 	}
 	inl_diplomacy_school_cheats_max = {
 		priority = 62
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_speech
 		allowed = {
 		}
 		available = {
@@ -532,7 +532,7 @@ inl_institute_category = {
 	}
 	inl_nuclear_school_easy = {
 		priority = 42
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_chromium
 		allowed = {
 		}
 		available = {
@@ -586,7 +586,7 @@ inl_institute_category = {
 	}
 	inl_nuclear_school = {
 		priority = 42
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_chromium
 		allowed = {
 		}
 		available = {
@@ -640,7 +640,7 @@ inl_institute_category = {
 	}
 	inl_nuclear_school_realistic = {
 		priority = 42
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_chromium
 		allowed = {
 		}
 		available = {
@@ -694,7 +694,7 @@ inl_institute_category = {
 	}
 	inl_nuclear_school_cheats = {
 		priority = 42
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_chromium
 		allowed = {
 		}
 		available = {
@@ -745,7 +745,7 @@ inl_institute_category = {
 	}
 	inl_nuclear_school_cheats_max = {
 		priority = 42
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_chromium
 		allowed = {
 		}
 		available = {

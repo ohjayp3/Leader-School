@@ -2,7 +2,7 @@
 inl_institute_category = {
 	inl_factory_management_school_easy = {
 		priority = 59
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_industry
 		allowed = {
 		}
 		available = {
@@ -56,7 +56,7 @@ inl_institute_category = {
 	}
 	inl_factory_management_school = {
 		priority = 59
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_industry
 		allowed = {
 		}
 		available = {
@@ -110,7 +110,7 @@ inl_institute_category = {
 	}
 	inl_factory_management_school_realistic = {
 		priority = 59
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_industry
 		allowed = {
 		}
 		available = {
@@ -164,7 +164,7 @@ inl_institute_category = {
 	}
 	inl_factory_management_school_cheats = {
 		priority = 59
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_industry
 		allowed = {
 		}
 		available = {
@@ -215,7 +215,7 @@ inl_institute_category = {
 	}
 	inl_factory_management_school_cheats_max = {
 		priority = 59
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_industry
 		allowed = {
 		}
 		available = {
@@ -267,7 +267,7 @@ inl_institute_category = {
 	}
 	inl_doctrine_school_easy = {
 		priority = 50
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_military
 		allowed = {
 		}
 		available = {
@@ -323,7 +323,7 @@ inl_institute_category = {
 	}
 	inl_doctrine_school = {
 		priority = 50
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_military
 		allowed = {
 		}
 		available = {
@@ -379,7 +379,7 @@ inl_institute_category = {
 	}
 	inl_doctrine_school_realistic = {
 		priority = 50
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_military
 		allowed = {
 		}
 		available = {
@@ -435,7 +435,7 @@ inl_institute_category = {
 	}
 	inl_doctrine_school_cheats = {
 		priority = 50
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_military
 		allowed = {
 		}
 		available = {
@@ -486,7 +486,7 @@ inl_institute_category = {
 	}
 	inl_doctrine_school_cheats_max = {
 		priority = 50
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_military
 		allowed = {
 		}
 		available = {
@@ -538,7 +538,7 @@ inl_institute_category = {
 	}
 	inl_energy_school_easy = {
 		priority = 61
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_electricity
 		allowed = {
 		}
 		available = {
@@ -592,7 +592,7 @@ inl_institute_category = {
 	}
 	inl_energy_school = {
 		priority = 61
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_electricity
 		allowed = {
 		}
 		available = {
@@ -646,7 +646,7 @@ inl_institute_category = {
 	}
 	inl_energy_school_realistic = {
 		priority = 61
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_electricity
 		allowed = {
 		}
 		available = {
@@ -700,7 +700,7 @@ inl_institute_category = {
 	}
 	inl_energy_school_cheats = {
 		priority = 61
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_electricity
 		allowed = {
 		}
 		available = {
@@ -751,7 +751,7 @@ inl_institute_category = {
 	}
 	inl_energy_school_cheats_max = {
 		priority = 61
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_electricity
 		allowed = {
 		}
 		available = {

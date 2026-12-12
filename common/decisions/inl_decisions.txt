@@ -4,7 +4,7 @@ inl_institute_category = {
 #NORMAL
 	inl_science_school  = {
 		priority = 32
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_research
 
 		allowed = {			
 		}
@@ -90,7 +90,7 @@ ROOT = {
 	inl_industrial_school  = {
 		priority = 51
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_factory
 
 		allowed = {
 		}
@@ -164,7 +164,7 @@ ROOT = {
 	inl_engineer_school  = {
 		priority = 68
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_construction
 
 		allowed = {			
 		}
@@ -243,7 +243,7 @@ ROOT = {
 	inl_train_persuasiveness  = {
 		priority = 39
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_political_address
 
 		allowed = {			
 		}
@@ -327,7 +327,7 @@ ROOT = {
 	inl_economy_school  = {
 		priority = 67
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_consumer_goods
 
 		allowed = {			
 		}
@@ -403,7 +403,7 @@ ROOT = {
 	inl_read_about_reliability  = {
 		priority = 37
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_police_action
 
 		allowed = {			
 		}
@@ -478,7 +478,7 @@ ROOT = {
 	inl_scrapper_school  = {
 		priority = 34
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_aluminium
 
 		allowed = {
 		}
@@ -552,7 +552,7 @@ ROOT = {
 	inl_secureness_school  = {
 		priority = 45
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_protection
 
 		allowed = {			
 		}
@@ -626,7 +626,7 @@ ROOT = {
 	inl_resources_school = {
 		priority = 33
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_coal
 
 		allowed = {			
 		}
@@ -733,7 +733,7 @@ ROOT = {
 	inl_endurance_training = {
 		priority = 46
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_prepare_civil_war
 
 		allowed = {			
 		}
@@ -818,7 +818,7 @@ ROOT = {
 	inl_fertility_school  = {
 		priority = 38
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_welfare
 
 		allowed = {			
 		}
@@ -903,7 +903,7 @@ ROOT = {
 	inl_puppet_master_school  = {
 		priority = 36
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_colonial_administration
 
 		allowed = {			
 		}
@@ -985,7 +985,7 @@ ROOT = {
 		priority = 23
 
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_civil_support
 
 		allowed = {			
 		}
@@ -1072,7 +1072,7 @@ ROOT = {
 	inl_oil_tycoon_school  = {
 		priority = 55
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_oil
 
 		allowed = {			
 		}
@@ -1162,7 +1162,7 @@ ROOT = {
 	inl_science_school_easy = {
 		priority = 32
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_research
 
 		allowed = {			
 		}
@@ -1248,7 +1248,7 @@ ROOT = {
 	inl_industrial_school_easy  = {
 		priority = 51
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_factory
 
 		allowed = {
 		}
@@ -1322,7 +1322,7 @@ ROOT = {
 	inl_engineer_school_easy  = {
 		priority = 68
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_construction
 
 		allowed = {			
 		}
@@ -1401,7 +1401,7 @@ ROOT = {
 	inl_train_persuasiveness_easy  = {
 		priority = 39
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_political_address
 
 		allowed = {			
 		}
@@ -1485,7 +1485,7 @@ ROOT = {
 	inl_economy_school_easy  = {
 		priority = 67
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_consumer_goods
 
 		allowed = {			
 		}
@@ -1561,7 +1561,7 @@ ROOT = {
 	inl_read_about_reliability_easy  = {
 		priority = 37
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_police_action
 
 		allowed = {			
 		}
@@ -1636,7 +1636,7 @@ ROOT = {
 	inl_scrapper_school_easy  = {
 		priority = 34
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_aluminium
 
 		allowed = {
 		}
@@ -1710,7 +1710,7 @@ ROOT = {
 	inl_secureness_school_easy  = {
 		priority = 45
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_protection
 
 		allowed = {			
 		}
@@ -1785,7 +1785,7 @@ ROOT = {
 	inl_resources_school_easy = {
 		priority = 33
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_coal
 
 		allowed = {			
 		}
@@ -1892,7 +1892,7 @@ ROOT = {
 	inl_endurance_training_easy = {
 		priority = 46
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_prepare_civil_war
 
 		allowed = {			
 		}
@@ -1977,7 +1977,7 @@ ROOT = {
 	inl_fertility_school_easy  = {
 		priority = 38
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_welfare
 
 		allowed = {			
 		}
@@ -2062,7 +2062,7 @@ ROOT = {
 	inl_puppet_master_school_easy  = {
 		priority = 36
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_colonial_administration
 
 		allowed = {			
 		}
@@ -2144,7 +2144,7 @@ ROOT = {
 		priority = 23
 
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_civil_support
 
 		allowed = {			
 		}
@@ -2231,7 +2231,7 @@ ROOT = {
 	inl_oil_tycoon_school_easy  = {
 		priority = 55
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_oil
 
 		allowed = {			
 		}
@@ -2322,7 +2322,7 @@ ROOT = {
 	inl_science_school_realistic  = {
 		priority = 32
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_research
 
 		allowed = {			
 		}
@@ -2408,7 +2408,7 @@ ROOT = {
 	inl_industrial_school_realistic  = {
 		priority = 51
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_factory
 
 		allowed = {
 		}
@@ -2482,7 +2482,7 @@ ROOT = {
 	inl_engineer_school_realistic  = {
 		priority = 68
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_construction
 
 		allowed = {			
 		}
@@ -2561,7 +2561,7 @@ ROOT = {
 	inl_train_persuasiveness_realistic  = {
 		priority = 39
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_political_address
 
 		allowed = {			
 		}
@@ -2645,7 +2645,7 @@ ROOT = {
 	inl_economy_school_realistic  = {
 		priority = 67
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_consumer_goods
 
 		allowed = {			
 		}
@@ -2721,7 +2721,7 @@ ROOT = {
 	inl_read_about_reliability_realistic  = {
 		priority = 37
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_police_action
 
 		allowed = {			
 		}
@@ -2796,7 +2796,7 @@ ROOT = {
 	inl_scrapper_school_realistic  = {
 		priority = 34
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_aluminium
 
 		allowed = {
 		}
@@ -2869,7 +2869,7 @@ ROOT = {
 	inl_secureness_school_realistic  = {
 		priority = 45
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_protection
 
 		allowed = {			
 		}
@@ -2945,7 +2945,7 @@ ROOT = {
 	inl_resources_school_realistic = {
 		priority = 33
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_coal
 
 		allowed = {			
 		}
@@ -3052,7 +3052,7 @@ ROOT = {
 	inl_endurance_training_realistic = {
 		priority = 46
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_prepare_civil_war
 
 		allowed = {			
 		}
@@ -3137,7 +3137,7 @@ ROOT = {
 	inl_fertility_school_realistic  = {
 		priority = 38
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_welfare
 
 		allowed = {			
 		}
@@ -3222,7 +3222,7 @@ ROOT = {
 	inl_puppet_master_school_realistic  = {
 		priority = 36
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_colonial_administration
 
 		allowed = {			
 		}
@@ -3304,7 +3304,7 @@ ROOT = {
 		priority = 23
 
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_civil_support
 
 		allowed = {			
 		}
@@ -3391,7 +3391,7 @@ ROOT = {
 	inl_oil_tycoon_school_realistic  = {
 		priority = 55
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_oil
 
 		allowed = {			
 		}
@@ -3481,7 +3481,7 @@ ROOT = {
 	inl_science_school_cheats  = {
 		priority = 32
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_research
 
 		allowed = {			
 		}
@@ -3562,7 +3562,7 @@ ROOT = {
 	inl_industrial_school_cheats  = {
 		priority = 51
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_factory
 
 		allowed = {
 		}
@@ -3631,7 +3631,7 @@ ROOT = {
 	inl_engineer_school_cheats  = {
 		priority = 68
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_construction
 
 		allowed = {			
 		}
@@ -3705,7 +3705,7 @@ ROOT = {
 	inl_train_persuasiveness_cheats  = {
 		priority = 39
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_political_address
 
 		allowed = {			
 		}
@@ -3785,7 +3785,7 @@ ROOT = {
 	inl_economy_school_cheats  = {
 		priority = 67
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_consumer_goods
 
 		allowed = {			
 		}
@@ -3857,7 +3857,7 @@ ROOT = {
 	inl_read_about_reliability_cheats  = {
 		priority = 37
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_police_action
 
 		allowed = {			
 		}
@@ -3928,7 +3928,7 @@ ROOT = {
 	inl_scrapper_school_cheats  = {
 		priority = 34
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_aluminium
 
 		allowed = {
 		}
@@ -4000,7 +4000,7 @@ ROOT = {
 	inl_secureness_school_cheats  = {
 		priority = 45
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_protection
 
 		allowed = {			
 		}
@@ -4072,7 +4072,7 @@ ROOT = {
 	inl_resources_school_cheats = {
 		priority = 33
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_coal
 
 		allowed = {			
 		}
@@ -4176,7 +4176,7 @@ ROOT = {
 	inl_endurance_training_cheats = {
 		priority = 46
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_prepare_civil_war
 
 		allowed = {			
 		}
@@ -4256,7 +4256,7 @@ ROOT = {
 	inl_fertility_school_cheats  = {
 		priority = 38
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_welfare
 
 		allowed = {			
 		}
@@ -4336,7 +4336,7 @@ ROOT = {
 	inl_puppet_master_school_cheats  = {
 		priority = 36
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_colonial_administration
 
 		allowed = {			
 		}
@@ -4414,7 +4414,7 @@ ROOT = {
 		priority = 23
 
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_civil_support
 
 		allowed = {			
 		}
@@ -4496,7 +4496,7 @@ ROOT = {
 	inl_oil_tycoon_school_cheats  = {
 		priority = 55
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_oil
 
 		allowed = {			
 		}
@@ -4581,7 +4581,7 @@ ROOT = {
 	inl_science_school_cheats_max  = {
 		priority = 32
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_research
 
 		allowed = {			
 		}
@@ -4663,7 +4663,7 @@ ROOT = {
 	inl_industrial_school_cheats_max  = {
 		priority = 51
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_factory
 
 		allowed = {
 		}
@@ -4733,7 +4733,7 @@ ROOT = {
 	inl_engineer_school_cheats_max  = {
 		priority = 68
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_construction
 
 		allowed = {			
 		}
@@ -4808,7 +4808,7 @@ ROOT = {
 	inl_train_persuasiveness_cheats_max  = {
 		priority = 39
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_political_address
 
 		allowed = {			
 		}
@@ -4889,7 +4889,7 @@ ROOT = {
 	inl_economy_school_cheats_max  = {
 		priority = 67
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_consumer_goods
 
 		allowed = {			
 		}
@@ -4962,7 +4962,7 @@ ROOT = {
 	inl_read_about_reliability_cheats_max  = {
 		priority = 37
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_police_action
 
 		allowed = {			
 		}
@@ -5034,7 +5034,7 @@ ROOT = {
 	inl_scrapper_school_cheats_max  = {
 		priority = 34
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_aluminium
 
 		allowed = {
 		}
@@ -5105,7 +5105,7 @@ ROOT = {
 	inl_secureness_school_cheats_max  = {
 		priority = 45
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_protection
 
 		allowed = {			
 		}
@@ -5178,7 +5178,7 @@ ROOT = {
 	inl_resources_school_cheats_max = {
 		priority = 33
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_coal
 
 		allowed = {			
 		}
@@ -5283,7 +5283,7 @@ ROOT = {
 	inl_endurance_training_cheats_max = {
 		priority = 46
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_prepare_civil_war
 
 		allowed = {			
 		}
@@ -5364,7 +5364,7 @@ ROOT = {
 	inl_fertility_school_cheats_max  = {
 		priority = 38
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_welfare
 
 		allowed = {			
 		}
@@ -5445,7 +5445,7 @@ ROOT = {
 	inl_puppet_master_school_cheats_max  = {
 		priority = 36
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_colonial_administration
 
 		allowed = {			
 		}
@@ -5524,7 +5524,7 @@ ROOT = {
 		priority = 23
 
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_civil_support
 
 		allowed = {			
 		}
@@ -5607,7 +5607,7 @@ ROOT = {
 	inl_oil_tycoon_school_cheats_max  = {
 		priority = 55
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_oil
 
 		allowed = {			
 		}
@@ -5696,7 +5696,7 @@ ROOT = {
 	inl_warmonger_school  = {
 		priority = 21
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_break_treaty
 
 		allowed = {			
 		}
@@ -5774,7 +5774,7 @@ ROOT = {
 	inl_recruiter_school  = {
 		priority = 48
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_political_rally
 
 		allowed = {			
 		}
@@ -5857,7 +5857,7 @@ ROOT = {
 	inl_scavenger_school  = {
 		priority = 72
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_confiscation
 
 		allowed = {			
 		}
@@ -5934,7 +5934,7 @@ ROOT = {
 	inl_inventor_school  = {
 		priority = 60
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_merge_plant_tank
 
 		allowed = {			
 		}
@@ -6020,7 +6020,7 @@ ROOT = {
 	inl_commander_school  = {
 		priority = 69
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_pickelhaube
 
 		allowed = {			
 		}
@@ -6103,7 +6103,7 @@ ROOT = {
 	inl_helper_school  = {
 		priority = 22
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_independence
 
 		allowed = {			
 		}
@@ -6183,7 +6183,7 @@ ROOT = {
 	inl_warmonger_school_easy  = {
 		priority = 21
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_break_treaty
 
 		allowed = {			
 		}
@@ -6261,7 +6261,7 @@ ROOT = {
 	inl_recruiter_school_easy  = {
 		priority = 48
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_political_rally
 
 		allowed = {			
 		}
@@ -6344,7 +6344,7 @@ ROOT = {
 	inl_scavenger_school_easy  = {
 		priority = 72
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_confiscation
 
 		allowed = {			
 		}
@@ -6421,7 +6421,7 @@ ROOT = {
 	inl_inventor_school_easy  = {
 		priority = 60
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_merge_plant_tank
 
 		allowed = {			
 		}
@@ -6507,7 +6507,7 @@ ROOT = {
 	inl_commander_school_easy  = {
 		priority = 69
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_pickelhaube
 
 		allowed = {			
 		}
@@ -6590,7 +6590,7 @@ ROOT = {
 	inl_helper_school_easy  = {
 		priority = 22
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_independence
 
 		allowed = {			
 		}
@@ -6670,7 +6670,7 @@ ROOT = {
 	inl_warmonger_school_realistic  = {
 		priority = 21
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_break_treaty
 
 		allowed = {			
 		}
@@ -6748,7 +6748,7 @@ ROOT = {
 	inl_recruiter_school_realistic = {
 		priority = 48
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_political_rally
 
 		allowed = {			
 		}
@@ -6831,7 +6831,7 @@ ROOT = {
 	inl_scavenger_school_realistic  = {
 		priority = 72
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_confiscation
 
 		allowed = {			
 		}
@@ -6908,7 +6908,7 @@ ROOT = {
 	inl_inventor_school_realistic  = {
 		priority = 60
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_merge_plant_tank
 
 		allowed = {			
 		}
@@ -6994,7 +6994,7 @@ ROOT = {
 	inl_commander_school_realistic  = {
 		priority = 69
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_pickelhaube
 
 		allowed = {			
 		}
@@ -7077,7 +7077,7 @@ ROOT = {
 	inl_helper_school_realistic = {
 		priority = 22
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_independence
 
 		allowed = {			
 		}
@@ -7157,7 +7157,7 @@ ROOT = {
 	inl_warmonger_school_cheats  = {
 		priority = 21
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_break_treaty
 
 		allowed = {			
 		}
@@ -7229,7 +7229,7 @@ ROOT = {
 	inl_recruiter_school_cheats = {
 		priority = 48
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_political_rally
 
 		allowed = {			
 		}
@@ -7308,7 +7308,7 @@ ROOT = {
 	inl_scavenger_school_cheats  = {
 		priority = 72
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_confiscation
 
 		allowed = {			
 		}
@@ -7380,7 +7380,7 @@ ROOT = {
 	inl_inventor_school_cheats  = {
 		priority = 60
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_merge_plant_tank
 
 		allowed = {			
 		}
@@ -7461,7 +7461,7 @@ ROOT = {
 	inl_commander_school_cheats  = {
 		priority = 69
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_pickelhaube
 
 		allowed = {			
 		}
@@ -7541,7 +7541,7 @@ ROOT = {
 	inl_helper_school_cheats = {
 		priority = 22
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_independence
 
 		allowed = {			
 		}
@@ -7616,7 +7616,7 @@ ROOT = {
 	inl_warmonger_school_cheats_max  = {
 		priority = 21
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_break_treaty
 
 		allowed = {			
 		}
@@ -7689,7 +7689,7 @@ ROOT = {
 	inl_recruiter_school_cheats_max = {
 		priority = 48
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_political_rally
 
 		allowed = {			
 		}
@@ -7769,7 +7769,7 @@ ROOT = {
 	inl_scavenger_school_cheats_max  = {
 		priority = 72
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_confiscation
 
 		allowed = {			
 		}
@@ -7842,7 +7842,7 @@ ROOT = {
 	inl_inventor_school_cheats_max  = {
 		priority = 60
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_merge_plant_tank
 
 		allowed = {			
 		}
@@ -7924,7 +7924,7 @@ ROOT = {
 	inl_commander_school_cheats_max  = {
 		priority = 69
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_pickelhaube
 
 		allowed = {			
 		}
@@ -8005,7 +8005,7 @@ ROOT = {
 	inl_helper_school_cheats_max = {
 		priority = 22
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_independence
 
 		allowed = {			
 		}
@@ -8084,7 +8084,7 @@ ROOT = {
 	inl_aggressiveness_school  = {
 		priority = 71
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_tank
 
 		allowed = {			
 		}
@@ -8158,7 +8158,7 @@ ROOT = {
 	inl_defensiveness_school  = {
 		priority = 63
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_fortification
 
 		allowed = {			
 		}
@@ -8234,7 +8234,7 @@ ROOT = {
 	inl_army_psychology_school  = {
 		priority = 47
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_brainwash
 
 		allowed = {			
 		}
@@ -8311,7 +8311,7 @@ ROOT = {
 	inl_adaptability_school  = {
 		priority = 80
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_mountain_fortification
 
 		allowed = {			
 		}
@@ -8385,7 +8385,7 @@ ROOT = {
 	inl_anti_separatism_school  = {
 		priority = 41
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_oppression
 
 		allowed = {			
 		}
@@ -8459,7 +8459,7 @@ ROOT = {
 	inl_army_trainer_school  = {
 		priority = 74
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_army_support
 
 		allowed = {			
 		}
@@ -8535,7 +8535,7 @@ ROOT = {
 	inl_homeland_knowledge_school  = {
 		priority = 53
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_nationalism
 
 		allowed = {			
 		}
@@ -8630,7 +8630,7 @@ ROOT = {
 	inl_specialization_focus_school  = {
 		priority = 29
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_belgian_colonial_helmet
 
 		allowed = {			
 		}
@@ -8712,7 +8712,7 @@ ROOT = {
 	inl_land_air_education_school  = {
 		priority = 54
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_cavalry
 
 		allowed = {			
 		}
@@ -8797,7 +8797,7 @@ ROOT = {
 	inl_supplier_school  = {
 		priority = 24
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_trucks
 
 		allowed = {			
 		}
@@ -8873,7 +8873,7 @@ ROOT = {
 	inl_amphibious_school  = {
 		priority = 75
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_coastal_fortification
 
 		allowed = {			
 		}
@@ -8957,7 +8957,7 @@ ROOT = {
 	inl_aggressiveness_school_easy  = {
 		priority = 71
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_tank
 
 		allowed = {			
 		}
@@ -9031,7 +9031,7 @@ ROOT = {
 	inl_defensiveness_school_easy  = {
 		priority = 63
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_fortification
 
 		allowed = {			
 		}
@@ -9107,7 +9107,7 @@ ROOT = {
 	inl_army_psychology_school_easy  = {
 		priority = 47
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_brainwash
 
 		allowed = {			
 		}
@@ -9184,7 +9184,7 @@ ROOT = {
 	inl_adaptability_school_easy  = {
 		priority = 80
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_mountain_fortification
 
 		allowed = {			
 		}
@@ -9258,7 +9258,7 @@ ROOT = {
 	inl_anti_separatism_school_easy  = {
 		priority = 41
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_oppression
 
 		allowed = {			
 		}
@@ -9332,7 +9332,7 @@ ROOT = {
 	inl_army_trainer_school_easy  = {
 		priority = 74
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_army_support
 
 		allowed = {			
 		}
@@ -9408,7 +9408,7 @@ ROOT = {
 	inl_homeland_knowledge_school_easy  = {
 		priority = 53
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_nationalism
 
 		allowed = {			
 		}
@@ -9503,7 +9503,7 @@ ROOT = {
 	inl_specialization_focus_school_easy  = {
 		priority = 29
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_belgian_colonial_helmet
 
 		allowed = {			
 		}
@@ -9585,7 +9585,7 @@ ROOT = {
 	inl_land_air_education_school_easy  = {
 		priority = 54
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_cavalry
 
 		allowed = {			
 		}
@@ -9669,7 +9669,7 @@ ROOT = {
 	inl_supplier_school_easy  = {
 		priority = 24
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_trucks
 
 		allowed = {			
 		}
@@ -9744,7 +9744,7 @@ ROOT = {
 	inl_amphibious_school_easy  = {
 		priority = 75
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_coastal_fortification
 
 		allowed = {			
 		}
@@ -9829,7 +9829,7 @@ ROOT = {
 	inl_aggressiveness_school_realistic  = {
 		priority = 71
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_tank
 
 		allowed = {			
 		}
@@ -9903,7 +9903,7 @@ ROOT = {
 	inl_defensiveness_school_realistic  = {
 		priority = 63
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_fortification
 
 		allowed = {			
 		}
@@ -9979,7 +9979,7 @@ ROOT = {
 	inl_army_psychology_school_realistic  = {
 		priority = 47
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_brainwash
 
 		allowed = {			
 		}
@@ -10056,7 +10056,7 @@ ROOT = {
 	inl_adaptability_school_realistic  = {
 		priority = 80
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_mountain_fortification
 
 		allowed = {			
 		}
@@ -10130,7 +10130,7 @@ ROOT = {
 	inl_anti_separatism_school_realistic  = {
 		priority = 41
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_oppression
 
 		allowed = {			
 		}
@@ -10204,7 +10204,7 @@ ROOT = {
 	inl_army_trainer_school_realistic  = {
 		priority = 74
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_army_support
 
 		allowed = {			
 		}
@@ -10280,7 +10280,7 @@ ROOT = {
 	inl_homeland_knowledge_school_realistic  = {
 		priority = 53
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_nationalism
 
 		allowed = {			
 		}
@@ -10375,7 +10375,7 @@ ROOT = {
 	inl_specialization_focus_school_realistic  = {
 		priority = 29
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_belgian_colonial_helmet
 
 		allowed = {			
 		}
@@ -10457,7 +10457,7 @@ ROOT = {
 	inl_land_air_education_school_realistic  = {
 		priority = 54
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_cavalry
 
 		allowed = {			
 		}
@@ -10541,7 +10541,7 @@ ROOT = {
 	inl_supplier_school_realistic  = {
 		priority = 24
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_trucks
 
 		allowed = {			
 		}
@@ -10617,7 +10617,7 @@ ROOT = {
 			inl_amphibious_school_realistic  = {
 		priority = 75
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_coastal_fortification
 
 		allowed = {			
 		}
@@ -10701,7 +10701,7 @@ ROOT = {
 	inl_aggressiveness_school_cheats  = {
 		priority = 71
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_tank
 
 		allowed = {			
 		}
@@ -10772,7 +10772,7 @@ ROOT = {
 	inl_defensiveness_school_cheats  = {
 		priority = 63
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_fortification
 
 		allowed = {			
 		}
@@ -10844,7 +10844,7 @@ ROOT = {
 	inl_army_psychology_school_cheats  = {
 		priority = 47
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_brainwash
 
 		allowed = {			
 		}
@@ -10916,7 +10916,7 @@ ROOT = {
 	inl_adaptability_school_cheats  = {
 		priority = 80
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_mountain_fortification
 
 		allowed = {			
 		}
@@ -10987,7 +10987,7 @@ ROOT = {
 	inl_anti_separatism_school_cheats  = {
 		priority = 41
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_oppression
 
 		allowed = {			
 		}
@@ -11058,7 +11058,7 @@ ROOT = {
 	inl_army_trainer_school_cheats  = {
 		priority = 74
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_army_support
 
 		allowed = {			
 		}
@@ -11130,7 +11130,7 @@ ROOT = {
 	inl_homeland_knowledge_school_cheats  = {
 		priority = 53
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_nationalism
 
 		allowed = {			
 		}
@@ -11220,7 +11220,7 @@ ROOT = {
 	inl_specialization_focus_school_cheats  = {
 		priority = 29
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_belgian_colonial_helmet
 
 		allowed = {			
 		}
@@ -11299,7 +11299,7 @@ ROOT = {
 	inl_land_air_education_school_cheats  = {
 		priority = 54
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_cavalry
 
 		allowed = {			
 		}
@@ -11378,7 +11378,7 @@ ROOT = {
 	inl_supplier_school_cheats  = {
 		priority = 24
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_trucks
 
 		allowed = {			
 		}
@@ -11451,7 +11451,7 @@ ROOT = {
 		inl_amphibious_school_cheats  = {
 		priority = 75
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_coastal_fortification
 
 		allowed = {			
 		}
@@ -11532,7 +11532,7 @@ ROOT = {
 	inl_aggressiveness_school_cheats_max  = {
 		priority = 71
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_tank
 
 		allowed = {			
 		}
@@ -11604,7 +11604,7 @@ ROOT = {
 	inl_defensiveness_school_cheats_max  = {
 		priority = 63
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_fortification
 
 		allowed = {			
 		}
@@ -11677,7 +11677,7 @@ ROOT = {
 	inl_army_psychology_school_cheats_max  = {
 		priority = 47
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_brainwash
 
 		allowed = {			
 		}
@@ -11750,7 +11750,7 @@ ROOT = {
 	inl_adaptability_school_cheats_max  = {
 		priority = 80
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_mountain_fortification
 
 		allowed = {			
 		}
@@ -11822,7 +11822,7 @@ ROOT = {
 	inl_anti_separatism_school_cheats_max  = {
 		priority = 41
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_oppression
 
 		allowed = {			
 		}
@@ -11894,7 +11894,7 @@ ROOT = {
 	inl_army_trainer_school_cheats_max  = {
 		priority = 74
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_army_support
 
 		allowed = {			
 		}
@@ -11967,7 +11967,7 @@ ROOT = {
 	inl_homeland_knowledge_school_cheats_max  = {
 		priority = 53
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_nationalism
 
 		allowed = {			
 		}
@@ -12058,7 +12058,7 @@ ROOT = {
 	inl_specialization_focus_school_cheats_max  = {
 		priority = 29
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_belgian_colonial_helmet
 
 		allowed = {			
 		}
@@ -12138,7 +12138,7 @@ ROOT = {
 	inl_land_air_education_school_cheats_max  = {
 		priority = 54
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_cavalry
 
 		allowed = {			
 		}
@@ -12218,7 +12218,7 @@ ROOT = {
 	inl_supplier_school_cheats_max  = {
 		priority = 24
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_trucks
 
 		allowed = {			
 		}
@@ -12292,7 +12292,7 @@ ROOT = {
 		inl_amphibious_school_cheats_max  = {
 		priority = 75
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_coastal_fortification
 
 		allowed = {			
 		}
@@ -12378,7 +12378,7 @@ ROOT = {
 	inl_agents_quantity_school  = {
 		priority = 79
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_infiltrate_state
 
 		allowed = {			
 		}
@@ -12463,7 +12463,7 @@ ROOT = {
 	inl_cryptography_school  = {
 		priority = 64
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_intelligence_operation
 
 		allowed = {
 		}
@@ -12545,7 +12545,7 @@ ROOT = {
 	inl_agents_training_school  = {
 		priority = 78
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_guerilla_base
 
 		allowed = {
 		}
@@ -12628,7 +12628,7 @@ ROOT = {
 	inl_operations_quality_school  = {
 		priority = 40
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_assassination
 
 		allowed = {			
 		}
@@ -12713,7 +12713,7 @@ ROOT = {
 	inl_counter_agency_school  = {
 		priority = 65
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_arrest
 
 		allowed = {
 		}
@@ -12786,7 +12786,7 @@ ROOT = {
 	inl_iron_curtain_school  = {
 		priority = 31
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_protection
 
 		allowed = {
 		}
@@ -12865,7 +12865,7 @@ ROOT = {
 	inl_agents_quantity_school_easy  = {
 		priority = 79
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_infiltrate_state
 
 		allowed = {			
 		}
@@ -12949,7 +12949,7 @@ ROOT = {
 	inl_cryptography_school_easy   = {
 		priority = 64
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_intelligence_operation
 
 		allowed = {
 		}
@@ -13031,7 +13031,7 @@ ROOT = {
 	inl_agents_training_school_easy   = {
 		priority = 78
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_guerilla_base
 
 		allowed = {
 		}
@@ -13113,7 +13113,7 @@ ROOT = {
 	inl_operations_quality_school_easy   = {
 		priority = 40
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_assassination
 
 		allowed = {			
 		}
@@ -13198,7 +13198,7 @@ ROOT = {
 	inl_counter_agency_school_easy   = {
 		priority = 65
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_arrest
 
 		allowed = {
 		}
@@ -13271,7 +13271,7 @@ ROOT = {
 	inl_iron_curtain_school_easy  = {
 		priority = 31
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_protection
 
 		allowed = {
 		}
@@ -13350,7 +13350,7 @@ ROOT = {
 	inl_agents_quantity_school_realistic  = {
 		priority = 79
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_infiltrate_state
 
 		allowed = {			
 		}
@@ -13434,7 +13434,7 @@ ROOT = {
 	inl_cryptography_school_realistic  = {
 		priority = 64
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_intelligence_operation
 
 		allowed = {
 		}
@@ -13516,7 +13516,7 @@ ROOT = {
 	inl_agents_training_school_realistic  = {
 		priority = 78
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_guerilla_base
 
 		allowed = {
 		}
@@ -13598,7 +13598,7 @@ ROOT = {
 	inl_operations_quality_school_realistic  = {
 		priority = 40
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_assassination
 
 		allowed = {			
 		}
@@ -13683,7 +13683,7 @@ ROOT = {
 	inl_counter_agency_school_realistic  = {
 		priority = 65
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_arrest
 
 		allowed = {
 		}
@@ -13756,7 +13756,7 @@ ROOT = {
 	inl_iron_curtain_school_realistic  = {
 		priority = 31
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_protection
 
 		allowed = {
 		}
@@ -13835,7 +13835,7 @@ ROOT = {
 	inl_agents_quantity_school_cheats  = {
 		priority = 79
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_infiltrate_state
 
 		allowed = {			
 		}
@@ -13915,7 +13915,7 @@ ROOT = {
 	inl_cryptography_school_cheats  = {
 		priority = 64
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_intelligence_operation
 
 		allowed = {
 		}
@@ -13992,7 +13992,7 @@ ROOT = {
 	inl_agents_training_school_cheats  = {
 		priority = 78
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_guerilla_base
 
 		allowed = {
 		}
@@ -14069,7 +14069,7 @@ ROOT = {
 	inl_operations_quality_school_cheats  = {
 		priority = 40
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_assassination
 
 		allowed = {			
 		}
@@ -14149,7 +14149,7 @@ ROOT = {
 	inl_counter_agency_school_cheats  = {
 		priority = 65
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_arrest
 
 		allowed = {
 		}
@@ -14218,7 +14218,7 @@ ROOT = {
 	inl_iron_curtain_school_cheats  = {
 		priority = 31
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_protection
 
 		allowed = {
 		}
@@ -14290,7 +14290,7 @@ ROOT = {
 	inl_agents_quantity_school_cheats_max  = {
 		priority = 79
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_infiltrate_state
 
 		allowed = {			
 		}
@@ -14371,7 +14371,7 @@ ROOT = {
 	inl_cryptography_school_cheats_max  = {
 		priority = 64
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_intelligence_operation
 
 		allowed = {
 		}
@@ -14449,7 +14449,7 @@ ROOT = {
 	inl_agents_training_school_cheats_max  = {
 		priority = 78
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_guerilla_base
 
 		allowed = {
 		}
@@ -14527,7 +14527,7 @@ ROOT = {
 	inl_operations_quality_school_cheats_max  = {
 		priority = 40
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_assassination
 
 		allowed = {			
 		}
@@ -14608,7 +14608,7 @@ ROOT = {
 	inl_counter_agency_school_cheats_max  = {
 		priority = 65
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_arrest
 
 		allowed = {
 		}
@@ -14678,7 +14678,7 @@ ROOT = {
 	inl_iron_curtain_school_cheats_max  = {
 		priority = 31
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_protection
 
 		allowed = {
 		}
@@ -14755,7 +14755,7 @@ ROOT = {
 	inl_aviation_alloy_school  = {
 		priority = 76
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_aluminium
 
 		allowed = {			
 		}
@@ -14828,7 +14828,7 @@ ROOT = {
 	inl_flying_carefulness_school  = {
 		priority = 56
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_air
 
 		allowed = {			
 		}
@@ -14902,7 +14902,7 @@ ROOT = {
 	inl_avgas_efficiency_school  = {
 		priority = 73
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_oil
 
 		allowed = {			
 		}
@@ -14975,7 +14975,7 @@ ROOT = {
 	inl_bomber_precision_school  = {
 		priority = 26
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_scorched_earth
 
 		allowed = {			
 		}
@@ -15051,7 +15051,7 @@ ROOT = {
 	inl_aviation_alloy_school_easy  = {
 		priority = 76
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_aluminium
 
 		allowed = {			
 		}
@@ -15124,7 +15124,7 @@ ROOT = {
 	inl_flying_carefulness_school_easy  = {
 		priority = 56
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_air
 
 		allowed = {			
 		}
@@ -15198,7 +15198,7 @@ ROOT = {
 	inl_avgas_efficiency_school_easy  = {
 		priority = 73
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_oil
 
 		allowed = {			
 		}
@@ -15271,7 +15271,7 @@ ROOT = {
 	inl_bomber_precision_school_easy  = {
 		priority = 26
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_scorched_earth
 
 		allowed = {			
 		}
@@ -15347,7 +15347,7 @@ ROOT = {
 	inl_aviation_alloy_school_realistic  = {
 		priority = 76
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_aluminium
 
 		allowed = {			
 		}
@@ -15420,7 +15420,7 @@ ROOT = {
 	inl_flying_carefulness_school_realistic  = {
 		priority = 56
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_air
 
 		allowed = {			
 		}
@@ -15494,7 +15494,7 @@ ROOT = {
 	inl_avgas_efficiency_school_realistic  = {
 		priority = 73
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_oil
 
 		allowed = {			
 		}
@@ -15567,7 +15567,7 @@ ROOT = {
 	inl_bomber_precision_school_realistic  = {
 		priority = 26
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_scorched_earth
 
 		allowed = {			
 		}
@@ -15643,7 +15643,7 @@ ROOT = {
 	inl_aviation_alloy_school_cheats  = {
 		priority = 76
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_aluminium
 
 		allowed = {			
 		}
@@ -15713,7 +15713,7 @@ ROOT = {
 	inl_flying_carefulness_school_cheats  = {
 		priority = 56
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_air
 
 		allowed = {			
 		}
@@ -15783,7 +15783,7 @@ ROOT = {
 	inl_avgas_efficiency_school_cheats = {
 		priority = 73
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_oil
 
 		allowed = {			
 		}
@@ -15853,7 +15853,7 @@ ROOT = {
 	inl_bomber_precision_school_cheats  = {
 		priority = 26
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_scorched_earth
 
 		allowed = {			
 		}
@@ -15926,7 +15926,7 @@ ROOT = {
 	inl_aviation_alloy_school_cheats_max  = {
 		priority = 76
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_aluminium
 
 		allowed = {			
 		}
@@ -15997,7 +15997,7 @@ ROOT = {
 	inl_flying_carefulness_school_cheats_max  = {
 		priority = 56
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_air
 
 		allowed = {			
 		}
@@ -16068,7 +16068,7 @@ ROOT = {
 	inl_avgas_efficiency_school_cheats_max = {
 		priority = 73
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_oil
 
 		allowed = {			
 		}
@@ -16139,7 +16139,7 @@ ROOT = {
 	inl_bomber_precision_school_cheats_max  = {
 		priority = 26
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_scorched_earth
 
 		allowed = {			
 		}
@@ -16219,7 +16219,7 @@ ROOT = {
 	inl_floating_airport_school  = {
 		priority = 70
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_air
 
 		allowed = {			
 		}
@@ -16293,7 +16293,7 @@ ROOT = {
 	inl_consolidated_fleet_school  = {
 		priority = 58
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_naval
 
 		allowed = {			
 		}
@@ -16366,7 +16366,7 @@ ROOT = {
 	inl_navy_engineers_school  = {
 		priority = 44
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_merge_plant_ship
 
 		allowed = {			
 		}
@@ -16440,7 +16440,7 @@ ROOT = {
 		inl_fleets_diligence_school  = {
 		priority = 57
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_naval
 
 		allowed = {			
 		}
@@ -16514,7 +16514,7 @@ ROOT = {
 inl_promptitude_school  = {
 		priority = 30
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_merge_plant_ship
 
 		allowed = {			
 		}
@@ -16588,7 +16588,7 @@ ROOT = {
 	inl_convoys_practicality_school  = {
 		priority = 66
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_naval
 
 		allowed = {			
 		}
@@ -16661,7 +16661,7 @@ ROOT = {
 	inl_mine_usage_school  = {
 		priority = 49
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_naval_mine
 
 		allowed = {			
 		}
@@ -16739,7 +16739,7 @@ ROOT = {
 	inl_floating_airport_school_easy  = {
 		priority = 70
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_air
 
 		allowed = {			
 		}
@@ -16813,7 +16813,7 @@ ROOT = {
 	inl_consolidated_fleet_school_easy  = {
 		priority = 58
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_naval
 
 		allowed = {			
 		}
@@ -16886,7 +16886,7 @@ ROOT = {
 	inl_navy_engineers_school_easy  = {
 		priority = 44
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_merge_plant_ship
 
 		allowed = {			
 		}
@@ -16960,7 +16960,7 @@ ROOT = {
 		inl_fleets_diligence_school_easy  = {
 		priority = 57
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_naval
 
 		allowed = {			
 		}
@@ -17034,7 +17034,7 @@ ROOT = {
 	inl_promptitude_school_easy  = {
 		priority = 30
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_merge_plant_ship
 
 		allowed = {			
 		}
@@ -17110,7 +17110,7 @@ ROOT = {
 	inl_convoys_practicality_school_easy  = {
 		priority = 66
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_naval
 
 		allowed = {			
 		}
@@ -17183,7 +17183,7 @@ ROOT = {
 	inl_mine_usage_school_easy  = {
 		priority = 49
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_naval_mine
 
 		allowed = {			
 		}
@@ -17260,7 +17260,7 @@ ROOT = {
 	inl_floating_airport_school_realistic  = {
 		priority = 70
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_air
 
 		allowed = {			
 		}
@@ -17334,7 +17334,7 @@ ROOT = {
 	inl_consolidated_fleet_school_realistic  = {
 		priority = 58
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_naval
 
 		allowed = {			
 		}
@@ -17407,7 +17407,7 @@ ROOT = {
 	inl_navy_engineers_school_realistic  = {
 		priority = 44
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_merge_plant_ship
 
 		allowed = {			
 		}
@@ -17481,7 +17481,7 @@ ROOT = {
 		inl_fleets_diligence_school_realistic  = {
 		priority = 57
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_naval
 
 		allowed = {			
 		}
@@ -17555,7 +17555,7 @@ ROOT = {
 inl_promptitude_school_realistic  = {
 		priority = 30
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_merge_plant_ship
 
 		allowed = {			
 		}
@@ -17629,7 +17629,7 @@ ROOT = {
 	inl_convoys_practicality_school_realistic  = {
 		priority = 66
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_naval
 
 		allowed = {			
 		}
@@ -17702,7 +17702,7 @@ ROOT = {
 	inl_mine_usage_school_realistic  = {
 		priority = 49
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_naval_mine
 
 		allowed = {			
 		}
@@ -17779,7 +17779,7 @@ ROOT = {
 	inl_floating_airport_school_cheats  = {
 		priority = 70
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_air
 
 		allowed = {			
 		}
@@ -17849,7 +17849,7 @@ ROOT = {
 	inl_consolidated_fleet_school_cheats  = {
 		priority = 58
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_naval
 
 		allowed = {			
 		}
@@ -17919,7 +17919,7 @@ ROOT = {
 	inl_navy_engineers_school_cheats  = {
 		priority = 44
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_merge_plant_ship
 
 		allowed = {			
 		}
@@ -17990,7 +17990,7 @@ ROOT = {
 		inl_fleets_diligence_school_cheats = {
 		priority = 57
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_naval
 
 		allowed = {			
 		}
@@ -18062,7 +18062,7 @@ ROOT = {
 inl_promptitude_school_cheats  = {
 		priority = 30
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_merge_plant_ship
 
 		allowed = {			
 		}
@@ -18135,7 +18135,7 @@ ROOT = {
 	inl_convoys_practicality_school_cheats  = {
 		priority = 66
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_naval
 
 		allowed = {			
 		}
@@ -18205,7 +18205,7 @@ ROOT = {
 	inl_mine_usage_school_cheats  = {
 		priority = 49
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_naval_mine
 
 		allowed = {			
 		}
@@ -18280,7 +18280,7 @@ ROOT = {
 	inl_floating_airport_school_cheats_max  = {
 		priority = 70
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_air
 
 		allowed = {			
 		}
@@ -18351,7 +18351,7 @@ ROOT = {
 	inl_consolidated_fleet_school_cheats_max  = {
 		priority = 58
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_naval
 
 		allowed = {			
 		}
@@ -18422,7 +18422,7 @@ ROOT = {
 	inl_navy_engineers_school_cheats_max  = {
 		priority = 44
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_merge_plant_ship
 
 		allowed = {			
 		}
@@ -18494,7 +18494,7 @@ ROOT = {
 		inl_fleets_diligence_school_cheats_max  = {
 		priority = 57
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_naval
 
 		allowed = {			
 		}
@@ -18566,7 +18566,7 @@ ROOT = {
 	inl_promptitude_school_cheats_max  = {
 		priority = 30
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_merge_plant_ship
 
 		allowed = {			
 		}
@@ -18639,7 +18639,7 @@ ROOT = {
 	inl_convoys_practicality_school_cheats_max  = {
 		priority = 66
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_naval
 
 		allowed = {			
 		}
@@ -18710,7 +18710,7 @@ ROOT = {
 	inl_mine_usage_school_cheats_max  = {
 		priority = 49
 		
-		icon = GFX_inl_decision_icon_default
+		icon = GFX_decision_generic_naval_mine
 
 		allowed = {			
 		}

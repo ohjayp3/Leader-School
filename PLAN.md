@@ -11,6 +11,8 @@ Only work that is still to do. Finished work is in `RELEASE_NOTES.md`, `docs/han
   newest schools, and the newer bonuses (invasion limits, fuel, scientists).
 - Faction influence (Diplomacy) is assumed to be better when higher. Confirm the tooltip.
 - Economist V is -30% consumer goods. Check it does not hit the floor (#9). -20% is the fallback.
+- The v3.3 tab: levels show as numbers in the names, long names fit (German especially), the
+  header picture appears and is not too tall.
 - Afterwards, check `error.log`.
 
 ## Open bugs
@@ -19,6 +21,8 @@ Only work that is still to do. Finished work is in `RELEASE_NOTES.md`, `docs/han
   in the files.
 
 ## Ideas
+
+- A custom window with a grid of schools, if the tab still looks plain.
 
 - More schools (#2): Fortification, Officer Training, Licensing, Aces, Faction Leadership,
   World Trade, Statecraft, Field Command.
