@@ -414,12 +414,12 @@ ROOT = {
 
 		available = {
 			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_reliability_III}
+			NOT = { has_country_flag = inl_reliability_V}
 		}
 
 		visible = {
 			OR = { has_country_flag = inl_dept_country has_decision = inl_read_about_reliability }
-			NOT = {has_country_flag = inl_reliability_III}
+			NOT = {has_country_flag = inl_reliability_V}
 			has_country_flag=inl_normal
 		}
 
@@ -457,25 +457,26 @@ ROOT = {
 			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 ROOT = {
-			if = {
-				limit = {
-					has_country_flag = inl_reliability_II
+				if = {
+					limit = { has_country_flag = inl_reliability_IV }
+					inl_grant_reliability_V = yes
 				}
-				inl_grant_reliability_III = yes				
-			}
-			else_if = {
-				limit = {
-					has_country_flag = inl_reliability_I
+				else_if = {
+					limit = { has_country_flag = inl_reliability_III }
+					inl_grant_reliability_IV = yes
 				}
-				inl_grant_reliability_II = yes				
-			}
-			
-			else_if = {
-				limit = {
-					NOT = {has_country_flag = inl_reliability_III}
+				else_if = {
+					limit = { has_country_flag = inl_reliability_II }
+					inl_grant_reliability_III = yes
 				}
-				inl_grant_reliability_I = yes			
-			}
+				else_if = {
+					limit = { has_country_flag = inl_reliability_I }
+					inl_grant_reliability_II = yes
+				}
+				else_if = {
+					limit = { NOT = { has_country_flag = inl_reliability_V } }
+					inl_grant_reliability_I = yes
+				}
 			}
 		}
 	}
@@ -564,12 +565,12 @@ ROOT = {
 
 		available = {
 			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_secureness_III}
+			NOT = { has_country_flag = inl_secureness_V}
 		}
 
 		visible = {
 			OR = { has_country_flag = inl_dept_country has_decision = inl_secureness_school }
-			NOT = {has_country_flag = inl_secureness_III}
+			NOT = {has_country_flag = inl_secureness_V}
 			has_country_flag=inl_normal
 		}
 
@@ -607,25 +608,26 @@ ROOT = {
 			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 ROOT = {
-			if = {
-				limit = {
-					has_country_flag = inl_secureness_II
+				if = {
+					limit = { has_country_flag = inl_secureness_IV }
+					inl_grant_secureness_V = yes
 				}
-				inl_grant_secureness_III = yes				
-			}
-			else_if = {
-				limit = {
-					has_country_flag = inl_secureness_I
+				else_if = {
+					limit = { has_country_flag = inl_secureness_III }
+					inl_grant_secureness_IV = yes
 				}
-				inl_grant_secureness_II = yes				
-			}
-			
-			else_if = {
-				limit = {
-					NOT = {has_country_flag = inl_secureness_III}
+				else_if = {
+					limit = { has_country_flag = inl_secureness_II }
+					inl_grant_secureness_III = yes
 				}
-				inl_grant_secureness_I = yes			
-			}
+				else_if = {
+					limit = { has_country_flag = inl_secureness_I }
+					inl_grant_secureness_II = yes
+				}
+				else_if = {
+					limit = { NOT = { has_country_flag = inl_secureness_V } }
+					inl_grant_secureness_I = yes
+				}
 			}
 		}
 	}
@@ -1584,12 +1586,12 @@ ROOT = {
 
 		available = {
 			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_reliability_III}
+			NOT = { has_country_flag = inl_reliability_V}
 		}
 
 		visible = {
 			OR = { has_country_flag = inl_dept_country has_decision = inl_read_about_reliability_easy }
-			NOT = {has_country_flag = inl_reliability_III}
+			NOT = {has_country_flag = inl_reliability_V}
 			has_country_flag = inl_easy
 		}
 
@@ -1627,25 +1629,26 @@ ROOT = {
 			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 ROOT = {
-			if = {
-				limit = {
-					has_country_flag = inl_reliability_II
+				if = {
+					limit = { has_country_flag = inl_reliability_IV }
+					inl_grant_reliability_V = yes
 				}
-				inl_grant_reliability_III = yes				
-			}
-			else_if = {
-				limit = {
-					has_country_flag = inl_reliability_I
+				else_if = {
+					limit = { has_country_flag = inl_reliability_III }
+					inl_grant_reliability_IV = yes
 				}
-				inl_grant_reliability_II = yes				
-			}
-			
-			else_if = {
-				limit = {
-					NOT = {has_country_flag = inl_reliability_III}
+				else_if = {
+					limit = { has_country_flag = inl_reliability_II }
+					inl_grant_reliability_III = yes
 				}
-				inl_grant_reliability_I = yes			
-			}
+				else_if = {
+					limit = { has_country_flag = inl_reliability_I }
+					inl_grant_reliability_II = yes
+				}
+				else_if = {
+					limit = { NOT = { has_country_flag = inl_reliability_V } }
+					inl_grant_reliability_I = yes
+				}
 			}
 		}
 	}
@@ -1734,12 +1737,12 @@ ROOT = {
 
 		available = {
 			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_secureness_III}
+			NOT = { has_country_flag = inl_secureness_V}
 		}
 
 		visible = {
 			OR = { has_country_flag = inl_dept_country has_decision = inl_secureness_school_easy }
-			NOT = {has_country_flag = inl_secureness_III}
+			NOT = {has_country_flag = inl_secureness_V}
 			has_country_flag = inl_easy
 		}
 
@@ -1777,25 +1780,26 @@ ROOT = {
 			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 ROOT = {
-			if = {
-				limit = {
-					has_country_flag = inl_secureness_II
+				if = {
+					limit = { has_country_flag = inl_secureness_IV }
+					inl_grant_secureness_V = yes
 				}
-				inl_grant_secureness_III = yes				
-			}
-			else_if = {
-				limit = {
-					has_country_flag = inl_secureness_I
+				else_if = {
+					limit = { has_country_flag = inl_secureness_III }
+					inl_grant_secureness_IV = yes
 				}
-				inl_grant_secureness_II = yes				
-			}
-			
-			else_if = {
-				limit = {
-					NOT = {has_country_flag = inl_secureness_III}
+				else_if = {
+					limit = { has_country_flag = inl_secureness_II }
+					inl_grant_secureness_III = yes
 				}
-				inl_grant_secureness_I = yes			
-			}
+				else_if = {
+					limit = { has_country_flag = inl_secureness_I }
+					inl_grant_secureness_II = yes
+				}
+				else_if = {
+					limit = { NOT = { has_country_flag = inl_secureness_V } }
+					inl_grant_secureness_I = yes
+				}
 			}
 		}
 	}
@@ -2756,12 +2760,12 @@ ROOT = {
 
 		available = {
 			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_reliability_III}
+			NOT = { has_country_flag = inl_reliability_V}
 		}
 
 		visible = {
 			OR = { has_country_flag = inl_dept_country has_decision = inl_read_about_reliability_realistic }
-			NOT = {has_country_flag = inl_reliability_III}
+			NOT = {has_country_flag = inl_reliability_V}
 			has_country_flag = inl_realistic
 		}
 
@@ -2799,25 +2803,26 @@ ROOT = {
 			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 ROOT = {
-			if = {
-				limit = {
-					has_country_flag = inl_reliability_II
+				if = {
+					limit = { has_country_flag = inl_reliability_IV }
+					inl_grant_reliability_V = yes
 				}
-				inl_grant_reliability_III = yes				
-			}
-			else_if = {
-				limit = {
-					has_country_flag = inl_reliability_I
+				else_if = {
+					limit = { has_country_flag = inl_reliability_III }
+					inl_grant_reliability_IV = yes
 				}
-				inl_grant_reliability_II = yes				
-			}
-			
-			else_if = {
-				limit = {
-					NOT = {has_country_flag = inl_reliability_III}
+				else_if = {
+					limit = { has_country_flag = inl_reliability_II }
+					inl_grant_reliability_III = yes
 				}
-				inl_grant_reliability_I = yes			
-			}
+				else_if = {
+					limit = { has_country_flag = inl_reliability_I }
+					inl_grant_reliability_II = yes
+				}
+				else_if = {
+					limit = { NOT = { has_country_flag = inl_reliability_V } }
+					inl_grant_reliability_I = yes
+				}
 			}
 		}
 	}
@@ -2905,12 +2910,12 @@ ROOT = {
 
 		available = {
 			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_secureness_III}
+			NOT = { has_country_flag = inl_secureness_V}
 		}
 
 		visible = {
 			OR = { has_country_flag = inl_dept_country has_decision = inl_secureness_school_realistic }
-			NOT = {has_country_flag = inl_secureness_III}
+			NOT = {has_country_flag = inl_secureness_V}
 			has_country_flag = inl_realistic
 		}
 
@@ -2948,25 +2953,26 @@ ROOT = {
 			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 ROOT = {
-			if = {
-				limit = {
-					has_country_flag = inl_secureness_II
+				if = {
+					limit = { has_country_flag = inl_secureness_IV }
+					inl_grant_secureness_V = yes
 				}
-				inl_grant_secureness_III = yes				
-			}
-			else_if = {
-				limit = {
-					has_country_flag = inl_secureness_I
+				else_if = {
+					limit = { has_country_flag = inl_secureness_III }
+					inl_grant_secureness_IV = yes
 				}
-				inl_grant_secureness_II = yes				
-			}
-			
-			else_if = {
-				limit = {
-					NOT = {has_country_flag = inl_secureness_III}
+				else_if = {
+					limit = { has_country_flag = inl_secureness_II }
+					inl_grant_secureness_III = yes
 				}
-				inl_grant_secureness_I = yes			
-			}
+				else_if = {
+					limit = { has_country_flag = inl_secureness_I }
+					inl_grant_secureness_II = yes
+				}
+				else_if = {
+					limit = { NOT = { has_country_flag = inl_secureness_V } }
+					inl_grant_secureness_I = yes
+				}
 			}
 		}
 	}
@@ -3903,12 +3909,12 @@ ROOT = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_reliability_III}
+			NOT = { has_country_flag = inl_reliability_V}
 		}
 
 		visible = {
 			OR = { has_country_flag = inl_dept_country has_decision = inl_read_about_reliability_cheats }
-			NOT = {has_country_flag = inl_reliability_III}
+			NOT = {has_country_flag = inl_reliability_V}
 			has_country_flag = inl_cheats
 		}
 
@@ -3943,25 +3949,26 @@ ROOT = {
 			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 ROOT = {
-			if = {
-				limit = {
-					has_country_flag = inl_reliability_II
+				if = {
+					limit = { has_country_flag = inl_reliability_IV }
+					inl_grant_reliability_V = yes
 				}
-				inl_grant_reliability_III = yes				
-			}
-			else_if = {
-				limit = {
-					has_country_flag = inl_reliability_I
+				else_if = {
+					limit = { has_country_flag = inl_reliability_III }
+					inl_grant_reliability_IV = yes
 				}
-				inl_grant_reliability_II = yes				
-			}
-			
-			else_if = {
-				limit = {
-					NOT = {has_country_flag = inl_reliability_III}
+				else_if = {
+					limit = { has_country_flag = inl_reliability_II }
+					inl_grant_reliability_III = yes
 				}
-				inl_grant_reliability_I = yes			
-			}
+				else_if = {
+					limit = { has_country_flag = inl_reliability_I }
+					inl_grant_reliability_II = yes
+				}
+				else_if = {
+					limit = { NOT = { has_country_flag = inl_reliability_V } }
+					inl_grant_reliability_I = yes
+				}
 			}
 		}
 	}
@@ -4047,12 +4054,12 @@ ROOT = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_secureness_III}
+			NOT = { has_country_flag = inl_secureness_V}
 		}
 
 		visible = {
 			OR = { has_country_flag = inl_dept_country has_decision = inl_secureness_school_cheats }
-			NOT = {has_country_flag = inl_secureness_III}
+			NOT = {has_country_flag = inl_secureness_V}
 			has_country_flag = inl_cheats
 		}
 
@@ -4087,25 +4094,26 @@ ROOT = {
 			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 ROOT = {
-			if = {
-				limit = {
-					has_country_flag = inl_secureness_II
+				if = {
+					limit = { has_country_flag = inl_secureness_IV }
+					inl_grant_secureness_V = yes
 				}
-				inl_grant_secureness_III = yes				
-			}
-			else_if = {
-				limit = {
-					has_country_flag = inl_secureness_I
+				else_if = {
+					limit = { has_country_flag = inl_secureness_III }
+					inl_grant_secureness_IV = yes
 				}
-				inl_grant_secureness_II = yes				
-			}
-			
-			else_if = {
-				limit = {
-					NOT = {has_country_flag = inl_secureness_III}
+				else_if = {
+					limit = { has_country_flag = inl_secureness_II }
+					inl_grant_secureness_III = yes
 				}
-				inl_grant_secureness_I = yes			
-			}
+				else_if = {
+					limit = { has_country_flag = inl_secureness_I }
+					inl_grant_secureness_II = yes
+				}
+				else_if = {
+					limit = { NOT = { has_country_flag = inl_secureness_V } }
+					inl_grant_secureness_I = yes
+				}
 			}
 		}
 	}
@@ -5020,12 +5028,12 @@ ROOT = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_reliability_III}
+			NOT = { has_country_flag = inl_reliability_V}
 		}
 
 		visible = {
 			OR = { has_country_flag = inl_dept_country has_decision = inl_read_about_reliability_cheats_max }
-			NOT = {has_country_flag = inl_reliability_III}
+			NOT = {has_country_flag = inl_reliability_V}
 			has_country_flag = inl_cheats_max
 		}
 
@@ -5061,25 +5069,26 @@ ROOT = {
 			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 ROOT = {
-			if = {
-				limit = {
-					has_country_flag = inl_reliability_II
+				if = {
+					limit = { has_country_flag = inl_reliability_IV }
+					inl_grant_reliability_V = yes
 				}
-				inl_grant_reliability_III = yes				
-			}
-			else_if = {
-				limit = {
-					has_country_flag = inl_reliability_I
+				else_if = {
+					limit = { has_country_flag = inl_reliability_III }
+					inl_grant_reliability_V = yes
 				}
-				inl_grant_reliability_III = yes				
-			}
-			
-			else_if = {
-				limit = {
-					NOT = {has_country_flag = inl_reliability_III}
+				else_if = {
+					limit = { has_country_flag = inl_reliability_II }
+					inl_grant_reliability_V = yes
 				}
-				inl_grant_reliability_III = yes			
-			}
+				else_if = {
+					limit = { has_country_flag = inl_reliability_I }
+					inl_grant_reliability_V = yes
+				}
+				else_if = {
+					limit = { NOT = { has_country_flag = inl_reliability_V } }
+					inl_grant_reliability_V = yes
+				}
 			}
 		}
 	}
@@ -5164,12 +5173,12 @@ ROOT = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_secureness_III}
+			NOT = { has_country_flag = inl_secureness_V}
 		}
 
 		visible = {
 			OR = { has_country_flag = inl_dept_country has_decision = inl_secureness_school_cheats_max }
-			NOT = {has_country_flag = inl_secureness_III}
+			NOT = {has_country_flag = inl_secureness_V}
 			has_country_flag = inl_cheats_max
 		}
 
@@ -5205,25 +5214,26 @@ ROOT = {
 			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 ROOT = {
-			if = {
-				limit = {
-					has_country_flag = inl_secureness_II
+				if = {
+					limit = { has_country_flag = inl_secureness_IV }
+					inl_grant_secureness_V = yes
 				}
-				inl_grant_secureness_III = yes				
-			}
-			else_if = {
-				limit = {
-					has_country_flag = inl_secureness_I
+				else_if = {
+					limit = { has_country_flag = inl_secureness_III }
+					inl_grant_secureness_V = yes
 				}
-				inl_grant_secureness_III = yes				
-			}
-			
-			else_if = {
-				limit = {
-					NOT = {has_country_flag = inl_secureness_III}
+				else_if = {
+					limit = { has_country_flag = inl_secureness_II }
+					inl_grant_secureness_V = yes
 				}
-				inl_grant_secureness_III = yes			
-			}
+				else_if = {
+					limit = { has_country_flag = inl_secureness_I }
+					inl_grant_secureness_V = yes
+				}
+				else_if = {
+					limit = { NOT = { has_country_flag = inl_secureness_V } }
+					inl_grant_secureness_V = yes
+				}
 			}
 		}
 	}

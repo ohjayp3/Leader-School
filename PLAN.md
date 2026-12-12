@@ -41,6 +41,8 @@
   supply hub buildings still exist. Big overhauls (Kaiserreich, Millennium Dawn, etc.)
   are not installed, so they are untested.
 
+- v2.9: Reliability and Secureness raised from 3 to 5 levels with the same maximum (+0.2% per
+  level). Old level III saves move to V.
 - v2.8.3: Cheats modes: Helper steps one level at a time; Scrapping, Fleets Diligence and
   Promptitude no longer wait for another study to finish.
 - v2.8.2: Economist raised to -6/-12/-18/-24/-30%. My usual schools got a separate instant

@@ -16,7 +16,7 @@ decisions. Every school adds its bonuses to one national spirit, the
   (capped at 500 political power and 365 days; free and instant in the Cheats modes).
 - An **Unlearn schools** button lets you reset any school to level 0 for 50
   political power (free in the Cheats modes), so you can change your build mid-game.
-- Most schools have 5 levels. Reliability and Secureness have 3.
+- Every school has 5 levels.
 - Five difficulty modes: Easy, Normal, Realistic, Cheats and Cheats max level.
 - Only player countries can take the schools and get the spirit. AI countries never do.
 - Text in English, French, German, Polish, Russian and Spanish.

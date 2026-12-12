@@ -5,6 +5,7 @@ inl_init_institute = {
 	if = {
 		limit = { NOT = { has_country_flag = inl_institute_initialised } }
 		set_country_flag = inl_institute_initialised
+		set_country_flag = inl_five_levels_ready
 		set_variable = { inl_production_speed_buildings_factor = 0 }
 		set_variable = { inl_industry_repair_factor = 0 }
 		set_variable = { inl_consumer_goods_factor = 0 }
@@ -821,8 +822,10 @@ inl_grant_reliability_I = {
 		clr_country_flag = inl_reliability_I
 		clr_country_flag = inl_reliability_II
 		clr_country_flag = inl_reliability_III
+		clr_country_flag = inl_reliability_IV
+		clr_country_flag = inl_reliability_V
 		set_country_flag = inl_reliability_I
-		set_variable = { inl_stability_weekly = 0.001 }
+		set_variable = { inl_stability_weekly = 0.002 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -835,8 +838,10 @@ inl_grant_reliability_II = {
 		clr_country_flag = inl_reliability_I
 		clr_country_flag = inl_reliability_II
 		clr_country_flag = inl_reliability_III
+		clr_country_flag = inl_reliability_IV
+		clr_country_flag = inl_reliability_V
 		set_country_flag = inl_reliability_II
-		set_variable = { inl_stability_weekly = 0.005 }
+		set_variable = { inl_stability_weekly = 0.004 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -849,7 +854,41 @@ inl_grant_reliability_III = {
 		clr_country_flag = inl_reliability_I
 		clr_country_flag = inl_reliability_II
 		clr_country_flag = inl_reliability_III
+		clr_country_flag = inl_reliability_IV
+		clr_country_flag = inl_reliability_V
 		set_country_flag = inl_reliability_III
+		set_variable = { inl_stability_weekly = 0.006 }
+		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
+	}
+}
+
+inl_grant_reliability_IV = {
+	custom_effect_tooltip = inl_grant_reliability_IV_tt
+	hidden_effect = {
+		inl_init_institute = yes
+		clr_country_flag = inl_reliability_I
+		clr_country_flag = inl_reliability_II
+		clr_country_flag = inl_reliability_III
+		clr_country_flag = inl_reliability_IV
+		clr_country_flag = inl_reliability_V
+		set_country_flag = inl_reliability_IV
+		set_variable = { inl_stability_weekly = 0.008 }
+		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
+	}
+}
+
+inl_grant_reliability_V = {
+	custom_effect_tooltip = inl_grant_reliability_V_tt
+	hidden_effect = {
+		inl_init_institute = yes
+		clr_country_flag = inl_reliability_I
+		clr_country_flag = inl_reliability_II
+		clr_country_flag = inl_reliability_III
+		clr_country_flag = inl_reliability_IV
+		clr_country_flag = inl_reliability_V
+		set_country_flag = inl_reliability_V
 		set_variable = { inl_stability_weekly = 0.01 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
@@ -863,8 +902,10 @@ inl_grant_secureness_I = {
 		clr_country_flag = inl_secureness_I
 		clr_country_flag = inl_secureness_II
 		clr_country_flag = inl_secureness_III
+		clr_country_flag = inl_secureness_IV
+		clr_country_flag = inl_secureness_V
 		set_country_flag = inl_secureness_I
-		set_variable = { inl_war_support_weekly = 0.001 }
+		set_variable = { inl_war_support_weekly = 0.002 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -877,8 +918,10 @@ inl_grant_secureness_II = {
 		clr_country_flag = inl_secureness_I
 		clr_country_flag = inl_secureness_II
 		clr_country_flag = inl_secureness_III
+		clr_country_flag = inl_secureness_IV
+		clr_country_flag = inl_secureness_V
 		set_country_flag = inl_secureness_II
-		set_variable = { inl_war_support_weekly = 0.005 }
+		set_variable = { inl_war_support_weekly = 0.004 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -891,7 +934,41 @@ inl_grant_secureness_III = {
 		clr_country_flag = inl_secureness_I
 		clr_country_flag = inl_secureness_II
 		clr_country_flag = inl_secureness_III
+		clr_country_flag = inl_secureness_IV
+		clr_country_flag = inl_secureness_V
 		set_country_flag = inl_secureness_III
+		set_variable = { inl_war_support_weekly = 0.006 }
+		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
+	}
+}
+
+inl_grant_secureness_IV = {
+	custom_effect_tooltip = inl_grant_secureness_IV_tt
+	hidden_effect = {
+		inl_init_institute = yes
+		clr_country_flag = inl_secureness_I
+		clr_country_flag = inl_secureness_II
+		clr_country_flag = inl_secureness_III
+		clr_country_flag = inl_secureness_IV
+		clr_country_flag = inl_secureness_V
+		set_country_flag = inl_secureness_IV
+		set_variable = { inl_war_support_weekly = 0.008 }
+		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
+	}
+}
+
+inl_grant_secureness_V = {
+	custom_effect_tooltip = inl_grant_secureness_V_tt
+	hidden_effect = {
+		inl_init_institute = yes
+		clr_country_flag = inl_secureness_I
+		clr_country_flag = inl_secureness_II
+		clr_country_flag = inl_secureness_III
+		clr_country_flag = inl_secureness_IV
+		clr_country_flag = inl_secureness_V
+		set_country_flag = inl_secureness_V
 		set_variable = { inl_war_support_weekly = 0.01 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes

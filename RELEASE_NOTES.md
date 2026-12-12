@@ -1,6 +1,15 @@
-**Institute of National Leadership** v2.8.3 for Hearts of Iron IV 1.20.
+**Institute of National Leadership** v2.9 for Hearts of Iron IV 1.20.
 
-## What's new in v2.8.3
+## What's new in v2.9
+
+- **Reliability** and **Secureness** now have 5 levels instead of 3, so every school has 5.
+  The weekly bonus grows 0.2%, 0.4%, 0.6%, 0.8%, 1% (was 0.1%, 0.5%, 1%). The maximum is
+  the same. Cost and time per level are unchanged, so reaching it takes two more studies.
+- A save that had the old level III is moved to level V after one day, so it keeps 1%.
+  Levels I and II keep their old values until the next study.
+- This is untested in game.
+
+## From v2.8.3
 
 - **Go To Pioneers School** in Cheats mode now goes up one level per click. It used to jump
   straight to level V. Cheats max still does.

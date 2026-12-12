@@ -22,6 +22,17 @@ on_actions = {
 	}
 	on_daily = {
 		effect = {
+			# Saves from before Reliability and Secureness had five levels: old III was the maximum
+			if = {
+				limit = {
+					is_ai = no
+					has_country_flag = inl_institute_initialised
+					NOT = { has_country_flag = inl_five_levels_ready }
+				}
+				if = { limit = { has_country_flag = inl_reliability_III } inl_grant_reliability_V = yes }
+				if = { limit = { has_country_flag = inl_secureness_III } inl_grant_secureness_V = yes }
+				set_country_flag = inl_five_levels_ready
+			}
 			# Cheats modes: clear a stuck My usual schools button (a click made before the fix never finished)
 			if = {
 				limit = {

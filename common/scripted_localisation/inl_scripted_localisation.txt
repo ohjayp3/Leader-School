@@ -386,6 +386,14 @@ defined_text = {
 defined_text = {
 	name = inl_level_reliability
 	text = {
+		trigger = { has_country_flag = inl_reliability_V }
+		localization_key = inl_level_reliability_V
+	}
+	text = {
+		trigger = { has_country_flag = inl_reliability_IV }
+		localization_key = inl_level_reliability_IV
+	}
+	text = {
 		trigger = { has_country_flag = inl_reliability_III }
 		localization_key = inl_level_reliability_III
 	}
@@ -404,6 +412,14 @@ defined_text = {
 defined_text = {
 	name = inl_next_reliability
 	text = {
+		trigger = { has_country_flag = inl_reliability_IV }
+		localization_key = inl_grant_reliability_V_tt
+	}
+	text = {
+		trigger = { has_country_flag = inl_reliability_III }
+		localization_key = inl_grant_reliability_IV_tt
+	}
+	text = {
 		trigger = { has_country_flag = inl_reliability_II }
 		localization_key = inl_grant_reliability_III_tt
 	}
@@ -417,6 +433,14 @@ defined_text = {
 }
 defined_text = {
 	name = inl_level_secureness
+	text = {
+		trigger = { has_country_flag = inl_secureness_V }
+		localization_key = inl_level_secureness_V
+	}
+	text = {
+		trigger = { has_country_flag = inl_secureness_IV }
+		localization_key = inl_level_secureness_IV
+	}
 	text = {
 		trigger = { has_country_flag = inl_secureness_III }
 		localization_key = inl_level_secureness_III
@@ -435,6 +459,14 @@ defined_text = {
 }
 defined_text = {
 	name = inl_next_secureness
+	text = {
+		trigger = { has_country_flag = inl_secureness_IV }
+		localization_key = inl_grant_secureness_V_tt
+	}
+	text = {
+		trigger = { has_country_flag = inl_secureness_III }
+		localization_key = inl_grant_secureness_IV_tt
+	}
 	text = {
 		trigger = { has_country_flag = inl_secureness_II }
 		localization_key = inl_grant_secureness_III_tt
