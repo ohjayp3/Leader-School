@@ -4,7 +4,7 @@
 
 1. Read the newest file in `docs/handover/` (highest date in the filename). It says
    what changed in the last release, what bugs are open and what to do next.
-2. Read `PLAN.md` for the full list of finished work and ideas for later.
+2. Read `PLAN.md` for what is still to do.
 3. Check open GitHub issues for bugs and planned work.
 
 ## End of every release
@@ -21,6 +21,6 @@ Write a new handover file before the release is finished:
 ## What goes where
 
 - `CLAUDE.md`: rules that stay true across releases.
-- `PLAN.md`: running history of finished work and long-term ideas.
+- `PLAN.md`: only work still to do. Remove an item once it is done.
 - `docs/handover/`: one short file per release, for the next session only.
 - GitHub issues: open bugs and planned work.
