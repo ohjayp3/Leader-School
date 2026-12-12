@@ -5,7 +5,7 @@ Only work that is still to do. Finished work is in `RELEASE_NOTES.md`, `docs/han
 ## Test in game (nothing since v2.8.2 has been run)
 
 - Realistic game: a school costs 225 political power and takes 140 days. My usual schools shows
-  a sensible cost and time, capped at 750 and 730 (#12). It is not yet confirmed that `cost` and
+  a sensible cost and time, capped at 2000 and 730 (#12). It is not yet confirmed that `cost` and
   `days_remove` accept a variable.
 - Cheats max game: eight sections in alphabetical order, long names fit on the buttons, the nine
   newest schools, and the newer bonuses (invasion limits, fuel, scientists).
@@ -23,6 +23,7 @@ Only work that is still to do. Finished work is in `RELEASE_NOTES.md`, `docs/han
 
 ## Ideas
 
+- Split My usual schools into a few smaller buttons, so each can charge the true price.
 - A custom window with a grid of schools, if the tab still looks plain.
 
 - More schools (#2): Fortification, Officer Training, Licensing, Aces, Faction Leadership,

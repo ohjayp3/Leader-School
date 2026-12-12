@@ -530,7 +530,7 @@ inl_bundle_recalc = {
 			multiply_variable = { inl_bundle_tmp = 70 }
 			add_to_variable = { inl_bundle_days = inl_bundle_tmp }
 		}
-		clamp_variable = { var = inl_bundle_cost max = 750 }
+		clamp_variable = { var = inl_bundle_cost max = 2000 }
 		clamp_variable = { var = inl_bundle_days max = 730 }
 		if = {
 			limit = {

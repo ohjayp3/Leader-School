@@ -1,6 +1,14 @@
-**Institute of National Leadership** v3.4 for Hearts of Iron IV 1.20.
+**Institute of National Leadership** v3.5 for Hearts of Iron IV 1.20.
 
-## What's new in v3.4
+## What's new in v3.5
+
+**Untested in game.**
+
+- **My usual schools** now charges the full price of the levels you are missing, up to 2,000
+  political power (was capped at 750). 2,000 is the most the game lets you save.
+- Its time limit is still 730 days, and it is still free in the Cheats modes.
+
+## From v3.4
 
 **Untested in game.** Text only; no bonuses or prices change.
 
