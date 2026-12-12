@@ -31,7 +31,7 @@ decisions. Every school adds its bonuses to one national spirit, the
   bonuses** button re-applies your levels after an update.
 - Every school has 5 levels and costs the same per level: 75 political power and 35 days on
   Easy, 150 and 70 on Normal, 225 and 140 on Realistic.
-- Five difficulty modes: Easy, Normal (default), Realistic, Cheats and Cheats max level. The host
+- Five difficulty modes: Easy, Normal, Realistic, Cheats (default) and Cheats max level. The host
   picks one as a game rule before the game starts; there are no pop-ups.
 - Graduation messages are off unless you turn them on with the button in the tab.
 - Only player countries can take the schools and get the spirit. AI countries never do.
@@ -47,7 +47,7 @@ decisions. Every school adds its bonuses to one national spirit, the
 3. In the HOI4 launcher, add **Institute of National Leadership** to your playset.
    It uses its own names throughout, so it doesn't clash with *School for leaders Remastered*.
 4. Start a new game. Set **Institute difficulty** on the game rules screen if you don't want
-   Normal. The spirit and the decisions are there when the game starts.
+   Cheats, the default. The spirit and the decisions are there when the game starts.
 
 ## Credit
 

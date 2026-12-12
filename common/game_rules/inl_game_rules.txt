@@ -7,7 +7,7 @@ inl_difficulty = {
 		text = "INL_OPT_EASY"
 		desc = "INL_OPT_EASY_DESC"
 	}
-	default = {
+	option = {
 		name = inl_opt_normal
 		text = "INL_OPT_NORMAL"
 		desc = "INL_OPT_NORMAL_DESC"
@@ -17,7 +17,7 @@ inl_difficulty = {
 		text = "INL_OPT_REALISTIC"
 		desc = "INL_OPT_REALISTIC_DESC"
 	}
-	option = {
+	default = {
 		name = inl_opt_cheats
 		text = "INL_OPT_CHEATS"
 		desc = "INL_OPT_CHEATS_DESC"

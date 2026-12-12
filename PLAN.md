@@ -19,7 +19,7 @@ Only work that is still to do. Finished work is in `RELEASE_NOTES.md`, `docs/han
   empties it; the new spirit icon shows.
 - v3.7 balance: in a saved game, Refresh school bonuses changes the spirit to the new values;
   Equipment Design and Secrecy show their new lines.
-- v3.8 setup: the game rule appears and shows Normal; choosing Cheats gives free schools; no
+- v3.8 setup: the game rule appears and shows Cheats (default since v3.9); schools are free; no
   pop-ups; the tab is there before unpausing; the messages button switches both ways.
 - Afterwards, check `error.log`.
 

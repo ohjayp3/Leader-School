@@ -16,14 +16,14 @@ inl_apply_rules = {
 		set_country_flag = inl_realistic
 	}
 	else_if = {
-		limit = { has_game_rule = { rule = inl_difficulty option = inl_opt_cheats } }
-		set_country_flag = inl_cheats
+		limit = { has_game_rule = { rule = inl_difficulty option = inl_opt_normal } }
+		set_country_flag = inl_normal
 	}
 	else_if = {
 		limit = { has_game_rule = { rule = inl_difficulty option = inl_opt_cheats_max } }
 		set_country_flag = inl_cheats_max
 	}
 	else = {
-		set_country_flag = inl_normal
+		set_country_flag = inl_cheats
 	}
 }

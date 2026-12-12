@@ -1,11 +1,20 @@
-**Institute of National Leadership** v3.8 for Hearts of Iron IV 1.20.
+**Institute of National Leadership** v3.9 for Hearts of Iron IV 1.20.
 
-## What's new in v3.8
+## What's new in v3.9
+
+**Untested in game.**
+
+- **Cheats is now the default difficulty:** schools are free and instant, one level at a time.
+  For a normal game, set **Institute difficulty** to Easy, Normal or Realistic on the game
+  rules screen before you start.
+- Saved games keep their difficulty.
+
+## From v3.8
 
 **Untested in game.** The way you set up the mod has changed.
 
 - **No more pop-ups at the start.** The host picks **Institute difficulty** on the game rules
-  screen before starting. Normal is the default.
+  screen before starting. Normal was the default in v3.8.
 - Graduation messages are now off by default. A button at the bottom of the tab turns them on
   or off, separately for each player.
 - Saved games keep the choices made with the old pop-ups.
