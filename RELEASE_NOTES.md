@@ -1,6 +1,19 @@
-**Institute of National Leadership** v2.10 for Hearts of Iron IV 1.20.
+**Institute of National Leadership** v2.11 for Hearts of Iron IV 1.20.
 
-## What's new in v2.10
+## What's new in v2.11
+
+Three new schools, each with 5 levels:
+
+- **Staff Planning** (Warfare): at level V, +25% maximum planning, +50% planning speed and
+  +15% division organisation.
+- **Diplomacy** (Country): at level V, -50% guarantee cost, -50% cost to improve relations,
+  +50% trade opinion and +50% faction influence.
+- **Nuclear Research** (Country): at level V, +50% nuclear and thermonuclear bomb production.
+- Cost and time per level are the same as School Of Economy. They are not part of
+  My usual schools.
+- This is untested in game.
+
+## From v2.10
 
 Three new schools, each with 5 levels:
 

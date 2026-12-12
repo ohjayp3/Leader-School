@@ -1,0 +1,144 @@
+defined_text = {
+	name = inl_level_staff_planning
+	text = {
+		trigger = { has_country_flag = inl_staff_planning_V }
+		localization_key = inl_level_staff_planning_V
+	}
+	text = {
+		trigger = { has_country_flag = inl_staff_planning_IV }
+		localization_key = inl_level_staff_planning_IV
+	}
+	text = {
+		trigger = { has_country_flag = inl_staff_planning_III }
+		localization_key = inl_level_staff_planning_III
+	}
+	text = {
+		trigger = { has_country_flag = inl_staff_planning_II }
+		localization_key = inl_level_staff_planning_II
+	}
+	text = {
+		trigger = { has_country_flag = inl_staff_planning_I }
+		localization_key = inl_level_staff_planning_I
+	}
+	text = {
+		localization_key = inl_level_none
+	}
+}
+defined_text = {
+	name = inl_next_staff_planning
+	text = {
+		trigger = { has_country_flag = inl_staff_planning_IV }
+		localization_key = inl_grant_staff_planning_V_tt
+	}
+	text = {
+		trigger = { has_country_flag = inl_staff_planning_III }
+		localization_key = inl_grant_staff_planning_IV_tt
+	}
+	text = {
+		trigger = { has_country_flag = inl_staff_planning_II }
+		localization_key = inl_grant_staff_planning_III_tt
+	}
+	text = {
+		trigger = { has_country_flag = inl_staff_planning_I }
+		localization_key = inl_grant_staff_planning_II_tt
+	}
+	text = {
+		localization_key = inl_grant_staff_planning_I_tt
+	}
+}
+defined_text = {
+	name = inl_level_diplomacy
+	text = {
+		trigger = { has_country_flag = inl_diplomacy_V }
+		localization_key = inl_level_diplomacy_V
+	}
+	text = {
+		trigger = { has_country_flag = inl_diplomacy_IV }
+		localization_key = inl_level_diplomacy_IV
+	}
+	text = {
+		trigger = { has_country_flag = inl_diplomacy_III }
+		localization_key = inl_level_diplomacy_III
+	}
+	text = {
+		trigger = { has_country_flag = inl_diplomacy_II }
+		localization_key = inl_level_diplomacy_II
+	}
+	text = {
+		trigger = { has_country_flag = inl_diplomacy_I }
+		localization_key = inl_level_diplomacy_I
+	}
+	text = {
+		localization_key = inl_level_none
+	}
+}
+defined_text = {
+	name = inl_next_diplomacy
+	text = {
+		trigger = { has_country_flag = inl_diplomacy_IV }
+		localization_key = inl_grant_diplomacy_V_tt
+	}
+	text = {
+		trigger = { has_country_flag = inl_diplomacy_III }
+		localization_key = inl_grant_diplomacy_IV_tt
+	}
+	text = {
+		trigger = { has_country_flag = inl_diplomacy_II }
+		localization_key = inl_grant_diplomacy_III_tt
+	}
+	text = {
+		trigger = { has_country_flag = inl_diplomacy_I }
+		localization_key = inl_grant_diplomacy_II_tt
+	}
+	text = {
+		localization_key = inl_grant_diplomacy_I_tt
+	}
+}
+defined_text = {
+	name = inl_level_nuclear
+	text = {
+		trigger = { has_country_flag = inl_nuclear_V }
+		localization_key = inl_level_nuclear_V
+	}
+	text = {
+		trigger = { has_country_flag = inl_nuclear_IV }
+		localization_key = inl_level_nuclear_IV
+	}
+	text = {
+		trigger = { has_country_flag = inl_nuclear_III }
+		localization_key = inl_level_nuclear_III
+	}
+	text = {
+		trigger = { has_country_flag = inl_nuclear_II }
+		localization_key = inl_level_nuclear_II
+	}
+	text = {
+		trigger = { has_country_flag = inl_nuclear_I }
+		localization_key = inl_level_nuclear_I
+	}
+	text = {
+		localization_key = inl_level_none
+	}
+}
+defined_text = {
+	name = inl_next_nuclear
+	text = {
+		trigger = { has_country_flag = inl_nuclear_IV }
+		localization_key = inl_grant_nuclear_V_tt
+	}
+	text = {
+		trigger = { has_country_flag = inl_nuclear_III }
+		localization_key = inl_grant_nuclear_IV_tt
+	}
+	text = {
+		trigger = { has_country_flag = inl_nuclear_II }
+		localization_key = inl_grant_nuclear_III_tt
+	}
+	text = {
+		trigger = { has_country_flag = inl_nuclear_I }
+		localization_key = inl_grant_nuclear_II_tt
+	}
+	text = {
+		localization_key = inl_grant_nuclear_I_tt
+	}
+}

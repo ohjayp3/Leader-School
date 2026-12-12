@@ -254,4 +254,17 @@ inl_institute_of_national_leadership = {
 	# energy
 	factory_energy_consumption = inl_factory_energy_consumption
 	energy_gain_factor = inl_energy_gain_factor
+
+	# staff_planning
+	max_planning = inl_max_planning
+	planning_speed = inl_planning_speed
+	army_org_factor = inl_army_org_factor
+	# diplomacy
+	guarantee_cost = inl_guarantee_cost
+	improve_relations_maintain_cost_factor = inl_improve_relations_maintain_cost_factor
+	trade_opinion_factor = inl_trade_opinion_factor
+	faction_influence_contribution_factor = inl_faction_influence_contribution_factor
+	# nuclear
+	nuclear_production_factor = inl_nuclear_production_factor
+	thermonuclear_production_factor = inl_thermonuclear_production_factor
 }

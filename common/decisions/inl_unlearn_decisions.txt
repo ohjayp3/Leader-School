@@ -1998,4 +1998,115 @@ inl_institute_category = {
 			base = 0
 		}
 	}
+	inl_unlearn_staff_planning = {
+		icon = GFX_inl_decision_icon_default
+		allowed = {
+		}
+		visible = {
+			has_country_flag = inl_dept_unlearn
+			NOT = { has_country_flag = inl_cheats }
+			NOT = { has_country_flag = inl_cheats_max }
+			OR = { has_country_flag = inl_staff_planning_I has_country_flag = inl_staff_planning_II has_country_flag = inl_staff_planning_III has_country_flag = inl_staff_planning_IV has_country_flag = inl_staff_planning_V }
+		}
+		fire_only_once = no
+		cost = 50
+		complete_effect = {
+			inl_reset_staff_planning = yes
+		}
+		ai_will_do = {
+			base = 0
+		}
+	}
+	inl_unlearn_staff_planning_free = {
+		icon = GFX_inl_decision_icon_default
+		allowed = {
+		}
+		visible = {
+			has_country_flag = inl_dept_unlearn
+			OR = { has_country_flag = inl_cheats has_country_flag = inl_cheats_max }
+			OR = { has_country_flag = inl_staff_planning_I has_country_flag = inl_staff_planning_II has_country_flag = inl_staff_planning_III has_country_flag = inl_staff_planning_IV has_country_flag = inl_staff_planning_V }
+		}
+		fire_only_once = no
+		cost = 0
+		complete_effect = {
+			inl_reset_staff_planning = yes
+		}
+		ai_will_do = {
+			base = 0
+		}
+	}
+	inl_unlearn_diplomacy = {
+		icon = GFX_inl_decision_icon_default
+		allowed = {
+		}
+		visible = {
+			has_country_flag = inl_dept_unlearn
+			NOT = { has_country_flag = inl_cheats }
+			NOT = { has_country_flag = inl_cheats_max }
+			OR = { has_country_flag = inl_diplomacy_I has_country_flag = inl_diplomacy_II has_country_flag = inl_diplomacy_III has_country_flag = inl_diplomacy_IV has_country_flag = inl_diplomacy_V }
+		}
+		fire_only_once = no
+		cost = 50
+		complete_effect = {
+			inl_reset_diplomacy = yes
+		}
+		ai_will_do = {
+			base = 0
+		}
+	}
+	inl_unlearn_diplomacy_free = {
+		icon = GFX_inl_decision_icon_default
+		allowed = {
+		}
+		visible = {
+			has_country_flag = inl_dept_unlearn
+			OR = { has_country_flag = inl_cheats has_country_flag = inl_cheats_max }
+			OR = { has_country_flag = inl_diplomacy_I has_country_flag = inl_diplomacy_II has_country_flag = inl_diplomacy_III has_country_flag = inl_diplomacy_IV has_country_flag = inl_diplomacy_V }
+		}
+		fire_only_once = no
+		cost = 0
+		complete_effect = {
+			inl_reset_diplomacy = yes
+		}
+		ai_will_do = {
+			base = 0
+		}
+	}
+	inl_unlearn_nuclear = {
+		icon = GFX_inl_decision_icon_default
+		allowed = {
+		}
+		visible = {
+			has_country_flag = inl_dept_unlearn
+			NOT = { has_country_flag = inl_cheats }
+			NOT = { has_country_flag = inl_cheats_max }
+			OR = { has_country_flag = inl_nuclear_I has_country_flag = inl_nuclear_II has_country_flag = inl_nuclear_III has_country_flag = inl_nuclear_IV has_country_flag = inl_nuclear_V }
+		}
+		fire_only_once = no
+		cost = 50
+		complete_effect = {
+			inl_reset_nuclear = yes
+		}
+		ai_will_do = {
+			base = 0
+		}
+	}
+	inl_unlearn_nuclear_free = {
+		icon = GFX_inl_decision_icon_default
+		allowed = {
+		}
+		visible = {
+			has_country_flag = inl_dept_unlearn
+			OR = { has_country_flag = inl_cheats has_country_flag = inl_cheats_max }
+			OR = { has_country_flag = inl_nuclear_I has_country_flag = inl_nuclear_II has_country_flag = inl_nuclear_III has_country_flag = inl_nuclear_IV has_country_flag = inl_nuclear_V }
+		}
+		fire_only_once = no
+		cost = 0
+		complete_effect = {
+			inl_reset_nuclear = yes
+		}
+		ai_will_do = {
+			base = 0
+		}
+	}
 }
