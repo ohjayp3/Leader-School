@@ -41,6 +41,8 @@
   supply hub buildings still exist. Big overhauls (Kaiserreich, Millennium Dawn, etc.)
   are not installed, so they are untested.
 
+- v2.8.2: Economist raised to -6/-12/-18/-24/-30%. My usual schools got a separate instant
+  Cheats button, a stuck-button cleanup and a 1-day minimum timer.
 - Economist (formerly Ecologist) raised from 2 to 5 levels in v2.7: consumer goods
   -4/-8/-12/-16/-20% (was -5/-10%). Renamed `ecologist` to `economist` and
   `ecology_school` to `economy_school` in all files and text keys.
