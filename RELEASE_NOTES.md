@@ -1,5 +1,11 @@
 **Institute of National Leadership** v2.8.1 for Hearts of Iron IV 1.20.
 
+## Unreleased
+
+- **School Of Economy** is stronger: the consumer goods factor now grows -6%, -12%, -18%,
+  -24%, -30% (was -4% to -20%). A country that already has a level keeps the old value
+  until it gets the next one. This is untested in game.
+
 ## What's new in v2.8.1
 
 - **My usual schools** now applies every school at once in the Cheats and Cheats max modes.

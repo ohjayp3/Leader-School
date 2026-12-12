@@ -60,8 +60,8 @@
 
 ## Later
 
-Watch: Economist V is -20% consumer goods. Earlier notes warned that more levels there
-could break the game. Check it in play (#9); -15% is the fallback.
+Watch: Economist V is now -30% consumer goods (raised from -20%). Earlier notes warned that
+a large bonus here could break the game. Check it in play (#9); -20% is the fallback.
 
 Each item below has a GitHub issue: #2 more schools, #3 raise levels, #4 on_actions timing, #5 overhaul compatibility, #6 custom icon.
 

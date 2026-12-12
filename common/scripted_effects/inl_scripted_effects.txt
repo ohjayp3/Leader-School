@@ -244,7 +244,7 @@ inl_grant_economist_I = {
 		clr_country_flag = inl_economist_IV
 		clr_country_flag = inl_economist_V
 		set_country_flag = inl_economist_I
-		set_variable = { inl_consumer_goods_factor = -0.04 }
+		set_variable = { inl_consumer_goods_factor = -0.06 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -260,7 +260,7 @@ inl_grant_economist_II = {
 		clr_country_flag = inl_economist_IV
 		clr_country_flag = inl_economist_V
 		set_country_flag = inl_economist_II
-		set_variable = { inl_consumer_goods_factor = -0.08 }
+		set_variable = { inl_consumer_goods_factor = -0.12 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -276,7 +276,7 @@ inl_grant_economist_III = {
 		clr_country_flag = inl_economist_IV
 		clr_country_flag = inl_economist_V
 		set_country_flag = inl_economist_III
-		set_variable = { inl_consumer_goods_factor = -0.12 }
+		set_variable = { inl_consumer_goods_factor = -0.18 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -292,7 +292,7 @@ inl_grant_economist_IV = {
 		clr_country_flag = inl_economist_IV
 		clr_country_flag = inl_economist_V
 		set_country_flag = inl_economist_IV
-		set_variable = { inl_consumer_goods_factor = -0.16 }
+		set_variable = { inl_consumer_goods_factor = -0.24 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -308,7 +308,7 @@ inl_grant_economist_V = {
 		clr_country_flag = inl_economist_IV
 		clr_country_flag = inl_economist_V
 		set_country_flag = inl_economist_V
-		set_variable = { inl_consumer_goods_factor = -0.2 }
+		set_variable = { inl_consumer_goods_factor = -0.30 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
