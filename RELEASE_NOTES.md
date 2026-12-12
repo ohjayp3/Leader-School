@@ -1,6 +1,26 @@
-**Institute of National Leadership** v3.6 for Hearts of Iron IV 1.20.
+**Institute of National Leadership** v3.7 for Hearts of Iron IV 1.20.
 
-## What's new in v3.6
+## What's new in v3.7
+
+**Untested in game.** Balance changes. In a saved game, press **Refresh school bonuses**.
+
+Values at level V:
+
+| School | Before | Now |
+|---|---|---|
+| Political Science | +1 political power a day, +75% | +0.75 a day, +50% |
+| Mobilization | +10% recruitable population, +2,500 weekly manpower | +7.5%, +1,750 |
+| National Resilience | +100% surrender limit | +60% |
+| Army Training | -100% experience loss, +2.5 army experience a day | -75%, +1.75 (air and navy lower too) |
+| Morale | +75% | +50% |
+| Amphibious Landing | mostly 75%, +30 invasion capacity | mostly 50%, +20 |
+| Mine Warfare | +50% mine laying and sweeping | +100% |
+| Equipment Design | -40% upgrade experience cost | also +25% army, navy and air experience gain |
+| Secrecy | -25 enemy intel on you | also +25% to your own four kinds of intel |
+
+Lower levels are scaled to match.
+
+## From v3.6
 
 **Untested in game.**
 

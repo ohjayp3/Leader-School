@@ -17,6 +17,8 @@ Only work that is still to do. Finished work is in `RELEASE_NOTES.md`, `docs/han
 - v3.6: recruit a new general after Officer Training and check the starting skills; the
   Fortification tooltip reads properly; Refresh leaves the spirit unchanged; Unlearn everything
   empties it; the new spirit icon shows.
+- v3.7 balance: in a saved game, Refresh school bonuses changes the spirit to the new values;
+  Equipment Design and Secrecy show their new lines.
 - Afterwards, check `error.log`.
 
 ## Open bugs

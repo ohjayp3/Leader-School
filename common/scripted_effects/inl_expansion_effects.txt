@@ -576,6 +576,13 @@ inl_refresh_schools = {
 	custom_effect_tooltip = inl_refresh_tt
 	hidden_effect = {
 		inl_init_institute = yes
+		set_variable = { inl_civilian_intel_factor = 0 }
+		set_variable = { inl_army_intel_factor = 0 }
+		set_variable = { inl_navy_intel_factor = 0 }
+		set_variable = { inl_airforce_intel_factor = 0 }
+		set_variable = { inl_experience_gain_army_factor = 0 }
+		set_variable = { inl_experience_gain_navy_factor = 0 }
+		set_variable = { inl_experience_gain_air_factor = 0 }
 		set_variable = { inl_ace_effectiveness_factor = 0 }
 		set_variable = { inl_agency_upgrade_time = 0 }
 		set_variable = { inl_air_accidents_factor = 0 }
