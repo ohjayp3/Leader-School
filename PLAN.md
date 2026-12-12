@@ -17,7 +17,6 @@ Only work that is still to do. Finished work is in `RELEASE_NOTES.md`, `docs/han
 
 - A single school in Cheats mode showed a cost and a wait (reported on v2.8.1). No cost found
   in the files.
-- Naval Engineering plus Fleet Discipline add up to -140% naval accidents, so part is wasted.
 
 ## Ideas
 
@@ -32,4 +31,5 @@ Only work that is still to do. Finished work is in `RELEASE_NOTES.md`, `docs/han
 - Schools stay separate. No merging.
 - One price for every school, no higher tier.
 - Every school has 5 levels.
+- Similar bonuses within a school share one level V value.
 - A new school needs the alphabetical `priority` ranks redone.

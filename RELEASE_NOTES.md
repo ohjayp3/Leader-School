@@ -1,6 +1,27 @@
-**Institute of National Leadership** v3.1 for Hearts of Iron IV 1.20.
+**Institute of National Leadership** v3.2 for Hearts of Iron IV 1.20.
 
-## What's new in v3.1
+## What's new in v3.2
+
+**Untested in game.**
+
+Schools with several similar bonuses now give the same value for each at level V, rising in
+equal steps. Some went up and some went down.
+
+| School | Level V |
+|--------|---------|
+| Aircraft Design, Aviation Fuel | 60% |
+| Flight Safety, Strategic Bombing, Recycling | 70% |
+| Amphibious Landing (speed, defence, preparation, penalty), Defensive Warfare, Morale | 75% |
+| Blitzkrieg | 35% |
+| Command and Staff, Fleet Command, Mine Warfare | 50% |
+| Carrier Operations, Convoy Management, Fleet Discipline, Ship Speed and Repair | 60% |
+| Naval Engineering (critical hits, attrition) | 60% |
+
+- **Naval accidents** are now only on Naval Engineering, at -100% at level V. Fleet Discipline
+  keeps its three retreat speed bonuses.
+- If you learned one of these schools before v3.2, unlearn it and study it again.
+
+## From v3.1
 
 **Untested in game.**
 
