@@ -1887,4 +1887,115 @@ inl_institute_category = {
 			base = 0
 		}
 	}
+	inl_unlearn_factory_manager = {
+		icon = GFX_inl_decision_icon_default
+		allowed = {
+		}
+		visible = {
+			has_country_flag = inl_dept_unlearn
+			NOT = { has_country_flag = inl_cheats }
+			NOT = { has_country_flag = inl_cheats_max }
+			OR = { has_country_flag = inl_factory_manager_I has_country_flag = inl_factory_manager_II has_country_flag = inl_factory_manager_III has_country_flag = inl_factory_manager_IV has_country_flag = inl_factory_manager_V }
+		}
+		fire_only_once = no
+		cost = 50
+		complete_effect = {
+			inl_reset_factory_manager = yes
+		}
+		ai_will_do = {
+			base = 0
+		}
+	}
+	inl_unlearn_factory_manager_free = {
+		icon = GFX_inl_decision_icon_default
+		allowed = {
+		}
+		visible = {
+			has_country_flag = inl_dept_unlearn
+			OR = { has_country_flag = inl_cheats has_country_flag = inl_cheats_max }
+			OR = { has_country_flag = inl_factory_manager_I has_country_flag = inl_factory_manager_II has_country_flag = inl_factory_manager_III has_country_flag = inl_factory_manager_IV has_country_flag = inl_factory_manager_V }
+		}
+		fire_only_once = no
+		cost = 0
+		complete_effect = {
+			inl_reset_factory_manager = yes
+		}
+		ai_will_do = {
+			base = 0
+		}
+	}
+	inl_unlearn_doctrine = {
+		icon = GFX_inl_decision_icon_default
+		allowed = {
+		}
+		visible = {
+			has_country_flag = inl_dept_unlearn
+			NOT = { has_country_flag = inl_cheats }
+			NOT = { has_country_flag = inl_cheats_max }
+			OR = { has_country_flag = inl_doctrine_I has_country_flag = inl_doctrine_II has_country_flag = inl_doctrine_III has_country_flag = inl_doctrine_IV has_country_flag = inl_doctrine_V }
+		}
+		fire_only_once = no
+		cost = 50
+		complete_effect = {
+			inl_reset_doctrine = yes
+		}
+		ai_will_do = {
+			base = 0
+		}
+	}
+	inl_unlearn_doctrine_free = {
+		icon = GFX_inl_decision_icon_default
+		allowed = {
+		}
+		visible = {
+			has_country_flag = inl_dept_unlearn
+			OR = { has_country_flag = inl_cheats has_country_flag = inl_cheats_max }
+			OR = { has_country_flag = inl_doctrine_I has_country_flag = inl_doctrine_II has_country_flag = inl_doctrine_III has_country_flag = inl_doctrine_IV has_country_flag = inl_doctrine_V }
+		}
+		fire_only_once = no
+		cost = 0
+		complete_effect = {
+			inl_reset_doctrine = yes
+		}
+		ai_will_do = {
+			base = 0
+		}
+	}
+	inl_unlearn_energy = {
+		icon = GFX_inl_decision_icon_default
+		allowed = {
+		}
+		visible = {
+			has_country_flag = inl_dept_unlearn
+			NOT = { has_country_flag = inl_cheats }
+			NOT = { has_country_flag = inl_cheats_max }
+			OR = { has_country_flag = inl_energy_I has_country_flag = inl_energy_II has_country_flag = inl_energy_III has_country_flag = inl_energy_IV has_country_flag = inl_energy_V }
+		}
+		fire_only_once = no
+		cost = 50
+		complete_effect = {
+			inl_reset_energy = yes
+		}
+		ai_will_do = {
+			base = 0
+		}
+	}
+	inl_unlearn_energy_free = {
+		icon = GFX_inl_decision_icon_default
+		allowed = {
+		}
+		visible = {
+			has_country_flag = inl_dept_unlearn
+			OR = { has_country_flag = inl_cheats has_country_flag = inl_cheats_max }
+			OR = { has_country_flag = inl_energy_I has_country_flag = inl_energy_II has_country_flag = inl_energy_III has_country_flag = inl_energy_IV has_country_flag = inl_energy_V }
+		}
+		fire_only_once = no
+		cost = 0
+		complete_effect = {
+			inl_reset_energy = yes
+		}
+		ai_will_do = {
+			base = 0
+		}
+	}
 }

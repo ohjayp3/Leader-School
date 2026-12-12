@@ -41,6 +41,8 @@
   supply hub buildings still exist. Big overhauls (Kaiserreich, Millennium Dawn, etc.)
   are not installed, so they are untested.
 
+- v2.10: added Factory Management, Military Doctrine and Energy schools (files
+  `inl_industry_doctrine_energy_*`). Possible next: Diplomacy.
 - v2.9: Reliability and Secureness raised from 3 to 5 levels with the same maximum (+0.2% per
   level). Old level III saves move to V.
 - v2.8.3: Cheats modes: Helper steps one level at a time; Scrapping, Fleets Diligence and

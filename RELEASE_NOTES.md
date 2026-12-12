@@ -1,6 +1,19 @@
-**Institute of National Leadership** v2.9 for Hearts of Iron IV 1.20.
+**Institute of National Leadership** v2.10 for Hearts of Iron IV 1.20.
 
-## What's new in v2.9
+## What's new in v2.10
+
+Three new schools, each with 5 levels:
+
+- **Factory Management** (Country): at level V, +25% production efficiency cap, +50%
+  efficiency growth and +25% starting efficiency.
+- **Military Doctrine** (Warfare): at level V, +50% doctrine mastery gain and -50% doctrine
+  cost for land, naval and air.
+- **Energy** (Country): at level V, -50% factory energy use and +50% energy gain.
+- Cost and time per level are the same as School Of Economy. They are not part of
+  My usual schools.
+- This is untested in game.
+
+## From v2.9
 
 - **Reliability** and **Secureness** now have 5 levels instead of 3, so every school has 5.
   The weekly bonus grows 0.2%, 0.4%, 0.6%, 0.8%, 1% (was 0.1%, 0.5%, 1%). The maximum is

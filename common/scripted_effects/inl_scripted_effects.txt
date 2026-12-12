@@ -9,6 +9,17 @@ inl_init_institute = {
 		set_variable = { inl_production_speed_buildings_factor = 0 }
 		set_variable = { inl_industry_repair_factor = 0 }
 		set_variable = { inl_consumer_goods_factor = 0 }
+		set_variable = { inl_production_factory_max_efficiency_factor = 0 }
+		set_variable = { inl_production_factory_efficiency_gain_factor = 0 }
+		set_variable = { inl_production_factory_start_efficiency_factor = 0 }
+		set_variable = { inl_land_mastery_gain_factor = 0 }
+		set_variable = { inl_naval_mastery_gain_factor = 0 }
+		set_variable = { inl_air_mastery_gain_factor = 0 }
+		set_variable = { inl_land_doctrine_cost_factor = 0 }
+		set_variable = { inl_naval_doctrine_cost_factor = 0 }
+		set_variable = { inl_air_doctrine_cost_factor = 0 }
+		set_variable = { inl_factory_energy_consumption = 0 }
+		set_variable = { inl_energy_gain_factor = 0 }
 		set_variable = { inl_global_building_slots_factor = 0 }
 		set_variable = { inl_industrial_capacity_dockyard = 0 }
 		set_variable = { inl_industrial_capacity_factory = 0 }

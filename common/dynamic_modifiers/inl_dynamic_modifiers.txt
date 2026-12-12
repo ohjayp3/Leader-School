@@ -239,4 +239,19 @@ inl_institute_of_national_leadership = {
 	# railwayman
 	production_speed_rail_way_factor = inl_production_speed_rail_way_factor
 	production_speed_supply_node_factor = inl_production_speed_supply_node_factor
+
+	# factory_manager
+	production_factory_max_efficiency_factor = inl_production_factory_max_efficiency_factor
+	production_factory_efficiency_gain_factor = inl_production_factory_efficiency_gain_factor
+	production_factory_start_efficiency_factor = inl_production_factory_start_efficiency_factor
+	# doctrine
+	land_mastery_gain_factor = inl_land_mastery_gain_factor
+	naval_mastery_gain_factor = inl_naval_mastery_gain_factor
+	air_mastery_gain_factor = inl_air_mastery_gain_factor
+	land_doctrine_cost_factor = inl_land_doctrine_cost_factor
+	naval_doctrine_cost_factor = inl_naval_doctrine_cost_factor
+	air_doctrine_cost_factor = inl_air_doctrine_cost_factor
+	# energy
+	factory_energy_consumption = inl_factory_energy_consumption
+	energy_gain_factor = inl_energy_gain_factor
 }

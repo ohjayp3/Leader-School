@@ -1,0 +1,144 @@
+defined_text = {
+	name = inl_level_factory_manager
+	text = {
+		trigger = { has_country_flag = inl_factory_manager_V }
+		localization_key = inl_level_factory_manager_V
+	}
+	text = {
+		trigger = { has_country_flag = inl_factory_manager_IV }
+		localization_key = inl_level_factory_manager_IV
+	}
+	text = {
+		trigger = { has_country_flag = inl_factory_manager_III }
+		localization_key = inl_level_factory_manager_III
+	}
+	text = {
+		trigger = { has_country_flag = inl_factory_manager_II }
+		localization_key = inl_level_factory_manager_II
+	}
+	text = {
+		trigger = { has_country_flag = inl_factory_manager_I }
+		localization_key = inl_level_factory_manager_I
+	}
+	text = {
+		localization_key = inl_level_none
+	}
+}
+defined_text = {
+	name = inl_next_factory_manager
+	text = {
+		trigger = { has_country_flag = inl_factory_manager_IV }
+		localization_key = inl_grant_factory_manager_V_tt
+	}
+	text = {
+		trigger = { has_country_flag = inl_factory_manager_III }
+		localization_key = inl_grant_factory_manager_IV_tt
+	}
+	text = {
+		trigger = { has_country_flag = inl_factory_manager_II }
+		localization_key = inl_grant_factory_manager_III_tt
+	}
+	text = {
+		trigger = { has_country_flag = inl_factory_manager_I }
+		localization_key = inl_grant_factory_manager_II_tt
+	}
+	text = {
+		localization_key = inl_grant_factory_manager_I_tt
+	}
+}
+defined_text = {
+	name = inl_level_doctrine
+	text = {
+		trigger = { has_country_flag = inl_doctrine_V }
+		localization_key = inl_level_doctrine_V
+	}
+	text = {
+		trigger = { has_country_flag = inl_doctrine_IV }
+		localization_key = inl_level_doctrine_IV
+	}
+	text = {
+		trigger = { has_country_flag = inl_doctrine_III }
+		localization_key = inl_level_doctrine_III
+	}
+	text = {
+		trigger = { has_country_flag = inl_doctrine_II }
+		localization_key = inl_level_doctrine_II
+	}
+	text = {
+		trigger = { has_country_flag = inl_doctrine_I }
+		localization_key = inl_level_doctrine_I
+	}
+	text = {
+		localization_key = inl_level_none
+	}
+}
+defined_text = {
+	name = inl_next_doctrine
+	text = {
+		trigger = { has_country_flag = inl_doctrine_IV }
+		localization_key = inl_grant_doctrine_V_tt
+	}
+	text = {
+		trigger = { has_country_flag = inl_doctrine_III }
+		localization_key = inl_grant_doctrine_IV_tt
+	}
+	text = {
+		trigger = { has_country_flag = inl_doctrine_II }
+		localization_key = inl_grant_doctrine_III_tt
+	}
+	text = {
+		trigger = { has_country_flag = inl_doctrine_I }
+		localization_key = inl_grant_doctrine_II_tt
+	}
+	text = {
+		localization_key = inl_grant_doctrine_I_tt
+	}
+}
+defined_text = {
+	name = inl_level_energy
+	text = {
+		trigger = { has_country_flag = inl_energy_V }
+		localization_key = inl_level_energy_V
+	}
+	text = {
+		trigger = { has_country_flag = inl_energy_IV }
+		localization_key = inl_level_energy_IV
+	}
+	text = {
+		trigger = { has_country_flag = inl_energy_III }
+		localization_key = inl_level_energy_III
+	}
+	text = {
+		trigger = { has_country_flag = inl_energy_II }
+		localization_key = inl_level_energy_II
+	}
+	text = {
+		trigger = { has_country_flag = inl_energy_I }
+		localization_key = inl_level_energy_I
+	}
+	text = {
+		localization_key = inl_level_none
+	}
+}
+defined_text = {
+	name = inl_next_energy
+	text = {
+		trigger = { has_country_flag = inl_energy_IV }
+		localization_key = inl_grant_energy_V_tt
+	}
+	text = {
+		trigger = { has_country_flag = inl_energy_III }
+		localization_key = inl_grant_energy_IV_tt
+	}
+	text = {
+		trigger = { has_country_flag = inl_energy_II }
+		localization_key = inl_grant_energy_III_tt
+	}
+	text = {
+		trigger = { has_country_flag = inl_energy_I }
+		localization_key = inl_grant_energy_II_tt
+	}
+	text = {
+		localization_key = inl_grant_energy_I_tt
+	}
+}

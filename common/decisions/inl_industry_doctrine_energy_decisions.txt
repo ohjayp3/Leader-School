@@ -1,0 +1,789 @@
+# Factory Management, Military Doctrine and Energy schools
+inl_institute_category = {
+	inl_factory_management_school_easy = {
+		icon = GFX_inl_decision_icon_default
+		allowed = {
+		}
+		available = {
+			NOT = { has_country_flag = inl_educating }
+			NOT = { has_country_flag = inl_factory_manager_V }
+		}
+		visible = {
+			OR = { has_country_flag = inl_dept_country has_decision = inl_factory_management_school_easy }
+			NOT = { has_country_flag = inl_factory_manager_V }
+			has_country_flag = inl_easy
+		}
+		fire_only_once = no
+		cost = 50
+		days_remove = 20
+		modifier = {
+			industrial_capacity_factory = -0.1
+			political_power_gain = -0.2
+		}
+		ai_will_do = {
+			base = 0
+		}
+		complete_effect = {
+			set_country_flag = inl_educating
+		}
+		remove_effect = {
+			clr_country_flag = inl_educating
+			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
+			ROOT = {
+				if = {
+					limit = { has_country_flag = inl_factory_manager_IV }
+					inl_grant_factory_manager_V = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_factory_manager_III }
+					inl_grant_factory_manager_IV = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_factory_manager_II }
+					inl_grant_factory_manager_III = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_factory_manager_I }
+					inl_grant_factory_manager_II = yes
+				}
+				else_if = {
+					limit = { NOT = { has_country_flag = inl_factory_manager_V } }
+					inl_grant_factory_manager_I = yes
+				}
+			}
+		}
+	}
+	inl_factory_management_school = {
+		icon = GFX_inl_decision_icon_default
+		allowed = {
+		}
+		available = {
+			NOT = { has_country_flag = inl_educating }
+			NOT = { has_country_flag = inl_factory_manager_V }
+		}
+		visible = {
+			OR = { has_country_flag = inl_dept_country has_decision = inl_factory_management_school }
+			NOT = { has_country_flag = inl_factory_manager_V }
+			has_country_flag = inl_normal
+		}
+		fire_only_once = no
+		cost = 100
+		days_remove = 50
+		modifier = {
+			industrial_capacity_factory = -0.1
+			political_power_gain = -0.2
+		}
+		ai_will_do = {
+			base = 0
+		}
+		complete_effect = {
+			set_country_flag = inl_educating
+		}
+		remove_effect = {
+			clr_country_flag = inl_educating
+			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
+			ROOT = {
+				if = {
+					limit = { has_country_flag = inl_factory_manager_IV }
+					inl_grant_factory_manager_V = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_factory_manager_III }
+					inl_grant_factory_manager_IV = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_factory_manager_II }
+					inl_grant_factory_manager_III = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_factory_manager_I }
+					inl_grant_factory_manager_II = yes
+				}
+				else_if = {
+					limit = { NOT = { has_country_flag = inl_factory_manager_V } }
+					inl_grant_factory_manager_I = yes
+				}
+			}
+		}
+	}
+	inl_factory_management_school_realistic = {
+		icon = GFX_inl_decision_icon_default
+		allowed = {
+		}
+		available = {
+			NOT = { has_country_flag = inl_educating }
+			NOT = { has_country_flag = inl_factory_manager_V }
+		}
+		visible = {
+			OR = { has_country_flag = inl_dept_country has_decision = inl_factory_management_school_realistic }
+			NOT = { has_country_flag = inl_factory_manager_V }
+			has_country_flag = inl_realistic
+		}
+		fire_only_once = no
+		cost = 150
+		days_remove = 60
+		modifier = {
+			industrial_capacity_factory = -0.1
+			political_power_gain = -0.2
+		}
+		ai_will_do = {
+			base = 0
+		}
+		complete_effect = {
+			set_country_flag = inl_educating
+		}
+		remove_effect = {
+			clr_country_flag = inl_educating
+			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
+			ROOT = {
+				if = {
+					limit = { has_country_flag = inl_factory_manager_IV }
+					inl_grant_factory_manager_V = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_factory_manager_III }
+					inl_grant_factory_manager_IV = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_factory_manager_II }
+					inl_grant_factory_manager_III = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_factory_manager_I }
+					inl_grant_factory_manager_II = yes
+				}
+				else_if = {
+					limit = { NOT = { has_country_flag = inl_factory_manager_V } }
+					inl_grant_factory_manager_I = yes
+				}
+			}
+		}
+	}
+	inl_factory_management_school_cheats = {
+		icon = GFX_inl_decision_icon_default
+		allowed = {
+		}
+		available = {
+			NOT = { has_country_flag = inl_factory_manager_V }
+		}
+		visible = {
+			OR = { has_country_flag = inl_dept_country has_decision = inl_factory_management_school_cheats }
+			NOT = { has_country_flag = inl_factory_manager_V }
+			has_country_flag = inl_cheats
+		}
+		fire_only_once = no
+		cost = 0
+		days_remove = 0
+		modifier = {
+		}
+		ai_will_do = {
+			base = 0
+		}
+		complete_effect = {
+			set_country_flag = inl_educating
+		}
+		remove_effect = {
+			clr_country_flag = inl_educating
+			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
+			ROOT = {
+				if = {
+					limit = { has_country_flag = inl_factory_manager_IV }
+					inl_grant_factory_manager_V = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_factory_manager_III }
+					inl_grant_factory_manager_IV = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_factory_manager_II }
+					inl_grant_factory_manager_III = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_factory_manager_I }
+					inl_grant_factory_manager_II = yes
+				}
+				else_if = {
+					limit = { NOT = { has_country_flag = inl_factory_manager_V } }
+					inl_grant_factory_manager_I = yes
+				}
+			}
+		}
+	}
+	inl_factory_management_school_cheats_max = {
+		icon = GFX_inl_decision_icon_default
+		allowed = {
+		}
+		available = {
+			NOT = { has_country_flag = inl_factory_manager_V }
+		}
+		visible = {
+			OR = { has_country_flag = inl_dept_country has_decision = inl_factory_management_school_cheats_max }
+			NOT = { has_country_flag = inl_factory_manager_V }
+			has_country_flag = inl_cheats_max
+		}
+		fire_only_once = no
+		cost = 0
+		days_remove = 0
+		modifier = {
+			political_power_gain = 0
+		}
+		ai_will_do = {
+			base = 0
+		}
+		complete_effect = {
+			set_country_flag = inl_educating
+		}
+		remove_effect = {
+			clr_country_flag = inl_educating
+			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
+			ROOT = {
+				if = {
+					limit = { has_country_flag = inl_factory_manager_IV }
+					inl_grant_factory_manager_V = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_factory_manager_III }
+					inl_grant_factory_manager_V = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_factory_manager_II }
+					inl_grant_factory_manager_V = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_factory_manager_I }
+					inl_grant_factory_manager_V = yes
+				}
+				else_if = {
+					limit = { NOT = { has_country_flag = inl_factory_manager_V } }
+					inl_grant_factory_manager_V = yes
+				}
+			}
+		}
+	}
+	inl_doctrine_school_easy = {
+		icon = GFX_inl_decision_icon_default
+		allowed = {
+		}
+		available = {
+			NOT = { has_country_flag = inl_educating }
+			NOT = { has_country_flag = inl_doctrine_V }
+		}
+		visible = {
+			OR = { has_country_flag = inl_dept_warfare has_decision = inl_doctrine_school_easy }
+			NOT = { has_country_flag = inl_doctrine_V }
+			has_country_flag = inl_easy
+		}
+		fire_only_once = no
+		cost = 50
+		days_remove = 20
+		modifier = {
+			land_doctrine_cost_factor = 0.2
+			naval_doctrine_cost_factor = 0.2
+			air_doctrine_cost_factor = 0.2
+			political_power_gain = -0.2
+		}
+		ai_will_do = {
+			base = 0
+		}
+		complete_effect = {
+			set_country_flag = inl_educating
+		}
+		remove_effect = {
+			clr_country_flag = inl_educating
+			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
+			ROOT = {
+				if = {
+					limit = { has_country_flag = inl_doctrine_IV }
+					inl_grant_doctrine_V = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_doctrine_III }
+					inl_grant_doctrine_IV = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_doctrine_II }
+					inl_grant_doctrine_III = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_doctrine_I }
+					inl_grant_doctrine_II = yes
+				}
+				else_if = {
+					limit = { NOT = { has_country_flag = inl_doctrine_V } }
+					inl_grant_doctrine_I = yes
+				}
+			}
+		}
+	}
+	inl_doctrine_school = {
+		icon = GFX_inl_decision_icon_default
+		allowed = {
+		}
+		available = {
+			NOT = { has_country_flag = inl_educating }
+			NOT = { has_country_flag = inl_doctrine_V }
+		}
+		visible = {
+			OR = { has_country_flag = inl_dept_warfare has_decision = inl_doctrine_school }
+			NOT = { has_country_flag = inl_doctrine_V }
+			has_country_flag = inl_normal
+		}
+		fire_only_once = no
+		cost = 100
+		days_remove = 50
+		modifier = {
+			land_doctrine_cost_factor = 0.2
+			naval_doctrine_cost_factor = 0.2
+			air_doctrine_cost_factor = 0.2
+			political_power_gain = -0.2
+		}
+		ai_will_do = {
+			base = 0
+		}
+		complete_effect = {
+			set_country_flag = inl_educating
+		}
+		remove_effect = {
+			clr_country_flag = inl_educating
+			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
+			ROOT = {
+				if = {
+					limit = { has_country_flag = inl_doctrine_IV }
+					inl_grant_doctrine_V = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_doctrine_III }
+					inl_grant_doctrine_IV = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_doctrine_II }
+					inl_grant_doctrine_III = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_doctrine_I }
+					inl_grant_doctrine_II = yes
+				}
+				else_if = {
+					limit = { NOT = { has_country_flag = inl_doctrine_V } }
+					inl_grant_doctrine_I = yes
+				}
+			}
+		}
+	}
+	inl_doctrine_school_realistic = {
+		icon = GFX_inl_decision_icon_default
+		allowed = {
+		}
+		available = {
+			NOT = { has_country_flag = inl_educating }
+			NOT = { has_country_flag = inl_doctrine_V }
+		}
+		visible = {
+			OR = { has_country_flag = inl_dept_warfare has_decision = inl_doctrine_school_realistic }
+			NOT = { has_country_flag = inl_doctrine_V }
+			has_country_flag = inl_realistic
+		}
+		fire_only_once = no
+		cost = 150
+		days_remove = 60
+		modifier = {
+			land_doctrine_cost_factor = 0.2
+			naval_doctrine_cost_factor = 0.2
+			air_doctrine_cost_factor = 0.2
+			political_power_gain = -0.2
+		}
+		ai_will_do = {
+			base = 0
+		}
+		complete_effect = {
+			set_country_flag = inl_educating
+		}
+		remove_effect = {
+			clr_country_flag = inl_educating
+			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
+			ROOT = {
+				if = {
+					limit = { has_country_flag = inl_doctrine_IV }
+					inl_grant_doctrine_V = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_doctrine_III }
+					inl_grant_doctrine_IV = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_doctrine_II }
+					inl_grant_doctrine_III = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_doctrine_I }
+					inl_grant_doctrine_II = yes
+				}
+				else_if = {
+					limit = { NOT = { has_country_flag = inl_doctrine_V } }
+					inl_grant_doctrine_I = yes
+				}
+			}
+		}
+	}
+	inl_doctrine_school_cheats = {
+		icon = GFX_inl_decision_icon_default
+		allowed = {
+		}
+		available = {
+			NOT = { has_country_flag = inl_doctrine_V }
+		}
+		visible = {
+			OR = { has_country_flag = inl_dept_warfare has_decision = inl_doctrine_school_cheats }
+			NOT = { has_country_flag = inl_doctrine_V }
+			has_country_flag = inl_cheats
+		}
+		fire_only_once = no
+		cost = 0
+		days_remove = 0
+		modifier = {
+		}
+		ai_will_do = {
+			base = 0
+		}
+		complete_effect = {
+			set_country_flag = inl_educating
+		}
+		remove_effect = {
+			clr_country_flag = inl_educating
+			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
+			ROOT = {
+				if = {
+					limit = { has_country_flag = inl_doctrine_IV }
+					inl_grant_doctrine_V = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_doctrine_III }
+					inl_grant_doctrine_IV = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_doctrine_II }
+					inl_grant_doctrine_III = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_doctrine_I }
+					inl_grant_doctrine_II = yes
+				}
+				else_if = {
+					limit = { NOT = { has_country_flag = inl_doctrine_V } }
+					inl_grant_doctrine_I = yes
+				}
+			}
+		}
+	}
+	inl_doctrine_school_cheats_max = {
+		icon = GFX_inl_decision_icon_default
+		allowed = {
+		}
+		available = {
+			NOT = { has_country_flag = inl_doctrine_V }
+		}
+		visible = {
+			OR = { has_country_flag = inl_dept_warfare has_decision = inl_doctrine_school_cheats_max }
+			NOT = { has_country_flag = inl_doctrine_V }
+			has_country_flag = inl_cheats_max
+		}
+		fire_only_once = no
+		cost = 0
+		days_remove = 0
+		modifier = {
+			political_power_gain = 0
+		}
+		ai_will_do = {
+			base = 0
+		}
+		complete_effect = {
+			set_country_flag = inl_educating
+		}
+		remove_effect = {
+			clr_country_flag = inl_educating
+			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
+			ROOT = {
+				if = {
+					limit = { has_country_flag = inl_doctrine_IV }
+					inl_grant_doctrine_V = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_doctrine_III }
+					inl_grant_doctrine_V = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_doctrine_II }
+					inl_grant_doctrine_V = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_doctrine_I }
+					inl_grant_doctrine_V = yes
+				}
+				else_if = {
+					limit = { NOT = { has_country_flag = inl_doctrine_V } }
+					inl_grant_doctrine_V = yes
+				}
+			}
+		}
+	}
+	inl_energy_school_easy = {
+		icon = GFX_inl_decision_icon_default
+		allowed = {
+		}
+		available = {
+			NOT = { has_country_flag = inl_educating }
+			NOT = { has_country_flag = inl_energy_V }
+		}
+		visible = {
+			OR = { has_country_flag = inl_dept_country has_decision = inl_energy_school_easy }
+			NOT = { has_country_flag = inl_energy_V }
+			has_country_flag = inl_easy
+		}
+		fire_only_once = no
+		cost = 50
+		days_remove = 20
+		modifier = {
+			factory_energy_consumption = 0.1
+			political_power_gain = -0.2
+		}
+		ai_will_do = {
+			base = 0
+		}
+		complete_effect = {
+			set_country_flag = inl_educating
+		}
+		remove_effect = {
+			clr_country_flag = inl_educating
+			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
+			ROOT = {
+				if = {
+					limit = { has_country_flag = inl_energy_IV }
+					inl_grant_energy_V = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_energy_III }
+					inl_grant_energy_IV = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_energy_II }
+					inl_grant_energy_III = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_energy_I }
+					inl_grant_energy_II = yes
+				}
+				else_if = {
+					limit = { NOT = { has_country_flag = inl_energy_V } }
+					inl_grant_energy_I = yes
+				}
+			}
+		}
+	}
+	inl_energy_school = {
+		icon = GFX_inl_decision_icon_default
+		allowed = {
+		}
+		available = {
+			NOT = { has_country_flag = inl_educating }
+			NOT = { has_country_flag = inl_energy_V }
+		}
+		visible = {
+			OR = { has_country_flag = inl_dept_country has_decision = inl_energy_school }
+			NOT = { has_country_flag = inl_energy_V }
+			has_country_flag = inl_normal
+		}
+		fire_only_once = no
+		cost = 100
+		days_remove = 50
+		modifier = {
+			factory_energy_consumption = 0.1
+			political_power_gain = -0.2
+		}
+		ai_will_do = {
+			base = 0
+		}
+		complete_effect = {
+			set_country_flag = inl_educating
+		}
+		remove_effect = {
+			clr_country_flag = inl_educating
+			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
+			ROOT = {
+				if = {
+					limit = { has_country_flag = inl_energy_IV }
+					inl_grant_energy_V = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_energy_III }
+					inl_grant_energy_IV = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_energy_II }
+					inl_grant_energy_III = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_energy_I }
+					inl_grant_energy_II = yes
+				}
+				else_if = {
+					limit = { NOT = { has_country_flag = inl_energy_V } }
+					inl_grant_energy_I = yes
+				}
+			}
+		}
+	}
+	inl_energy_school_realistic = {
+		icon = GFX_inl_decision_icon_default
+		allowed = {
+		}
+		available = {
+			NOT = { has_country_flag = inl_educating }
+			NOT = { has_country_flag = inl_energy_V }
+		}
+		visible = {
+			OR = { has_country_flag = inl_dept_country has_decision = inl_energy_school_realistic }
+			NOT = { has_country_flag = inl_energy_V }
+			has_country_flag = inl_realistic
+		}
+		fire_only_once = no
+		cost = 150
+		days_remove = 60
+		modifier = {
+			factory_energy_consumption = 0.1
+			political_power_gain = -0.2
+		}
+		ai_will_do = {
+			base = 0
+		}
+		complete_effect = {
+			set_country_flag = inl_educating
+		}
+		remove_effect = {
+			clr_country_flag = inl_educating
+			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
+			ROOT = {
+				if = {
+					limit = { has_country_flag = inl_energy_IV }
+					inl_grant_energy_V = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_energy_III }
+					inl_grant_energy_IV = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_energy_II }
+					inl_grant_energy_III = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_energy_I }
+					inl_grant_energy_II = yes
+				}
+				else_if = {
+					limit = { NOT = { has_country_flag = inl_energy_V } }
+					inl_grant_energy_I = yes
+				}
+			}
+		}
+	}
+	inl_energy_school_cheats = {
+		icon = GFX_inl_decision_icon_default
+		allowed = {
+		}
+		available = {
+			NOT = { has_country_flag = inl_energy_V }
+		}
+		visible = {
+			OR = { has_country_flag = inl_dept_country has_decision = inl_energy_school_cheats }
+			NOT = { has_country_flag = inl_energy_V }
+			has_country_flag = inl_cheats
+		}
+		fire_only_once = no
+		cost = 0
+		days_remove = 0
+		modifier = {
+		}
+		ai_will_do = {
+			base = 0
+		}
+		complete_effect = {
+			set_country_flag = inl_educating
+		}
+		remove_effect = {
+			clr_country_flag = inl_educating
+			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
+			ROOT = {
+				if = {
+					limit = { has_country_flag = inl_energy_IV }
+					inl_grant_energy_V = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_energy_III }
+					inl_grant_energy_IV = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_energy_II }
+					inl_grant_energy_III = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_energy_I }
+					inl_grant_energy_II = yes
+				}
+				else_if = {
+					limit = { NOT = { has_country_flag = inl_energy_V } }
+					inl_grant_energy_I = yes
+				}
+			}
+		}
+	}
+	inl_energy_school_cheats_max = {
+		icon = GFX_inl_decision_icon_default
+		allowed = {
+		}
+		available = {
+			NOT = { has_country_flag = inl_energy_V }
+		}
+		visible = {
+			OR = { has_country_flag = inl_dept_country has_decision = inl_energy_school_cheats_max }
+			NOT = { has_country_flag = inl_energy_V }
+			has_country_flag = inl_cheats_max
+		}
+		fire_only_once = no
+		cost = 0
+		days_remove = 0
+		modifier = {
+			political_power_gain = 0
+		}
+		ai_will_do = {
+			base = 0
+		}
+		complete_effect = {
+			set_country_flag = inl_educating
+		}
+		remove_effect = {
+			clr_country_flag = inl_educating
+			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
+			ROOT = {
+				if = {
+					limit = { has_country_flag = inl_energy_IV }
+					inl_grant_energy_V = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_energy_III }
+					inl_grant_energy_V = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_energy_II }
+					inl_grant_energy_V = yes
+				}
+				else_if = {
+					limit = { has_country_flag = inl_energy_I }
+					inl_grant_energy_V = yes
+				}
+				else_if = {
+					limit = { NOT = { has_country_flag = inl_energy_V } }
+					inl_grant_energy_V = yes
+				}
+			}
+		}
+	}
+}
