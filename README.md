@@ -4,7 +4,7 @@ A Hearts of Iron IV mod (game version 1.20). Send your leader to school through
 decisions. Every school adds its bonuses to one national spirit, the
 **Institute of National Leadership**, instead of giving the leader a trait.
 
-- 60 schools in one decision tab, split into eight sections: Air, Army Combat,
+- 65 schools in one decision tab, split into eight sections: Air, Army Combat,
   Army Command, Government, Industry, Intelligence, Naval and Research. Pick a section to show
   only its schools, listed alphabetically.
 - Schools for newer mechanics: Industrial Partnerships (military industrial
@@ -16,6 +16,7 @@ decisions. Every school adds its bonuses to one national spirit, the
 - Staff Planning, Diplomacy and Nuclear Research schools for planning, foreign relations and
   bomb production.
 - Air Combat, Naval Gunnery and Submarine Warfare schools for air and naval attack.
+- Officer Training, Logistics Discipline, Licensing, Fighter Aces and Fortification schools.
 - Amphibious Landing also raises how many naval invasions you can plan and their size.
 - Fuel Production covers oil and refinery fuel, and Special Projects also boosts scientists.
 - Each school has an icon and shows your level next to its name.
@@ -26,6 +27,8 @@ decisions. Every school adds its bonuses to one national spirit, the
   (capped at 2,000 political power and 730 days; free and instant in the Cheats modes).
 - An **Unlearn schools** button lets you reset any school to level 0 for 50
   political power (free in the Cheats modes), so you can change your build mid-game.
+- **Unlearn everything** resets all schools for 100 political power, and a free **Refresh school
+  bonuses** button re-applies your levels after an update.
 - Every school has 5 levels and costs the same per level: 75 political power and 35 days on
   Easy, 150 and 70 on Normal, 225 and 140 on Realistic.
 - Five difficulty modes: Easy, Normal, Realistic, Cheats and Cheats max level.

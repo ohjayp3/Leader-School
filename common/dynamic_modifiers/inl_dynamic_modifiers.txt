@@ -3,7 +3,7 @@
 # Each value is a country variable set by the inl_grant_* scripted effects.
 
 inl_institute_of_national_leadership = {
-	icon = GFX_idea_generic_research_bonus
+	icon = GFX_idea_inl_institute
 	enable = { is_ai = no }	# players only, never AI
 
 	# engineer
@@ -285,4 +285,20 @@ inl_institute_of_national_leadership = {
 	# submarine_warfare
 	convoy_raiding_efficiency_factor = inl_convoy_raiding_efficiency_factor
 	navy_submarine_attack_factor = inl_navy_submarine_attack_factor
+
+	# schools added after v3.5
+	army_leader_start_level = inl_army_leader_start_level
+	army_leader_start_attack_level = inl_army_leader_start_attack_level
+	army_leader_start_defense_level = inl_army_leader_start_defense_level
+	army_leader_start_planning_level = inl_army_leader_start_planning_level
+	army_leader_start_logistics_level = inl_army_leader_start_logistics_level
+	supply_consumption_factor = inl_supply_consumption_factor
+	army_fuel_consumption_factor = inl_army_fuel_consumption_factor
+	license_production_speed = inl_license_production_speed
+	license_purchase_cost = inl_license_purchase_cost
+	license_tech_difference_speed = inl_license_tech_difference_speed
+	air_ace_generation_chance_factor = inl_air_ace_generation_chance_factor
+	ace_effectiveness_factor = inl_ace_effectiveness_factor
+	production_speed_bunker_factor = inl_production_speed_bunker_factor
+	production_speed_coastal_bunker_factor = inl_production_speed_coastal_bunker_factor
 }

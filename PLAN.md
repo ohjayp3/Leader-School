@@ -14,6 +14,9 @@ Only work that is still to do. Finished work is in `RELEASE_NOTES.md`, `docs/han
 - The v3.3 tab: levels show as numbers in the names, long names fit (German especially), the
   header picture appears and is not too tall.
 - The v3.4 flavour text: line sits above the numbers, tooltips are not too wide.
+- v3.6: recruit a new general after Officer Training and check the starting skills; the
+  Fortification tooltip reads properly; Refresh leaves the spirit unchanged; Unlearn everything
+  empties it; the new spirit icon shows.
 - Afterwards, check `error.log`.
 
 ## Open bugs
@@ -26,9 +29,7 @@ Only work that is still to do. Finished work is in `RELEASE_NOTES.md`, `docs/han
 - Split My usual schools into a few smaller buttons, so each can charge the true price.
 - A custom window with a grid of schools, if the tab still looks plain.
 
-- More schools (#2): Fortification, Officer Training, Licensing, Aces, Faction Leadership,
-  World Trade, Statecraft, Field Command.
-- Give the spirit its own icon instead of `GFX_idea_generic_research_bonus` (#6).
+- More schools (#2): Faction Leadership, World Trade, Statecraft, Field Command.
 - Test alongside the big overhaul mods (#5). None are installed so far.
 - Check whether the startup event should fire at `days = 10` instead of 1 (#4).
 

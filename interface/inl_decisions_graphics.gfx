@@ -9,4 +9,9 @@ spriteTypes = {
 		name = "GFX_inl_decision_icon_default"
 		texturefile = "gfx/interface/decisions/inl_decision_icon_default.dds"
 	}
+
+	spriteType = {
+		name = "GFX_idea_inl_institute"
+		texturefile = "gfx/interface/ideas/inl_institute.dds"
+	}
 }

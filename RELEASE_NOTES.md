@@ -1,6 +1,30 @@
-**Institute of National Leadership** v3.5 for Hearts of Iron IV 1.20.
+**Institute of National Leadership** v3.6 for Hearts of Iron IV 1.20.
 
-## What's new in v3.5
+## What's new in v3.6
+
+**Untested in game.**
+
+**Five new schools** (65 in total), 5 levels each. At level V:
+
+| School | Section | Bonus |
+|---|---|---|
+| Officer Training | Army Command | New army commanders: +2 level, +1 attack, defence, planning and logistics |
+| Logistics Discipline | Army Command | -15% supply use, -20% army fuel use |
+| Licensing | Industry | +50% licensed production speed, -50% licence cost |
+| Fighter Aces | Air | +50% ace chance, +30% ace effectiveness |
+| Fortification | Army Combat | +50% land and coastal fort construction speed |
+
+They are not part of **My usual schools**.
+
+**In the Unlearn section**
+
+- **Unlearn everything:** 100 political power, free in the Cheats modes.
+- **Refresh school bonuses:** free. Re-applies your current levels, so a saved game picks up
+  changed bonuses.
+
+The national spirit has its own icon.
+
+## From v3.5
 
 **Untested in game.**
 

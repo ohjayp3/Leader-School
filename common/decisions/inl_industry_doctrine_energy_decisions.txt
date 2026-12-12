@@ -266,7 +266,7 @@ inl_institute_category = {
 		}
 	}
 	inl_doctrine_school_easy = {
-		priority = 50
+		priority = 46
 		icon = GFX_decision_generic_military
 		allowed = {
 		}
@@ -322,7 +322,7 @@ inl_institute_category = {
 		}
 	}
 	inl_doctrine_school = {
-		priority = 50
+		priority = 46
 		icon = GFX_decision_generic_military
 		allowed = {
 		}
@@ -378,7 +378,7 @@ inl_institute_category = {
 		}
 	}
 	inl_doctrine_school_realistic = {
-		priority = 50
+		priority = 46
 		icon = GFX_decision_generic_military
 		allowed = {
 		}
@@ -434,7 +434,7 @@ inl_institute_category = {
 		}
 	}
 	inl_doctrine_school_cheats = {
-		priority = 50
+		priority = 46
 		icon = GFX_decision_generic_military
 		allowed = {
 		}
@@ -485,7 +485,7 @@ inl_institute_category = {
 		}
 	}
 	inl_doctrine_school_cheats_max = {
-		priority = 50
+		priority = 46
 		icon = GFX_decision_generic_military
 		allowed = {
 		}

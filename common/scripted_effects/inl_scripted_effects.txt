@@ -7,6 +7,20 @@ inl_init_institute = {
 		set_country_flag = inl_institute_initialised
 		set_country_flag = inl_five_levels_ready
 		set_variable = { inl_production_speed_buildings_factor = 0 }
+		set_variable = { inl_army_leader_start_level = 0 }
+		set_variable = { inl_army_leader_start_attack_level = 0 }
+		set_variable = { inl_army_leader_start_defense_level = 0 }
+		set_variable = { inl_army_leader_start_planning_level = 0 }
+		set_variable = { inl_army_leader_start_logistics_level = 0 }
+		set_variable = { inl_supply_consumption_factor = 0 }
+		set_variable = { inl_army_fuel_consumption_factor = 0 }
+		set_variable = { inl_license_production_speed = 0 }
+		set_variable = { inl_license_purchase_cost = 0 }
+		set_variable = { inl_license_tech_difference_speed = 0 }
+		set_variable = { inl_air_ace_generation_chance_factor = 0 }
+		set_variable = { inl_ace_effectiveness_factor = 0 }
+		set_variable = { inl_production_speed_bunker_factor = 0 }
+		set_variable = { inl_production_speed_coastal_bunker_factor = 0 }
 		set_variable = { inl_industry_repair_factor = 0 }
 		set_variable = { inl_consumer_goods_factor = 0 }
 		set_variable = { inl_air_attack_factor = 0 }

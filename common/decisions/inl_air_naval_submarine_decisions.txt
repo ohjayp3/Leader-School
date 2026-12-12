@@ -266,7 +266,7 @@ inl_institute_category = {
 		}
 	}
 	inl_naval_gunnery_school_easy = {
-		priority = 43
+		priority = 39
 		icon = GFX_decision_generic_naval
 		allowed = {
 		}
@@ -320,7 +320,7 @@ inl_institute_category = {
 		}
 	}
 	inl_naval_gunnery_school = {
-		priority = 43
+		priority = 39
 		icon = GFX_decision_generic_naval
 		allowed = {
 		}
@@ -374,7 +374,7 @@ inl_institute_category = {
 		}
 	}
 	inl_naval_gunnery_school_realistic = {
-		priority = 43
+		priority = 39
 		icon = GFX_decision_generic_naval
 		allowed = {
 		}
@@ -428,7 +428,7 @@ inl_institute_category = {
 		}
 	}
 	inl_naval_gunnery_school_cheats = {
-		priority = 43
+		priority = 39
 		icon = GFX_decision_generic_naval
 		allowed = {
 		}
@@ -479,7 +479,7 @@ inl_institute_category = {
 		}
 	}
 	inl_naval_gunnery_school_cheats_max = {
-		priority = 43
+		priority = 39
 		icon = GFX_decision_generic_naval
 		allowed = {
 		}
@@ -531,7 +531,7 @@ inl_institute_category = {
 		}
 	}
 	inl_submarine_warfare_school_easy = {
-		priority = 25
+		priority = 20
 		icon = GFX_decision_generic_human_torpedo
 		allowed = {
 		}
@@ -585,7 +585,7 @@ inl_institute_category = {
 		}
 	}
 	inl_submarine_warfare_school = {
-		priority = 25
+		priority = 20
 		icon = GFX_decision_generic_human_torpedo
 		allowed = {
 		}
@@ -639,7 +639,7 @@ inl_institute_category = {
 		}
 	}
 	inl_submarine_warfare_school_realistic = {
-		priority = 25
+		priority = 20
 		icon = GFX_decision_generic_human_torpedo
 		allowed = {
 		}
@@ -693,7 +693,7 @@ inl_institute_category = {
 		}
 	}
 	inl_submarine_warfare_school_cheats = {
-		priority = 25
+		priority = 20
 		icon = GFX_decision_generic_human_torpedo
 		allowed = {
 		}
@@ -744,7 +744,7 @@ inl_institute_category = {
 		}
 	}
 	inl_submarine_warfare_school_cheats_max = {
-		priority = 25
+		priority = 20
 		icon = GFX_decision_generic_human_torpedo
 		allowed = {
 		}
