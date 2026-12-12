@@ -5,6 +5,9 @@
 - **School Of Economy** is stronger: the consumer goods factor now grows -6%, -12%, -18%,
   -24%, -30% (was -4% to -20%). A country that already has a level keeps the old value
   until it gets the next one. This is untested in game.
+- **My usual schools** in the Cheats modes is now a separate instant button. A button left
+  stuck on screen is cleared the next day, and the timer is never 0 days. This replaces the
+  v2.8.1 approach below.
 
 ## What's new in v2.8.1
 

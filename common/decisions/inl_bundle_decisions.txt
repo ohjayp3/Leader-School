@@ -1,8 +1,9 @@
 # My usual schools: one decision that takes a fixed list of schools to chosen levels.
 # Cost and days are worked out daily by inl_bundle_recalc (see inl_bundle_effects.txt):
 # the normal per-level cost of every level still missing, capped at 500 political power
-# and 365 days. Free and instant in the Cheats modes. Schools already at or above
-# their target are skipped.
+# and 365 days. Schools already at or above their target are skipped.
+# In the Cheats modes a second decision (inl_usual_schools_cheats) does it instantly and
+# free, with no timer, like the department buttons.
 inl_institute_category = {
 	inl_usual_schools = {
 		icon = GFX_inl_decision_icon_default
@@ -14,6 +15,8 @@ inl_institute_category = {
 			check_variable = { inl_bundle_missing > 0 }
 		}
 		visible = {
+			NOT = { has_country_flag = inl_cheats }
+			NOT = { has_country_flag = inl_cheats_max }
 			OR = {
 				has_decision = inl_usual_schools
 				check_variable = { inl_bundle_missing > 0 }
@@ -29,20 +32,7 @@ inl_institute_category = {
 			base = 0
 		}
 		complete_effect = {
-			# Cheats modes: apply every school right now, don't wait for the timer
-			if = {
-				limit = {
-					OR = {
-						has_country_flag = inl_cheats
-						has_country_flag = inl_cheats_max
-					}
-				}
-				inl_bundle_grant = yes
-				inl_bundle_recalc = yes
-			}
-			else = {
-				set_country_flag = inl_educating
-			}
+			set_country_flag = inl_educating
 		}
 		remove_effect = {
 			clr_country_flag = inl_educating
@@ -51,6 +41,33 @@ inl_institute_category = {
 				inl_bundle_grant = yes
 				inl_bundle_recalc = yes
 			}
+		}
+	}
+
+	inl_usual_schools_cheats = {
+		icon = GFX_inl_decision_icon_default
+		priority = 102
+		allowed = {
+		}
+		available = {
+			check_variable = { inl_bundle_missing > 0 }
+		}
+		visible = {
+			OR = {
+				has_country_flag = inl_cheats
+				has_country_flag = inl_cheats_max
+			}
+			check_variable = { inl_bundle_missing > 0 }
+		}
+		fire_only_once = no
+		cost = 0
+		ai_will_do = {
+			base = 0
+		}
+		complete_effect = {
+			inl_bundle_grant = yes
+			inl_bundle_recalc = yes
+			if = { limit = { has_country_flag = inl_notify } country_event = inl.9 }
 		}
 	}
 }

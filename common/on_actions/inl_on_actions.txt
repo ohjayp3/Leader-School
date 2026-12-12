@@ -22,6 +22,19 @@ on_actions = {
 	}
 	on_daily = {
 		effect = {
+			# Cheats modes: clear a stuck My usual schools button (a click made before the fix never finished)
+			if = {
+				limit = {
+					is_ai = no
+					OR = {
+						has_country_flag = inl_cheats
+						has_country_flag = inl_cheats_max
+					}
+					has_decision = inl_usual_schools
+				}
+				remove_decision = inl_usual_schools
+				clr_country_flag = inl_educating
+			}
 			# Keeps the My usual schools cost, days and missing levels up to date
 			if = {
 				limit = {

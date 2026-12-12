@@ -540,7 +540,8 @@ inl_bundle_recalc = {
 				}
 			}
 			set_variable = { inl_bundle_cost = 0 }
-			set_variable = { inl_bundle_days = 0 }
+			# 1 day, not 0: a 0-day timer can leave the decision stuck on screen
+			set_variable = { inl_bundle_days = 1 }
 		}
 	}
 }
