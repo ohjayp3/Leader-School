@@ -115,6 +115,12 @@ inl_init_institute = {
 		set_variable = { inl_amphibious_invasion_defence = 0 }
 		set_variable = { inl_invasion_preparation = 0 }
 		set_variable = { inl_naval_invasion_capacity = 0 }
+		set_variable = { inl_fuel_gain_factor = 0 }
+		set_variable = { inl_fuel_gain_factor_from_states = 0 }
+		set_variable = { inl_scientist_research_bonus_factor = 0 }
+		set_variable = { inl_scientist_breakthrough_bonus_factor = 0 }
+		set_variable = { inl_scientist_xp_gain_factor = 0 }
+		set_variable = { inl_naval_invasion_planning_bonus_speed = 0 }
 		set_variable = { inl_naval_invasion_plan_cap = 0 }
 		set_variable = { inl_naval_invasion_division_cap = 0 }
 		set_variable = { inl_naval_invasion_penalty = 0 }
@@ -520,6 +526,8 @@ inl_grant_oil_magnate_I = {
 		set_country_flag = inl_oil_magnate_I
 		set_variable = { inl_base_fuel_gain_factor = 0.1 }
 		set_variable = { inl_max_fuel_factor = 0.1 }
+		set_variable = { inl_fuel_gain_factor = 0.1 }
+		set_variable = { inl_fuel_gain_factor_from_states = 0.1 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -537,6 +545,8 @@ inl_grant_oil_magnate_II = {
 		set_country_flag = inl_oil_magnate_II
 		set_variable = { inl_base_fuel_gain_factor = 0.2 }
 		set_variable = { inl_max_fuel_factor = 0.2 }
+		set_variable = { inl_fuel_gain_factor = 0.2 }
+		set_variable = { inl_fuel_gain_factor_from_states = 0.2 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -554,6 +564,8 @@ inl_grant_oil_magnate_III = {
 		set_country_flag = inl_oil_magnate_III
 		set_variable = { inl_base_fuel_gain_factor = 0.3 }
 		set_variable = { inl_max_fuel_factor = 0.3 }
+		set_variable = { inl_fuel_gain_factor = 0.3 }
+		set_variable = { inl_fuel_gain_factor_from_states = 0.3 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -571,6 +583,8 @@ inl_grant_oil_magnate_IV = {
 		set_country_flag = inl_oil_magnate_IV
 		set_variable = { inl_base_fuel_gain_factor = 0.4 }
 		set_variable = { inl_max_fuel_factor = 0.4 }
+		set_variable = { inl_fuel_gain_factor = 0.4 }
+		set_variable = { inl_fuel_gain_factor_from_states = 0.4 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -588,6 +602,8 @@ inl_grant_oil_magnate_V = {
 		set_country_flag = inl_oil_magnate_V
 		set_variable = { inl_base_fuel_gain_factor = 0.5 }
 		set_variable = { inl_max_fuel_factor = 0.5 }
+		set_variable = { inl_fuel_gain_factor = 0.5 }
+		set_variable = { inl_fuel_gain_factor_from_states = 0.5 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -3215,6 +3231,7 @@ inl_grant_amphibious_I = {
 		set_variable = { inl_naval_invasion_plan_cap = 1 }
 		set_variable = { inl_naval_invasion_division_cap = 2 }
 		set_variable = { inl_naval_invasion_penalty = -0.12 }
+		set_variable = { inl_naval_invasion_planning_bonus_speed = 0.1 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -3237,6 +3254,7 @@ inl_grant_amphibious_II = {
 		set_variable = { inl_naval_invasion_plan_cap = 2 }
 		set_variable = { inl_naval_invasion_division_cap = 4 }
 		set_variable = { inl_naval_invasion_penalty = -0.24 }
+		set_variable = { inl_naval_invasion_planning_bonus_speed = 0.2 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -3259,6 +3277,7 @@ inl_grant_amphibious_III = {
 		set_variable = { inl_naval_invasion_plan_cap = 3 }
 		set_variable = { inl_naval_invasion_division_cap = 6 }
 		set_variable = { inl_naval_invasion_penalty = -0.36 }
+		set_variable = { inl_naval_invasion_planning_bonus_speed = 0.3 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -3281,6 +3300,7 @@ inl_grant_amphibious_IV = {
 		set_variable = { inl_naval_invasion_plan_cap = 4 }
 		set_variable = { inl_naval_invasion_division_cap = 8 }
 		set_variable = { inl_naval_invasion_penalty = -0.48 }
+		set_variable = { inl_naval_invasion_planning_bonus_speed = 0.4 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -3303,6 +3323,7 @@ inl_grant_amphibious_V = {
 		set_variable = { inl_naval_invasion_plan_cap = 5 }
 		set_variable = { inl_naval_invasion_division_cap = 10 }
 		set_variable = { inl_naval_invasion_penalty = -0.6 }
+		set_variable = { inl_naval_invasion_planning_bonus_speed = 0.5 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -4555,6 +4576,9 @@ inl_grant_visionary_I = {
 		set_country_flag = inl_visionary_I
 		set_variable = { inl_special_project_speed_factor = 0.05 }
 		set_variable = { inl_special_project_facility_supply_consumption_factor = -0.1 }
+		set_variable = { inl_scientist_research_bonus_factor = 0.05 }
+		set_variable = { inl_scientist_breakthrough_bonus_factor = 0.05 }
+		set_variable = { inl_scientist_xp_gain_factor = 0.05 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -4572,6 +4596,9 @@ inl_grant_visionary_II = {
 		set_country_flag = inl_visionary_II
 		set_variable = { inl_special_project_speed_factor = 0.1 }
 		set_variable = { inl_special_project_facility_supply_consumption_factor = -0.2 }
+		set_variable = { inl_scientist_research_bonus_factor = 0.1 }
+		set_variable = { inl_scientist_breakthrough_bonus_factor = 0.1 }
+		set_variable = { inl_scientist_xp_gain_factor = 0.1 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -4589,6 +4616,9 @@ inl_grant_visionary_III = {
 		set_country_flag = inl_visionary_III
 		set_variable = { inl_special_project_speed_factor = 0.15 }
 		set_variable = { inl_special_project_facility_supply_consumption_factor = -0.3 }
+		set_variable = { inl_scientist_research_bonus_factor = 0.15 }
+		set_variable = { inl_scientist_breakthrough_bonus_factor = 0.15 }
+		set_variable = { inl_scientist_xp_gain_factor = 0.15 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -4606,6 +4636,9 @@ inl_grant_visionary_IV = {
 		set_country_flag = inl_visionary_IV
 		set_variable = { inl_special_project_speed_factor = 0.2 }
 		set_variable = { inl_special_project_facility_supply_consumption_factor = -0.4 }
+		set_variable = { inl_scientist_research_bonus_factor = 0.2 }
+		set_variable = { inl_scientist_breakthrough_bonus_factor = 0.2 }
+		set_variable = { inl_scientist_xp_gain_factor = 0.2 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -4623,6 +4656,9 @@ inl_grant_visionary_V = {
 		set_country_flag = inl_visionary_V
 		set_variable = { inl_special_project_speed_factor = 0.25 }
 		set_variable = { inl_special_project_facility_supply_consumption_factor = -0.5 }
+		set_variable = { inl_scientist_research_bonus_factor = 0.25 }
+		set_variable = { inl_scientist_breakthrough_bonus_factor = 0.25 }
+		set_variable = { inl_scientist_xp_gain_factor = 0.25 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -4783,6 +4819,8 @@ inl_reset_oil_magnate = {
 		clr_country_flag = inl_oil_magnate_V
 		set_variable = { inl_base_fuel_gain_factor = 0 }
 		set_variable = { inl_max_fuel_factor = 0 }
+		set_variable = { inl_fuel_gain_factor = 0 }
+		set_variable = { inl_fuel_gain_factor_from_states = 0 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -5264,6 +5302,7 @@ inl_reset_amphibious = {
 		set_variable = { inl_naval_invasion_plan_cap = 0 }
 		set_variable = { inl_naval_invasion_division_cap = 0 }
 		set_variable = { inl_naval_invasion_penalty = 0 }
+		set_variable = { inl_naval_invasion_planning_bonus_speed = 0 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -5500,6 +5539,9 @@ inl_reset_visionary = {
 		clr_country_flag = inl_visionary_V
 		set_variable = { inl_special_project_speed_factor = 0 }
 		set_variable = { inl_special_project_facility_supply_consumption_factor = 0 }
+		set_variable = { inl_scientist_research_bonus_factor = 0 }
+		set_variable = { inl_scientist_breakthrough_bonus_factor = 0 }
+		set_variable = { inl_scientist_xp_gain_factor = 0 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}

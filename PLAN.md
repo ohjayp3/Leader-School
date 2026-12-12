@@ -41,6 +41,8 @@
   supply hub buildings still exist. Big overhauls (Kaiserreich, Millennium Dawn, etc.)
   are not installed, so they are untested.
 
+- v3.0: fuel, scientist and invasion planning bonuses; milestone release, untested in game.
+  The user does not want schools merged.
 - v2.13: renamed all schools to "School of X", regrouped into 8 sections, alphabetical order
   via `priority` (redo the ranks when adding a school), Amphibious Landing invasion caps.
 - v2.12: added Air Combat, Naval Gunnery and Submarine Warfare schools (files

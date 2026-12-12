@@ -1,54 +1,34 @@
-**Institute of National Leadership** v2.13 for Hearts of Iron IV 1.20.
+**Institute of National Leadership** v3.0 for Hearts of Iron IV 1.20.
 
-## What's new in v2.13
+## What's new in v3.0
 
-- **New sections.** Schools are now split into Air, Army Combat, Army Command, Government,
-  Industry, Intelligence, Naval and Research.
-- **New names.** Every school is now "School of ...", named after what it boosts.
-- **Alphabetical order** (by the English names) for sections, schools and Unlearn schools.
-- **Amphibious Landing** now also raises naval invasion plans (+1 per level) and divisions
-  per invasion (+2 per level). If you learned it before this version, unlearn it and study
-  it again to get these.
-- Older entries below use the old school names.
-- This is untested in game.
+**Untested in game.** Please report anything that looks wrong. Everything below is new since v2.9.
 
-## From v2.12
+**Nine new schools** (60 in total), 5 levels each:
 
-Three new schools, each with 5 levels:
+- Industry: Factory Management, Energy
+- Research: Military Doctrine, Nuclear Research
+- Government: Diplomacy
+- Army Command: Staff Planning
+- Air: Air Combat
+- Naval: Naval Gunnery, Submarine Warfare
 
-- **Air Combat** (Air): at level V, +25% air attack and +25% close air support efficiency.
-- **Naval Gunnery** (Naval): at level V, +25% naval damage and +25% capital ship attack.
-- **Submarine Warfare** (Naval): at level V, +50% convoy raiding efficiency and +25%
-  submarine attack.
-- Cost and time per level are the same as School Of Economy. They are not part of
-  My usual schools.
-- This is untested in game.
+**Reorganised**
 
-## From v2.11
+- Eight sections: Air, Army Combat, Army Command, Government, Industry, Intelligence, Naval
+  and Research.
+- Every school is now "School of ...", named after what it boosts.
+- Sections, schools and Unlearn schools are in alphabetical order (by the English names).
 
-Three new schools, each with 5 levels:
+**Updated for newer game mechanics** (values at level V)
 
-- **Staff Planning** (Warfare): at level V, +25% maximum planning, +50% planning speed and
-  +15% division organisation.
-- **Diplomacy** (Country): at level V, -50% guarantee cost, -50% cost to improve relations,
-  +50% trade opinion and +50% faction influence.
-- **Nuclear Research** (Country): at level V, +50% nuclear and thermonuclear bomb production.
-- Cost and time per level are the same as School Of Economy. They are not part of
-  My usual schools.
-- This is untested in game.
+- Amphibious Landing: +5 naval invasion plans, +10 divisions per invasion, +50% invasion
+  planning speed.
+- Fuel Production: +50% fuel per oil, +50% fuel from refineries.
+- Special Projects: +25% scientist research bonus, breakthrough bonus and experience gain.
+- If you learned one of these three before v3.0, unlearn it and study it again.
 
-## From v2.10
-
-Three new schools, each with 5 levels:
-
-- **Factory Management** (Country): at level V, +25% production efficiency cap, +50%
-  efficiency growth and +25% starting efficiency.
-- **Military Doctrine** (Warfare): at level V, +50% doctrine mastery gain and -50% doctrine
-  cost for land, naval and air.
-- **Energy** (Country): at level V, -50% factory energy use and +50% energy gain.
-- Cost and time per level are the same as School Of Economy. They are not part of
-  My usual schools.
-- This is untested in game.
+Older entries below use the old school names.
 
 ## From v2.9
 

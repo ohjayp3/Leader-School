@@ -1,4 +1,4 @@
-version="2.13"
+version="3.0"
 picture="thumbnail.png"
 tags={
 	"Utilities"
