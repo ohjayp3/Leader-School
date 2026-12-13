@@ -79,7 +79,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_compactness = {
-		priority = 18
+		priority = 17
 		icon = GFX_decision_generic_civil_support
 		allowed = {
 		}
@@ -99,7 +99,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_compactness_free = {
-		priority = 18
+		priority = 17
 		icon = GFX_decision_generic_civil_support
 		allowed = {
 		}
@@ -196,7 +196,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_scientist = {
-		priority = 27
+		priority = 26
 		icon = GFX_decision_generic_research
 		allowed = {
 		}
@@ -216,7 +216,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_scientist_free = {
-		priority = 27
+		priority = 26
 		icon = GFX_decision_generic_research
 		allowed = {
 		}
@@ -274,7 +274,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_persuasiveness = {
-		priority = 34
+		priority = 33
 		icon = GFX_decision_generic_political_address
 		allowed = {
 		}
@@ -294,7 +294,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_persuasiveness_free = {
-		priority = 34
+		priority = 33
 		icon = GFX_decision_generic_political_address
 		allowed = {
 		}
@@ -313,7 +313,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_reliability = {
-		priority = 32
+		priority = 31
 		icon = GFX_decision_generic_police_action
 		allowed = {
 		}
@@ -333,7 +333,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_reliability_free = {
-		priority = 32
+		priority = 31
 		icon = GFX_decision_generic_police_action
 		allowed = {
 		}
@@ -391,7 +391,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_warmonger = {
-		priority = 16
+		priority = 15
 		icon = GFX_decision_generic_break_treaty
 		allowed = {
 		}
@@ -411,7 +411,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_warmonger_free = {
-		priority = 16
+		priority = 15
 		icon = GFX_decision_generic_break_treaty
 		allowed = {
 		}
@@ -430,7 +430,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_helper = {
-		priority = 17
+		priority = 16
 		icon = GFX_decision_generic_independence
 		allowed = {
 		}
@@ -450,7 +450,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_helper_free = {
-		priority = 17
+		priority = 16
 		icon = GFX_decision_generic_independence
 		allowed = {
 		}
@@ -469,7 +469,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_fertility = {
-		priority = 33
+		priority = 32
 		icon = GFX_decision_generic_welfare
 		allowed = {
 		}
@@ -489,7 +489,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_fertility_free = {
-		priority = 33
+		priority = 32
 		icon = GFX_decision_generic_welfare
 		allowed = {
 		}
@@ -664,7 +664,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_puppet_master = {
-		priority = 31
+		priority = 30
 		icon = GFX_decision_generic_colonial_administration
 		allowed = {
 		}
@@ -684,7 +684,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_puppet_master_free = {
-		priority = 31
+		priority = 30
 		icon = GFX_decision_generic_colonial_administration
 		allowed = {
 		}
@@ -703,7 +703,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_specialization_focus = {
-		priority = 24
+		priority = 23
 		icon = GFX_decision_generic_belgian_colonial_helmet
 		allowed = {
 		}
@@ -723,7 +723,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_specialization_focus_free = {
-		priority = 24
+		priority = 23
 		icon = GFX_decision_generic_belgian_colonial_helmet
 		allowed = {
 		}
@@ -1015,7 +1015,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_anti_separatism = {
-		priority = 37
+		priority = 36
 		icon = GFX_decision_oppression
 		allowed = {
 		}
@@ -1035,7 +1035,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_anti_separatism_free = {
-		priority = 37
+		priority = 36
 		icon = GFX_decision_oppression
 		allowed = {
 		}
@@ -1054,7 +1054,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_supplier = {
-		priority = 19
+		priority = 18
 		icon = GFX_decision_generic_trucks
 		allowed = {
 		}
@@ -1074,7 +1074,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_supplier_free = {
-		priority = 19
+		priority = 18
 		icon = GFX_decision_generic_trucks
 		allowed = {
 		}
@@ -1132,7 +1132,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_iron_curtain = {
-		priority = 26
+		priority = 25
 		icon = GFX_decision_generic_protection
 		allowed = {
 		}
@@ -1152,7 +1152,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_iron_curtain_free = {
-		priority = 26
+		priority = 25
 		icon = GFX_decision_generic_protection
 		allowed = {
 		}
@@ -1288,7 +1288,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_operations_quality = {
-		priority = 35
+		priority = 34
 		icon = GFX_decision_generic_assassination
 		allowed = {
 		}
@@ -1308,7 +1308,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_operations_quality_free = {
-		priority = 35
+		priority = 34
 		icon = GFX_decision_generic_assassination
 		allowed = {
 		}
@@ -1327,7 +1327,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_quality_mining = {
-		priority = 28
+		priority = 27
 		icon = GFX_decision_coal
 		allowed = {
 		}
@@ -1347,7 +1347,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_quality_mining_free = {
-		priority = 28
+		priority = 27
 		icon = GFX_decision_coal
 		allowed = {
 		}
@@ -1522,7 +1522,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_bomber_precision = {
-		priority = 21
+		priority = 20
 		icon = GFX_decision_generic_scorched_earth
 		allowed = {
 		}
@@ -1542,7 +1542,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_bomber_precision_free = {
-		priority = 21
+		priority = 20
 		icon = GFX_decision_generic_scorched_earth
 		allowed = {
 		}
@@ -1795,7 +1795,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_promptitude = {
-		priority = 25
+		priority = 24
 		icon = GFX_decision_generic_merge_plant_ship
 		allowed = {
 		}
@@ -1815,7 +1815,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_promptitude_free = {
-		priority = 25
+		priority = 24
 		icon = GFX_decision_generic_merge_plant_ship
 		allowed = {
 		}
@@ -1834,7 +1834,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_scrapping = {
-		priority = 29
+		priority = 28
 		icon = GFX_decision_aluminium
 		allowed = {
 		}
@@ -1854,7 +1854,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_scrapping_free = {
-		priority = 29
+		priority = 28
 		icon = GFX_decision_aluminium
 		allowed = {
 		}
@@ -1912,7 +1912,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_visionary = {
-		priority = 23
+		priority = 22
 		icon = GFX_decision_generic_merge_plant_aircraft
 		allowed = {
 		}
@@ -1932,7 +1932,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_visionary_free = {
-		priority = 23
+		priority = 22
 		icon = GFX_decision_generic_merge_plant_aircraft
 		allowed = {
 		}
@@ -1951,7 +1951,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_railwayman = {
-		priority = 30
+		priority = 29
 		icon = GFX_decision_generic_train
 		allowed = {
 		}
@@ -1971,7 +1971,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_railwayman_free = {
-		priority = 30
+		priority = 29
 		icon = GFX_decision_generic_train
 		allowed = {
 		}
@@ -2107,7 +2107,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_staff_planning = {
-		priority = 22
+		priority = 21
 		icon = GFX_decision_generic_operation
 		allowed = {
 		}
@@ -2127,7 +2127,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_staff_planning_free = {
-		priority = 22
+		priority = 21
 		icon = GFX_decision_generic_operation
 		allowed = {
 		}
@@ -2185,7 +2185,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_nuclear = {
-		priority = 38
+		priority = 37
 		icon = GFX_decision_chromium
 		allowed = {
 		}
@@ -2205,7 +2205,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_nuclear_free = {
-		priority = 38
+		priority = 37
 		icon = GFX_decision_chromium
 		allowed = {
 		}
@@ -2302,7 +2302,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_submarine_warfare = {
-		priority = 20
+		priority = 19
 		icon = GFX_decision_generic_human_torpedo
 		allowed = {
 		}
@@ -2322,7 +2322,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_submarine_warfare_free = {
-		priority = 20
+		priority = 19
 		icon = GFX_decision_generic_human_torpedo
 		allowed = {
 		}

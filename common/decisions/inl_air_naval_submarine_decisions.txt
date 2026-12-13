@@ -531,7 +531,7 @@ inl_institute_category = {
 		}
 	}
 	inl_submarine_warfare_school_easy = {
-		priority = 20
+		priority = 19
 		icon = GFX_decision_generic_human_torpedo
 		allowed = {
 		}
@@ -585,7 +585,7 @@ inl_institute_category = {
 		}
 	}
 	inl_submarine_warfare_school = {
-		priority = 20
+		priority = 19
 		icon = GFX_decision_generic_human_torpedo
 		allowed = {
 		}
@@ -639,7 +639,7 @@ inl_institute_category = {
 		}
 	}
 	inl_submarine_warfare_school_realistic = {
-		priority = 20
+		priority = 19
 		icon = GFX_decision_generic_human_torpedo
 		allowed = {
 		}
@@ -693,7 +693,7 @@ inl_institute_category = {
 		}
 	}
 	inl_submarine_warfare_school_cheats = {
-		priority = 20
+		priority = 19
 		icon = GFX_decision_generic_human_torpedo
 		allowed = {
 		}
@@ -744,7 +744,7 @@ inl_institute_category = {
 		}
 	}
 	inl_submarine_warfare_school_cheats_max = {
-		priority = 20
+		priority = 19
 		icon = GFX_decision_generic_human_torpedo
 		allowed = {
 		}

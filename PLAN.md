@@ -21,6 +21,8 @@ Only work that is still to do. Finished work is in `RELEASE_NOTES.md`, `docs/han
   Equipment Design and Secrecy show their new lines.
 - v3.8 setup: the game rule appears and shows Cheats (default since v3.9); schools are free; no
   pop-ups; the tab is there before unpausing; the messages button switches both ways.
+- v4.0: Naval Scouting appears in the Naval section; the three tension lines on Diplomacy and
+  the training time line on Army Training read properly.
 - Afterwards, check `error.log`.
 
 ## Open bugs

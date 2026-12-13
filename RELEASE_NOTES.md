@@ -1,6 +1,21 @@
-**Institute of National Leadership** v3.9 for Hearts of Iron IV 1.20.
+**Institute of National Leadership** v4.0 for Hearts of Iron IV 1.20.
 
-## What's new in v3.9
+## What's new in v4.0
+
+**Untested in game.**
+
+One new school (66 in total) and two improved ones. At level V:
+
+| School | Section | Added |
+|---|---|---|
+| **Naval Scouting** (new) | Naval | +25% naval detection, spotting speed and naval range, +20% screening efficiency |
+| Army Training | Army Command | -25% division training time |
+| Diplomacy | Government | -50% world tension limit to join a faction, guarantee or send lend-lease |
+
+In a saved game, press **Refresh school bonuses** to get the new Army Training and Diplomacy
+bonuses.
+
+## From v3.9
 
 **Untested in game.**
 

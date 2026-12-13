@@ -7,6 +7,14 @@ inl_init_institute = {
 		set_country_flag = inl_institute_initialised
 		set_country_flag = inl_five_levels_ready
 		set_variable = { inl_production_speed_buildings_factor = 0 }
+		set_variable = { inl_naval_detection = 0 }
+		set_variable = { inl_spotting_chance = 0 }
+		set_variable = { inl_screening_efficiency = 0 }
+		set_variable = { inl_navy_max_range_factor = 0 }
+		set_variable = { inl_join_faction_tension = 0 }
+		set_variable = { inl_guarantee_tension = 0 }
+		set_variable = { inl_lend_lease_tension = 0 }
+		set_variable = { inl_training_time_army_factor = 0 }
 		set_variable = { inl_civilian_intel_factor = 0 }
 		set_variable = { inl_army_intel_factor = 0 }
 		set_variable = { inl_navy_intel_factor = 0 }
@@ -2364,6 +2372,7 @@ inl_grant_army_trainer_I = {
 		set_variable = { inl_experience_gain_army = 0.35 }
 		set_variable = { inl_experience_gain_air = 0.15 }
 		set_variable = { inl_experience_gain_navy = 0.1 }
+		set_variable = { inl_training_time_army_factor = -0.05 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -2384,6 +2393,7 @@ inl_grant_army_trainer_II = {
 		set_variable = { inl_experience_gain_army = 0.7 }
 		set_variable = { inl_experience_gain_air = 0.3 }
 		set_variable = { inl_experience_gain_navy = 0.2 }
+		set_variable = { inl_training_time_army_factor = -0.1 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -2404,6 +2414,7 @@ inl_grant_army_trainer_III = {
 		set_variable = { inl_experience_gain_army = 1.05 }
 		set_variable = { inl_experience_gain_air = 0.45 }
 		set_variable = { inl_experience_gain_navy = 0.3 }
+		set_variable = { inl_training_time_army_factor = -0.15 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -2424,6 +2435,7 @@ inl_grant_army_trainer_IV = {
 		set_variable = { inl_experience_gain_army = 1.4 }
 		set_variable = { inl_experience_gain_air = 0.6 }
 		set_variable = { inl_experience_gain_navy = 0.4 }
+		set_variable = { inl_training_time_army_factor = -0.2 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -2444,6 +2456,7 @@ inl_grant_army_trainer_V = {
 		set_variable = { inl_experience_gain_army = 1.75 }
 		set_variable = { inl_experience_gain_air = 0.75 }
 		set_variable = { inl_experience_gain_navy = 0.5 }
+		set_variable = { inl_training_time_army_factor = -0.25 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -5183,6 +5196,7 @@ inl_reset_army_trainer = {
 		set_variable = { inl_experience_gain_army = 0 }
 		set_variable = { inl_experience_gain_air = 0 }
 		set_variable = { inl_experience_gain_navy = 0 }
+		set_variable = { inl_training_time_army_factor = 0 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}

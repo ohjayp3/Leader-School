@@ -1,7 +1,7 @@
 # Staff Planning, Diplomacy and Nuclear Research schools
 inl_institute_category = {
 	inl_staff_planning_school_easy = {
-		priority = 22
+		priority = 21
 		icon = GFX_decision_generic_operation
 		allowed = {
 		}
@@ -55,7 +55,7 @@ inl_institute_category = {
 		}
 	}
 	inl_staff_planning_school = {
-		priority = 22
+		priority = 21
 		icon = GFX_decision_generic_operation
 		allowed = {
 		}
@@ -109,7 +109,7 @@ inl_institute_category = {
 		}
 	}
 	inl_staff_planning_school_realistic = {
-		priority = 22
+		priority = 21
 		icon = GFX_decision_generic_operation
 		allowed = {
 		}
@@ -163,7 +163,7 @@ inl_institute_category = {
 		}
 	}
 	inl_staff_planning_school_cheats = {
-		priority = 22
+		priority = 21
 		icon = GFX_decision_generic_operation
 		allowed = {
 		}
@@ -214,7 +214,7 @@ inl_institute_category = {
 		}
 	}
 	inl_staff_planning_school_cheats_max = {
-		priority = 22
+		priority = 21
 		icon = GFX_decision_generic_operation
 		allowed = {
 		}
@@ -531,7 +531,7 @@ inl_institute_category = {
 		}
 	}
 	inl_nuclear_school_easy = {
-		priority = 38
+		priority = 37
 		icon = GFX_decision_chromium
 		allowed = {
 		}
@@ -585,7 +585,7 @@ inl_institute_category = {
 		}
 	}
 	inl_nuclear_school = {
-		priority = 38
+		priority = 37
 		icon = GFX_decision_chromium
 		allowed = {
 		}
@@ -639,7 +639,7 @@ inl_institute_category = {
 		}
 	}
 	inl_nuclear_school_realistic = {
-		priority = 38
+		priority = 37
 		icon = GFX_decision_chromium
 		allowed = {
 		}
@@ -693,7 +693,7 @@ inl_institute_category = {
 		}
 	}
 	inl_nuclear_school_cheats = {
-		priority = 38
+		priority = 37
 		icon = GFX_decision_chromium
 		allowed = {
 		}
@@ -744,7 +744,7 @@ inl_institute_category = {
 		}
 	}
 	inl_nuclear_school_cheats_max = {
-		priority = 38
+		priority = 37
 		icon = GFX_decision_chromium
 		allowed = {
 		}

@@ -58,7 +58,7 @@ inl_institute_category = {
 		}
 	}
 	inl_grand_projects_school = {
-		priority = 23
+		priority = 22
 		icon = GFX_decision_generic_merge_plant_aircraft
 		allowed = {
 		}
@@ -113,7 +113,7 @@ inl_institute_category = {
 		}
 	}
 	inl_railways_school = {
-		priority = 30
+		priority = 29
 		icon = GFX_decision_generic_train
 		allowed = {
 		}
@@ -224,7 +224,7 @@ inl_institute_category = {
 		}
 	}
 	inl_grand_projects_school_easy = {
-		priority = 23
+		priority = 22
 		icon = GFX_decision_generic_merge_plant_aircraft
 		allowed = {
 		}
@@ -279,7 +279,7 @@ inl_institute_category = {
 		}
 	}
 	inl_railways_school_easy = {
-		priority = 30
+		priority = 29
 		icon = GFX_decision_generic_train
 		allowed = {
 		}
@@ -390,7 +390,7 @@ inl_institute_category = {
 		}
 	}
 	inl_grand_projects_school_realistic = {
-		priority = 23
+		priority = 22
 		icon = GFX_decision_generic_merge_plant_aircraft
 		allowed = {
 		}
@@ -445,7 +445,7 @@ inl_institute_category = {
 		}
 	}
 	inl_railways_school_realistic = {
-		priority = 30
+		priority = 29
 		icon = GFX_decision_generic_train
 		allowed = {
 		}
@@ -553,7 +553,7 @@ inl_institute_category = {
 		}
 	}
 	inl_grand_projects_school_cheats = {
-		priority = 23
+		priority = 22
 		icon = GFX_decision_generic_merge_plant_aircraft
 		allowed = {
 		}
@@ -605,7 +605,7 @@ inl_institute_category = {
 		}
 	}
 	inl_railways_school_cheats = {
-		priority = 30
+		priority = 29
 		icon = GFX_decision_generic_train
 		allowed = {
 		}
@@ -709,7 +709,7 @@ inl_institute_category = {
 		}
 	}
 	inl_grand_projects_school_cheats_max = {
-		priority = 23
+		priority = 22
 		icon = GFX_decision_generic_merge_plant_aircraft
 		allowed = {
 		}
@@ -761,7 +761,7 @@ inl_institute_category = {
 		}
 	}
 	inl_railways_school_cheats_max = {
-		priority = 30
+		priority = 29
 		icon = GFX_decision_generic_train
 		allowed = {
 		}

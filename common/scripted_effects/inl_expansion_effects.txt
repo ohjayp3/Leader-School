@@ -545,6 +545,7 @@ inl_unlearn_all_schools = {
 		inl_reset_logistics_discipline = yes
 		inl_reset_mine_usage = yes
 		inl_reset_naval_gunnery = yes
+		inl_reset_naval_scouting = yes
 		inl_reset_navy_engineers = yes
 		inl_reset_nuclear = yes
 		inl_reset_officer_training = yes
@@ -576,6 +577,14 @@ inl_refresh_schools = {
 	custom_effect_tooltip = inl_refresh_tt
 	hidden_effect = {
 		inl_init_institute = yes
+		set_variable = { inl_naval_detection = 0 }
+		set_variable = { inl_spotting_chance = 0 }
+		set_variable = { inl_screening_efficiency = 0 }
+		set_variable = { inl_navy_max_range_factor = 0 }
+		set_variable = { inl_join_faction_tension = 0 }
+		set_variable = { inl_guarantee_tension = 0 }
+		set_variable = { inl_lend_lease_tension = 0 }
+		set_variable = { inl_training_time_army_factor = 0 }
 		set_variable = { inl_civilian_intel_factor = 0 }
 		set_variable = { inl_army_intel_factor = 0 }
 		set_variable = { inl_navy_intel_factor = 0 }
@@ -1089,6 +1098,120 @@ inl_refresh_schools = {
 		else_if = { limit = { has_country_flag = inl_warmonger_III } inl_grant_warmonger_III = yes }
 		else_if = { limit = { has_country_flag = inl_warmonger_II } inl_grant_warmonger_II = yes }
 		else_if = { limit = { has_country_flag = inl_warmonger_I } inl_grant_warmonger_I = yes }
+		if = { limit = { has_country_flag = inl_naval_scouting_V } inl_grant_naval_scouting_V = yes }
+		else_if = { limit = { has_country_flag = inl_naval_scouting_IV } inl_grant_naval_scouting_IV = yes }
+		else_if = { limit = { has_country_flag = inl_naval_scouting_III } inl_grant_naval_scouting_III = yes }
+		else_if = { limit = { has_country_flag = inl_naval_scouting_II } inl_grant_naval_scouting_II = yes }
+		else_if = { limit = { has_country_flag = inl_naval_scouting_I } inl_grant_naval_scouting_I = yes }
+		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
+	}
+}
+
+# Naval Scouting
+inl_grant_naval_scouting_I = {
+	custom_effect_tooltip = inl_grant_naval_scouting_I_tt
+	hidden_effect = {
+		inl_init_institute = yes
+		clr_country_flag = inl_naval_scouting_I
+		clr_country_flag = inl_naval_scouting_II
+		clr_country_flag = inl_naval_scouting_III
+		clr_country_flag = inl_naval_scouting_IV
+		clr_country_flag = inl_naval_scouting_V
+		set_country_flag = inl_naval_scouting_I
+		set_variable = { inl_naval_detection = 0.05 }
+		set_variable = { inl_spotting_chance = 0.05 }
+		set_variable = { inl_screening_efficiency = 0.04 }
+		set_variable = { inl_navy_max_range_factor = 0.05 }
+		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
+	}
+}
+inl_grant_naval_scouting_II = {
+	custom_effect_tooltip = inl_grant_naval_scouting_II_tt
+	hidden_effect = {
+		inl_init_institute = yes
+		clr_country_flag = inl_naval_scouting_I
+		clr_country_flag = inl_naval_scouting_II
+		clr_country_flag = inl_naval_scouting_III
+		clr_country_flag = inl_naval_scouting_IV
+		clr_country_flag = inl_naval_scouting_V
+		set_country_flag = inl_naval_scouting_II
+		set_variable = { inl_naval_detection = 0.1 }
+		set_variable = { inl_spotting_chance = 0.1 }
+		set_variable = { inl_screening_efficiency = 0.08 }
+		set_variable = { inl_navy_max_range_factor = 0.1 }
+		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
+	}
+}
+inl_grant_naval_scouting_III = {
+	custom_effect_tooltip = inl_grant_naval_scouting_III_tt
+	hidden_effect = {
+		inl_init_institute = yes
+		clr_country_flag = inl_naval_scouting_I
+		clr_country_flag = inl_naval_scouting_II
+		clr_country_flag = inl_naval_scouting_III
+		clr_country_flag = inl_naval_scouting_IV
+		clr_country_flag = inl_naval_scouting_V
+		set_country_flag = inl_naval_scouting_III
+		set_variable = { inl_naval_detection = 0.15 }
+		set_variable = { inl_spotting_chance = 0.15 }
+		set_variable = { inl_screening_efficiency = 0.12 }
+		set_variable = { inl_navy_max_range_factor = 0.15 }
+		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
+	}
+}
+inl_grant_naval_scouting_IV = {
+	custom_effect_tooltip = inl_grant_naval_scouting_IV_tt
+	hidden_effect = {
+		inl_init_institute = yes
+		clr_country_flag = inl_naval_scouting_I
+		clr_country_flag = inl_naval_scouting_II
+		clr_country_flag = inl_naval_scouting_III
+		clr_country_flag = inl_naval_scouting_IV
+		clr_country_flag = inl_naval_scouting_V
+		set_country_flag = inl_naval_scouting_IV
+		set_variable = { inl_naval_detection = 0.2 }
+		set_variable = { inl_spotting_chance = 0.2 }
+		set_variable = { inl_screening_efficiency = 0.16 }
+		set_variable = { inl_navy_max_range_factor = 0.2 }
+		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
+	}
+}
+inl_grant_naval_scouting_V = {
+	custom_effect_tooltip = inl_grant_naval_scouting_V_tt
+	hidden_effect = {
+		inl_init_institute = yes
+		clr_country_flag = inl_naval_scouting_I
+		clr_country_flag = inl_naval_scouting_II
+		clr_country_flag = inl_naval_scouting_III
+		clr_country_flag = inl_naval_scouting_IV
+		clr_country_flag = inl_naval_scouting_V
+		set_country_flag = inl_naval_scouting_V
+		set_variable = { inl_naval_detection = 0.25 }
+		set_variable = { inl_spotting_chance = 0.25 }
+		set_variable = { inl_screening_efficiency = 0.2 }
+		set_variable = { inl_navy_max_range_factor = 0.25 }
+		force_update_dynamic_modifier = yes
+		inl_bundle_recalc = yes
+	}
+}
+inl_reset_naval_scouting = {
+	custom_effect_tooltip = inl_unlearn_tt
+	hidden_effect = {
+		inl_init_institute = yes
+		clr_country_flag = inl_naval_scouting_I
+		clr_country_flag = inl_naval_scouting_II
+		clr_country_flag = inl_naval_scouting_III
+		clr_country_flag = inl_naval_scouting_IV
+		clr_country_flag = inl_naval_scouting_V
+		set_variable = { inl_naval_detection = 0 }
+		set_variable = { inl_spotting_chance = 0 }
+		set_variable = { inl_screening_efficiency = 0 }
+		set_variable = { inl_navy_max_range_factor = 0 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}

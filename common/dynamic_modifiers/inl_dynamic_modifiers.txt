@@ -310,4 +310,14 @@ inl_institute_of_national_leadership = {
 	experience_gain_army_factor = inl_experience_gain_army_factor
 	experience_gain_navy_factor = inl_experience_gain_navy_factor
 	experience_gain_air_factor = inl_experience_gain_air_factor
+
+	# Naval Scouting, division training time and world tension limits
+	naval_detection = inl_naval_detection
+	spotting_chance = inl_spotting_chance
+	screening_efficiency = inl_screening_efficiency
+	navy_max_range_factor = inl_navy_max_range_factor
+	join_faction_tension = inl_join_faction_tension
+	guarantee_tension = inl_guarantee_tension
+	lend_lease_tension = inl_lend_lease_tension
+	training_time_army_factor = inl_training_time_army_factor
 }
