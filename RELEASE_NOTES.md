@@ -1,6 +1,12 @@
-**Institute of National Leadership** v4.0 for Hearts of Iron IV 1.20.
+**Institute of National Leadership** v4.1 for Hearts of Iron IV 1.20.
 
-## What's new in v4.0
+## What's new in v4.1
+
+- **Cheats and Cheats max level:** a school now gives its level the moment you press it. It no
+  longer starts a short timer and waits for the next day, so it no longer shows as active with
+  a wait. Easy, Normal and Realistic are unchanged.
+
+## From v4.0
 
 One new school (66 in total) and two improved ones. At level V:
 

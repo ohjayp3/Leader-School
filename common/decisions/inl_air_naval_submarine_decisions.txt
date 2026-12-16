@@ -177,17 +177,12 @@ inl_institute_category = {
 		}
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {
 		}
 		ai_will_do = {
 			base = 0
 		}
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
 			ROOT = {
 				if = {
@@ -228,7 +223,6 @@ inl_institute_category = {
 		}
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {
 			political_power_gain = 0
 		}
@@ -236,10 +230,6 @@ inl_institute_category = {
 			base = 0
 		}
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
 			ROOT = {
 				if = {
@@ -442,17 +432,12 @@ inl_institute_category = {
 		}
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {
 		}
 		ai_will_do = {
 			base = 0
 		}
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
 			ROOT = {
 				if = {
@@ -493,7 +478,6 @@ inl_institute_category = {
 		}
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {
 			political_power_gain = 0
 		}
@@ -501,10 +485,6 @@ inl_institute_category = {
 			base = 0
 		}
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
 			ROOT = {
 				if = {
@@ -707,17 +687,12 @@ inl_institute_category = {
 		}
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {
 		}
 		ai_will_do = {
 			base = 0
 		}
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
 			ROOT = {
 				if = {
@@ -758,7 +733,6 @@ inl_institute_category = {
 		}
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {
 			political_power_gain = 0
 		}
@@ -766,10 +740,6 @@ inl_institute_category = {
 			base = 0
 		}
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
 			ROOT = {
 				if = {
