@@ -7,12 +7,6 @@ Only work that is still to do. Finished work is in `RELEASE_NOTES.md`, `docs/han
 Everything up to v4.0 has been tested in game, including My usual schools, which applies as soon
 as the decision is pressed. Check `error.log` after each new release.
 
-## Open bugs
-
-- A single school in Cheats mode showed a cost and a wait (reported on v2.8.1). No cost found
-  in the files. Possible cause: Cheats decisions use `days_remove = 0`, so the level lands on
-  the next daily tick and the decision shows as active until then.
-
 ## To check
 
 - Diplomacy level V sets `join_faction_tension`, `guarantee_tension` and `lend_lease_tension` to

@@ -3498,7 +3498,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 	0
-		days_remove = 0
 		modifier = {			
 		}
 		
@@ -3516,11 +3515,6 @@ ROOT = {
 		}
 		
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 ROOT = {
 			if = {
@@ -3558,6 +3552,7 @@ ROOT = {
 			}
 			}
 		}
+		
 	}
 	inl_industrial_school_cheats  = {
 		priority = 49
@@ -3579,7 +3574,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {			
 		}
 
@@ -3587,11 +3581,6 @@ ROOT = {
 			factor = 2
 		}
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 ROOT = {
 			if = {
@@ -3627,6 +3616,7 @@ ROOT = {
 			}
 			}
 		}
+		
 	}
 	inl_engineer_school_cheats  = {
 		priority = 68
@@ -3649,7 +3639,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {	
 		}
 
@@ -3661,11 +3650,6 @@ ROOT = {
 			}
 		}
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 ROOT = {
 			if = {
@@ -3701,6 +3685,7 @@ ROOT = {
 			}
 			}
 		}
+		
 	}
 	inl_train_persuasiveness_cheats  = {
 		priority = 33
@@ -3722,7 +3707,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {		
 		}
 		
@@ -3740,11 +3724,6 @@ ROOT = {
 		}
 		
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 			
 ROOT = {
@@ -3781,6 +3760,7 @@ ROOT = {
 			}
 			}
 		}
+		
 	}
 	inl_economy_school_cheats  = {
 		priority = 67
@@ -3802,7 +3782,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {
 		}
 
@@ -3814,11 +3793,6 @@ ROOT = {
 			}
 		}
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating 
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 ROOT = {
 			if = {
@@ -3853,6 +3827,7 @@ ROOT = {
 			}
 			}
 		}
+		
 	}
 	inl_read_about_reliability_cheats  = {
 		priority = 31
@@ -3874,7 +3849,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {
 		}
 
@@ -3894,11 +3868,6 @@ ROOT = {
 			}
 		}
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 ROOT = {
 				if = {
@@ -3923,6 +3892,7 @@ ROOT = {
 				}
 			}
 		}
+		
 	}
 	
 	inl_scrapper_school_cheats  = {
@@ -3945,7 +3915,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {
 			political_power_gain=0
 		}
@@ -3954,11 +3923,6 @@ ROOT = {
 			factor = 2
 		}
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 ROOT = {
 			if = {
@@ -3994,6 +3958,7 @@ ROOT = {
 			}
 			}
 		}
+		
 	}
 	
 	
@@ -4017,7 +3982,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {
 		}
 
@@ -4037,11 +4001,6 @@ ROOT = {
 			}
 		}
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 ROOT = {
 				if = {
@@ -4066,6 +4025,7 @@ ROOT = {
 				}
 			}
 		}
+		
 	}
 	
 	
@@ -4091,7 +4051,6 @@ ROOT = {
 
 
 		cost =  0
-		days_remove = 0
 		modifier = {
 		}
 		
@@ -4130,11 +4089,6 @@ ROOT = {
 		}
 		
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating 
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 			
 ROOT = {
@@ -4172,6 +4126,7 @@ ROOT = {
 			}
 			}
 		}
+		
 	}	
 	inl_endurance_training_cheats = {
 		priority = 42
@@ -4195,7 +4150,6 @@ ROOT = {
 
 
 		cost =  0
-		days_remove = 0
 		modifier = {
 		}
 		
@@ -4211,11 +4165,6 @@ ROOT = {
 		}
 		
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating 
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 			
 ROOT = {
@@ -4252,6 +4201,7 @@ ROOT = {
 			}
 			}
 		}
+		
 	}
 	inl_fertility_school_cheats  = {
 		priority = 32
@@ -4273,7 +4223,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {
 		}
 		
@@ -4291,11 +4240,6 @@ ROOT = {
 		}
 		
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 			
 ROOT = {
@@ -4332,6 +4276,7 @@ ROOT = {
 				}
 			}
 		}
+		
 	}
 	inl_puppet_master_school_cheats  = {
 		priority = 30
@@ -4353,7 +4298,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {
 		}		
 		
@@ -4368,11 +4312,6 @@ ROOT = {
 		}
 		
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating 
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 			
 ROOT = {
@@ -4409,6 +4348,7 @@ ROOT = {
 				}
 			}
 		}
+		
 	}
 	inl_play_tetris_cheats  = {
 		priority = 17
@@ -4431,7 +4371,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {
 		}
 		
@@ -4451,11 +4390,6 @@ ROOT = {
 		}
 		
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating 
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 			
 ROOT = {
@@ -4492,6 +4426,7 @@ ROOT = {
 			}
 			}
 		}
+		
 	}
 	inl_oil_tycoon_school_cheats  = {
 		priority = 53
@@ -4513,7 +4448,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {
 		}
 		
@@ -4531,11 +4465,6 @@ ROOT = {
 		}
 		
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 			
 ROOT = {
@@ -4572,6 +4501,7 @@ ROOT = {
 				}
 			}
 		}
+		
 	}
 	
 #CHEATS
@@ -4598,7 +4528,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 	0
-		days_remove = 0
 		modifier = {		
 			political_power_gain=0
 		}
@@ -4617,11 +4546,6 @@ ROOT = {
 		}
 		
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 ROOT = {
 			if = {
@@ -4659,6 +4583,7 @@ ROOT = {
 			}
 			}
 		}
+		
 	}
 	inl_industrial_school_cheats_max  = {
 		priority = 49
@@ -4680,7 +4605,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {				
 			political_power_gain=0
 		}
@@ -4689,11 +4613,6 @@ ROOT = {
 			factor = 2
 		}
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 ROOT = {
 			if = {
@@ -4729,6 +4648,7 @@ ROOT = {
 			}
 			}
 		}
+		
 	}
 	inl_engineer_school_cheats_max  = {
 		priority = 68
@@ -4751,7 +4671,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {	
 		political_power_gain=0
 		}
@@ -4764,11 +4683,6 @@ ROOT = {
 			}
 		}
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 ROOT = {
 			if = {
@@ -4804,6 +4718,7 @@ ROOT = {
 			}
 			}
 		}
+		
 	}
 	inl_train_persuasiveness_cheats_max  = {
 		priority = 33
@@ -4825,7 +4740,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {			
 		political_power_gain=0
 		}
@@ -4844,11 +4758,6 @@ ROOT = {
 		}
 		
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 			
 ROOT = {
@@ -4885,6 +4794,7 @@ ROOT = {
 			}
 			}
 		}
+		
 	}
 	inl_economy_school_cheats_max  = {
 		priority = 67
@@ -4906,7 +4816,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {	
 		political_power_gain=0
 		}
@@ -4919,11 +4828,6 @@ ROOT = {
 			}
 		}
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating 
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 ROOT = {
 			if = {
@@ -4958,6 +4862,7 @@ ROOT = {
 			}
 			}
 		}
+		
 	}
 	inl_read_about_reliability_cheats_max  = {
 		priority = 31
@@ -4979,7 +4884,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {	
 		political_power_gain=0
 		}
@@ -5000,11 +4904,6 @@ ROOT = {
 			}
 		}
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 ROOT = {
 				if = {
@@ -5029,6 +4928,7 @@ ROOT = {
 				}
 			}
 		}
+		
 	}
 	
 	inl_scrapper_school_cheats_max  = {
@@ -5051,7 +4951,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {
 			political_power_gain=0
 		}
@@ -5060,11 +4959,6 @@ ROOT = {
 			factor = 2
 		}
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 ROOT = {
 			if = {
@@ -5100,6 +4994,7 @@ ROOT = {
 			}
 			}
 		}
+		
 	}
 	
 	inl_secureness_school_cheats_max  = {
@@ -5122,7 +5017,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {	
 		political_power_gain=0
 		}
@@ -5143,11 +5037,6 @@ ROOT = {
 			}
 		}
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 ROOT = {
 				if = {
@@ -5172,6 +5061,7 @@ ROOT = {
 				}
 			}
 		}
+		
 	}
 	
 	
@@ -5197,7 +5087,6 @@ ROOT = {
 
 
 		cost =  0
-		days_remove = 0
 		modifier = {	
 		political_power_gain=0
 		}
@@ -5237,11 +5126,6 @@ ROOT = {
 		}
 		
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating 
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 			
 ROOT = {
@@ -5279,6 +5163,7 @@ ROOT = {
 			}
 			}
 		}
+		
 	}	
 	inl_endurance_training_cheats_max = {
 		priority = 42
@@ -5302,7 +5187,6 @@ ROOT = {
 
 
 		cost =  0
-		days_remove = 0
 		modifier = {	
 		political_power_gain=0
 		}
@@ -5319,11 +5203,6 @@ ROOT = {
 		}
 		
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating 
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 			
 ROOT = {
@@ -5360,6 +5239,7 @@ ROOT = {
 			}
 			}
 		}
+		
 	}
 	inl_fertility_school_cheats_max  = {
 		priority = 32
@@ -5381,7 +5261,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {	
 		political_power_gain=0
 		}
@@ -5400,11 +5279,6 @@ ROOT = {
 		}
 		
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 			
 ROOT = {
@@ -5441,6 +5315,7 @@ ROOT = {
 				}
 			}
 		}
+		
 	}
 	inl_puppet_master_school_cheats_max  = {
 		priority = 30
@@ -5462,7 +5337,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {	
 		political_power_gain=0
 		}		
@@ -5478,11 +5352,6 @@ ROOT = {
 		}
 		
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating 
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 			
 ROOT = {
@@ -5519,6 +5388,7 @@ ROOT = {
 				}
 			}
 		}
+		
 	}
 	inl_play_tetris_cheats_max  = {
 		priority = 17
@@ -5541,7 +5411,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {	
 		political_power_gain=0
 		}
@@ -5562,11 +5431,6 @@ ROOT = {
 		}
 		
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating 
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 			
 ROOT = {
@@ -5603,6 +5467,7 @@ ROOT = {
 			}
 			}
 		}
+		
 	}
 	inl_oil_tycoon_school_cheats_max  = {
 		priority = 53
@@ -5624,7 +5489,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {	
 		political_power_gain=0
 		}
@@ -5643,11 +5507,6 @@ ROOT = {
 		}
 		
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 			
 ROOT = {
@@ -5684,6 +5543,7 @@ ROOT = {
 				}
 			}
 		}
+		
 	}
 
 
@@ -7174,7 +7034,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {
 		}
 		
@@ -7184,11 +7043,6 @@ ROOT = {
 		}
 		
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating 
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 			
 ROOT = {
@@ -7225,6 +7079,7 @@ ROOT = {
 			}
 			}
 		}
+		
 	}
 	inl_recruiter_school_cheats = {
 		priority = 44
@@ -7246,7 +7101,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {
 		}		
 		
@@ -7263,11 +7117,6 @@ ROOT = {
 		}
 		
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 			
 ROOT = {
@@ -7304,6 +7153,7 @@ ROOT = {
 				}
 			}
 		}
+		
 	}
 	inl_scavenger_school_cheats  = {
 		priority = 72
@@ -7325,7 +7175,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {			
 		}
 		
@@ -7335,11 +7184,6 @@ ROOT = {
 		}
 		
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 			
 ROOT = {
@@ -7376,6 +7220,7 @@ ROOT = {
 				}
 			}
 		}
+		
 	}
 	inl_inventor_school_cheats  = {
 		priority = 60
@@ -7397,7 +7242,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {		
 		}
 		
@@ -7415,11 +7259,6 @@ ROOT = {
 		}
 		
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 ROOT = {
 			if = {
@@ -7457,6 +7296,7 @@ ROOT = {
 			}
 			}
 		}
+		
 	}
 	inl_commander_school_cheats  = {
 		priority = 69
@@ -7478,7 +7318,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {				
 		}
 		
@@ -7496,11 +7335,6 @@ ROOT = {
 		}
 		
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 			
 ROOT = {
@@ -7537,6 +7371,7 @@ ROOT = {
 			}
 			}
 		}
+		
 	}
 	inl_helper_school_cheats = {
 		priority = 16
@@ -7558,7 +7393,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {
 		}
 		
@@ -7568,11 +7402,6 @@ ROOT = {
 		}
 		
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 			
 ROOT = {
@@ -7609,6 +7438,7 @@ ROOT = {
 				}
 			}
 		}
+		
 	}
 #CHEATS
 
@@ -7633,7 +7463,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {
 		political_power_gain=0
 		}
@@ -7644,11 +7473,6 @@ ROOT = {
 		}
 		
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating 
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 			
 ROOT = {
@@ -7685,6 +7509,7 @@ ROOT = {
 			}
 			}
 		}
+		
 	}
 	inl_recruiter_school_cheats_max = {
 		priority = 44
@@ -7706,7 +7531,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {
 		political_power_gain=0
 		}		
@@ -7724,11 +7548,6 @@ ROOT = {
 		}
 		
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 			
 ROOT = {
@@ -7765,6 +7584,7 @@ ROOT = {
 				}
 			}
 		}
+		
 	}
 	inl_scavenger_school_cheats_max  = {
 		priority = 72
@@ -7786,7 +7606,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {	
 		political_power_gain=0		
 		}
@@ -7797,11 +7616,6 @@ ROOT = {
 		}
 		
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 			
 ROOT = {
@@ -7838,6 +7652,7 @@ ROOT = {
 				}
 			}
 		}
+		
 	}
 	inl_inventor_school_cheats_max  = {
 		priority = 60
@@ -7859,7 +7674,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {	
 		political_power_gain=0	
 		}
@@ -7878,11 +7692,6 @@ ROOT = {
 		}
 		
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 ROOT = {
 			if = {
@@ -7920,6 +7729,7 @@ ROOT = {
 			}
 			}
 		}
+		
 	}
 	inl_commander_school_cheats_max  = {
 		priority = 69
@@ -7941,7 +7751,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {	
 		political_power_gain=0			
 		}
@@ -7960,11 +7769,6 @@ ROOT = {
 		}
 		
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 			
 ROOT = {
@@ -8001,6 +7805,7 @@ ROOT = {
 			}
 			}
 		}
+		
 	}
 	inl_helper_school_cheats_max = {
 		priority = 16
@@ -8022,7 +7827,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {
 		political_power_gain=0
 		}
@@ -8033,11 +7837,6 @@ ROOT = {
 		}
 		
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 			
 ROOT = {
@@ -8074,6 +7873,7 @@ ROOT = {
 				}
 			}
 		}
+		
 	}
 #CHEATS_MAX
 
@@ -10718,7 +10518,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {
 		}		
 		
@@ -10727,11 +10526,6 @@ ROOT = {
 		}
 		
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 			
 ROOT = {
@@ -10768,6 +10562,7 @@ ROOT = {
 				}
 			}
 		}
+		
 	}
 	inl_defensiveness_school_cheats  = {
 		priority = 63
@@ -10789,7 +10584,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {			
 		}
 		
@@ -10799,11 +10593,6 @@ ROOT = {
 		}
 		
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 			
 ROOT = {
@@ -10840,6 +10629,7 @@ ROOT = {
 				}
 			}
 		}
+		
 	}
 	inl_army_psychology_school_cheats  = {
 		priority = 43
@@ -10861,7 +10651,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {
 		}
 		
@@ -10871,11 +10660,6 @@ ROOT = {
 		}
 		
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 			
 ROOT = {
@@ -10912,6 +10696,7 @@ ROOT = {
 				}
 			}
 		}
+		
 	}
 	inl_adaptability_school_cheats  = {
 		priority = 80
@@ -10933,7 +10718,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {
 		}		
 		
@@ -10942,11 +10726,6 @@ ROOT = {
 		}
 		
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 			
 ROOT = {
@@ -10983,6 +10762,7 @@ ROOT = {
 				}
 			}
 		}
+		
 	}
 	inl_anti_separatism_school_cheats  = {
 		priority = 36
@@ -11004,7 +10784,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {
 		}		
 		
@@ -11013,11 +10792,6 @@ ROOT = {
 		}
 		
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 			
 ROOT = {
@@ -11054,6 +10828,7 @@ ROOT = {
 				}
 			}
 		}
+		
 	}
 	inl_army_trainer_school_cheats  = {
 		priority = 74
@@ -11075,7 +10850,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {
 		}
 		
@@ -11085,11 +10859,6 @@ ROOT = {
 		}
 		
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 			
 ROOT = {
@@ -11126,6 +10895,7 @@ ROOT = {
 				}
 			}
 		}
+		
 	}
 	inl_homeland_knowledge_school_cheats  = {
 		priority = 51
@@ -11147,7 +10917,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {
 		}
 		
@@ -11175,11 +10944,6 @@ ROOT = {
 		}
 		
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 			
 ROOT = {
@@ -11216,6 +10980,7 @@ ROOT = {
 				}
 			}
 		}
+		
 	}
 	inl_specialization_focus_school_cheats  = {
 		priority = 23
@@ -11237,7 +11002,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {
 		}		
 		
@@ -11254,11 +11018,6 @@ ROOT = {
 		}
 		
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 			
 ROOT = {
@@ -11295,6 +11054,7 @@ ROOT = {
 				}
 			}
 		}
+		
 	}	
 	inl_land_air_education_school_cheats  = {
 		priority = 52
@@ -11316,7 +11076,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {			
 		}
 		
@@ -11332,11 +11091,6 @@ ROOT = {
 		}
 		
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 			
 ROOT = {
@@ -11373,6 +11127,7 @@ ROOT = {
 				}
 			}
 		}
+		
 	}
 	
 	inl_supplier_school_cheats  = {
@@ -11395,7 +11150,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {
 		}		
 		
@@ -11404,11 +11158,6 @@ ROOT = {
 		}
 		
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 			
 ROOT = {
@@ -11445,6 +11194,7 @@ ROOT = {
 				}
 			}
 		}
+		
 	}
 	
 	
@@ -11468,7 +11218,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {
 		}		
 		
@@ -11483,11 +11232,6 @@ ROOT = {
 		}
 		
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 			
 ROOT = {
@@ -11524,6 +11268,7 @@ ROOT = {
 				}
 			}
 		}
+		
 	}	
 
 #CHEATS
@@ -11549,7 +11294,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {
 		political_power_gain=0
 		}		
@@ -11559,11 +11303,6 @@ ROOT = {
 		}
 		
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 			
 ROOT = {
@@ -11600,6 +11339,7 @@ ROOT = {
 				}
 			}
 		}
+		
 	}
 	inl_defensiveness_school_cheats_max  = {
 		priority = 63
@@ -11621,7 +11361,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {	
 		political_power_gain=0		
 		}
@@ -11632,11 +11371,6 @@ ROOT = {
 		}
 		
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 			
 ROOT = {
@@ -11673,6 +11407,7 @@ ROOT = {
 				}
 			}
 		}
+		
 	}
 	inl_army_psychology_school_cheats_max  = {
 		priority = 43
@@ -11694,7 +11429,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {
 		political_power_gain=0
 		}
@@ -11705,11 +11439,6 @@ ROOT = {
 		}
 		
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 			
 ROOT = {
@@ -11746,6 +11475,7 @@ ROOT = {
 				}
 			}
 		}
+		
 	}
 	inl_adaptability_school_cheats_max  = {
 		priority = 80
@@ -11767,7 +11497,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {
 		political_power_gain=0
 		}		
@@ -11777,11 +11506,6 @@ ROOT = {
 		}
 		
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 			
 ROOT = {
@@ -11818,6 +11542,7 @@ ROOT = {
 				}
 			}
 		}
+		
 	}
 	inl_anti_separatism_school_cheats_max  = {
 		priority = 36
@@ -11839,7 +11564,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {
 		political_power_gain=0
 		}		
@@ -11849,11 +11573,6 @@ ROOT = {
 		}
 		
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 			
 ROOT = {
@@ -11890,6 +11609,7 @@ ROOT = {
 				}
 			}
 		}
+		
 	}
 	inl_army_trainer_school_cheats_max  = {
 		priority = 74
@@ -11911,7 +11631,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {
 		political_power_gain=0
 		}
@@ -11922,11 +11641,6 @@ ROOT = {
 		}
 		
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 			
 ROOT = {
@@ -11963,6 +11677,7 @@ ROOT = {
 				}
 			}
 		}
+		
 	}
 	inl_homeland_knowledge_school_cheats_max  = {
 		priority = 51
@@ -11984,7 +11699,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {
 		political_power_gain=0
 		}
@@ -12013,11 +11727,6 @@ ROOT = {
 		}
 		
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 			
 ROOT = {
@@ -12054,6 +11763,7 @@ ROOT = {
 				}
 			}
 		}
+		
 	}
 	inl_specialization_focus_school_cheats_max  = {
 		priority = 23
@@ -12075,7 +11785,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {
 		political_power_gain=0
 		}		
@@ -12093,11 +11802,6 @@ ROOT = {
 		}
 		
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 			
 ROOT = {
@@ -12134,6 +11838,7 @@ ROOT = {
 				}
 			}
 		}
+		
 	}	
 	inl_land_air_education_school_cheats_max  = {
 		priority = 52
@@ -12155,7 +11860,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {	
 		political_power_gain=0		
 		}
@@ -12172,11 +11876,6 @@ ROOT = {
 		}
 		
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 			
 ROOT = {
@@ -12213,6 +11912,7 @@ ROOT = {
 				}
 			}
 		}
+		
 	}
 	
 	inl_supplier_school_cheats_max  = {
@@ -12235,7 +11935,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {
 		political_power_gain=0
 		}		
@@ -12245,11 +11944,6 @@ ROOT = {
 		}
 		
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 			
 ROOT = {
@@ -12286,6 +11980,7 @@ ROOT = {
 				}
 			}
 		}
+		
 	}
 	
 	
@@ -12309,7 +12004,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {
 		political_power_gain=0
 		}		
@@ -12325,11 +12019,6 @@ ROOT = {
 		}
 		
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 			
 ROOT = {
@@ -12366,6 +12055,7 @@ ROOT = {
 				}
 			}
 		}
+		
 	}	
 
 #CHEATS_MAX
@@ -13852,7 +13542,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {		
 		}
 		
@@ -13869,11 +13558,6 @@ ROOT = {
 			}
 		}
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 ROOT = {
 			if = {
@@ -13911,6 +13595,7 @@ ROOT = {
 			}
 			}
 		}
+		
 	}
 	inl_cryptography_school_cheats  = {
 		priority = 64
@@ -13932,7 +13617,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {
 		}
 
@@ -13948,11 +13632,6 @@ ROOT = {
 			}
 		}
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 ROOT = {
 			if = {
@@ -13988,6 +13667,7 @@ ROOT = {
 			}
 			}
 		}
+		
 	}
 	inl_agents_training_school_cheats  = {
 		priority = 78
@@ -14009,7 +13689,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {
 		}
 
@@ -14025,11 +13704,6 @@ ROOT = {
 			}
 		}
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 ROOT = {
 			if = {
@@ -14065,6 +13739,7 @@ ROOT = {
 			}
 			}
 		}
+		
 	}
 	inl_operations_quality_school_cheats  = {
 		priority = 34
@@ -14086,7 +13761,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {
 		}
 		
@@ -14103,11 +13777,6 @@ ROOT = {
 			}
 		}
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 ROOT = {
 			if = {
@@ -14145,6 +13814,7 @@ ROOT = {
 			}
 			}
 		}
+		
 	}
 	inl_counter_agency_school_cheats  = {
 		priority = 65
@@ -14166,7 +13836,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {		
 		}
 
@@ -14174,11 +13843,6 @@ ROOT = {
 			base = 3
 		}
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 ROOT = {
 			if = {
@@ -14214,6 +13878,7 @@ ROOT = {
 			}
 			}
 		}
+		
 	}
 	inl_iron_curtain_school_cheats  = {
 		priority = 25
@@ -14235,7 +13900,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {
 		}
 
@@ -14243,11 +13907,6 @@ ROOT = {
 			base = 3
 		}
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 ROOT = {
 			if = {
@@ -14283,6 +13942,7 @@ ROOT = {
 			}
 			}
 		}
+		
 	}
 #CHEATS
 
@@ -14307,7 +13967,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {	
 		political_power_gain=0	
 		}
@@ -14325,11 +13984,6 @@ ROOT = {
 			}
 		}
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 ROOT = {
 			if = {
@@ -14367,6 +14021,7 @@ ROOT = {
 			}
 			}
 		}
+		
 	}
 	inl_cryptography_school_cheats_max  = {
 		priority = 64
@@ -14388,7 +14043,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {
 		political_power_gain=0
 		}
@@ -14405,11 +14059,6 @@ ROOT = {
 			}
 		}
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 ROOT = {
 			if = {
@@ -14445,6 +14094,7 @@ ROOT = {
 			}
 			}
 		}
+		
 	}
 	inl_agents_training_school_cheats_max  = {
 		priority = 78
@@ -14466,7 +14116,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {
 		political_power_gain=0
 		}
@@ -14483,11 +14132,6 @@ ROOT = {
 			}
 		}
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 ROOT = {
 			if = {
@@ -14523,6 +14167,7 @@ ROOT = {
 			}
 			}
 		}
+		
 	}
 	inl_operations_quality_school_cheats_max  = {
 		priority = 34
@@ -14544,7 +14189,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {
 		political_power_gain=0
 		}
@@ -14562,11 +14206,6 @@ ROOT = {
 			}
 		}
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 ROOT = {
 			if = {
@@ -14604,6 +14243,7 @@ ROOT = {
 			}
 			}
 		}
+		
 	}
 	inl_counter_agency_school_cheats_max  = {
 		priority = 65
@@ -14625,7 +14265,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {	
 		political_power_gain=0	
 		}
@@ -14634,11 +14273,6 @@ ROOT = {
 			base = 3
 		}
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 ROOT = {
 			if = {
@@ -14674,6 +14308,7 @@ ROOT = {
 			}
 			}
 		}
+		
 	}
 	inl_iron_curtain_school_cheats_max  = {
 		priority = 25
@@ -14695,7 +14330,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {
 		political_power_gain=0
 		}
@@ -14704,11 +14338,6 @@ ROOT = {
 			base = 3
 		}
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 ROOT = {
 			if = {
@@ -14744,6 +14373,7 @@ ROOT = {
 			}
 			}
 		}
+		
 	}
 #CHEATS_MAX
 
@@ -15661,7 +15291,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {			
 		}
 
@@ -15669,11 +15298,6 @@ ROOT = {
 			base = 2
 		}
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 ROOT = {
 			if = {
@@ -15709,6 +15333,7 @@ ROOT = {
 			}
 			}
 		}
+		
 	}
 	inl_flying_carefulness_school_cheats  = {
 		priority = 55
@@ -15731,7 +15356,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {			
 		}
 
@@ -15739,11 +15363,6 @@ ROOT = {
 			base = 2
 		}
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 ROOT = {
 			if = {
@@ -15779,6 +15398,7 @@ ROOT = {
 			}
 			}
 		}
+		
 	}
 	inl_avgas_efficiency_school_cheats = {
 		priority = 73
@@ -15801,7 +15421,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {			
 		}
 
@@ -15809,11 +15428,6 @@ ROOT = {
 			base = 2
 		}
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 ROOT = {
 			if = {
@@ -15849,6 +15463,7 @@ ROOT = {
 			}
 			}
 		}
+		
 	}
 	inl_bomber_precision_school_cheats  = {
 		priority = 20
@@ -15871,7 +15486,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {			
 		}
 
@@ -15879,11 +15493,6 @@ ROOT = {
 			base = 2
 		}
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 ROOT = {
 			if = {
@@ -15919,6 +15528,7 @@ ROOT = {
 			}
 			}
 		}
+		
 	}
 #CHEATS
 
@@ -15944,7 +15554,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {
 		political_power_gain=0			
 		}
@@ -15953,11 +15562,6 @@ ROOT = {
 			base = 2
 		}
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 ROOT = {
 			if = {
@@ -15993,6 +15597,7 @@ ROOT = {
 			}
 			}
 		}
+		
 	}
 	inl_flying_carefulness_school_cheats_max  = {
 		priority = 55
@@ -16015,7 +15620,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {	
 		political_power_gain=0		
 		}
@@ -16024,11 +15628,6 @@ ROOT = {
 			base = 2
 		}
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 ROOT = {
 			if = {
@@ -16064,6 +15663,7 @@ ROOT = {
 			}
 			}
 		}
+		
 	}
 	inl_avgas_efficiency_school_cheats_max = {
 		priority = 73
@@ -16086,7 +15686,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {	
 		political_power_gain=0		
 		}
@@ -16095,11 +15694,6 @@ ROOT = {
 			base = 2
 		}
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 ROOT = {
 			if = {
@@ -16135,6 +15729,7 @@ ROOT = {
 			}
 			}
 		}
+		
 	}
 	inl_bomber_precision_school_cheats_max  = {
 		priority = 20
@@ -16157,7 +15752,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {	
 		political_power_gain=0		
 		}
@@ -16166,11 +15760,6 @@ ROOT = {
 			base = 2
 		}
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 ROOT = {
 			if = {
@@ -16206,6 +15795,7 @@ ROOT = {
 			}
 			}
 		}
+		
 	}
 #CHEATS_MAX
 
@@ -17797,7 +17387,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {			
 		}
 
@@ -17805,11 +17394,6 @@ ROOT = {
 			base = 2
 		}
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 ROOT = {
 			if = {
@@ -17845,6 +17429,7 @@ ROOT = {
 			}
 			}
 		}
+		
 	}
 	inl_consolidated_fleet_school_cheats  = {
 		priority = 57
@@ -17867,7 +17452,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {			
 		}
 
@@ -17875,11 +17459,6 @@ ROOT = {
 			base = 2
 		}
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 ROOT = {
 			if = {
@@ -17915,6 +17494,7 @@ ROOT = {
 			}
 			}
 		}
+		
 	}
 	inl_navy_engineers_school_cheats  = {
 		priority = 40
@@ -17937,7 +17517,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {			
 		}
 
@@ -17945,11 +17524,6 @@ ROOT = {
 			base = 2
 		}
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 ROOT = {
 			if = {
@@ -17985,6 +17559,7 @@ ROOT = {
 			}
 			}
 		}
+		
 	}
 	
 		inl_fleets_diligence_school_cheats = {
@@ -18008,7 +17583,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {			
 			political_power_gain=0
 		}
@@ -18017,11 +17591,6 @@ ROOT = {
 			base = 2
 		}
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 ROOT = {
 			if = {
@@ -18057,6 +17626,7 @@ ROOT = {
 			}
 			}
 		}
+		
 	}
 
 inl_promptitude_school_cheats  = {
@@ -18080,7 +17650,6 @@ inl_promptitude_school_cheats  = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {			
 			political_power_gain=0
 		}
@@ -18089,11 +17658,6 @@ inl_promptitude_school_cheats  = {
 			base = 2
 		}
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 ROOT = {
 			if = {
@@ -18129,6 +17693,7 @@ ROOT = {
 			}
 			}
 		}
+		
 	}
 	
 	
@@ -18153,7 +17718,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {			
 		}
 
@@ -18161,11 +17725,6 @@ ROOT = {
 			base = 2
 		}
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 ROOT = {
 			if = {
@@ -18201,6 +17760,7 @@ ROOT = {
 			}
 			}
 		}
+		
 	}
 	inl_mine_usage_school_cheats  = {
 		priority = 45
@@ -18223,7 +17783,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {			
 		}
 
@@ -18231,11 +17790,6 @@ ROOT = {
 			base = 2
 		}
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 ROOT = {
 			if = {
@@ -18271,6 +17825,7 @@ ROOT = {
 			}
 			}
 		}
+		
 	}
 	
 	
@@ -18298,7 +17853,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {		
 		political_power_gain=0	
 		}
@@ -18307,11 +17861,6 @@ ROOT = {
 			base = 2
 		}
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 ROOT = {
 			if = {
@@ -18347,6 +17896,7 @@ ROOT = {
 			}
 			}
 		}
+		
 	}
 	inl_consolidated_fleet_school_cheats_max  = {
 		priority = 57
@@ -18369,7 +17919,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {		
 		political_power_gain=0	
 		}
@@ -18378,11 +17927,6 @@ ROOT = {
 			base = 2
 		}
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 ROOT = {
 			if = {
@@ -18418,6 +17962,7 @@ ROOT = {
 			}
 			}
 		}
+		
 	}
 	inl_navy_engineers_school_cheats_max  = {
 		priority = 40
@@ -18440,7 +17985,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {	
 		political_power_gain=0		
 		}
@@ -18449,11 +17993,6 @@ ROOT = {
 			base = 2
 		}
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 ROOT = {
 			if = {
@@ -18489,6 +18028,7 @@ ROOT = {
 			}
 			}
 		}
+		
 	}
 	
 		inl_fleets_diligence_school_cheats_max  = {
@@ -18512,7 +18052,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {			
 			political_power_gain=0
 		}
@@ -18521,11 +18060,6 @@ ROOT = {
 			base = 2
 		}
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 ROOT = {
 			if = {
@@ -18561,6 +18095,7 @@ ROOT = {
 			}
 			}
 		}
+		
 	}
 
 	inl_promptitude_school_cheats_max  = {
@@ -18584,7 +18119,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {			
 			political_power_gain=0
 		}
@@ -18593,11 +18127,6 @@ ROOT = {
 			base = 2
 		}
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 ROOT = {
 			if = {
@@ -18633,6 +18162,7 @@ ROOT = {
 			}
 			}
 		}
+		
 	}
 	
 	
@@ -18657,7 +18187,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {
 		political_power_gain=0			
 		}
@@ -18666,11 +18195,6 @@ ROOT = {
 			base = 2
 		}
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 ROOT = {
 			if = {
@@ -18706,6 +18230,7 @@ ROOT = {
 			}
 			}
 		}
+		
 	}
 	inl_mine_usage_school_cheats_max  = {
 		priority = 45
@@ -18728,7 +18253,6 @@ ROOT = {
 
 		fire_only_once = no
 		cost = 0
-		days_remove = 0
 		modifier = {	
 		political_power_gain=0		
 		}
@@ -18737,11 +18261,6 @@ ROOT = {
 			base = 2
 		}
 		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
 			ROOT = {if ={limit = {has_country_flag=inl_notify}country_event = inl.9}}
 ROOT = {
 			if = {
@@ -18777,6 +18296,7 @@ ROOT = {
 			}
 			}
 		}
+		
 	}
 	
 
