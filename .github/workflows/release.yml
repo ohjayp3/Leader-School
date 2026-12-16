@@ -1,6 +1,7 @@
 name: Release
 
-# Push a tag like v2.0 to build the mod zip and publish a GitHub release.
+# Push a tag like v2.0, or publish a release with a new tag on github.com, to build the
+# mod zip and attach it to the release.
 on:
   push:
     tags:
@@ -37,6 +38,12 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create "$GITHUB_REF_NAME" Institute-of-National-Leadership.zip \
-            --title "Institute of National Leadership $GITHUB_REF_NAME" \
-            --notes-file RELEASE_NOTES.md
+          # A release made on github.com (which also creates the tag) already exists:
+          # attach the zip to it. Otherwise create the release.
+          if gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1; then
+            gh release upload "$GITHUB_REF_NAME" Institute-of-National-Leadership.zip --clobber
+          else
+            gh release create "$GITHUB_REF_NAME" Institute-of-National-Leadership.zip \
+              --title "Institute of National Leadership $GITHUB_REF_NAME" \
+              --notes-file RELEASE_NOTES.md
+          fi
