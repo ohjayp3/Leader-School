@@ -2,8 +2,6 @@
 
 ## What's new in v4.0
 
-**Untested in game.**
-
 One new school (66 in total) and two improved ones. At level V:
 
 | School | Section | Added |
@@ -17,8 +15,6 @@ bonuses.
 
 ## From v3.9
 
-**Untested in game.**
-
 - **Cheats is now the default difficulty:** schools are free and instant, one level at a time.
   For a normal game, set **Institute difficulty** to Easy, Normal or Realistic on the game
   rules screen before you start.
@@ -26,7 +22,7 @@ bonuses.
 
 ## From v3.8
 
-**Untested in game.** The way you set up the mod has changed.
+The way you set up the mod has changed.
 
 - **No more pop-ups at the start.** The host picks **Institute difficulty** on the game rules
   screen before starting. Normal was the default in v3.8.
@@ -39,7 +35,7 @@ bonuses.
 
 ## From v3.7
 
-**Untested in game.** Balance changes. In a saved game, press **Refresh school bonuses**.
+Balance changes. In a saved game, press **Refresh school bonuses**.
 
 Values at level V:
 
@@ -58,8 +54,6 @@ Values at level V:
 Lower levels are scaled to match.
 
 ## From v3.6
-
-**Untested in game.**
 
 **Five new schools** (65 in total), 5 levels each. At level V:
 
@@ -83,15 +77,13 @@ The national spirit has its own icon.
 
 ## From v3.5
 
-**Untested in game.**
-
 - **My usual schools** now charges the full price of the levels you are missing, up to 2,000
   political power (was capped at 750). 2,000 is the most the game lets you save.
 - Its time limit is still 730 days, and it is still free in the Cheats modes.
 
 ## From v3.4
 
-**Untested in game.** Text only; no bonuses or prices change.
+Text only; no bonuses or prices change.
 
 - Every school's description now opens with a line of wartime flavour text, above the numbers.
 - New text for unlearning, the tab header, the national spirit and the graduation message.
@@ -100,7 +92,7 @@ The national spirit has its own icon.
 
 ## From v3.3
 
-**Untested in game.** This release changes how the decision tab looks.
+This release changes how the decision tab looks.
 
 - Every school has its own base game icon (some are shared), as do the section buttons.
 - School and unlearn buttons show your level, from (0/5) to (5/5).
@@ -109,8 +101,6 @@ The national spirit has its own icon.
 - If a name shows as `[inl_rank_...]` or is cut off, please report it.
 
 ## From v3.2
-
-**Untested in game.**
 
 Schools with several similar bonuses now give the same value for each at level V, rising in
 equal steps. Some went up and some went down.
@@ -131,8 +121,6 @@ equal steps. Some went up and some went down.
 
 ## From v3.1
 
-**Untested in game.**
-
 Every school now costs the same per level, and costs more political power and time:
 
 | Mode | Political power | Days |
@@ -148,7 +136,7 @@ Every school now costs the same per level, and costs more political power and ti
 
 ## From v3.0
 
-**Untested in game.** Please report anything that looks wrong. Everything below is new since v2.9.
+Please report anything that looks wrong. Everything below is new since v2.9.
 
 **Nine new schools** (60 in total), 5 levels each:
 
@@ -183,7 +171,6 @@ Older entries below use the old school names.
   the same. Cost and time per level are unchanged, so reaching it takes two more studies.
 - A save that had the old level III is moved to level V after one day, so it keeps 1%.
   Levels I and II keep their old values until the next study.
-- This is untested in game.
 
 ## From v2.8.3
 
@@ -191,7 +178,6 @@ Older entries below use the old school names.
   straight to level V. Cheats max still does.
 - The Scrapping, Fleets Diligence and Promptitude schools can now be used in the Cheats
   modes while another school is being studied, like the other schools.
-- Both changes are untested in game.
 
 ## From v2.8.2
 
@@ -200,12 +186,11 @@ Older entries below use the old school names.
   the next level. At level V, unlearn the school and take it again.
 - **My usual schools** in the Cheats modes is now a separate instant button. A button left
   stuck on screen is cleared the next day, and the timer is never 0 days.
-- Both changes are untested in game.
 
 ## From v2.8.1
 
 - **My usual schools** now applies every school at once in the Cheats and Cheats max modes.
-  It no longer waits for a timer. This is untested in game.
+  It no longer waits for a timer.
 - Nothing else changed from v2.8.
 
 ## From v2.8
