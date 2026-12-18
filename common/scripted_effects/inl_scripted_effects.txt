@@ -71,7 +71,6 @@ inl_init_institute = {
 		set_variable = { inl_max_fuel_factor = 0 }
 		set_variable = { inl_research_speed_factor = 0 }
 		set_variable = { inl_surrender_limit = 0 }
-		set_variable = { inl_max_surrender_limit_offset = 0 }
 		set_variable = { inl_political_power_factor = 0 }
 		set_variable = { inl_political_power_gain = 0 }
 		set_variable = { inl_stability_weekly = 0 }
@@ -758,7 +757,6 @@ inl_grant_endurance_I = {
 		clr_country_flag = inl_endurance_V
 		set_country_flag = inl_endurance_I
 		set_variable = { inl_surrender_limit = 0.12 }
-		set_variable = { inl_max_surrender_limit_offset = 0.05 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -775,7 +773,6 @@ inl_grant_endurance_II = {
 		clr_country_flag = inl_endurance_V
 		set_country_flag = inl_endurance_II
 		set_variable = { inl_surrender_limit = 0.24 }
-		set_variable = { inl_max_surrender_limit_offset = 0.08 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -792,7 +789,6 @@ inl_grant_endurance_III = {
 		clr_country_flag = inl_endurance_V
 		set_country_flag = inl_endurance_III
 		set_variable = { inl_surrender_limit = 0.36 }
-		set_variable = { inl_max_surrender_limit_offset = 0.1 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -809,7 +805,6 @@ inl_grant_endurance_IV = {
 		clr_country_flag = inl_endurance_V
 		set_country_flag = inl_endurance_IV
 		set_variable = { inl_surrender_limit = 0.48 }
-		set_variable = { inl_max_surrender_limit_offset = 0.15 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -826,7 +821,6 @@ inl_grant_endurance_V = {
 		clr_country_flag = inl_endurance_V
 		set_country_flag = inl_endurance_V
 		set_variable = { inl_surrender_limit = 0.6 }
-		set_variable = { inl_max_surrender_limit_offset = 0.2 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -4933,7 +4927,6 @@ inl_reset_endurance = {
 		clr_country_flag = inl_endurance_IV
 		clr_country_flag = inl_endurance_V
 		set_variable = { inl_surrender_limit = 0 }
-		set_variable = { inl_max_surrender_limit_offset = 0 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}

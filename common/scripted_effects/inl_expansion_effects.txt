@@ -685,7 +685,6 @@ inl_refresh_schools = {
 		set_variable = { inl_max_dig_in_factor = 0 }
 		set_variable = { inl_max_fuel_factor = 0 }
 		set_variable = { inl_max_planning = 0 }
-		set_variable = { inl_max_surrender_limit_offset = 0 }
 		set_variable = { inl_min_export = 0 }
 		set_variable = { inl_mines_planting_by_air_factor = 0 }
 		set_variable = { inl_mines_planting_by_fleets_factor = 0 }

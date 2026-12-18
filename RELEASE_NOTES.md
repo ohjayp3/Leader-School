@@ -1,6 +1,14 @@
-**Institute of National Leadership** v4.2 for Hearts of Iron IV 1.20.
+**Institute of National Leadership** v4.3 for Hearts of Iron IV 1.20.
 
-## What's new in v4.2
+## What's new in v4.3
+
+- **National Resilience fix:** the school no longer gives "max surrender limit offset". That
+  modifier caps how many victory points you need to lose before you capitulate, so +20% at
+  level V made you surrender at 80% at most. The school now gives only its +60% surrender
+  limit. The same modifier is also gone from the study-time penalty. Existing saves pick this
+  up on load; no Refresh needed.
+
+## From v4.2
 
 - **School of Science gives research slots:** +1 research slot at level III and IV, +2 at
   level V, on top of the research speed bonus. Unlearning Science or Unlearn everything takes
