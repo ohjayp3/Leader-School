@@ -2132,9 +2132,9 @@ inl_grant_defensiveness_I = {
 		clr_country_flag = inl_defensiveness_IV
 		clr_country_flag = inl_defensiveness_V
 		set_country_flag = inl_defensiveness_I
-		set_variable = { inl_army_defence_factor = 0.1 }
-		set_variable = { inl_dig_in_speed_factor = 0.1 }
-		set_variable = { inl_max_dig_in_factor = 0.1 }
+		set_variable = { inl_army_defence_factor = 0.04 }
+		set_variable = { inl_dig_in_speed_factor = 0.04 }
+		set_variable = { inl_max_dig_in_factor = 0.04 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -2150,9 +2150,9 @@ inl_grant_defensiveness_II = {
 		clr_country_flag = inl_defensiveness_IV
 		clr_country_flag = inl_defensiveness_V
 		set_country_flag = inl_defensiveness_II
-		set_variable = { inl_army_defence_factor = 0.2 }
-		set_variable = { inl_dig_in_speed_factor = 0.2 }
-		set_variable = { inl_max_dig_in_factor = 0.2 }
+		set_variable = { inl_army_defence_factor = 0.08 }
+		set_variable = { inl_dig_in_speed_factor = 0.08 }
+		set_variable = { inl_max_dig_in_factor = 0.08 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -2168,9 +2168,9 @@ inl_grant_defensiveness_III = {
 		clr_country_flag = inl_defensiveness_IV
 		clr_country_flag = inl_defensiveness_V
 		set_country_flag = inl_defensiveness_III
-		set_variable = { inl_army_defence_factor = 0.3 }
-		set_variable = { inl_dig_in_speed_factor = 0.3 }
-		set_variable = { inl_max_dig_in_factor = 0.3 }
+		set_variable = { inl_army_defence_factor = 0.12 }
+		set_variable = { inl_dig_in_speed_factor = 0.12 }
+		set_variable = { inl_max_dig_in_factor = 0.12 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -2186,9 +2186,9 @@ inl_grant_defensiveness_IV = {
 		clr_country_flag = inl_defensiveness_IV
 		clr_country_flag = inl_defensiveness_V
 		set_country_flag = inl_defensiveness_IV
-		set_variable = { inl_army_defence_factor = 0.4 }
-		set_variable = { inl_dig_in_speed_factor = 0.4 }
-		set_variable = { inl_max_dig_in_factor = 0.4 }
+		set_variable = { inl_army_defence_factor = 0.16 }
+		set_variable = { inl_dig_in_speed_factor = 0.16 }
+		set_variable = { inl_max_dig_in_factor = 0.16 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -2204,9 +2204,9 @@ inl_grant_defensiveness_V = {
 		clr_country_flag = inl_defensiveness_IV
 		clr_country_flag = inl_defensiveness_V
 		set_country_flag = inl_defensiveness_V
-		set_variable = { inl_army_defence_factor = 0.5 }
-		set_variable = { inl_dig_in_speed_factor = 0.5 }
-		set_variable = { inl_max_dig_in_factor = 0.5 }
+		set_variable = { inl_army_defence_factor = 0.2 }
+		set_variable = { inl_dig_in_speed_factor = 0.2 }
+		set_variable = { inl_max_dig_in_factor = 0.2 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}

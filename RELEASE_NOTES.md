@@ -10,7 +10,7 @@
   political power per day, slots, division counts, weekly stability and war support) are
   unchanged. Five bonuses that would have been too strong at 50% stop at 25% instead: Staff
   Planning organisation, Factory Management max efficiency, Logistics Discipline supply use,
-  and all of Air Combat and Naval Gunnery. Blitzkrieg stops at +20% for attack, breakthrough and speed.
+  and all of Air Combat and Naval Gunnery. Blitzkrieg and Defensive Warfare stop at +20% for all their bonuses.
 - **Flat amounts trimmed at level V:** Diplomacy tension limits -25 (was -50), Army Training
   +1 army, air and navy experience a day each (was +1.75, +0.75 and +0.5), Mobilization +5% recruitable population (was +7.5%).
   In a saved game, press **Refresh school bonuses** to get the new values.
