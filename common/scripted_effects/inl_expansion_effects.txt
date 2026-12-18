@@ -695,6 +695,7 @@ inl_refresh_schools = {
 		set_variable = { inl_mio_research_bonus = 0 }
 		set_variable = { inl_mio_size_up_requirement = 0 }
 		set_variable = { inl_monthly_population = 0 }
+		set_variable = { inl_non_core_manpower = 0 }
 		set_variable = { inl_naval_attrition = 0 }
 		set_variable = { inl_naval_coordination = 0 }
 		set_variable = { inl_naval_damage_factor = 0 }

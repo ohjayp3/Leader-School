@@ -80,6 +80,7 @@ inl_init_institute = {
 		set_variable = { inl_air_volunteer_cap = 0 }
 		set_variable = { inl_send_volunteer_size = 0 }
 		set_variable = { inl_monthly_population = 0 }
+		set_variable = { inl_non_core_manpower = 0 }
 		set_variable = { inl_equipment_capture = 0 }
 		set_variable = { inl_equipment_upgrade_xp_cost = 0 }
 		set_variable = { inl_command_power_gain_mult = 0 }
@@ -1252,6 +1253,7 @@ inl_grant_fertility_I = {
 		clr_country_flag = inl_fertility_V
 		set_country_flag = inl_fertility_I
 		set_variable = { inl_monthly_population = 0.1 }
+		set_variable = { inl_non_core_manpower = 0.1 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -1268,6 +1270,7 @@ inl_grant_fertility_II = {
 		clr_country_flag = inl_fertility_V
 		set_country_flag = inl_fertility_II
 		set_variable = { inl_monthly_population = 0.2 }
+		set_variable = { inl_non_core_manpower = 0.2 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -1284,6 +1287,7 @@ inl_grant_fertility_III = {
 		clr_country_flag = inl_fertility_V
 		set_country_flag = inl_fertility_III
 		set_variable = { inl_monthly_population = 0.3 }
+		set_variable = { inl_non_core_manpower = 0.3 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -1300,6 +1304,7 @@ inl_grant_fertility_IV = {
 		clr_country_flag = inl_fertility_V
 		set_country_flag = inl_fertility_IV
 		set_variable = { inl_monthly_population = 0.4 }
+		set_variable = { inl_non_core_manpower = 0.4 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -1316,6 +1321,7 @@ inl_grant_fertility_V = {
 		clr_country_flag = inl_fertility_V
 		set_country_flag = inl_fertility_V
 		set_variable = { inl_monthly_population = 0.5 }
+		set_variable = { inl_non_core_manpower = 0.5 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -5014,6 +5020,7 @@ inl_reset_fertility = {
 		clr_country_flag = inl_fertility_IV
 		clr_country_flag = inl_fertility_V
 		set_variable = { inl_monthly_population = 0 }
+		set_variable = { inl_non_core_manpower = 0 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}

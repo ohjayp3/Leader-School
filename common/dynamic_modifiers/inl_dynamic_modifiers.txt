@@ -50,6 +50,7 @@ inl_institute_of_national_leadership = {
 
 	# fertility
 	monthly_population = inl_monthly_population
+	non_core_manpower = inl_non_core_manpower
 
 	# scavenger
 	equipment_capture = inl_equipment_capture

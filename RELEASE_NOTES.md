@@ -9,6 +9,8 @@
   Discipline from -15%). Economist stays at -30% consumer goods. Flat amounts (experience or
   political power per day, slots, division counts, weekly stability and war support) are
   unchanged. In a saved game, press **Refresh school bonuses** to get the new values.
+- **School of Population** also gives non-core manpower (+10% per level, +50% at V), so you get
+  more recruits from states you conquer.
 
 - **National Resilience fix:** the school no longer gives "max surrender limit offset". That
   modifier caps how many victory points you need to lose before you capitulate, so +20% at
