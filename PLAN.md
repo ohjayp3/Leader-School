@@ -9,8 +9,7 @@ as the decision is pressed. Check `error.log` after each new release.
 
 ## To check
 
-- Carrier Operations gives -60% `carrier_capacity_penalty_reduction`. Check in game whether the
-  line shows green (helps) or red (hurts). If red, flip it to +60% at every level.
+- Carrier Operations: check the direction of its capacity penalty bonus in game (#21).
 
 - Content left over from the original mod: Army Training also gives air and navy experience;
   Recycling includes a lack-of-resources production penalty.
