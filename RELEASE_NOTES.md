@@ -1,6 +1,13 @@
-**Institute of National Leadership** v4.1 for Hearts of Iron IV 1.20.
+**Institute of National Leadership** v4.2 for Hearts of Iron IV 1.20.
 
-## What's new in v4.1
+## What's new in v4.2
+
+- **School of Science gives research slots:** +1 research slot at level III and IV, +2 at
+  level V, on top of the research speed bonus. Unlearning Science or Unlearn everything takes
+  the slots away again. In a saved game that already has Science III or higher, press
+  **Refresh school bonuses** to get the slots.
+
+## From v4.1
 
 - **Cheats and Cheats max level:** a school now gives its level the moment you press it. It no
   longer starts a short timer and waits for the next day, so it no longer shows as active with

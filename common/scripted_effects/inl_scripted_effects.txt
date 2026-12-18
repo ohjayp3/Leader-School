@@ -648,6 +648,7 @@ inl_grant_scientist_I = {
 		clr_country_flag = inl_scientist_V
 		set_country_flag = inl_scientist_I
 		set_variable = { inl_research_speed_factor = 0.1 }
+		inl_sync_scientist_slots = yes
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -664,6 +665,7 @@ inl_grant_scientist_II = {
 		clr_country_flag = inl_scientist_V
 		set_country_flag = inl_scientist_II
 		set_variable = { inl_research_speed_factor = 0.2 }
+		inl_sync_scientist_slots = yes
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -680,6 +682,7 @@ inl_grant_scientist_III = {
 		clr_country_flag = inl_scientist_V
 		set_country_flag = inl_scientist_III
 		set_variable = { inl_research_speed_factor = 0.3 }
+		inl_sync_scientist_slots = yes
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -696,6 +699,7 @@ inl_grant_scientist_IV = {
 		clr_country_flag = inl_scientist_V
 		set_country_flag = inl_scientist_IV
 		set_variable = { inl_research_speed_factor = 0.4 }
+		inl_sync_scientist_slots = yes
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -712,8 +716,34 @@ inl_grant_scientist_V = {
 		clr_country_flag = inl_scientist_V
 		set_country_flag = inl_scientist_V
 		set_variable = { inl_research_speed_factor = 0.5 }
+		inl_sync_scientist_slots = yes
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
+	}
+}
+
+# Research slots from the School of Science: +1 at level III and IV, +2 at level V.
+# Slots come from an effect, not a modifier, so inl_scientist_slots counts how many
+# the Institute has given and this adds or takes away the difference.
+inl_sync_scientist_slots = {
+	set_temp_variable = { inl_slots_target = 0 }
+	if = {
+		limit = { OR = { has_country_flag = inl_scientist_III has_country_flag = inl_scientist_IV } }
+		set_temp_variable = { inl_slots_target = 1 }
+	}
+	if = {
+		limit = { has_country_flag = inl_scientist_V }
+		set_temp_variable = { inl_slots_target = 2 }
+	}
+	while_loop_effect = {
+		limit = { check_variable = { inl_scientist_slots < inl_slots_target } }
+		add_research_slot = 1
+		add_to_variable = { inl_scientist_slots = 1 }
+	}
+	while_loop_effect = {
+		limit = { check_variable = { inl_scientist_slots > inl_slots_target } }
+		add_research_slot = -1
+		subtract_from_variable = { inl_scientist_slots = 1 }
 	}
 }
 
@@ -4888,6 +4918,7 @@ inl_reset_scientist = {
 		clr_country_flag = inl_scientist_IV
 		clr_country_flag = inl_scientist_V
 		set_variable = { inl_research_speed_factor = 0 }
+		inl_sync_scientist_slots = yes
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
