@@ -29,7 +29,7 @@ as the decision is pressed. Check `error.log` after each new release.
 - One price for every school, no higher tier.
 - Every school has 5 levels.
 - Percentage bonuses reach 50% at level V in 10% steps (Economist stays at -30%; Staff Planning org, Factory max efficiency, Logistics supply use,
-  Air Combat and Naval Gunnery stop at 25%). Flat amounts, and
+  Air Combat and Naval Gunnery stop at 25%; Blitzkrieg and Defensive Warfare at 20%). Flat amounts, and
   non-core manpower (adds to the base rate, +10% at V), are set by hand.
 - Similar bonuses within a school share one level V value.
 - A new school needs the alphabetical `priority` ranks redone.
