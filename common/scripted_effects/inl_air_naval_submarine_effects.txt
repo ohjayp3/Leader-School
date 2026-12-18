@@ -199,7 +199,7 @@ inl_grant_submarine_warfare_I = {
 		clr_country_flag = inl_submarine_warfare_V
 		set_country_flag = inl_submarine_warfare_I
 		set_variable = { inl_convoy_raiding_efficiency_factor = 0.1 }
-		set_variable = { inl_navy_submarine_attack_factor = 0.05 }
+		set_variable = { inl_navy_submarine_attack_factor = 0.1 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -215,7 +215,7 @@ inl_grant_submarine_warfare_II = {
 		clr_country_flag = inl_submarine_warfare_V
 		set_country_flag = inl_submarine_warfare_II
 		set_variable = { inl_convoy_raiding_efficiency_factor = 0.2 }
-		set_variable = { inl_navy_submarine_attack_factor = 0.1 }
+		set_variable = { inl_navy_submarine_attack_factor = 0.2 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -231,7 +231,7 @@ inl_grant_submarine_warfare_III = {
 		clr_country_flag = inl_submarine_warfare_V
 		set_country_flag = inl_submarine_warfare_III
 		set_variable = { inl_convoy_raiding_efficiency_factor = 0.3 }
-		set_variable = { inl_navy_submarine_attack_factor = 0.15 }
+		set_variable = { inl_navy_submarine_attack_factor = 0.3 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -247,7 +247,7 @@ inl_grant_submarine_warfare_IV = {
 		clr_country_flag = inl_submarine_warfare_V
 		set_country_flag = inl_submarine_warfare_IV
 		set_variable = { inl_convoy_raiding_efficiency_factor = 0.4 }
-		set_variable = { inl_navy_submarine_attack_factor = 0.2 }
+		set_variable = { inl_navy_submarine_attack_factor = 0.4 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -263,7 +263,7 @@ inl_grant_submarine_warfare_V = {
 		clr_country_flag = inl_submarine_warfare_V
 		set_country_flag = inl_submarine_warfare_V
 		set_variable = { inl_convoy_raiding_efficiency_factor = 0.5 }
-		set_variable = { inl_navy_submarine_attack_factor = 0.25 }
+		set_variable = { inl_navy_submarine_attack_factor = 0.5 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}

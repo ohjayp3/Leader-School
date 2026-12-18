@@ -29,7 +29,6 @@ inl_institute_of_national_leadership = {
 
 	# endurance
 	surrender_limit = inl_surrender_limit
-	max_surrender_limit_offset = inl_max_surrender_limit_offset
 
 	# persuasiveness
 	political_power_factor = inl_political_power_factor
@@ -51,6 +50,7 @@ inl_institute_of_national_leadership = {
 
 	# fertility
 	monthly_population = inl_monthly_population
+	non_core_manpower = inl_non_core_manpower
 
 	# scavenger
 	equipment_capture = inl_equipment_capture

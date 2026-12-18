@@ -1,6 +1,31 @@
-**Institute of National Leadership** v4.2 for Hearts of Iron IV 1.20.
+**Institute of National Leadership** v4.3 for Hearts of Iron IV 1.20.
 
-## What's new in v4.2
+## What's new in v4.3
+
+A balance pass over every school. In a saved game, press **Refresh school bonuses** once to get
+the new values.
+
+- **Most percentage bonuses now reach 50% at level V,** in even steps of 10% per level. Schools
+  that went higher come down (for example Mine Warfare and Spoils of War from +100%, Population
+  from +160%), and schools that stopped lower go up (for example Logistics Discipline fuel use,
+  Visionary, Naval Scouting). Economist stays at -30% consumer goods.
+- **Some bonuses stop lower, because 50% would be too strong:**
+  - 25%: Staff Planning organisation, Factory Management max efficiency, Logistics Discipline
+    supply use, and all of Air Combat and Naval Gunnery.
+  - 20%: all of Blitzkrieg (attack, breakthrough, speed) and Defensive Warfare (defence, dig-in
+    speed, max dig-in).
+- **Flat amounts at level V:** Diplomacy tension limits -25 (was -50), Army Training +1 army, air
+  and navy experience a day each (was +1.75, +0.75 and +0.5), Mobilization +5% recruitable
+  population (was +7.5%). Other flat amounts, such as Agent Recruitment's +5 operative slots,
+  are unchanged.
+- **School of Population** also gives non-core manpower (+2% per level, +10% at V), so you get
+  more recruits from states you conquer.
+- **National Resilience fix:** the school no longer gives "max surrender limit offset". That
+  modifier caps how many victory points you need to lose before you capitulate, so it made you
+  surrender sooner. The school now gives only surrender limit (+50% at V). The same modifier is
+  also gone from the study-time penalty.
+
+## From v4.2
 
 - **School of Science gives research slots:** +1 research slot at level III and IV, +2 at
   level V, on top of the research speed bonus. Unlearning Science or Unlearn everything takes

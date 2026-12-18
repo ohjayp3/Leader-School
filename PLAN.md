@@ -9,9 +9,8 @@ as the decision is pressed. Check `error.log` after each new release.
 
 ## To check
 
-- Diplomacy level V sets `join_faction_tension`, `guarantee_tension` and `lend_lease_tension` to
-  -0.5. These are flat values, so this lowers each limit by 50 points of world tension, which
-  removes the limit in most games. Decide whether that is intended.
+- Carrier Operations: check the direction of its capacity penalty bonus in game (#21).
+
 - Content left over from the original mod: Army Training also gives air and navy experience;
   Recycling includes a lack-of-resources production penalty.
 
@@ -29,5 +28,8 @@ as the decision is pressed. Check `error.log` after each new release.
 - No extra buffs or awards, no AI access, no school limit, no specialisations.
 - One price for every school, no higher tier.
 - Every school has 5 levels.
+- Percentage bonuses reach 50% at level V in 10% steps (Economist stays at -30%; Staff Planning org, Factory max efficiency, Logistics supply use,
+  Air Combat and Naval Gunnery stop at 25%; Blitzkrieg and Defensive Warfare at 20%). Flat amounts, and
+  non-core manpower (adds to the base rate, +10% at V), are set by hand.
 - Similar bonuses within a school share one level V value.
 - A new school needs the alphabetical `priority` ranks redone.

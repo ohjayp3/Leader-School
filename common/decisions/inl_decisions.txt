@@ -756,7 +756,6 @@ ROOT = {
 		days_remove = 70
 		modifier = {
 			surrender_limit=-0.5
-			max_surrender_limit_offset=-0.2
 			political_power_gain=-0.2
 	
 		}
@@ -1915,7 +1914,6 @@ ROOT = {
 		days_remove = 35
 		modifier = {
 			surrender_limit=-0.5
-			max_surrender_limit_offset=-0.2
 			political_power_gain=-0.2
 	
 		}
@@ -3075,7 +3073,6 @@ ROOT = {
 		days_remove = 140
 		modifier = {
 			surrender_limit=-0.5
-			max_surrender_limit_offset=-0.2
 			political_power_gain=-0.2
 	
 		}
