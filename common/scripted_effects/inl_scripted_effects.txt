@@ -2042,8 +2042,8 @@ inl_grant_aggressiveness_I = {
 		clr_country_flag = inl_aggressiveness_IV
 		clr_country_flag = inl_aggressiveness_V
 		set_country_flag = inl_aggressiveness_I
-		set_variable = { inl_army_attack_factor = 0.1 }
-		set_variable = { inl_breakthrough_factor = 0.1 }
+		set_variable = { inl_army_attack_factor = 0.04 }
+		set_variable = { inl_breakthrough_factor = 0.04 }
 		set_variable = { inl_army_speed_factor = 0.04 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
@@ -2060,8 +2060,8 @@ inl_grant_aggressiveness_II = {
 		clr_country_flag = inl_aggressiveness_IV
 		clr_country_flag = inl_aggressiveness_V
 		set_country_flag = inl_aggressiveness_II
-		set_variable = { inl_army_attack_factor = 0.2 }
-		set_variable = { inl_breakthrough_factor = 0.2 }
+		set_variable = { inl_army_attack_factor = 0.08 }
+		set_variable = { inl_breakthrough_factor = 0.08 }
 		set_variable = { inl_army_speed_factor = 0.08 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
@@ -2078,8 +2078,8 @@ inl_grant_aggressiveness_III = {
 		clr_country_flag = inl_aggressiveness_IV
 		clr_country_flag = inl_aggressiveness_V
 		set_country_flag = inl_aggressiveness_III
-		set_variable = { inl_army_attack_factor = 0.3 }
-		set_variable = { inl_breakthrough_factor = 0.3 }
+		set_variable = { inl_army_attack_factor = 0.12 }
+		set_variable = { inl_breakthrough_factor = 0.12 }
 		set_variable = { inl_army_speed_factor = 0.12 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
@@ -2096,8 +2096,8 @@ inl_grant_aggressiveness_IV = {
 		clr_country_flag = inl_aggressiveness_IV
 		clr_country_flag = inl_aggressiveness_V
 		set_country_flag = inl_aggressiveness_IV
-		set_variable = { inl_army_attack_factor = 0.4 }
-		set_variable = { inl_breakthrough_factor = 0.4 }
+		set_variable = { inl_army_attack_factor = 0.16 }
+		set_variable = { inl_breakthrough_factor = 0.16 }
 		set_variable = { inl_army_speed_factor = 0.16 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
@@ -2114,8 +2114,8 @@ inl_grant_aggressiveness_V = {
 		clr_country_flag = inl_aggressiveness_IV
 		clr_country_flag = inl_aggressiveness_V
 		set_country_flag = inl_aggressiveness_V
-		set_variable = { inl_army_attack_factor = 0.5 }
-		set_variable = { inl_breakthrough_factor = 0.5 }
+		set_variable = { inl_army_attack_factor = 0.2 }
+		set_variable = { inl_breakthrough_factor = 0.2 }
 		set_variable = { inl_army_speed_factor = 0.2 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
