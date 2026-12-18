@@ -1,36 +1,172 @@
 # Department picker: one button per department. Taking one shows that
-# department's schools and hides the rest.
+# department's schools and hides the rest. Each open department has its own
+# free, instant Hide button (priority 2) at the bottom of its school list,
+# just above the message switch (priority 1).
 inl_institute_category = {
-	inl_hide_schools = {
-		icon = GFX_decision_generic_decision
-		priority = 101
+	inl_hide_industry = {
+		icon = GFX_decision_generic_factory
+		priority = 2
 		allowed = {
 		}
 		visible = {
-			OR = {
-				has_country_flag = inl_dept_industry
-				has_country_flag = inl_dept_research
-				has_country_flag = inl_dept_government
-				has_country_flag = inl_dept_army_combat
-				has_country_flag = inl_dept_army_command
-				has_country_flag = inl_dept_air
-				has_country_flag = inl_dept_naval
-				has_country_flag = inl_dept_agency
-				has_country_flag = inl_dept_unlearn
-			}
+			has_country_flag = inl_dept_industry
 		}
 		fire_only_once = no
 		cost = 0
 		complete_effect = {
 			hidden_effect = {
 				clr_country_flag = inl_dept_industry
+			}
+		}
+		ai_will_do = {
+			base = 0
+		}
+	}
+	inl_hide_research = {
+		icon = GFX_decision_generic_research
+		priority = 2
+		allowed = {
+		}
+		visible = {
+			has_country_flag = inl_dept_research
+		}
+		fire_only_once = no
+		cost = 0
+		complete_effect = {
+			hidden_effect = {
 				clr_country_flag = inl_dept_research
+			}
+		}
+		ai_will_do = {
+			base = 0
+		}
+	}
+	inl_hide_government = {
+		icon = GFX_decision_generic_political_discourse
+		priority = 2
+		allowed = {
+		}
+		visible = {
+			has_country_flag = inl_dept_government
+		}
+		fire_only_once = no
+		cost = 0
+		complete_effect = {
+			hidden_effect = {
 				clr_country_flag = inl_dept_government
+			}
+		}
+		ai_will_do = {
+			base = 0
+		}
+	}
+	inl_hide_army_combat = {
+		icon = GFX_decision_generic_military
+		priority = 2
+		allowed = {
+		}
+		visible = {
+			has_country_flag = inl_dept_army_combat
+		}
+		fire_only_once = no
+		cost = 0
+		complete_effect = {
+			hidden_effect = {
 				clr_country_flag = inl_dept_army_combat
+			}
+		}
+		ai_will_do = {
+			base = 0
+		}
+	}
+	inl_hide_army_command = {
+		icon = GFX_decision_generic_operation
+		priority = 2
+		allowed = {
+		}
+		visible = {
+			has_country_flag = inl_dept_army_command
+		}
+		fire_only_once = no
+		cost = 0
+		complete_effect = {
+			hidden_effect = {
 				clr_country_flag = inl_dept_army_command
+			}
+		}
+		ai_will_do = {
+			base = 0
+		}
+	}
+	inl_hide_air = {
+		icon = GFX_decision_generic_air
+		priority = 2
+		allowed = {
+		}
+		visible = {
+			has_country_flag = inl_dept_air
+		}
+		fire_only_once = no
+		cost = 0
+		complete_effect = {
+			hidden_effect = {
 				clr_country_flag = inl_dept_air
+			}
+		}
+		ai_will_do = {
+			base = 0
+		}
+	}
+	inl_hide_naval = {
+		icon = GFX_decision_generic_naval
+		priority = 2
+		allowed = {
+		}
+		visible = {
+			has_country_flag = inl_dept_naval
+		}
+		fire_only_once = no
+		cost = 0
+		complete_effect = {
+			hidden_effect = {
 				clr_country_flag = inl_dept_naval
+			}
+		}
+		ai_will_do = {
+			base = 0
+		}
+	}
+	inl_hide_agency = {
+		icon = GFX_decision_generic_intelligence_operation
+		priority = 2
+		allowed = {
+		}
+		visible = {
+			has_country_flag = inl_dept_agency
+		}
+		fire_only_once = no
+		cost = 0
+		complete_effect = {
+			hidden_effect = {
 				clr_country_flag = inl_dept_agency
+			}
+		}
+		ai_will_do = {
+			base = 0
+		}
+	}
+	inl_hide_unlearn = {
+		icon = GFX_decision_generic_disband_irregulars
+		priority = 2
+		allowed = {
+		}
+		visible = {
+			has_country_flag = inl_dept_unlearn
+		}
+		fire_only_once = no
+		cost = 0
+		complete_effect = {
+			hidden_effect = {
 				clr_country_flag = inl_dept_unlearn
 			}
 		}

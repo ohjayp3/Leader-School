@@ -1,6 +1,13 @@
-**Institute of National Leadership** v4.3 for Hearts of Iron IV 1.20.
+**Institute of National Leadership** v4.4 for Hearts of Iron IV 1.20.
 
-## What's new in v4.3
+## What's new in v4.4
+
+- **Hide buttons for each section:** the single *Hide schools* button at the top of the tab is
+  gone. When you open a section with *Show schools*, a red **Hide schools: <section>** button
+  appears at the bottom of that section's list. It is free and closes only that section, the
+  moment you press it.
+
+## From v4.3
 
 A balance pass over every school. In a saved game, press **Refresh school bonuses** once to get
 the new values.
