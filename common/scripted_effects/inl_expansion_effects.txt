@@ -122,8 +122,8 @@ inl_grant_logistics_discipline_I = {
 		clr_country_flag = inl_logistics_discipline_IV
 		clr_country_flag = inl_logistics_discipline_V
 		set_country_flag = inl_logistics_discipline_I
-		set_variable = { inl_supply_consumption_factor = -0.03 }
-		set_variable = { inl_army_fuel_consumption_factor = -0.04 }
+		set_variable = { inl_supply_consumption_factor = -0.1 }
+		set_variable = { inl_army_fuel_consumption_factor = -0.1 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -138,8 +138,8 @@ inl_grant_logistics_discipline_II = {
 		clr_country_flag = inl_logistics_discipline_IV
 		clr_country_flag = inl_logistics_discipline_V
 		set_country_flag = inl_logistics_discipline_II
-		set_variable = { inl_supply_consumption_factor = -0.06 }
-		set_variable = { inl_army_fuel_consumption_factor = -0.08 }
+		set_variable = { inl_supply_consumption_factor = -0.2 }
+		set_variable = { inl_army_fuel_consumption_factor = -0.2 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -154,8 +154,8 @@ inl_grant_logistics_discipline_III = {
 		clr_country_flag = inl_logistics_discipline_IV
 		clr_country_flag = inl_logistics_discipline_V
 		set_country_flag = inl_logistics_discipline_III
-		set_variable = { inl_supply_consumption_factor = -0.09 }
-		set_variable = { inl_army_fuel_consumption_factor = -0.12 }
+		set_variable = { inl_supply_consumption_factor = -0.3 }
+		set_variable = { inl_army_fuel_consumption_factor = -0.3 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -170,8 +170,8 @@ inl_grant_logistics_discipline_IV = {
 		clr_country_flag = inl_logistics_discipline_IV
 		clr_country_flag = inl_logistics_discipline_V
 		set_country_flag = inl_logistics_discipline_IV
-		set_variable = { inl_supply_consumption_factor = -0.12 }
-		set_variable = { inl_army_fuel_consumption_factor = -0.16 }
+		set_variable = { inl_supply_consumption_factor = -0.4 }
+		set_variable = { inl_army_fuel_consumption_factor = -0.4 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -186,8 +186,8 @@ inl_grant_logistics_discipline_V = {
 		clr_country_flag = inl_logistics_discipline_IV
 		clr_country_flag = inl_logistics_discipline_V
 		set_country_flag = inl_logistics_discipline_V
-		set_variable = { inl_supply_consumption_factor = -0.15 }
-		set_variable = { inl_army_fuel_consumption_factor = -0.2 }
+		set_variable = { inl_supply_consumption_factor = -0.5 }
+		set_variable = { inl_army_fuel_consumption_factor = -0.5 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -219,7 +219,7 @@ inl_grant_licensing_I = {
 		set_country_flag = inl_licensing_I
 		set_variable = { inl_license_production_speed = 0.1 }
 		set_variable = { inl_license_purchase_cost = -0.1 }
-		set_variable = { inl_license_tech_difference_speed = 0.05 }
+		set_variable = { inl_license_tech_difference_speed = 0.1 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -236,7 +236,7 @@ inl_grant_licensing_II = {
 		set_country_flag = inl_licensing_II
 		set_variable = { inl_license_production_speed = 0.2 }
 		set_variable = { inl_license_purchase_cost = -0.2 }
-		set_variable = { inl_license_tech_difference_speed = 0.1 }
+		set_variable = { inl_license_tech_difference_speed = 0.2 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -253,7 +253,7 @@ inl_grant_licensing_III = {
 		set_country_flag = inl_licensing_III
 		set_variable = { inl_license_production_speed = 0.3 }
 		set_variable = { inl_license_purchase_cost = -0.3 }
-		set_variable = { inl_license_tech_difference_speed = 0.15 }
+		set_variable = { inl_license_tech_difference_speed = 0.3 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -270,7 +270,7 @@ inl_grant_licensing_IV = {
 		set_country_flag = inl_licensing_IV
 		set_variable = { inl_license_production_speed = 0.4 }
 		set_variable = { inl_license_purchase_cost = -0.4 }
-		set_variable = { inl_license_tech_difference_speed = 0.2 }
+		set_variable = { inl_license_tech_difference_speed = 0.4 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -287,7 +287,7 @@ inl_grant_licensing_V = {
 		set_country_flag = inl_licensing_V
 		set_variable = { inl_license_production_speed = 0.5 }
 		set_variable = { inl_license_purchase_cost = -0.5 }
-		set_variable = { inl_license_tech_difference_speed = 0.25 }
+		set_variable = { inl_license_tech_difference_speed = 0.5 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -319,7 +319,7 @@ inl_grant_fighter_aces_I = {
 		clr_country_flag = inl_fighter_aces_V
 		set_country_flag = inl_fighter_aces_I
 		set_variable = { inl_air_ace_generation_chance_factor = 0.1 }
-		set_variable = { inl_ace_effectiveness_factor = 0.06 }
+		set_variable = { inl_ace_effectiveness_factor = 0.1 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -335,7 +335,7 @@ inl_grant_fighter_aces_II = {
 		clr_country_flag = inl_fighter_aces_V
 		set_country_flag = inl_fighter_aces_II
 		set_variable = { inl_air_ace_generation_chance_factor = 0.2 }
-		set_variable = { inl_ace_effectiveness_factor = 0.12 }
+		set_variable = { inl_ace_effectiveness_factor = 0.2 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -351,7 +351,7 @@ inl_grant_fighter_aces_III = {
 		clr_country_flag = inl_fighter_aces_V
 		set_country_flag = inl_fighter_aces_III
 		set_variable = { inl_air_ace_generation_chance_factor = 0.3 }
-		set_variable = { inl_ace_effectiveness_factor = 0.18 }
+		set_variable = { inl_ace_effectiveness_factor = 0.3 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -367,7 +367,7 @@ inl_grant_fighter_aces_IV = {
 		clr_country_flag = inl_fighter_aces_V
 		set_country_flag = inl_fighter_aces_IV
 		set_variable = { inl_air_ace_generation_chance_factor = 0.4 }
-		set_variable = { inl_ace_effectiveness_factor = 0.24 }
+		set_variable = { inl_ace_effectiveness_factor = 0.4 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -383,7 +383,7 @@ inl_grant_fighter_aces_V = {
 		clr_country_flag = inl_fighter_aces_V
 		set_country_flag = inl_fighter_aces_V
 		set_variable = { inl_air_ace_generation_chance_factor = 0.5 }
-		set_variable = { inl_ace_effectiveness_factor = 0.3 }
+		set_variable = { inl_ace_effectiveness_factor = 0.5 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -1118,10 +1118,10 @@ inl_grant_naval_scouting_I = {
 		clr_country_flag = inl_naval_scouting_IV
 		clr_country_flag = inl_naval_scouting_V
 		set_country_flag = inl_naval_scouting_I
-		set_variable = { inl_naval_detection = 0.05 }
-		set_variable = { inl_spotting_chance = 0.05 }
-		set_variable = { inl_screening_efficiency = 0.04 }
-		set_variable = { inl_navy_max_range_factor = 0.05 }
+		set_variable = { inl_naval_detection = 0.1 }
+		set_variable = { inl_spotting_chance = 0.1 }
+		set_variable = { inl_screening_efficiency = 0.1 }
+		set_variable = { inl_navy_max_range_factor = 0.1 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -1136,10 +1136,10 @@ inl_grant_naval_scouting_II = {
 		clr_country_flag = inl_naval_scouting_IV
 		clr_country_flag = inl_naval_scouting_V
 		set_country_flag = inl_naval_scouting_II
-		set_variable = { inl_naval_detection = 0.1 }
-		set_variable = { inl_spotting_chance = 0.1 }
-		set_variable = { inl_screening_efficiency = 0.08 }
-		set_variable = { inl_navy_max_range_factor = 0.1 }
+		set_variable = { inl_naval_detection = 0.2 }
+		set_variable = { inl_spotting_chance = 0.2 }
+		set_variable = { inl_screening_efficiency = 0.2 }
+		set_variable = { inl_navy_max_range_factor = 0.2 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -1154,10 +1154,10 @@ inl_grant_naval_scouting_III = {
 		clr_country_flag = inl_naval_scouting_IV
 		clr_country_flag = inl_naval_scouting_V
 		set_country_flag = inl_naval_scouting_III
-		set_variable = { inl_naval_detection = 0.15 }
-		set_variable = { inl_spotting_chance = 0.15 }
-		set_variable = { inl_screening_efficiency = 0.12 }
-		set_variable = { inl_navy_max_range_factor = 0.15 }
+		set_variable = { inl_naval_detection = 0.3 }
+		set_variable = { inl_spotting_chance = 0.3 }
+		set_variable = { inl_screening_efficiency = 0.3 }
+		set_variable = { inl_navy_max_range_factor = 0.3 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -1172,10 +1172,10 @@ inl_grant_naval_scouting_IV = {
 		clr_country_flag = inl_naval_scouting_IV
 		clr_country_flag = inl_naval_scouting_V
 		set_country_flag = inl_naval_scouting_IV
-		set_variable = { inl_naval_detection = 0.2 }
-		set_variable = { inl_spotting_chance = 0.2 }
-		set_variable = { inl_screening_efficiency = 0.16 }
-		set_variable = { inl_navy_max_range_factor = 0.2 }
+		set_variable = { inl_naval_detection = 0.4 }
+		set_variable = { inl_spotting_chance = 0.4 }
+		set_variable = { inl_screening_efficiency = 0.4 }
+		set_variable = { inl_navy_max_range_factor = 0.4 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -1190,10 +1190,10 @@ inl_grant_naval_scouting_V = {
 		clr_country_flag = inl_naval_scouting_IV
 		clr_country_flag = inl_naval_scouting_V
 		set_country_flag = inl_naval_scouting_V
-		set_variable = { inl_naval_detection = 0.25 }
-		set_variable = { inl_spotting_chance = 0.25 }
-		set_variable = { inl_screening_efficiency = 0.2 }
-		set_variable = { inl_navy_max_range_factor = 0.25 }
+		set_variable = { inl_naval_detection = 0.5 }
+		set_variable = { inl_spotting_chance = 0.5 }
+		set_variable = { inl_screening_efficiency = 0.5 }
+		set_variable = { inl_navy_max_range_factor = 0.5 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}

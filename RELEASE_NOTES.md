@@ -2,6 +2,14 @@
 
 ## What's new in v4.3
 
+- **Every percentage bonus now reaches 50% at level V,** in even steps of 10% per level.
+  Schools that went higher come down (for example Defensive Warfare from +75%, Mine Warfare
+  and Spoils of War from +100%, Population from +160%), and schools that stopped lower go up
+  (for example Blitzkrieg from +35%, Air Combat and Naval Gunnery from +25%, Logistics
+  Discipline from -15%). Economist stays at -30% consumer goods. Flat amounts (experience or
+  political power per day, slots, division counts, weekly stability and war support) are
+  unchanged. In a saved game, press **Refresh school bonuses** to get the new values.
+
 - **National Resilience fix:** the school no longer gives "max surrender limit offset". That
   modifier caps how many victory points you need to lose before you capitulate, so +20% at
   level V made you surrender at 80% at most. The school now gives only its +60% surrender
