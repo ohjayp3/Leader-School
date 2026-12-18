@@ -12,7 +12,7 @@
   Planning organisation, Factory Management max efficiency, Logistics Discipline supply use,
   and all of Air Combat and Naval Gunnery. Blitzkrieg division speed stops at +20%.
 - **Flat amounts trimmed at level V:** Diplomacy tension limits -25 (was -50), Army Training
-  +1 army experience a day (was +1.75), Mobilization +5% recruitable population (was +7.5%).
+  +1 army, air and navy experience a day each (was +1.75, +0.75 and +0.5), Mobilization +5% recruitable population (was +7.5%).
   In a saved game, press **Refresh school bonuses** to get the new values.
 - **School of Population** also gives non-core manpower (+2% per level, +10% at V), so you get
   more recruits from states you conquer.
