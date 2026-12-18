@@ -8,7 +8,9 @@
   (for example Blitzkrieg from +35%, Air Combat and Naval Gunnery from +25%, Logistics
   Discipline from -15%). Economist stays at -30% consumer goods. Flat amounts (experience or
   political power per day, slots, division counts, weekly stability and war support) are
-  unchanged. In a saved game, press **Refresh school bonuses** to get the new values.
+  unchanged. Five bonuses that would have been too strong at 50% stop at 25% instead: Staff
+  Planning organisation, Factory Management max efficiency, Logistics Discipline supply use,
+  and all of Air Combat and Naval Gunnery. In a saved game, press **Refresh school bonuses** to get the new values.
 - **School of Population** also gives non-core manpower (+2% per level, +10% at V), so you get
   more recruits from states you conquer.
 

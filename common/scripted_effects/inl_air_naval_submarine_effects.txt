@@ -8,8 +8,8 @@ inl_grant_air_combat_I = {
 		clr_country_flag = inl_air_combat_IV
 		clr_country_flag = inl_air_combat_V
 		set_country_flag = inl_air_combat_I
-		set_variable = { inl_air_attack_factor = 0.1 }
-		set_variable = { inl_air_cas_efficiency = 0.1 }
+		set_variable = { inl_air_attack_factor = 0.05 }
+		set_variable = { inl_air_cas_efficiency = 0.05 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -24,8 +24,8 @@ inl_grant_air_combat_II = {
 		clr_country_flag = inl_air_combat_IV
 		clr_country_flag = inl_air_combat_V
 		set_country_flag = inl_air_combat_II
-		set_variable = { inl_air_attack_factor = 0.2 }
-		set_variable = { inl_air_cas_efficiency = 0.2 }
+		set_variable = { inl_air_attack_factor = 0.1 }
+		set_variable = { inl_air_cas_efficiency = 0.1 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -40,8 +40,8 @@ inl_grant_air_combat_III = {
 		clr_country_flag = inl_air_combat_IV
 		clr_country_flag = inl_air_combat_V
 		set_country_flag = inl_air_combat_III
-		set_variable = { inl_air_attack_factor = 0.3 }
-		set_variable = { inl_air_cas_efficiency = 0.3 }
+		set_variable = { inl_air_attack_factor = 0.15 }
+		set_variable = { inl_air_cas_efficiency = 0.15 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -56,8 +56,8 @@ inl_grant_air_combat_IV = {
 		clr_country_flag = inl_air_combat_IV
 		clr_country_flag = inl_air_combat_V
 		set_country_flag = inl_air_combat_IV
-		set_variable = { inl_air_attack_factor = 0.4 }
-		set_variable = { inl_air_cas_efficiency = 0.4 }
+		set_variable = { inl_air_attack_factor = 0.2 }
+		set_variable = { inl_air_cas_efficiency = 0.2 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -72,8 +72,8 @@ inl_grant_air_combat_V = {
 		clr_country_flag = inl_air_combat_IV
 		clr_country_flag = inl_air_combat_V
 		set_country_flag = inl_air_combat_V
-		set_variable = { inl_air_attack_factor = 0.5 }
-		set_variable = { inl_air_cas_efficiency = 0.5 }
+		set_variable = { inl_air_attack_factor = 0.25 }
+		set_variable = { inl_air_cas_efficiency = 0.25 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -103,8 +103,8 @@ inl_grant_naval_gunnery_I = {
 		clr_country_flag = inl_naval_gunnery_IV
 		clr_country_flag = inl_naval_gunnery_V
 		set_country_flag = inl_naval_gunnery_I
-		set_variable = { inl_naval_damage_factor = 0.1 }
-		set_variable = { inl_navy_capital_ship_attack_factor = 0.1 }
+		set_variable = { inl_naval_damage_factor = 0.05 }
+		set_variable = { inl_navy_capital_ship_attack_factor = 0.05 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -119,8 +119,8 @@ inl_grant_naval_gunnery_II = {
 		clr_country_flag = inl_naval_gunnery_IV
 		clr_country_flag = inl_naval_gunnery_V
 		set_country_flag = inl_naval_gunnery_II
-		set_variable = { inl_naval_damage_factor = 0.2 }
-		set_variable = { inl_navy_capital_ship_attack_factor = 0.2 }
+		set_variable = { inl_naval_damage_factor = 0.1 }
+		set_variable = { inl_navy_capital_ship_attack_factor = 0.1 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -135,8 +135,8 @@ inl_grant_naval_gunnery_III = {
 		clr_country_flag = inl_naval_gunnery_IV
 		clr_country_flag = inl_naval_gunnery_V
 		set_country_flag = inl_naval_gunnery_III
-		set_variable = { inl_naval_damage_factor = 0.3 }
-		set_variable = { inl_navy_capital_ship_attack_factor = 0.3 }
+		set_variable = { inl_naval_damage_factor = 0.15 }
+		set_variable = { inl_navy_capital_ship_attack_factor = 0.15 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -151,8 +151,8 @@ inl_grant_naval_gunnery_IV = {
 		clr_country_flag = inl_naval_gunnery_IV
 		clr_country_flag = inl_naval_gunnery_V
 		set_country_flag = inl_naval_gunnery_IV
-		set_variable = { inl_naval_damage_factor = 0.4 }
-		set_variable = { inl_navy_capital_ship_attack_factor = 0.4 }
+		set_variable = { inl_naval_damage_factor = 0.2 }
+		set_variable = { inl_navy_capital_ship_attack_factor = 0.2 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -167,8 +167,8 @@ inl_grant_naval_gunnery_V = {
 		clr_country_flag = inl_naval_gunnery_IV
 		clr_country_flag = inl_naval_gunnery_V
 		set_country_flag = inl_naval_gunnery_V
-		set_variable = { inl_naval_damage_factor = 0.5 }
-		set_variable = { inl_navy_capital_ship_attack_factor = 0.5 }
+		set_variable = { inl_naval_damage_factor = 0.25 }
+		set_variable = { inl_navy_capital_ship_attack_factor = 0.25 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}

@@ -8,7 +8,7 @@ inl_grant_factory_manager_I = {
 		clr_country_flag = inl_factory_manager_IV
 		clr_country_flag = inl_factory_manager_V
 		set_country_flag = inl_factory_manager_I
-		set_variable = { inl_production_factory_max_efficiency_factor = 0.1 }
+		set_variable = { inl_production_factory_max_efficiency_factor = 0.05 }
 		set_variable = { inl_production_factory_efficiency_gain_factor = 0.1 }
 		set_variable = { inl_production_factory_start_efficiency_factor = 0.1 }
 		force_update_dynamic_modifier = yes
@@ -25,7 +25,7 @@ inl_grant_factory_manager_II = {
 		clr_country_flag = inl_factory_manager_IV
 		clr_country_flag = inl_factory_manager_V
 		set_country_flag = inl_factory_manager_II
-		set_variable = { inl_production_factory_max_efficiency_factor = 0.2 }
+		set_variable = { inl_production_factory_max_efficiency_factor = 0.1 }
 		set_variable = { inl_production_factory_efficiency_gain_factor = 0.2 }
 		set_variable = { inl_production_factory_start_efficiency_factor = 0.2 }
 		force_update_dynamic_modifier = yes
@@ -42,7 +42,7 @@ inl_grant_factory_manager_III = {
 		clr_country_flag = inl_factory_manager_IV
 		clr_country_flag = inl_factory_manager_V
 		set_country_flag = inl_factory_manager_III
-		set_variable = { inl_production_factory_max_efficiency_factor = 0.3 }
+		set_variable = { inl_production_factory_max_efficiency_factor = 0.15 }
 		set_variable = { inl_production_factory_efficiency_gain_factor = 0.3 }
 		set_variable = { inl_production_factory_start_efficiency_factor = 0.3 }
 		force_update_dynamic_modifier = yes
@@ -59,7 +59,7 @@ inl_grant_factory_manager_IV = {
 		clr_country_flag = inl_factory_manager_IV
 		clr_country_flag = inl_factory_manager_V
 		set_country_flag = inl_factory_manager_IV
-		set_variable = { inl_production_factory_max_efficiency_factor = 0.4 }
+		set_variable = { inl_production_factory_max_efficiency_factor = 0.2 }
 		set_variable = { inl_production_factory_efficiency_gain_factor = 0.4 }
 		set_variable = { inl_production_factory_start_efficiency_factor = 0.4 }
 		force_update_dynamic_modifier = yes
@@ -76,7 +76,7 @@ inl_grant_factory_manager_V = {
 		clr_country_flag = inl_factory_manager_IV
 		clr_country_flag = inl_factory_manager_V
 		set_country_flag = inl_factory_manager_V
-		set_variable = { inl_production_factory_max_efficiency_factor = 0.5 }
+		set_variable = { inl_production_factory_max_efficiency_factor = 0.25 }
 		set_variable = { inl_production_factory_efficiency_gain_factor = 0.5 }
 		set_variable = { inl_production_factory_start_efficiency_factor = 0.5 }
 		force_update_dynamic_modifier = yes

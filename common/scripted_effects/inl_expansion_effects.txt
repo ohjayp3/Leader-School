@@ -122,7 +122,7 @@ inl_grant_logistics_discipline_I = {
 		clr_country_flag = inl_logistics_discipline_IV
 		clr_country_flag = inl_logistics_discipline_V
 		set_country_flag = inl_logistics_discipline_I
-		set_variable = { inl_supply_consumption_factor = -0.1 }
+		set_variable = { inl_supply_consumption_factor = -0.05 }
 		set_variable = { inl_army_fuel_consumption_factor = -0.1 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
@@ -138,7 +138,7 @@ inl_grant_logistics_discipline_II = {
 		clr_country_flag = inl_logistics_discipline_IV
 		clr_country_flag = inl_logistics_discipline_V
 		set_country_flag = inl_logistics_discipline_II
-		set_variable = { inl_supply_consumption_factor = -0.2 }
+		set_variable = { inl_supply_consumption_factor = -0.1 }
 		set_variable = { inl_army_fuel_consumption_factor = -0.2 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
@@ -154,7 +154,7 @@ inl_grant_logistics_discipline_III = {
 		clr_country_flag = inl_logistics_discipline_IV
 		clr_country_flag = inl_logistics_discipline_V
 		set_country_flag = inl_logistics_discipline_III
-		set_variable = { inl_supply_consumption_factor = -0.3 }
+		set_variable = { inl_supply_consumption_factor = -0.15 }
 		set_variable = { inl_army_fuel_consumption_factor = -0.3 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
@@ -170,7 +170,7 @@ inl_grant_logistics_discipline_IV = {
 		clr_country_flag = inl_logistics_discipline_IV
 		clr_country_flag = inl_logistics_discipline_V
 		set_country_flag = inl_logistics_discipline_IV
-		set_variable = { inl_supply_consumption_factor = -0.4 }
+		set_variable = { inl_supply_consumption_factor = -0.2 }
 		set_variable = { inl_army_fuel_consumption_factor = -0.4 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
@@ -186,7 +186,7 @@ inl_grant_logistics_discipline_V = {
 		clr_country_flag = inl_logistics_discipline_IV
 		clr_country_flag = inl_logistics_discipline_V
 		set_country_flag = inl_logistics_discipline_V
-		set_variable = { inl_supply_consumption_factor = -0.5 }
+		set_variable = { inl_supply_consumption_factor = -0.25 }
 		set_variable = { inl_army_fuel_consumption_factor = -0.5 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes

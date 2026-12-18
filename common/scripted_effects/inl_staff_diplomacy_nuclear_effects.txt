@@ -10,7 +10,7 @@ inl_grant_staff_planning_I = {
 		set_country_flag = inl_staff_planning_I
 		set_variable = { inl_max_planning = 0.1 }
 		set_variable = { inl_planning_speed = 0.1 }
-		set_variable = { inl_army_org_factor = 0.1 }
+		set_variable = { inl_army_org_factor = 0.05 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -27,7 +27,7 @@ inl_grant_staff_planning_II = {
 		set_country_flag = inl_staff_planning_II
 		set_variable = { inl_max_planning = 0.2 }
 		set_variable = { inl_planning_speed = 0.2 }
-		set_variable = { inl_army_org_factor = 0.2 }
+		set_variable = { inl_army_org_factor = 0.1 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -44,7 +44,7 @@ inl_grant_staff_planning_III = {
 		set_country_flag = inl_staff_planning_III
 		set_variable = { inl_max_planning = 0.3 }
 		set_variable = { inl_planning_speed = 0.3 }
-		set_variable = { inl_army_org_factor = 0.3 }
+		set_variable = { inl_army_org_factor = 0.15 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -61,7 +61,7 @@ inl_grant_staff_planning_IV = {
 		set_country_flag = inl_staff_planning_IV
 		set_variable = { inl_max_planning = 0.4 }
 		set_variable = { inl_planning_speed = 0.4 }
-		set_variable = { inl_army_org_factor = 0.4 }
+		set_variable = { inl_army_org_factor = 0.2 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
@@ -78,7 +78,7 @@ inl_grant_staff_planning_V = {
 		set_country_flag = inl_staff_planning_V
 		set_variable = { inl_max_planning = 0.5 }
 		set_variable = { inl_planning_speed = 0.5 }
-		set_variable = { inl_army_org_factor = 0.5 }
+		set_variable = { inl_army_org_factor = 0.25 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}
