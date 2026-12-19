@@ -90,3 +90,5 @@
  inl_name_supplier:0 "École : Ravitaillement"
  inl_name_visionary:0 "École : Projets spéciaux"
  inl_name_warmonger:0 "École : Justification de guerre"
+ inl_tt_study_penalty:0 "§RPendant les études :§! la moitié des bonus du niveau suivant s'applique dans l'autre sens jusqu'à la fin du cours (voir le niveau suivant ci-dessous). Les emplacements de recherche et d'agents ne sont pas retirés."
+ inl_study_penalty:0 "En formation à l'Institut"

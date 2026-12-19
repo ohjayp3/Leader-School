@@ -23,12 +23,6 @@ inl_institute_category = {
 		fire_only_once = no
 		cost = inl_school_cost
 		days_remove = inl_school_days
-		modifier = {
-			research_speed_factor=-0.4
-			political_power_gain=-0.2
-
-			
-		}
 		
 		
 		ai_will_do = {
@@ -44,10 +38,13 @@ inl_institute_category = {
 		}
 		
 		complete_effect = {
+			custom_effect_tooltip = inl_tt_study_penalty
+			hidden_effect = { inl_scientist_study_start = yes }
 			set_country_flag = inl_educating
 		}
 		
 		remove_effect = {
+			inl_study_penalty_end = yes
 			clr_country_flag = inl_educating
 			inl_scientist_next_level = yes
 		}
@@ -74,21 +71,18 @@ inl_institute_category = {
 		fire_only_once = no
 		cost = inl_school_cost
 		days_remove = inl_school_days
-		modifier = {
-			industrial_capacity_dockyard = -0.3
-			industrial_capacity_factory = -0.3
-			political_power_gain=-0.2
-			
-		}
 
 		ai_will_do = {
 			factor = 2
 		}
 		complete_effect = {
+			custom_effect_tooltip = inl_tt_study_penalty
+			hidden_effect = { inl_productivity_study_start = yes }
 			set_country_flag = inl_educating
 		}
 		
 		remove_effect = {
+			inl_study_penalty_end = yes
 			clr_country_flag = inl_educating
 			inl_productivity_next_level = yes
 		}
@@ -116,12 +110,6 @@ inl_institute_category = {
 		fire_only_once = no
 		cost = inl_school_cost
 		days_remove = inl_school_days
-		modifier = {		
-			production_speed_buildings_factor		= -0.3
-			industry_repair_factor  				= -0.3		
-			political_power_gain=-0.2
-
-		}
 
 		ai_will_do = {
 			base = 2
@@ -131,10 +119,13 @@ inl_institute_category = {
 			}
 		}
 		complete_effect = {
+			custom_effect_tooltip = inl_tt_study_penalty
+			hidden_effect = { inl_engineer_study_start = yes }
 			set_country_flag = inl_educating
 		}
 		
 		remove_effect = {
+			inl_study_penalty_end = yes
 			clr_country_flag = inl_educating
 			inl_engineer_next_level = yes
 		}
@@ -161,11 +152,6 @@ inl_institute_category = {
 		fire_only_once = no
 		cost = inl_school_cost
 		days_remove = inl_school_days
-		modifier = {
-			political_power_factor=-0.2
-			political_power_gain=-0.5
-		
-		}
 		
 		
 		ai_will_do = {
@@ -181,10 +167,13 @@ inl_institute_category = {
 		}
 		
 		complete_effect = {
+			custom_effect_tooltip = inl_tt_study_penalty
+			hidden_effect = { inl_persuasiveness_study_start = yes }
 			set_country_flag = inl_educating
 		}
 		
 		remove_effect = {
+			inl_study_penalty_end = yes
 			clr_country_flag = inl_educating
 			inl_persuasiveness_next_level = yes
 		}
@@ -211,11 +200,6 @@ inl_institute_category = {
 		fire_only_once = no
 		cost = inl_school_cost
 		days_remove = inl_school_days
-		modifier = {
-			consumer_goods_factor = 0.1
-			political_power_gain=-0.2
-
-		}
 
 		ai_will_do = {
 			base = 2
@@ -225,10 +209,13 @@ inl_institute_category = {
 			}
 		}
 		complete_effect = {
+			custom_effect_tooltip = inl_tt_study_penalty
+			hidden_effect = { inl_economist_study_start = yes }
 			set_country_flag = inl_educating
 		}
 		
 		remove_effect = {
+			inl_study_penalty_end = yes
 			clr_country_flag = inl_educating 
 			inl_economist_next_level = yes
 		}
@@ -255,11 +242,6 @@ inl_institute_category = {
 		fire_only_once = no
 		cost = inl_school_cost
 		days_remove = inl_school_days
-		modifier = {
-			political_power_gain=-0.2
-			stability_factor=-0.25
-
-		}
 
 		ai_will_do = {
 			base = 2
@@ -277,10 +259,13 @@ inl_institute_category = {
 			}
 		}
 		complete_effect = {
+			custom_effect_tooltip = inl_tt_study_penalty
+			hidden_effect = { inl_reliability_study_start = yes }
 			set_country_flag = inl_educating
 		}
 		
 		remove_effect = {
+			inl_study_penalty_end = yes
 			clr_country_flag = inl_educating
 			inl_reliability_next_level = yes
 		}
@@ -308,19 +293,18 @@ inl_institute_category = {
 		fire_only_once = no
 		cost = inl_school_cost
 		days_remove = inl_school_days
-		modifier = {
-			production_lack_of_resource_penalty_factor = 0.4
-			political_power_gain=-0.1			
-		}
 
 		ai_will_do = {
 			factor = 2
 		}
 		complete_effect = {
+			custom_effect_tooltip = inl_tt_study_penalty
+			hidden_effect = { inl_scrapping_study_start = yes }
 			set_country_flag = inl_educating
 		}
 		
 		remove_effect = {
+			inl_study_penalty_end = yes
 			clr_country_flag = inl_educating
 			inl_scrapping_next_level = yes
 		}
@@ -349,11 +333,6 @@ inl_institute_category = {
 		fire_only_once = no
 		cost = inl_school_cost
 		days_remove = inl_school_days
-		modifier = {
-			political_power_gain=-0.2
-			war_support_factor=-0.25
-
-		}
 
 		ai_will_do = {
 			base = 2
@@ -371,10 +350,13 @@ inl_institute_category = {
 			}
 		}
 		complete_effect = {
+			custom_effect_tooltip = inl_tt_study_penalty
+			hidden_effect = { inl_secureness_study_start = yes }
 			set_country_flag = inl_educating
 		}
 		
 		remove_effect = {
+			inl_study_penalty_end = yes
 			clr_country_flag = inl_educating
 			inl_secureness_next_level = yes
 		}
@@ -403,10 +385,6 @@ inl_institute_category = {
 
 		cost = inl_school_cost
 		days_remove = inl_school_days
-		modifier = {			
-			political_power_gain=-0.2
-			state_resources_factor = -0.25	
-		}
 		
 		
 		ai_will_do = {
@@ -443,10 +421,13 @@ inl_institute_category = {
 		}
 		
 		complete_effect = {
+			custom_effect_tooltip = inl_tt_study_penalty
+			hidden_effect = { inl_quality_mining_study_start = yes }
 			set_country_flag = inl_educating
 		}
 		
 		remove_effect = {
+			inl_study_penalty_end = yes
 			clr_country_flag = inl_educating 
 			inl_quality_mining_next_level = yes
 		}
@@ -475,11 +456,6 @@ inl_institute_category = {
 
 		cost = inl_school_cost
 		days_remove = inl_school_days
-		modifier = {
-			surrender_limit=-0.5
-			political_power_gain=-0.2
-	
-		}
 		
 		
 		ai_will_do = {
@@ -493,10 +469,13 @@ inl_institute_category = {
 		}
 		
 		complete_effect = {
+			custom_effect_tooltip = inl_tt_study_penalty
+			hidden_effect = { inl_endurance_study_start = yes }
 			set_country_flag = inl_educating
 		}
 		
 		remove_effect = {
+			inl_study_penalty_end = yes
 			clr_country_flag = inl_educating 
 			inl_endurance_next_level = yes
 		}
@@ -523,12 +502,6 @@ inl_institute_category = {
 		fire_only_once = no
 		cost = inl_school_cost
 		days_remove = inl_school_days
-		modifier = {
-			political_power_gain=-0.2
-			monthly_population=-0.5
-
-			
-		}
 		
 		
 		ai_will_do = {
@@ -544,10 +517,13 @@ inl_institute_category = {
 		}
 		
 		complete_effect = {
+			custom_effect_tooltip = inl_tt_study_penalty
+			hidden_effect = { inl_fertility_study_start = yes }
 			set_country_flag = inl_educating
 		}
 		
 		remove_effect = {
+			inl_study_penalty_end = yes
 			clr_country_flag = inl_educating
 			inl_fertility_next_level = yes
 		}
@@ -573,12 +549,7 @@ inl_institute_category = {
 
 		fire_only_once = no
 		cost = inl_school_cost
-		days_remove = inl_school_days
-		modifier = {
-			subjects_autonomy_gain=5
-			political_power_gain=-0.2
-	
-		}		
+		days_remove = inl_school_days		
 		
 		ai_will_do = {
 			base = 2
@@ -591,10 +562,13 @@ inl_institute_category = {
 		}
 		
 		complete_effect = {
+			custom_effect_tooltip = inl_tt_study_penalty
+			hidden_effect = { inl_puppet_master_study_start = yes }
 			set_country_flag = inl_educating
 		}
 		
 		remove_effect = {
+			inl_study_penalty_end = yes
 			clr_country_flag = inl_educating 
 			inl_puppet_master_next_level = yes
 		}
@@ -622,12 +596,6 @@ inl_institute_category = {
 		fire_only_once = no
 		cost = inl_school_cost
 		days_remove = inl_school_days
-		modifier = {
-			global_building_slots_factor=-0.2
-			political_power_gain=-0.2
-
-			
-		}
 		
 		
 		ai_will_do = {
@@ -645,10 +613,13 @@ inl_institute_category = {
 		}
 		
 		complete_effect = {
+			custom_effect_tooltip = inl_tt_study_penalty
+			hidden_effect = { inl_compactness_study_start = yes }
 			set_country_flag = inl_educating
 		}
 		
 		remove_effect = {
+			inl_study_penalty_end = yes
 			clr_country_flag = inl_educating 
 			inl_compactness_next_level = yes
 		}
@@ -675,13 +646,6 @@ inl_institute_category = {
 		fire_only_once = no
 		cost = inl_school_cost
 		days_remove = inl_school_days
-		modifier = {	
-			base_fuel_gain_factor = -0.1
-			max_fuel_factor = -0.2
-			political_power_gain=-0.2
-
-			
-		}
 		
 		
 		ai_will_do = {
@@ -697,10 +661,13 @@ inl_institute_category = {
 		}
 		
 		complete_effect = {
+			custom_effect_tooltip = inl_tt_study_penalty
+			hidden_effect = { inl_oil_magnate_study_start = yes }
 			set_country_flag = inl_educating
 		}
 		
 		remove_effect = {
+			inl_study_penalty_end = yes
 			clr_country_flag = inl_educating
 			inl_oil_magnate_next_level = yes
 		}
@@ -1939,13 +1906,6 @@ inl_institute_category = {
 		fire_only_once = no
 		cost = inl_school_cost
 		days_remove = inl_school_days
-		modifier = {
-			enemy_justify_war_goal_time=-0.8	
-			justify_war_goal_time=0.6
-			generate_wargoal_tension=0.4			
-			political_power_gain=-0.2
-			
-		}
 		
 		
 		ai_will_do = {
@@ -1953,10 +1913,13 @@ inl_institute_category = {
 		}
 		
 		complete_effect = {
+			custom_effect_tooltip = inl_tt_study_penalty
+			hidden_effect = { inl_warmonger_study_start = yes }
 			set_country_flag = inl_educating
 		}
 		
 		remove_effect = {
+			inl_study_penalty_end = yes
 			clr_country_flag = inl_educating 
 			inl_warmonger_next_level = yes
 		}
@@ -1982,12 +1945,7 @@ inl_institute_category = {
 
 		fire_only_once = no
 		cost = inl_school_cost
-		days_remove = inl_school_days
-		modifier = {
-			conscription_factor=-0.1			
-			political_power_gain=-0.2
-		
-		}		
+		days_remove = inl_school_days		
 		
 		ai_will_do = {
 			base = 1
@@ -2002,10 +1960,13 @@ inl_institute_category = {
 		}
 		
 		complete_effect = {
+			custom_effect_tooltip = inl_tt_study_penalty
+			hidden_effect = { inl_recruiter_study_start = yes }
 			set_country_flag = inl_educating
 		}
 		
 		remove_effect = {
+			inl_study_penalty_end = yes
 			clr_country_flag = inl_educating
 			inl_recruiter_next_level = yes
 		}
@@ -2032,12 +1993,6 @@ inl_institute_category = {
 		fire_only_once = no
 		cost = inl_school_cost 
 		days_remove = inl_school_days
-		modifier = {
-			equipment_capture=-0.8	
-			political_power_gain=-0.2
-
-			
-		}
 		
 		
 		ai_will_do = {
@@ -2045,10 +2000,13 @@ inl_institute_category = {
 		}
 		
 		complete_effect = {
+			custom_effect_tooltip = inl_tt_study_penalty
+			hidden_effect = { inl_scavenger_study_start = yes }
 			set_country_flag = inl_educating
 		}
 		
 		remove_effect = {
+			inl_study_penalty_end = yes
 			clr_country_flag = inl_educating
 			inl_scavenger_next_level = yes
 		}
@@ -2075,12 +2033,6 @@ inl_institute_category = {
 		fire_only_once = no
 		cost = inl_school_cost
 		days_remove = inl_school_days
-		modifier = {
-			equipment_upgrade_xp_cost=0.6
-			political_power_gain=-0.2
-
-			
-		}
 		
 		
 		ai_will_do = {
@@ -2096,10 +2048,13 @@ inl_institute_category = {
 		}
 		
 		complete_effect = {
+			custom_effect_tooltip = inl_tt_study_penalty
+			hidden_effect = { inl_inventor_study_start = yes }
 			set_country_flag = inl_educating
 		}
 		
 		remove_effect = {
+			inl_study_penalty_end = yes
 			clr_country_flag = inl_educating
 			inl_inventor_next_level = yes
 		}
@@ -2126,10 +2081,6 @@ inl_institute_category = {
 		fire_only_once = no
 		cost = inl_school_cost
 		days_remove = inl_school_days
-		modifier = {
-			command_power_gain_mult=-0.6
-			political_power_gain=-0.2				
-		}
 		
 		
 		ai_will_do = {
@@ -2145,10 +2096,13 @@ inl_institute_category = {
 		}
 		
 		complete_effect = {
+			custom_effect_tooltip = inl_tt_study_penalty
+			hidden_effect = { inl_commander_study_start = yes }
 			set_country_flag = inl_educating
 		}
 		
 		remove_effect = {
+			inl_study_penalty_end = yes
 			clr_country_flag = inl_educating
 			inl_commander_next_level = yes
 		}
@@ -2175,12 +2129,6 @@ inl_institute_category = {
 		fire_only_once = no
 		cost = inl_school_cost
 		days_remove = inl_school_days
-		modifier = {
-			send_volunteer_factor=-0.6			
-			send_volunteers_tension=0.2	
-			air_volunteer_cap=-100			
-			political_power_gain=-0.2	
-		}
 		
 		
 		ai_will_do = {
@@ -2188,10 +2136,13 @@ inl_institute_category = {
 		}
 		
 		complete_effect = {
+			custom_effect_tooltip = inl_tt_study_penalty
+			hidden_effect = { inl_helper_study_start = yes }
 			set_country_flag = inl_educating
 		}
 		
 		remove_effect = {
+			inl_study_penalty_end = yes
 			clr_country_flag = inl_educating
 			inl_helper_next_level = yes
 		}
@@ -2689,21 +2640,20 @@ inl_institute_category = {
 
 		fire_only_once = no
 		cost = inl_school_cost
-		days_remove = inl_school_days
-		modifier = {
-			army_attack_factor=-0.3
-			political_power_gain=-0.2	
-		}		
+		days_remove = inl_school_days		
 		
 		ai_will_do = {
 			factor = 1
 		}
 		
 		complete_effect = {
+			custom_effect_tooltip = inl_tt_study_penalty
+			hidden_effect = { inl_aggressiveness_study_start = yes }
 			set_country_flag = inl_educating
 		}
 		
 		remove_effect = {
+			inl_study_penalty_end = yes
 			clr_country_flag = inl_educating
 			inl_aggressiveness_next_level = yes
 		}
@@ -2730,11 +2680,6 @@ inl_institute_category = {
 		fire_only_once = no
 		cost = inl_school_cost
 		days_remove = inl_school_days
-		modifier = {
-			army_defence_factor=-0.2
-			political_power_gain=-0.2
-			
-		}
 		
 		
 		ai_will_do = {
@@ -2742,10 +2687,13 @@ inl_institute_category = {
 		}
 		
 		complete_effect = {
+			custom_effect_tooltip = inl_tt_study_penalty
+			hidden_effect = { inl_defensiveness_study_start = yes }
 			set_country_flag = inl_educating
 		}
 		
 		remove_effect = {
+			inl_study_penalty_end = yes
 			clr_country_flag = inl_educating
 			inl_defensiveness_next_level = yes
 		}
@@ -2772,12 +2720,6 @@ inl_institute_category = {
 		fire_only_once = no
 		cost = inl_school_cost
 		days_remove = inl_school_days
-		modifier = {
-			army_morale_factor=-0.4
-			army_org_regain=-0.6
-			political_power_gain=-0.2
-			
-		}
 		
 		
 		ai_will_do = {
@@ -2785,10 +2727,13 @@ inl_institute_category = {
 		}
 		
 		complete_effect = {
+			custom_effect_tooltip = inl_tt_study_penalty
+			hidden_effect = { inl_army_psychology_study_start = yes }
 			set_country_flag = inl_educating
 		}
 		
 		remove_effect = {
+			inl_study_penalty_end = yes
 			clr_country_flag = inl_educating
 			inl_army_psychology_next_level = yes
 		}
@@ -2814,21 +2759,20 @@ inl_institute_category = {
 
 		fire_only_once = no
 		cost = inl_school_cost
-		days_remove = inl_school_days
-		modifier = {
-			attrition=0.2
-			political_power_gain=-0.2
-		}		
+		days_remove = inl_school_days		
 		
 		ai_will_do = {
 			factor = 1
 		}
 		
 		complete_effect = {
+			custom_effect_tooltip = inl_tt_study_penalty
+			hidden_effect = { inl_adaptability_study_start = yes }
 			set_country_flag = inl_educating
 		}
 		
 		remove_effect = {
+			inl_study_penalty_end = yes
 			clr_country_flag = inl_educating
 			inl_adaptability_next_level = yes
 		}
@@ -2854,21 +2798,20 @@ inl_institute_category = {
 
 		fire_only_once = no
 		cost = inl_school_cost
-		days_remove = inl_school_days
-		modifier = {
-			resistance_growth=0.3
-			political_power_gain=-0.2
-		}		
+		days_remove = inl_school_days		
 		
 		ai_will_do = {
 			factor = 1
 		}
 		
 		complete_effect = {
+			custom_effect_tooltip = inl_tt_study_penalty
+			hidden_effect = { inl_anti_separatism_study_start = yes }
 			set_country_flag = inl_educating
 		}
 		
 		remove_effect = {
+			inl_study_penalty_end = yes
 			clr_country_flag = inl_educating
 			inl_anti_separatism_next_level = yes
 		}
@@ -2895,11 +2838,6 @@ inl_institute_category = {
 		fire_only_once = no
 		cost = inl_school_cost
 		days_remove = inl_school_days
-		modifier = {
-			experience_loss_factor=0.25
-			political_power_gain=-0.2
-			
-		}
 		
 		
 		ai_will_do = {
@@ -2907,10 +2845,13 @@ inl_institute_category = {
 		}
 		
 		complete_effect = {
+			custom_effect_tooltip = inl_tt_study_penalty
+			hidden_effect = { inl_army_trainer_study_start = yes }
 			set_country_flag = inl_educating
 		}
 		
 		remove_effect = {
+			inl_study_penalty_end = yes
 			clr_country_flag = inl_educating
 			inl_army_trainer_next_level = yes
 		}
@@ -2937,12 +2878,6 @@ inl_institute_category = {
 		fire_only_once = no
 		cost = inl_school_cost
 		days_remove = inl_school_days
-		modifier = {
-			army_core_attack_factor=-0.2
-			army_core_defence_factor=-0.3
-			political_power_gain=-0.2
-			
-		}
 		
 		
 		ai_will_do = {
@@ -2968,10 +2903,13 @@ inl_institute_category = {
 		}
 		
 		complete_effect = {
+			custom_effect_tooltip = inl_tt_study_penalty
+			hidden_effect = { inl_homeland_knowledge_study_start = yes }
 			set_country_flag = inl_educating
 		}
 		
 		remove_effect = {
+			inl_study_penalty_end = yes
 			clr_country_flag = inl_educating
 			inl_homeland_knowledge_next_level = yes
 		}
@@ -2997,11 +2935,7 @@ inl_institute_category = {
 
 		fire_only_once = no
 		cost = inl_school_cost
-		days_remove = inl_school_days
-		modifier = {
-			special_forces_training_time_factor=0.6
-			political_power_gain=-0.2
-		}		
+		days_remove = inl_school_days		
 		
 		ai_will_do = {
 			base = 0
@@ -3016,10 +2950,13 @@ inl_institute_category = {
 		}
 		
 		complete_effect = {
+			custom_effect_tooltip = inl_tt_study_penalty
+			hidden_effect = { inl_specialization_focus_study_start = yes }
 			set_country_flag = inl_educating
 		}
 		
 		remove_effect = {
+			inl_study_penalty_end = yes
 			clr_country_flag = inl_educating
 			inl_specialization_focus_next_level = yes
 		}
@@ -3046,12 +2983,6 @@ inl_institute_category = {
 		fire_only_once = no
 		cost = inl_school_cost
 		days_remove = inl_school_days
-		modifier = {
-			air_superiority_bonus_in_combat=-0.35
-			cas_damage_reduction=-0.2
-			political_power_gain=-0.2
-			
-		}
 		
 		
 		ai_will_do = {
@@ -3065,10 +2996,13 @@ inl_institute_category = {
 		}
 		
 		complete_effect = {
+			custom_effect_tooltip = inl_tt_study_penalty
+			hidden_effect = { inl_land_air_education_study_start = yes }
 			set_country_flag = inl_educating
 		}
 		
 		remove_effect = {
+			inl_study_penalty_end = yes
 			clr_country_flag = inl_educating
 			inl_land_air_education_next_level = yes
 		}
@@ -3095,21 +3029,20 @@ inl_institute_category = {
 
 		fire_only_once = no
 		cost = inl_school_cost
-		days_remove = inl_school_days
-		modifier = {
-			political_power_gain=-0.2
-			supply_factor=-0.15
-		}		
+		days_remove = inl_school_days		
 		
 		ai_will_do = {
 			base = 4			
 		}
 		
 		complete_effect = {
+			custom_effect_tooltip = inl_tt_study_penalty
+			hidden_effect = { inl_supplier_study_start = yes }
 			set_country_flag = inl_educating
 		}
 		
 		remove_effect = {
+			inl_study_penalty_end = yes
 			clr_country_flag = inl_educating
 			inl_supplier_next_level = yes
 		}
@@ -3137,11 +3070,7 @@ inl_institute_category = {
 
 		fire_only_once = no
 		cost = inl_school_cost
-		days_remove = inl_school_days
-		modifier = {
-			political_power_gain=-0.2
-			invasion_preparation =0.5
-		}		
+		days_remove = inl_school_days		
 		
 		ai_will_do = {
 			base = 0
@@ -3154,10 +3083,13 @@ inl_institute_category = {
 		}
 		
 		complete_effect = {
+			custom_effect_tooltip = inl_tt_study_penalty
+			hidden_effect = { inl_amphibious_study_start = yes }
 			set_country_flag = inl_educating
 		}
 		
 		remove_effect = {
+			inl_study_penalty_end = yes
 			clr_country_flag = inl_educating
 			inl_amphibious_next_level = yes
 		}
@@ -4036,11 +3968,6 @@ inl_institute_category = {
 		fire_only_once = no
 		cost = inl_school_cost
 		days_remove = inl_school_days
-		modifier = {
-			agency_upgrade_time=0.6
-			new_operative_slot_bonus=-4			
-			political_power_gain=-0.2			
-		}
 		
 		
 		ai_will_do = {
@@ -4056,10 +3983,13 @@ inl_institute_category = {
 		}
 		
 		complete_effect = {
+			custom_effect_tooltip = inl_tt_study_penalty
+			hidden_effect = { inl_agents_quantity_study_start = yes }
 			set_country_flag = inl_educating
 		}
 		
 		remove_effect = {
+			inl_study_penalty_end = yes
 			clr_country_flag = inl_educating
 			inl_agents_quantity_next_level = yes
 		}
@@ -4086,12 +4016,6 @@ inl_institute_category = {
 		fire_only_once = no
 		cost = inl_school_cost
 		days_remove = inl_school_days
-		modifier = {
-			decryption_factor=-0.2
-			encryption_factor=-0.2
-			political_power_gain=-0.2
-			
-		}
 
 		ai_will_do = {
 			base = 1
@@ -4105,10 +4029,13 @@ inl_institute_category = {
 			}
 		}
 		complete_effect = {
+			custom_effect_tooltip = inl_tt_study_penalty
+			hidden_effect = { inl_cryptography_study_start = yes }
 			set_country_flag = inl_educating
 		}
 		
 		remove_effect = {
+			inl_study_penalty_end = yes
 			clr_country_flag = inl_educating
 			inl_cryptography_next_level = yes
 		}
@@ -4135,12 +4062,6 @@ inl_institute_category = {
 		fire_only_once = no
 		cost = inl_school_cost
 		days_remove = inl_school_days
-		modifier = {
-			subversive_activites_upkeep=0.5
-			own_operative_detection_chance_factor=0.5
-			political_power_gain=-0.2
-			
-		}
 
 		ai_will_do = {
 			base = 1			
@@ -4155,10 +4076,13 @@ inl_institute_category = {
 
 		}
 		complete_effect = {
+			custom_effect_tooltip = inl_tt_study_penalty
+			hidden_effect = { inl_agents_training_study_start = yes }
 			set_country_flag = inl_educating
 		}
 		
 		remove_effect = {
+			inl_study_penalty_end = yes
 			clr_country_flag = inl_educating
 			inl_agents_training_next_level = yes
 		}
@@ -4185,12 +4109,6 @@ inl_institute_category = {
 		fire_only_once = no
 		cost = inl_school_cost
 		days_remove = inl_school_days
-		modifier = {
-			operation_cost=1
-			operation_outcome=-0.2
-			political_power_gain=-0.2
-			
-		}
 		
 		
 		ai_will_do = {
@@ -4205,10 +4123,13 @@ inl_institute_category = {
 			}
 		}
 		complete_effect = {
+			custom_effect_tooltip = inl_tt_study_penalty
+			hidden_effect = { inl_operations_quality_study_start = yes }
 			set_country_flag = inl_educating
 		}
 		
 		remove_effect = {
+			inl_study_penalty_end = yes
 			clr_country_flag = inl_educating
 			inl_operations_quality_next_level = yes
 		}
@@ -4235,20 +4156,18 @@ inl_institute_category = {
 		fire_only_once = no
 		cost = inl_school_cost
 		days_remove = inl_school_days
-		modifier = {
-			enemy_operative_detection_chance_factor=-0.5
-			foreign_subversive_activites=0.5
-			political_power_gain=-0.2			
-		}
 
 		ai_will_do = {
 			base = 3
 		}
 		complete_effect = {
+			custom_effect_tooltip = inl_tt_study_penalty
+			hidden_effect = { inl_counter_agency_study_start = yes }
 			set_country_flag = inl_educating
 		}
 		
 		remove_effect = {
+			inl_study_penalty_end = yes
 			clr_country_flag = inl_educating
 			inl_counter_agency_next_level = yes
 		}
@@ -4275,23 +4194,18 @@ inl_institute_category = {
 		fire_only_once = no
 		cost = inl_school_cost
 		days_remove = inl_school_days
-		modifier = {		
-			airforce_intel_to_others=20
-			civilian_intel_to_others=20
-			navy_intel_to_others=20
-			political_power_gain=-0.2	
-
-			
-		}
 
 		ai_will_do = {
 			base = 3
 		}
 		complete_effect = {
+			custom_effect_tooltip = inl_tt_study_penalty
+			hidden_effect = { inl_iron_curtain_study_start = yes }
 			set_country_flag = inl_educating
 		}
 		
 		remove_effect = {
+			inl_study_penalty_end = yes
 			clr_country_flag = inl_educating
 			inl_iron_curtain_next_level = yes
 		}
@@ -4789,19 +4703,18 @@ inl_institute_category = {
 		fire_only_once = no
 		cost = inl_school_cost
 		days_remove = inl_school_days
-		modifier = {			
-			political_power_gain=-0.2
-			air_agility_factor=-0.4
-		}
 
 		ai_will_do = {
 			base = 2
 		}
 		complete_effect = {
+			custom_effect_tooltip = inl_tt_study_penalty
+			hidden_effect = { inl_aviation_alloy_study_start = yes }
 			set_country_flag = inl_educating
 		}
 		
 		remove_effect = {
+			inl_study_penalty_end = yes
 			clr_country_flag = inl_educating
 			inl_aviation_alloy_next_level = yes
 		}
@@ -4829,20 +4742,18 @@ inl_institute_category = {
 		fire_only_once = no
 		cost = inl_school_cost
 		days_remove = inl_school_days
-		modifier = {			
-			political_power_gain=-0.3
-			air_night_penalty =0.2
-			air_weather_penalty =0.3 
-		}
 
 		ai_will_do = {
 			base = 2
 		}
 		complete_effect = {
+			custom_effect_tooltip = inl_tt_study_penalty
+			hidden_effect = { inl_flying_carefulness_study_start = yes }
 			set_country_flag = inl_educating
 		}
 		
 		remove_effect = {
+			inl_study_penalty_end = yes
 			clr_country_flag = inl_educating
 			inl_flying_carefulness_next_level = yes
 		}
@@ -4870,19 +4781,18 @@ inl_institute_category = {
 		fire_only_once = no
 		cost = inl_school_cost
 		days_remove = inl_school_days
-		modifier = {			
-			political_power_gain=-0.4
-			air_fuel_consumption_factor =0.3
-		}
 
 		ai_will_do = {
 			base = 2
 		}
 		complete_effect = {
+			custom_effect_tooltip = inl_tt_study_penalty
+			hidden_effect = { inl_avgas_efficiency_study_start = yes }
 			set_country_flag = inl_educating
 		}
 		
 		remove_effect = {
+			inl_study_penalty_end = yes
 			clr_country_flag = inl_educating
 			inl_avgas_efficiency_next_level = yes
 		}
@@ -4910,19 +4820,18 @@ inl_institute_category = {
 		fire_only_once = no
 		cost = inl_school_cost
 		days_remove = inl_school_days
-		modifier = {			
-			political_power_gain=-0.2
-			air_bombing_targetting=-0.5
-		}
 
 		ai_will_do = {
 			base = 2
 		}
 		complete_effect = {
+			custom_effect_tooltip = inl_tt_study_penalty
+			hidden_effect = { inl_bomber_precision_study_start = yes }
 			set_country_flag = inl_educating
 		}
 		
 		remove_effect = {
+			inl_study_penalty_end = yes
 			clr_country_flag = inl_educating
 			inl_bomber_precision_next_level = yes
 		}
@@ -5234,20 +5143,18 @@ inl_institute_category = {
 		fire_only_once = no
 		cost = inl_school_cost
 		days_remove = inl_school_days
-		modifier = {			
-			political_power_gain=-0.2
-			carrier_capacity_penalty_reduction=-0.5 
-			navy_carrier_air_agility_factor =-0.4
-		}
 
 		ai_will_do = {
 			base = 2
 		}
 		complete_effect = {
+			custom_effect_tooltip = inl_tt_study_penalty
+			hidden_effect = { inl_floating_airport_study_start = yes }
 			set_country_flag = inl_educating
 		}
 		
 		remove_effect = {
+			inl_study_penalty_end = yes
 			clr_country_flag = inl_educating
 			inl_floating_airport_next_level = yes
 		}
@@ -5275,19 +5182,18 @@ inl_institute_category = {
 		fire_only_once = no
 		cost = inl_school_cost
 		days_remove = inl_school_days
-		modifier = {			
-			political_power_gain=-0.2
-			naval_morale_factor=-0.3
-		}
 
 		ai_will_do = {
 			base = 2
 		}
 		complete_effect = {
+			custom_effect_tooltip = inl_tt_study_penalty
+			hidden_effect = { inl_consolidated_fleet_study_start = yes }
 			set_country_flag = inl_educating
 		}
 		
 		remove_effect = {
+			inl_study_penalty_end = yes
 			clr_country_flag = inl_educating
 			inl_consolidated_fleet_next_level = yes
 		}
@@ -5315,19 +5221,18 @@ inl_institute_category = {
 		fire_only_once = no
 		cost = inl_school_cost
 		days_remove = inl_school_days
-		modifier = {			
-			political_power_gain=-0.2
-			naval_attrition=0.35
-		}
 
 		ai_will_do = {
 			base = 2
 		}
 		complete_effect = {
+			custom_effect_tooltip = inl_tt_study_penalty
+			hidden_effect = { inl_navy_engineers_study_start = yes }
 			set_country_flag = inl_educating
 		}
 		
 		remove_effect = {
+			inl_study_penalty_end = yes
 			clr_country_flag = inl_educating
 			inl_navy_engineers_next_level = yes
 		}
@@ -5356,19 +5261,18 @@ inl_institute_category = {
 		fire_only_once = no
 		cost = inl_school_cost
 		days_remove = inl_school_days
-		modifier = {			
-			political_power_gain=-0.25
-			naval_accidents_chance=0.6
-		}
 
 		ai_will_do = {
 			base = 2
 		}
 		complete_effect = {
+			custom_effect_tooltip = inl_tt_study_penalty
+			hidden_effect = { inl_fleets_diligence_study_start = yes }
 			set_country_flag = inl_educating
 		}
 		
 		remove_effect = {
+			inl_study_penalty_end = yes
 			clr_country_flag = inl_educating
 			inl_fleets_diligence_next_level = yes
 		}
@@ -5397,19 +5301,18 @@ inl_promptitude_school  = {
 		fire_only_once = no
 		cost = inl_school_cost
 		days_remove = inl_school_days
-		modifier = {			
-			political_power_gain=-0.15
-			naval_speed_factor=-0.4
-		}
 
 		ai_will_do = {
 			base = 2
 		}
 		complete_effect = {
+			custom_effect_tooltip = inl_tt_study_penalty
+			hidden_effect = { inl_promptitude_study_start = yes }
 			set_country_flag = inl_educating
 		}
 		
 		remove_effect = {
+			inl_study_penalty_end = yes
 			clr_country_flag = inl_educating
 			inl_promptitude_next_level = yes
 		}
@@ -5438,19 +5341,18 @@ inl_promptitude_school  = {
 		fire_only_once = no
 		cost = inl_school_cost
 		days_remove = inl_school_days
-		modifier = {			
-			political_power_gain=-0.2
-			transport_capacity=-0.5
-		}
 
 		ai_will_do = {
 			base = 2
 		}
 		complete_effect = {
+			custom_effect_tooltip = inl_tt_study_penalty
+			hidden_effect = { inl_convoys_practicality_study_start = yes }
 			set_country_flag = inl_educating
 		}
 		
 		remove_effect = {
+			inl_study_penalty_end = yes
 			clr_country_flag = inl_educating
 			inl_convoys_practicality_next_level = yes
 		}
@@ -5478,19 +5380,18 @@ inl_promptitude_school  = {
 		fire_only_once = no
 		cost = inl_school_cost
 		days_remove = inl_school_days
-		modifier = {			
-			political_power_gain=-0.2
-			naval_accidents_chance=0.5
-		}
 
 		ai_will_do = {
 			base = 2
 		}
 		complete_effect = {
+			custom_effect_tooltip = inl_tt_study_penalty
+			hidden_effect = { inl_mine_usage_study_start = yes }
 			set_country_flag = inl_educating
 		}
 		
 		remove_effect = {
+			inl_study_penalty_end = yes
 			clr_country_flag = inl_educating
 			inl_mine_usage_next_level = yes
 		}

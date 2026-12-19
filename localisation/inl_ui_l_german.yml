@@ -90,3 +90,5 @@
  inl_name_supplier:0 "Schule: Nachschub"
  inl_name_visionary:0 "Schule: Spezialprojekte"
  inl_name_warmonger:0 "Schule: Kriegsrechtfertigung"
+ inl_tt_study_penalty:0 "§RWährend des Lernens:§! Die Hälfte der Boni der nächsten Stufe wirkt bis zum Ende des Lehrgangs in die andere Richtung (siehe nächste Stufe unten). Forschungs- und Agentenplätze werden nicht weggenommen."
+ inl_study_penalty:0 "Am Institut in Ausbildung"
