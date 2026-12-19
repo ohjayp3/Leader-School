@@ -1,37 +1,5 @@
 # Air Combat, Naval Gunnery and Submarine Warfare schools
 inl_institute_category = {
-	inl_air_combat_school_easy = {
-		priority = 77
-		icon = GFX_decision_generic_air
-		allowed = {
-		}
-		available = {
-			NOT = { has_country_flag = inl_educating }
-			NOT = { has_country_flag = inl_air_combat_V }
-		}
-		visible = {
-			OR = { has_country_flag = inl_dept_air has_decision = inl_air_combat_school_easy }
-			NOT = { has_country_flag = inl_air_combat_V }
-			has_country_flag = inl_easy
-		}
-		fire_only_once = no
-		cost = 75
-		days_remove = 35
-		modifier = {
-			air_attack_factor = -0.1
-			political_power_gain = -0.2
-		}
-		ai_will_do = {
-			base = 0
-		}
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_air_combat_next_level = yes
-		}
-	}
 	inl_air_combat_school = {
 		priority = 77
 		icon = GFX_decision_generic_air
@@ -44,43 +12,11 @@ inl_institute_category = {
 		visible = {
 			OR = { has_country_flag = inl_dept_air has_decision = inl_air_combat_school }
 			NOT = { has_country_flag = inl_air_combat_V }
-			has_country_flag = inl_normal
+			OR = { has_country_flag = inl_easy has_country_flag = inl_normal has_country_flag = inl_realistic }
 		}
 		fire_only_once = no
-		cost = 150
-		days_remove = 70
-		modifier = {
-			air_attack_factor = -0.1
-			political_power_gain = -0.2
-		}
-		ai_will_do = {
-			base = 0
-		}
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_air_combat_next_level = yes
-		}
-	}
-	inl_air_combat_school_realistic = {
-		priority = 77
-		icon = GFX_decision_generic_air
-		allowed = {
-		}
-		available = {
-			NOT = { has_country_flag = inl_educating }
-			NOT = { has_country_flag = inl_air_combat_V }
-		}
-		visible = {
-			OR = { has_country_flag = inl_dept_air has_decision = inl_air_combat_school_realistic }
-			NOT = { has_country_flag = inl_air_combat_V }
-			has_country_flag = inl_realistic
-		}
-		fire_only_once = no
-		cost = 225
-		days_remove = 140
+		cost = inl_school_cost
+		days_remove = inl_school_days
 		modifier = {
 			air_attack_factor = -0.1
 			political_power_gain = -0.2
@@ -146,38 +82,6 @@ inl_institute_category = {
 			inl_grant_air_combat_V = yes
 		}
 	}
-	inl_naval_gunnery_school_easy = {
-		priority = 39
-		icon = GFX_decision_generic_naval
-		allowed = {
-		}
-		available = {
-			NOT = { has_country_flag = inl_educating }
-			NOT = { has_country_flag = inl_naval_gunnery_V }
-		}
-		visible = {
-			OR = { has_country_flag = inl_dept_naval has_decision = inl_naval_gunnery_school_easy }
-			NOT = { has_country_flag = inl_naval_gunnery_V }
-			has_country_flag = inl_easy
-		}
-		fire_only_once = no
-		cost = 75
-		days_remove = 35
-		modifier = {
-			naval_damage_factor = -0.1
-			political_power_gain = -0.2
-		}
-		ai_will_do = {
-			base = 0
-		}
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_naval_gunnery_next_level = yes
-		}
-	}
 	inl_naval_gunnery_school = {
 		priority = 39
 		icon = GFX_decision_generic_naval
@@ -190,43 +94,11 @@ inl_institute_category = {
 		visible = {
 			OR = { has_country_flag = inl_dept_naval has_decision = inl_naval_gunnery_school }
 			NOT = { has_country_flag = inl_naval_gunnery_V }
-			has_country_flag = inl_normal
+			OR = { has_country_flag = inl_easy has_country_flag = inl_normal has_country_flag = inl_realistic }
 		}
 		fire_only_once = no
-		cost = 150
-		days_remove = 70
-		modifier = {
-			naval_damage_factor = -0.1
-			political_power_gain = -0.2
-		}
-		ai_will_do = {
-			base = 0
-		}
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_naval_gunnery_next_level = yes
-		}
-	}
-	inl_naval_gunnery_school_realistic = {
-		priority = 39
-		icon = GFX_decision_generic_naval
-		allowed = {
-		}
-		available = {
-			NOT = { has_country_flag = inl_educating }
-			NOT = { has_country_flag = inl_naval_gunnery_V }
-		}
-		visible = {
-			OR = { has_country_flag = inl_dept_naval has_decision = inl_naval_gunnery_school_realistic }
-			NOT = { has_country_flag = inl_naval_gunnery_V }
-			has_country_flag = inl_realistic
-		}
-		fire_only_once = no
-		cost = 225
-		days_remove = 140
+		cost = inl_school_cost
+		days_remove = inl_school_days
 		modifier = {
 			naval_damage_factor = -0.1
 			political_power_gain = -0.2
@@ -292,38 +164,6 @@ inl_institute_category = {
 			inl_grant_naval_gunnery_V = yes
 		}
 	}
-	inl_submarine_warfare_school_easy = {
-		priority = 19
-		icon = GFX_decision_generic_human_torpedo
-		allowed = {
-		}
-		available = {
-			NOT = { has_country_flag = inl_educating }
-			NOT = { has_country_flag = inl_submarine_warfare_V }
-		}
-		visible = {
-			OR = { has_country_flag = inl_dept_naval has_decision = inl_submarine_warfare_school_easy }
-			NOT = { has_country_flag = inl_submarine_warfare_V }
-			has_country_flag = inl_easy
-		}
-		fire_only_once = no
-		cost = 75
-		days_remove = 35
-		modifier = {
-			convoy_raiding_efficiency_factor = -0.2
-			political_power_gain = -0.2
-		}
-		ai_will_do = {
-			base = 0
-		}
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_submarine_warfare_next_level = yes
-		}
-	}
 	inl_submarine_warfare_school = {
 		priority = 19
 		icon = GFX_decision_generic_human_torpedo
@@ -336,43 +176,11 @@ inl_institute_category = {
 		visible = {
 			OR = { has_country_flag = inl_dept_naval has_decision = inl_submarine_warfare_school }
 			NOT = { has_country_flag = inl_submarine_warfare_V }
-			has_country_flag = inl_normal
+			OR = { has_country_flag = inl_easy has_country_flag = inl_normal has_country_flag = inl_realistic }
 		}
 		fire_only_once = no
-		cost = 150
-		days_remove = 70
-		modifier = {
-			convoy_raiding_efficiency_factor = -0.2
-			political_power_gain = -0.2
-		}
-		ai_will_do = {
-			base = 0
-		}
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_submarine_warfare_next_level = yes
-		}
-	}
-	inl_submarine_warfare_school_realistic = {
-		priority = 19
-		icon = GFX_decision_generic_human_torpedo
-		allowed = {
-		}
-		available = {
-			NOT = { has_country_flag = inl_educating }
-			NOT = { has_country_flag = inl_submarine_warfare_V }
-		}
-		visible = {
-			OR = { has_country_flag = inl_dept_naval has_decision = inl_submarine_warfare_school_realistic }
-			NOT = { has_country_flag = inl_submarine_warfare_V }
-			has_country_flag = inl_realistic
-		}
-		fire_only_once = no
-		cost = 225
-		days_remove = 140
+		cost = inl_school_cost
+		days_remove = inl_school_days
 		modifier = {
 			convoy_raiding_efficiency_factor = -0.2
 			political_power_gain = -0.2

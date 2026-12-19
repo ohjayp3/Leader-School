@@ -17,12 +17,12 @@ inl_institute_category = {
 		visible = {
 			OR = { has_country_flag = inl_dept_research has_decision = inl_science_school }
 			NOT = { has_country_flag = inl_scientist_V }
-			has_country_flag=inl_normal
+			OR = { has_country_flag = inl_easy has_country_flag = inl_normal has_country_flag = inl_realistic }
 		}
 
 		fire_only_once = no
-		cost = 	150
-		days_remove = 70
+		cost = inl_school_cost
+		days_remove = inl_school_days
 		modifier = {
 			research_speed_factor=-0.4
 			political_power_gain=-0.2
@@ -68,12 +68,12 @@ inl_institute_category = {
 		visible = {
 			OR = { has_country_flag = inl_dept_industry has_decision = inl_industrial_school }
 			NOT = {has_country_flag = inl_productivity_V}
-			has_country_flag=inl_normal
+			OR = { has_country_flag = inl_easy has_country_flag = inl_normal has_country_flag = inl_realistic }
 		}
 
 		fire_only_once = no
-		cost = 150
-		days_remove = 70
+		cost = inl_school_cost
+		days_remove = inl_school_days
 		modifier = {
 			industrial_capacity_dockyard = -0.3
 			industrial_capacity_factory = -0.3
@@ -109,13 +109,13 @@ inl_institute_category = {
 		visible = {
 			OR = { has_country_flag = inl_dept_industry has_decision = inl_engineer_school }
 			NOT = {has_country_flag = inl_engineer_V}
-			has_country_flag=inl_normal
+			OR = { has_country_flag = inl_easy has_country_flag = inl_normal has_country_flag = inl_realistic }
 		}
 
 
 		fire_only_once = no
-		cost = 150
-		days_remove = 70
+		cost = inl_school_cost
+		days_remove = inl_school_days
 		modifier = {		
 			production_speed_buildings_factor		= -0.3
 			industry_repair_factor  				= -0.3		
@@ -155,12 +155,12 @@ inl_institute_category = {
 		visible = {
 			OR = { has_country_flag = inl_dept_government has_decision = inl_train_persuasiveness }
 			NOT = {has_country_flag = inl_persuasiveness_V}
-			has_country_flag=inl_normal
+			OR = { has_country_flag = inl_easy has_country_flag = inl_normal has_country_flag = inl_realistic }
 		}
 
 		fire_only_once = no
-		cost = 150
-		days_remove = 70
+		cost = inl_school_cost
+		days_remove = inl_school_days
 		modifier = {
 			political_power_factor=-0.2
 			political_power_gain=-0.5
@@ -205,12 +205,12 @@ inl_institute_category = {
 		visible = {
 			OR = { has_country_flag = inl_dept_industry has_decision = inl_economy_school }
 			NOT = { has_country_flag = inl_economist_V }
-			has_country_flag=inl_normal
+			OR = { has_country_flag = inl_easy has_country_flag = inl_normal has_country_flag = inl_realistic }
 		}
 
 		fire_only_once = no
-		cost = 150
-		days_remove = 70
+		cost = inl_school_cost
+		days_remove = inl_school_days
 		modifier = {
 			consumer_goods_factor = 0.1
 			political_power_gain=-0.2
@@ -249,12 +249,12 @@ inl_institute_category = {
 		visible = {
 			OR = { has_country_flag = inl_dept_government has_decision = inl_read_about_reliability }
 			NOT = {has_country_flag = inl_reliability_V}
-			has_country_flag=inl_normal
+			OR = { has_country_flag = inl_easy has_country_flag = inl_normal has_country_flag = inl_realistic }
 		}
 
 		fire_only_once = no
-		cost = 150
-		days_remove = 70
+		cost = inl_school_cost
+		days_remove = inl_school_days
 		modifier = {
 			political_power_gain=-0.2
 			stability_factor=-0.25
@@ -302,12 +302,12 @@ inl_institute_category = {
 		visible = {
 			OR = { has_country_flag = inl_dept_industry has_decision = inl_scrapper_school }
 			NOT = {has_country_flag = inl_scrapping_V}
-			has_country_flag=inl_normal
+			OR = { has_country_flag = inl_easy has_country_flag = inl_normal has_country_flag = inl_realistic }
 		}
 
 		fire_only_once = no
-		cost = 150
-		days_remove = 70
+		cost = inl_school_cost
+		days_remove = inl_school_days
 		modifier = {
 			production_lack_of_resource_penalty_factor = 0.4
 			political_power_gain=-0.1			
@@ -343,12 +343,12 @@ inl_institute_category = {
 		visible = {
 			OR = { has_country_flag = inl_dept_government has_decision = inl_secureness_school }
 			NOT = {has_country_flag = inl_secureness_V}
-			has_country_flag=inl_normal
+			OR = { has_country_flag = inl_easy has_country_flag = inl_normal has_country_flag = inl_realistic }
 		}
 
 		fire_only_once = no
-		cost = 150
-		days_remove = 70
+		cost = inl_school_cost
+		days_remove = inl_school_days
 		modifier = {
 			political_power_gain=-0.2
 			war_support_factor=-0.25
@@ -395,14 +395,14 @@ inl_institute_category = {
 		visible = {
 			OR = { has_country_flag = inl_dept_industry has_decision = inl_resources_school }
 			NOT = {has_country_flag = inl_quality_mining_V}
-			has_country_flag=inl_normal
+			OR = { has_country_flag = inl_easy has_country_flag = inl_normal has_country_flag = inl_realistic }
 		}
 
 		fire_only_once = no
 
 
-		cost =  150
-		days_remove = 70
+		cost = inl_school_cost
+		days_remove = inl_school_days
 		modifier = {			
 			political_power_gain=-0.2
 			state_resources_factor = -0.25	
@@ -467,14 +467,14 @@ inl_institute_category = {
 		visible = {
 			OR = { has_country_flag = inl_dept_government has_decision = inl_endurance_training }
 			NOT = {has_country_flag = inl_endurance_V}
-			has_country_flag=inl_normal
+			OR = { has_country_flag = inl_easy has_country_flag = inl_normal has_country_flag = inl_realistic }
 		}
 
 		fire_only_once = no
 
 
-		cost =  150
-		days_remove = 70
+		cost = inl_school_cost
+		days_remove = inl_school_days
 		modifier = {
 			surrender_limit=-0.5
 			political_power_gain=-0.2
@@ -517,12 +517,12 @@ inl_institute_category = {
 		visible = {
 			OR = { has_country_flag = inl_dept_government has_decision = inl_fertility_school }
 			NOT = {has_country_flag = inl_fertility_V}
-			has_country_flag=inl_normal
+			OR = { has_country_flag = inl_easy has_country_flag = inl_normal has_country_flag = inl_realistic }
 		}
 
 		fire_only_once = no
-		cost = 150
-		days_remove = 70
+		cost = inl_school_cost
+		days_remove = inl_school_days
 		modifier = {
 			political_power_gain=-0.2
 			monthly_population=-0.5
@@ -568,12 +568,12 @@ inl_institute_category = {
 		visible = {
 			OR = { has_country_flag = inl_dept_government has_decision = inl_puppet_master_school }
 			NOT = {has_country_flag = inl_puppet_master_V}
-			has_country_flag=inl_normal
+			OR = { has_country_flag = inl_easy has_country_flag = inl_normal has_country_flag = inl_realistic }
 		}
 
 		fire_only_once = no
-		cost = 150
-		days_remove = 70
+		cost = inl_school_cost
+		days_remove = inl_school_days
 		modifier = {
 			subjects_autonomy_gain=5
 			political_power_gain=-0.2
@@ -616,12 +616,12 @@ inl_institute_category = {
 		visible = {
 			OR = { has_country_flag = inl_dept_industry has_decision = inl_play_tetris }
 			NOT = {has_country_flag = inl_compactness_V}
-			has_country_flag=inl_normal
+			OR = { has_country_flag = inl_easy has_country_flag = inl_normal has_country_flag = inl_realistic }
 		}
 
 		fire_only_once = no
-		cost = 150
-		days_remove = 70
+		cost = inl_school_cost
+		days_remove = inl_school_days
 		modifier = {
 			global_building_slots_factor=-0.2
 			political_power_gain=-0.2
@@ -669,12 +669,12 @@ inl_institute_category = {
 		visible = {
 			OR = { has_country_flag = inl_dept_industry has_decision = inl_oil_tycoon_school }
 			NOT = {has_country_flag = inl_oil_magnate_V}
-			has_country_flag=inl_normal
+			OR = { has_country_flag = inl_easy has_country_flag = inl_normal has_country_flag = inl_realistic }
 		}
 
 		fire_only_once = no
-		cost = 150
-		days_remove = 70
+		cost = inl_school_cost
+		days_remove = inl_school_days
 		modifier = {	
 			base_fuel_gain_factor = -0.1
 			max_fuel_factor = -0.2
@@ -709,1421 +709,19 @@ inl_institute_category = {
 #NORMAL
 ####
 #EASY
-	inl_science_school_easy = {
-		priority = 26
-		
-		icon = GFX_decision_generic_research
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_scientist_V }
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_research has_decision = inl_science_school_easy }
-			NOT = { has_country_flag = inl_scientist_V }
-			has_country_flag = inl_easy
-		}
-
-		fire_only_once = no
-		cost = 	75
-		days_remove = 35
-		modifier = {
-			research_speed_factor=-0.4
-			political_power_gain=-0.2
-
-			
-		}
-		
-		
-		ai_will_do = {
-			base = 2
-			modifier = {
-				has_government = democratic
-				add = 2
-			}
-			modifier = {
-				amount_research_slots>4
-				add=3
-			}
-		}
-		
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_scientist_next_level = yes
-		}
-	}
-	inl_industrial_school_easy  = {
-		priority = 49
-		
-		icon = GFX_decision_generic_factory
-
-		allowed = {
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_productivity_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_industry has_decision = inl_industrial_school_easy }
-			NOT = {has_country_flag = inl_productivity_V}
-			has_country_flag = inl_easy
-		}
-
-		fire_only_once = no
-		cost = 75
-		days_remove = 35
-		modifier = {
-			industrial_capacity_dockyard = -0.3
-			industrial_capacity_factory = -0.3
-			political_power_gain=-0.2
-			
-		}
-
-		ai_will_do = {
-			factor = 2
-		}
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_productivity_next_level = yes
-		}
-	}
-	inl_engineer_school_easy  = {
-		priority = 68
-		
-		icon = GFX_decision_generic_construction
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_engineer_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_industry has_decision = inl_engineer_school_easy }
-			NOT = {has_country_flag = inl_engineer_V}
-			has_country_flag = inl_easy
-		}
-
-
-		fire_only_once = no
-		cost = 75
-		days_remove = 35
-		modifier = {		
-			production_speed_buildings_factor		= -0.3
-			industry_repair_factor  				= -0.3		
-			political_power_gain=-0.2
-
-		}
-
-		ai_will_do = {
-			base = 2
-			modifier = {
-				num_of_available_civilian_factories> 14
-				add= 3
-			}
-		}
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_engineer_next_level = yes
-		}
-	}
-	inl_train_persuasiveness_easy  = {
-		priority = 33
-		
-		icon = GFX_decision_generic_political_address
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_persuasiveness_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_government has_decision = inl_train_persuasiveness_easy }
-			NOT = {has_country_flag = inl_persuasiveness_V}
-			has_country_flag = inl_easy
-		}
-
-		fire_only_once = no
-		cost = 75
-		days_remove = 35
-		modifier = {
-			political_power_factor=-0.2
-			political_power_gain=-0.5
-		
-		}
-		
-		
-		ai_will_do = {
-			base = 4
-			modifier = {
-				has_government = democratic
-				add = 2
-			}
-			modifier = {
-				political_power_daily <3
-				add=3
-			}
-		}
-		
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_persuasiveness_next_level = yes
-		}
-	}
-	inl_economy_school_easy  = {
-		priority = 67
-		
-		icon = GFX_decision_generic_consumer_goods
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_economist_V }
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_industry has_decision = inl_economy_school_easy }
-			NOT = { has_country_flag = inl_economist_V }
-			has_country_flag = inl_easy
-		}
-
-		fire_only_once = no
-		cost = 75
-		days_remove = 35
-		modifier = {
-			consumer_goods_factor = 0.1
-			political_power_gain=-0.2
-
-		}
-
-		ai_will_do = {
-			base = 2
-			modifier = {
-				has_idea=tot_economic_mobilisation
-				add=3
-			}
-		}
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating 
-			inl_economist_next_level = yes
-		}
-	}
-	inl_read_about_reliability_easy  = {
-		priority = 31
-		
-		icon = GFX_decision_generic_police_action
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_reliability_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_government has_decision = inl_read_about_reliability_easy }
-			NOT = {has_country_flag = inl_reliability_V}
-			has_country_flag = inl_easy
-		}
-
-		fire_only_once = no
-		cost = 75
-		days_remove = 35
-		modifier = {
-			political_power_gain=-0.2
-			stability_factor=-0.25
-
-		}
-
-		ai_will_do = {
-			base = 2
-			modifier = {				
-				has_government = communism	
-				add = 2
-			}
-			modifier = {
-				has_stability< 0.51
-				add = 1
-			}
-			modifier = {
-				has_stability< 0.26
-				add = 2
-			}
-		}
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_reliability_next_level = yes
-		}
-	}
-	
-	inl_scrapper_school_easy  = {
-		priority = 28
-		
-		icon = GFX_decision_aluminium
-
-		allowed = {
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_scrapping_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_industry has_decision = inl_scrapper_school_easy }
-			NOT = {has_country_flag = inl_scrapping_V}
-			has_country_flag=inl_easy
-		}
-
-		fire_only_once = no
-		cost = 75
-		days_remove = 35
-		modifier = {
-			production_lack_of_resource_penalty_factor = 0.4
-			political_power_gain=-0.1			
-		}
-
-		ai_will_do = {
-			factor = 2
-		}
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_scrapping_next_level = yes
-		}
-	}
 	
 	
-	inl_secureness_school_easy  = {
-		priority = 41
-		
-		icon = GFX_decision_generic_protection
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_secureness_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_government has_decision = inl_secureness_school_easy }
-			NOT = {has_country_flag = inl_secureness_V}
-			has_country_flag = inl_easy
-		}
-
-		fire_only_once = no
-		cost = 75
-		days_remove = 35
-		modifier = {
-			political_power_gain=-0.2
-			war_support_factor=-0.25
-
-		}
-
-		ai_will_do = {
-			base = 2
-			modifier = {				
-				has_government = fascism	
-				add = 2
-			}
-			modifier = {
-				has_war_support< 0.52
-				add = 1
-			}
-			modifier = {
-				has_war_support< 0.17
-				add = 2
-			}
-		}
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_secureness_next_level = yes
-		}
-	}
 	
-	inl_resources_school_easy = {
-		priority = 27
-		
-		icon = GFX_decision_coal
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_quality_mining_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_industry has_decision = inl_resources_school_easy }
-			NOT = {has_country_flag = inl_quality_mining_V}
-			has_country_flag=inl_easy
-		}
-
-		fire_only_once = no
-
-
-		cost =  75
-		days_remove = 35
-		modifier = {			
-			political_power_gain=-0.2
-			state_resources_factor = -0.25	
-		}
-		
-		
-		ai_will_do = {
-			base = 1				
-			modifier= {
-			OR = {	
-				any_owned_state = {has_resources_amount = {
-					resource = oil
-					amount < 1
-			}}
-				any_owned_state = {has_resources_amount = {
-					resource = aluminium
-					amount < 1
-			}}
-				any_owned_state = {has_resources_amount = {
-					resource = tungsten
-					amount < 1
-			}}
-				any_owned_state = {has_resources_amount = {
-					resource = steel
-					amount < 1
-			}}
-				any_owned_state = {has_resources_amount = {
-					resource = chromium
-					amount < 1
-			}}
-				any_owned_state = {has_resources_amount = {
-					resource = rubber
-					amount < 1
-			}}
-				}
-				add = 6
-			}
-		}
-		
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating 
-			inl_quality_mining_next_level = yes
-		}
-	}
-	inl_endurance_training_easy = {
-		priority = 42
-		
-		icon = GFX_decision_generic_prepare_civil_war
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_endurance_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_government has_decision = inl_endurance_training_easy }
-			NOT = {has_country_flag = inl_endurance_V}
-			has_country_flag = inl_easy
-		}
-
-		fire_only_once = no
-
-
-		cost =  75
-		days_remove = 35
-		modifier = {
-			surrender_limit=-0.5
-			political_power_gain=-0.2
 	
-		}
-		
-		
-		ai_will_do = {
-			base = 1				
-			modifier= {
-				any_country = {
-					is_justifying_wargoal_against=ROOT
-				}
-				add=5
-			}
-		}
-		
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating 
-			inl_endurance_next_level = yes
-		}
-	}
-	inl_fertility_school_easy  = {
-		priority = 32
-		
-		icon = GFX_decision_generic_welfare
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_fertility_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_government has_decision = inl_fertility_school_easy }
-			NOT = {has_country_flag = inl_fertility_V}
-			has_country_flag = inl_easy
-		}
-
-		fire_only_once = no
-		cost = 75
-		days_remove = 35
-		modifier = {
-			political_power_gain=-0.2
-			monthly_population=-0.5
-
-			
-		}
-		
-		
-		ai_will_do = {
-			base = 2
-			modifier = {
-				has_manpower <20000
-				add = 2
-			}
-			modifier = {
-				has_government = communism
-				add = 2
-			}
-		}
-		
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_fertility_next_level = yes
-		}
-	}
-	inl_puppet_master_school_easy  = {
-		priority = 30
-		
-		icon = GFX_decision_generic_colonial_administration
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_puppet_master_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_government has_decision = inl_puppet_master_school_easy }
-			NOT = {has_country_flag = inl_puppet_master_V}
-			has_country_flag = inl_easy
-		}
-
-		fire_only_once = no
-		cost = 75
-		days_remove = 35
-		modifier = {
-			subjects_autonomy_gain=5
-			political_power_gain=-0.2
-	
-		}		
-		
-		ai_will_do = {
-			base = 2
-			modifier = {
-			any_country = {
-					is_puppet_of = ROOT
-				}
-				add = 4
-			}
-		}
-		
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating 
-			inl_puppet_master_next_level = yes
-		}
-	}
-	inl_play_tetris_easy  = {
-		priority = 17
-
-		
-		icon = GFX_decision_generic_civil_support
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_compactness_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_industry has_decision = inl_play_tetris_easy }
-			NOT = {has_country_flag = inl_compactness_V}
-			has_country_flag = inl_easy
-		}
-
-		fire_only_once = no
-		cost = 75
-		days_remove = 35
-		modifier = {
-			global_building_slots_factor=-0.2
-			political_power_gain=-0.2
-
-			
-		}
-		
-		
-		ai_will_do = {
-			base = 1
-			modifier = {
-				any_owned_state = {
-							free_building_slots = {
-								building = industrial_complex
-								size < 1
-								include_locked = no
-							}
-				}				
-				add = 4
-			}
-		}
-		
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating 
-			inl_compactness_next_level = yes
-		}
-	}
-	inl_oil_tycoon_school_easy  = {
-		priority = 53
-		
-		icon = GFX_decision_oil
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_oil_magnate_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_industry has_decision = inl_oil_tycoon_school_easy }
-			NOT = {has_country_flag = inl_oil_magnate_V}
-			has_country_flag = inl_easy
-		}
-
-		fire_only_once = no
-		cost = 75
-		days_remove = 35
-		modifier = {	
-			base_fuel_gain_factor = -0.1
-			max_fuel_factor = -0.2
-			political_power_gain=-0.2
-
-			
-		}
-		
-		
-		ai_will_do = {
-			base = 2
-			modifier= {
-				has_government = neutrality 
-				add = 2
-			}			
-			modifier = {
-				fuel_ratio > 1000
-				add = 3
-			}			
-		}
-		
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_oil_magnate_next_level = yes
-		}
-	}
 	
 	
 #EASY
 ####
 #REALISTIC
-	inl_science_school_realistic  = {
-		priority = 26
-		
-		icon = GFX_decision_generic_research
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_scientist_V }
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_research has_decision = inl_science_school_realistic }
-			NOT = { has_country_flag = inl_scientist_V }
-			has_country_flag = inl_realistic
-		}
-
-		fire_only_once = no
-		cost = 	225
-		days_remove = 140
-		modifier = {
-			research_speed_factor=-0.4
-			political_power_gain=-0.2
-
-			
-		}
-		
-		
-		ai_will_do = {
-			base = 2
-			modifier = {
-				has_government = democratic
-				add = 2
-			}
-			modifier = {
-				amount_research_slots>4
-				add=3
-			}
-		}
-		
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_scientist_next_level = yes
-		}
-	}
-	inl_industrial_school_realistic  = {
-		priority = 49
-		
-		icon = GFX_decision_generic_factory
-
-		allowed = {
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_productivity_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_industry has_decision = inl_industrial_school_realistic }
-			NOT = {has_country_flag = inl_productivity_V}
-			has_country_flag = inl_realistic
-		}
-
-		fire_only_once = no
-		cost = 225
-		days_remove = 140
-		modifier = {
-			industrial_capacity_dockyard = -0.3
-			industrial_capacity_factory = -0.3
-			political_power_gain=-0.2
-			
-		}
-
-		ai_will_do = {
-			factor = 2
-		}
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_productivity_next_level = yes
-		}
-	}
-	inl_engineer_school_realistic  = {
-		priority = 68
-		
-		icon = GFX_decision_generic_construction
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_engineer_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_industry has_decision = inl_engineer_school_realistic }
-			NOT = {has_country_flag = inl_engineer_V}
-			has_country_flag = inl_realistic
-		}
-
-
-		fire_only_once = no
-		cost = 225
-		days_remove = 140
-		modifier = {		
-			production_speed_buildings_factor		= -0.3
-			industry_repair_factor  				= -0.3		
-			political_power_gain=-0.2
-
-		}
-
-		ai_will_do = {
-			base = 2
-			modifier = {
-				num_of_available_civilian_factories> 14
-				add= 3
-			}
-		}
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_engineer_next_level = yes
-		}
-	}
-	inl_train_persuasiveness_realistic  = {
-		priority = 33
-		
-		icon = GFX_decision_generic_political_address
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_persuasiveness_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_government has_decision = inl_train_persuasiveness_realistic }
-			NOT = {has_country_flag = inl_persuasiveness_V}
-			has_country_flag = inl_realistic
-		}
-
-		fire_only_once = no
-		cost = 225
-		days_remove = 140
-		modifier = {
-			political_power_factor=-0.2
-			political_power_gain=-0.5
-		
-		}
-		
-		
-		ai_will_do = {
-			base = 4
-			modifier = {
-				has_government = democratic
-				add = 2
-			}
-			modifier = {
-				political_power_daily <3
-				add=3
-			}
-		}
-		
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_persuasiveness_next_level = yes
-		}
-	}
-	inl_economy_school_realistic  = {
-		priority = 67
-		
-		icon = GFX_decision_generic_consumer_goods
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_economist_V }
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_industry has_decision = inl_economy_school_realistic }
-			NOT = { has_country_flag = inl_economist_V }
-			has_country_flag = inl_realistic
-		}
-
-		fire_only_once = no
-		cost = 225
-		days_remove = 140
-		modifier = {
-			consumer_goods_factor = 0.1
-			political_power_gain=-0.2
-
-		}
-
-		ai_will_do = {
-			base = 2
-			modifier = {
-				has_idea=tot_economic_mobilisation
-				add=3
-			}
-		}
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating 
-			inl_economist_next_level = yes
-		}
-	}
-	inl_read_about_reliability_realistic  = {
-		priority = 31
-		
-		icon = GFX_decision_generic_police_action
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_reliability_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_government has_decision = inl_read_about_reliability_realistic }
-			NOT = {has_country_flag = inl_reliability_V}
-			has_country_flag = inl_realistic
-		}
-
-		fire_only_once = no
-		cost = 225
-		days_remove = 140
-		modifier = {
-			political_power_gain=-0.2
-			stability_factor=-0.25
-
-		}
-
-		ai_will_do = {
-			base = 2
-			modifier = {				
-				has_government = communism	
-				add = 2
-			}
-			modifier = {
-				has_stability< 0.51
-				add = 1
-			}
-			modifier = {
-				has_stability< 0.26
-				add = 2
-			}
-		}
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_reliability_next_level = yes
-		}
-	}
-	
-	inl_scrapper_school_realistic  = {
-		priority = 28
-		
-		icon = GFX_decision_aluminium
-
-		allowed = {
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_scrapping_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_industry has_decision = inl_scrapper_school_realistic }
-			NOT = {has_country_flag = inl_scrapping_V}
-			has_country_flag=inl_realistic
-		}
-
-		fire_only_once = no
-		cost = 225
-		days_remove = 140
-		modifier = {
-			production_lack_of_resource_penalty_factor = 0.4
-			political_power_gain=-0.1			
-		}
-
-		ai_will_do = {
-			factor = 2
-		}
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_scrapping_next_level = yes
-		}
-	}
-	
-	inl_secureness_school_realistic  = {
-		priority = 41
-		
-		icon = GFX_decision_generic_protection
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_secureness_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_government has_decision = inl_secureness_school_realistic }
-			NOT = {has_country_flag = inl_secureness_V}
-			has_country_flag = inl_realistic
-		}
-
-		fire_only_once = no
-		cost = 225
-		days_remove = 140
-		modifier = {
-			political_power_gain=-0.2
-			war_support_factor=-0.25
-
-		}
-
-		ai_will_do = {
-			base = 2
-			modifier = {				
-				has_government = fascism	
-				add = 2
-			}
-			modifier = {
-				has_war_support< 0.52
-				add = 1
-			}
-			modifier = {
-				has_war_support< 0.17
-				add = 2
-			}
-		}
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_secureness_next_level = yes
-		}
-	}
 	
 	
-	inl_resources_school_realistic = {
-		priority = 27
-		
-		icon = GFX_decision_coal
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_quality_mining_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_industry has_decision = inl_resources_school_realistic }
-			NOT = {has_country_flag = inl_quality_mining_V}
-			has_country_flag=inl_realistic
-		}
-
-		fire_only_once = no
-
-
-		cost =  225
-		days_remove = 140
-		modifier = {			
-			political_power_gain=-0.2
-			state_resources_factor = -0.25	
-		}
-		
-		
-		ai_will_do = {
-			base = 1				
-			modifier= {
-			OR = {	
-				any_owned_state = {has_resources_amount = {
-					resource = oil
-					amount < 1
-			}}
-				any_owned_state = {has_resources_amount = {
-					resource = aluminium
-					amount < 1
-			}}
-				any_owned_state = {has_resources_amount = {
-					resource = tungsten
-					amount < 1
-			}}
-				any_owned_state = {has_resources_amount = {
-					resource = steel
-					amount < 1
-			}}
-				any_owned_state = {has_resources_amount = {
-					resource = chromium
-					amount < 1
-			}}
-				any_owned_state = {has_resources_amount = {
-					resource = rubber
-					amount < 1
-			}}
-				}
-				add = 6
-			}
-		}
-		
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating 
-			inl_quality_mining_next_level = yes
-		}
-	}
-	inl_endurance_training_realistic = {
-		priority = 42
-		
-		icon = GFX_decision_generic_prepare_civil_war
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_endurance_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_government has_decision = inl_endurance_training_realistic }
-			NOT = {has_country_flag = inl_endurance_V}
-			has_country_flag = inl_realistic
-		}
-
-		fire_only_once = no
-
-
-		cost =  225
-		days_remove = 140
-		modifier = {
-			surrender_limit=-0.5
-			political_power_gain=-0.2
 	
-		}
-		
-		
-		ai_will_do = {
-			base = 1				
-			modifier= {
-				any_country = {
-					is_justifying_wargoal_against=ROOT
-				}
-				add=5
-			}
-		}
-		
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating 
-			inl_endurance_next_level = yes
-		}
-	}
-	inl_fertility_school_realistic  = {
-		priority = 32
-		
-		icon = GFX_decision_generic_welfare
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_fertility_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_government has_decision = inl_fertility_school_realistic }
-			NOT = {has_country_flag = inl_fertility_V}
-			has_country_flag = inl_realistic
-		}
-
-		fire_only_once = no
-		cost = 225
-		days_remove = 140
-		modifier = {
-			political_power_gain=-0.2
-			monthly_population=-0.5
-
-			
-		}
-		
-		
-		ai_will_do = {
-			base = 2
-			modifier = {
-				has_manpower <20000
-				add = 2
-			}
-			modifier = {
-				has_government = communism
-				add = 2
-			}
-		}
-		
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_fertility_next_level = yes
-		}
-	}
-	inl_puppet_master_school_realistic  = {
-		priority = 30
-		
-		icon = GFX_decision_generic_colonial_administration
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_puppet_master_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_government has_decision = inl_puppet_master_school_realistic }
-			NOT = {has_country_flag = inl_puppet_master_V}
-			has_country_flag = inl_realistic
-		}
-
-		fire_only_once = no
-		cost = 225
-		days_remove = 140
-		modifier = {
-			subjects_autonomy_gain=5
-			political_power_gain=-0.2
 	
-		}		
-		
-		ai_will_do = {
-			base = 2
-			modifier = {
-			any_country = {
-					is_puppet_of = ROOT
-				}
-				add = 4
-			}
-		}
-		
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating 
-			inl_puppet_master_next_level = yes
-		}
-	}
-	inl_play_tetris_realistic  = {
-		priority = 17
-
-		
-		icon = GFX_decision_generic_civil_support
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_compactness_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_industry has_decision = inl_play_tetris_realistic }
-			NOT = {has_country_flag = inl_compactness_V}
-			has_country_flag = inl_realistic
-		}
-
-		fire_only_once = no
-		cost = 225
-		days_remove = 140
-		modifier = {
-			global_building_slots_factor=-0.2
-			political_power_gain=-0.2
-
-			
-		}
-		
-		
-		ai_will_do = {
-			base = 1
-			modifier = {
-				any_owned_state = {
-							free_building_slots = {
-								building = industrial_complex
-								size < 1
-								include_locked = no
-							}
-				}				
-				add = 4
-			}
-		}
-		
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating 
-			inl_compactness_next_level = yes
-		}
-	}
-	inl_oil_tycoon_school_realistic  = {
-		priority = 53
-		
-		icon = GFX_decision_oil
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_oil_magnate_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_industry has_decision = inl_oil_tycoon_school_realistic }
-			NOT = {has_country_flag = inl_oil_magnate_V}
-			has_country_flag = inl_realistic
-		}
-
-		fire_only_once = no
-		cost = 225
-		days_remove = 140
-		modifier = {	
-			base_fuel_gain_factor = -0.1
-			max_fuel_factor = -0.2
-			political_power_gain=-0.2
-
-			
-		}
-		
-		
-		ai_will_do = {
-			base = 2
-			modifier= {
-				has_government = neutrality 
-				add = 2
-			}			
-			modifier = {
-				fuel_ratio > 1000
-				add = 3
-			}			
-		}
-		
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_oil_magnate_next_level = yes
-		}
-	}
 	
 #REALISTIC
 ###
@@ -3335,12 +1933,12 @@ inl_institute_category = {
 		visible = {
 			OR = { has_country_flag = inl_dept_government has_decision = inl_warmonger_school }
 			NOT = { has_country_flag = inl_warmonger_V }
-			has_country_flag=inl_normal
+			OR = { has_country_flag = inl_easy has_country_flag = inl_normal has_country_flag = inl_realistic }
 		}
 
 		fire_only_once = no
-		cost = 150
-		days_remove = 70
+		cost = inl_school_cost
+		days_remove = inl_school_days
 		modifier = {
 			enemy_justify_war_goal_time=-0.8	
 			justify_war_goal_time=0.6
@@ -3379,12 +1977,12 @@ inl_institute_category = {
 		visible = {
 			OR = { has_country_flag = inl_dept_government has_decision = inl_recruiter_school }
 			NOT = {has_country_flag = inl_recruiter_V}
-			has_country_flag=inl_normal
+			OR = { has_country_flag = inl_easy has_country_flag = inl_normal has_country_flag = inl_realistic }
 		}
 
 		fire_only_once = no
-		cost = 150
-		days_remove = 70
+		cost = inl_school_cost
+		days_remove = inl_school_days
 		modifier = {
 			conscription_factor=-0.1			
 			political_power_gain=-0.2
@@ -3428,12 +2026,12 @@ inl_institute_category = {
 		visible = {
 			OR = { has_country_flag = inl_dept_army_combat has_decision = inl_scavenger_school }
 			NOT = {has_country_flag = inl_scavenger_V}
-			has_country_flag=inl_normal
+			OR = { has_country_flag = inl_easy has_country_flag = inl_normal has_country_flag = inl_realistic }
 		}
 
 		fire_only_once = no
-		cost =150 
-		days_remove = 70
+		cost = inl_school_cost 
+		days_remove = inl_school_days
 		modifier = {
 			equipment_capture=-0.8	
 			political_power_gain=-0.2
@@ -3471,12 +2069,12 @@ inl_institute_category = {
 		visible = {
 			OR = { has_country_flag = inl_dept_research has_decision = inl_inventor_school }
 			NOT = { has_country_flag = inl_inventor_V }
-			has_country_flag=inl_normal
+			OR = { has_country_flag = inl_easy has_country_flag = inl_normal has_country_flag = inl_realistic }
 		}
 
 		fire_only_once = no
-		cost = 150
-		days_remove = 70
+		cost = inl_school_cost
+		days_remove = inl_school_days
 		modifier = {
 			equipment_upgrade_xp_cost=0.6
 			political_power_gain=-0.2
@@ -3522,12 +2120,12 @@ inl_institute_category = {
 		visible = {
 			OR = { has_country_flag = inl_dept_army_command has_decision = inl_commander_school }
 			NOT = { has_country_flag = inl_commander_V }
-			has_country_flag=inl_normal
+			OR = { has_country_flag = inl_easy has_country_flag = inl_normal has_country_flag = inl_realistic }
 		}
 
 		fire_only_once = no
-		cost = 150
-		days_remove = 70
+		cost = inl_school_cost
+		days_remove = inl_school_days
 		modifier = {
 			command_power_gain_mult=-0.6
 			political_power_gain=-0.2				
@@ -3571,12 +2169,12 @@ inl_institute_category = {
 		visible = {
 			OR = { has_country_flag = inl_dept_government has_decision = inl_helper_school }
 			NOT = {has_country_flag = inl_helper_V}
-			has_country_flag=inl_normal
+			OR = { has_country_flag = inl_easy has_country_flag = inl_normal has_country_flag = inl_realistic }
 		}
 
 		fire_only_once = no
-		cost = 150
-		days_remove = 70
+		cost = inl_school_cost
+		days_remove = inl_school_days
 		modifier = {
 			send_volunteer_factor=-0.6			
 			send_volunteers_tension=0.2	
@@ -3601,567 +2199,9 @@ inl_institute_category = {
 #NORMAL
 ####
 #EASY
-	inl_warmonger_school_easy  = {
-		priority = 15
-		
-		icon = GFX_decision_generic_break_treaty
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_warmonger_V }
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_government has_decision = inl_warmonger_school_easy }
-			NOT = { has_country_flag = inl_warmonger_V }
-			has_country_flag= inl_easy
-		}
-
-		fire_only_once = no
-		cost = 75
-		days_remove = 35
-		modifier = {
-			enemy_justify_war_goal_time=-0.8	
-			justify_war_goal_time=0.6
-			generate_wargoal_tension=0.4			
-			political_power_gain=-0.2
-			
-		}
-		
-		
-		ai_will_do = {
-			factor = 1
-		}
-		
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating 
-			inl_warmonger_next_level = yes
-		}
-	}
-	inl_recruiter_school_easy  = {
-		priority = 44
-		
-		icon = GFX_decision_generic_political_rally
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_recruiter_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_government has_decision = inl_recruiter_school_easy }
-			NOT = {has_country_flag = inl_recruiter_V}
-			has_country_flag= inl_easy
-		}
-
-		fire_only_once = no
-		cost = 75
-		days_remove = 35
-		modifier = {
-			conscription_factor=-0.1			
-			political_power_gain=-0.2
-		
-		}		
-		
-		ai_will_do = {
-			base = 1
-			modifier= {
-				has_manpower< 30000				
-			add=1
-			}
-			modifier= {
-				has_manpower< 10000				
-			add=4
-			}
-		}
-		
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_recruiter_next_level = yes
-		}
-	}
-	inl_scavenger_school_easy  = {
-		priority = 72
-		
-		icon = GFX_decision_generic_confiscation
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_scavenger_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_army_combat has_decision = inl_scavenger_school_easy }
-			NOT = {has_country_flag = inl_scavenger_V}
-			has_country_flag= inl_easy
-		}
-
-		fire_only_once = no
-		cost =75 
-		days_remove = 35
-		modifier = {
-			equipment_capture=-0.8	
-			political_power_gain=-0.2
-
-			
-		}
-		
-		
-		ai_will_do = {
-			factor = 1
-		}
-		
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_scavenger_next_level = yes
-		}
-	}
-	inl_inventor_school_easy  = {
-		priority = 60
-		
-		icon = GFX_decision_generic_merge_plant_tank
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_inventor_V }
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_research has_decision = inl_inventor_school_easy }
-			NOT = { has_country_flag = inl_inventor_V }
-			has_country_flag= inl_easy
-		}
-
-		fire_only_once = no
-		cost = 75
-		days_remove = 35
-		modifier = {
-			equipment_upgrade_xp_cost=0.6
-			political_power_gain=-0.2
-
-			
-		}
-		
-		
-		ai_will_do = {
-			base = 1
-			modifier = {
-				OR= {
-					has_army_experience > 600
-					has_air_experience > 400
-					has_navy_experience > 400
-				}
-				add = 5
-			}
-		}
-		
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_inventor_next_level = yes
-		}
-	}
-	inl_commander_school_easy  = {
-		priority = 69
-		
-		icon = GFX_decision_generic_pickelhaube
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_commander_V }
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_army_command has_decision = inl_commander_school_easy }
-			NOT = { has_country_flag = inl_commander_V }
-			has_country_flag= inl_easy
-		}
-
-		fire_only_once = no
-		cost = 75
-		days_remove = 35
-		modifier = {
-			command_power_gain_mult=-0.6
-			political_power_gain=-0.2				
-		}
-		
-		
-		ai_will_do = {
-			base = 1
-			modifier = {
-				command_power_daily<1.1				
-			add=1
-			}			
-			modifier = {
-				command_power_daily<0.6
-			add=2
-			}
-		}
-		
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_commander_next_level = yes
-		}
-	}
-	inl_helper_school_easy  = {
-		priority = 16
-		
-		icon = GFX_decision_generic_independence
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_helper_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_government has_decision = inl_helper_school_easy }
-			NOT = {has_country_flag = inl_helper_V}
-			has_country_flag= inl_easy
-		}
-
-		fire_only_once = no
-		cost = 75
-		days_remove = 35
-		modifier = {
-			send_volunteer_factor=-0.6			
-			send_volunteers_tension=0.2	
-			air_volunteer_cap=-100			
-			political_power_gain=-0.2	
-		}
-		
-		
-		ai_will_do = {
-			factor = 1
-		}
-		
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_helper_next_level = yes
-		}
-	}
 #EASY
 ####
 #REALISTIC
-	inl_warmonger_school_realistic  = {
-		priority = 15
-		
-		icon = GFX_decision_generic_break_treaty
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_warmonger_V }
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_government has_decision = inl_warmonger_school_realistic }
-			NOT = { has_country_flag = inl_warmonger_V }
-			has_country_flag= inl_realistic
-		}
-
-		fire_only_once = no
-		cost = 225
-		days_remove = 140
-		modifier = {
-			enemy_justify_war_goal_time=-0.8	
-			justify_war_goal_time=0.6
-			generate_wargoal_tension=0.4			
-			political_power_gain=-0.2
-			
-		}
-		
-		
-		ai_will_do = {
-			factor = 1
-		}
-		
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating 
-			inl_warmonger_next_level = yes
-		}
-	}
-	inl_recruiter_school_realistic = {
-		priority = 44
-		
-		icon = GFX_decision_generic_political_rally
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_recruiter_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_government has_decision = inl_recruiter_school_realistic }
-			NOT = {has_country_flag = inl_recruiter_V}
-			has_country_flag= inl_realistic
-		}
-
-		fire_only_once = no
-		cost = 225
-		days_remove = 140
-		modifier = {
-			conscription_factor=-0.1			
-			political_power_gain=-0.2
-		
-		}		
-		
-		ai_will_do = {
-			base = 1
-			modifier= {
-				has_manpower< 30000				
-			add=1
-			}
-			modifier= {
-				has_manpower< 10000				
-			add=4
-			}
-		}
-		
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_recruiter_next_level = yes
-		}
-	}
-	inl_scavenger_school_realistic  = {
-		priority = 72
-		
-		icon = GFX_decision_generic_confiscation
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_scavenger_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_army_combat has_decision = inl_scavenger_school_realistic }
-			NOT = {has_country_flag = inl_scavenger_V}
-			has_country_flag= inl_realistic
-		}
-
-		fire_only_once = no
-		cost =225 
-		days_remove = 140
-		modifier = {
-			equipment_capture=-0.8	
-			political_power_gain=-0.2
-
-			
-		}
-		
-		
-		ai_will_do = {
-			factor = 1
-		}
-		
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_scavenger_next_level = yes
-		}
-	}
-	inl_inventor_school_realistic  = {
-		priority = 60
-		
-		icon = GFX_decision_generic_merge_plant_tank
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_inventor_V }
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_research has_decision = inl_inventor_school_realistic }
-			NOT = { has_country_flag = inl_inventor_V }
-			has_country_flag= inl_realistic
-		}
-
-		fire_only_once = no
-		cost = 225
-		days_remove = 140
-		modifier = {
-			equipment_upgrade_xp_cost=0.6
-			political_power_gain=-0.2
-
-			
-		}
-		
-		
-		ai_will_do = {
-			base = 1
-			modifier = {
-				OR= {
-					has_army_experience > 600
-					has_air_experience > 400
-					has_navy_experience > 400
-				}
-				add = 5
-			}
-		}
-		
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_inventor_next_level = yes
-		}
-	}
-	inl_commander_school_realistic  = {
-		priority = 69
-		
-		icon = GFX_decision_generic_pickelhaube
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_commander_V }
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_army_command has_decision = inl_commander_school_realistic }
-			NOT = { has_country_flag = inl_commander_V }
-			has_country_flag= inl_realistic
-		}
-
-		fire_only_once = no
-		cost = 225
-		days_remove = 140
-		modifier = {
-			command_power_gain_mult=-0.6
-			political_power_gain=-0.2				
-		}
-		
-		
-		ai_will_do = {
-			base = 1
-			modifier = {
-				command_power_daily<1.1				
-			add=1
-			}			
-			modifier = {
-				command_power_daily<0.6
-			add=2
-			}
-		}
-		
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_commander_next_level = yes
-		}
-	}
-	inl_helper_school_realistic = {
-		priority = 16
-		
-		icon = GFX_decision_generic_independence
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_helper_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_government has_decision = inl_helper_school_realistic }
-			NOT = {has_country_flag = inl_helper_V}
-			has_country_flag= inl_realistic
-		}
-
-		fire_only_once = no
-		cost = 225
-		days_remove = 140
-		modifier = {
-			send_volunteer_factor=-0.6			
-			send_volunteers_tension=0.2	
-			air_volunteer_cap=-100			
-			political_power_gain=-0.2	
-		}
-		
-		
-		ai_will_do = {
-			factor = 1
-		}
-		
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_helper_next_level = yes
-		}
-	}
 #REALISTIC
 ###
 #CHEATS
@@ -4644,12 +2684,12 @@ inl_institute_category = {
 		visible = {
 			OR = { has_country_flag = inl_dept_army_combat has_decision = inl_aggressiveness_school }
 			NOT = {has_country_flag = inl_aggressiveness_V}
-			has_country_flag=inl_normal
+			OR = { has_country_flag = inl_easy has_country_flag = inl_normal has_country_flag = inl_realistic }
 		}
 
 		fire_only_once = no
-		cost = 150
-		days_remove = 70
+		cost = inl_school_cost
+		days_remove = inl_school_days
 		modifier = {
 			army_attack_factor=-0.3
 			political_power_gain=-0.2	
@@ -4684,12 +2724,12 @@ inl_institute_category = {
 		visible = {
 			OR = { has_country_flag = inl_dept_army_combat has_decision = inl_defensiveness_school }
 			NOT = {has_country_flag = inl_defensiveness_V}
-			has_country_flag=inl_normal
+			OR = { has_country_flag = inl_easy has_country_flag = inl_normal has_country_flag = inl_realistic }
 		}
 
 		fire_only_once = no
-		cost = 150
-		days_remove = 70
+		cost = inl_school_cost
+		days_remove = inl_school_days
 		modifier = {
 			army_defence_factor=-0.2
 			political_power_gain=-0.2
@@ -4726,12 +2766,12 @@ inl_institute_category = {
 		visible = {
 			OR = { has_country_flag = inl_dept_army_command has_decision = inl_army_psychology_school }
 			NOT = {has_country_flag = inl_army_psychology_V}
-			has_country_flag=inl_normal
+			OR = { has_country_flag = inl_easy has_country_flag = inl_normal has_country_flag = inl_realistic }
 		}
 
 		fire_only_once = no
-		cost = 150
-		days_remove = 70
+		cost = inl_school_cost
+		days_remove = inl_school_days
 		modifier = {
 			army_morale_factor=-0.4
 			army_org_regain=-0.6
@@ -4769,12 +2809,12 @@ inl_institute_category = {
 		visible = {
 			OR = { has_country_flag = inl_dept_army_combat has_decision = inl_adaptability_school }
 			NOT = {has_country_flag = inl_adaptability_V}
-			has_country_flag=inl_normal
+			OR = { has_country_flag = inl_easy has_country_flag = inl_normal has_country_flag = inl_realistic }
 		}
 
 		fire_only_once = no
-		cost = 150
-		days_remove = 70
+		cost = inl_school_cost
+		days_remove = inl_school_days
 		modifier = {
 			attrition=0.2
 			political_power_gain=-0.2
@@ -4809,12 +2849,12 @@ inl_institute_category = {
 		visible = {
 			OR = { has_country_flag = inl_dept_government has_decision = inl_anti_separatism_school }
 			NOT = {has_country_flag = inl_anti_separatism_V}
-			has_country_flag=inl_normal
+			OR = { has_country_flag = inl_easy has_country_flag = inl_normal has_country_flag = inl_realistic }
 		}
 
 		fire_only_once = no
-		cost = 150
-		days_remove = 70
+		cost = inl_school_cost
+		days_remove = inl_school_days
 		modifier = {
 			resistance_growth=0.3
 			political_power_gain=-0.2
@@ -4849,12 +2889,12 @@ inl_institute_category = {
 		visible = {
 			OR = { has_country_flag = inl_dept_army_command has_decision = inl_army_trainer_school }
 			NOT = {has_country_flag = inl_army_trainer_V}
-			has_country_flag=inl_normal
+			OR = { has_country_flag = inl_easy has_country_flag = inl_normal has_country_flag = inl_realistic }
 		}
 
 		fire_only_once = no
-		cost = 150
-		days_remove = 70
+		cost = inl_school_cost
+		days_remove = inl_school_days
 		modifier = {
 			experience_loss_factor=0.25
 			political_power_gain=-0.2
@@ -4891,12 +2931,12 @@ inl_institute_category = {
 		visible = {
 			OR = { has_country_flag = inl_dept_army_combat has_decision = inl_homeland_knowledge_school }
 			NOT = {has_country_flag = inl_homeland_knowledge_V}
-			has_country_flag=inl_normal
+			OR = { has_country_flag = inl_easy has_country_flag = inl_normal has_country_flag = inl_realistic }
 		}
 
 		fire_only_once = no
-		cost = 150
-		days_remove = 70
+		cost = inl_school_cost
+		days_remove = inl_school_days
 		modifier = {
 			army_core_attack_factor=-0.2
 			army_core_defence_factor=-0.3
@@ -4952,12 +2992,12 @@ inl_institute_category = {
 		visible = {
 			OR = { has_country_flag = inl_dept_army_combat has_decision = inl_specialization_focus_school }
 			NOT = {has_country_flag = inl_specialization_focus_V}
-			has_country_flag=inl_normal
+			OR = { has_country_flag = inl_easy has_country_flag = inl_normal has_country_flag = inl_realistic }
 		}
 
 		fire_only_once = no
-		cost = 150
-		days_remove = 70
+		cost = inl_school_cost
+		days_remove = inl_school_days
 		modifier = {
 			special_forces_training_time_factor=0.6
 			political_power_gain=-0.2
@@ -5000,12 +3040,12 @@ inl_institute_category = {
 		visible = {
 			OR = { has_country_flag = inl_dept_air has_decision = inl_land_air_education_school }
 			NOT = {has_country_flag = inl_land_air_education_V}
-			has_country_flag=inl_normal
+			OR = { has_country_flag = inl_easy has_country_flag = inl_normal has_country_flag = inl_realistic }
 		}
 
 		fire_only_once = no
-		cost = 150
-		days_remove =70
+		cost = inl_school_cost
+		days_remove = inl_school_days
 		modifier = {
 			air_superiority_bonus_in_combat=-0.35
 			cas_damage_reduction=-0.2
@@ -5050,12 +3090,12 @@ inl_institute_category = {
 		visible = {
 			OR = { has_country_flag = inl_dept_army_command has_decision = inl_supplier_school }
 			NOT = {has_country_flag = inl_supplier_V}
-			has_country_flag=inl_normal
+			OR = { has_country_flag = inl_easy has_country_flag = inl_normal has_country_flag = inl_realistic }
 		}
 
 		fire_only_once = no
-		cost = 150
-		days_remove = 70
+		cost = inl_school_cost
+		days_remove = inl_school_days
 		modifier = {
 			political_power_gain=-0.2
 			supply_factor=-0.15
@@ -5092,12 +3132,12 @@ inl_institute_category = {
 		visible = {
 			OR = { has_country_flag = inl_dept_army_combat has_decision = inl_amphibious_school }
 			NOT = {has_country_flag = inl_amphibious_V}
-			has_country_flag=inl_normal
+			OR = { has_country_flag = inl_easy has_country_flag = inl_normal has_country_flag = inl_realistic }
 		}
 
 		fire_only_once = no
-		cost = 150
-		days_remove = 70
+		cost = inl_school_cost
+		days_remove = inl_school_days
 		modifier = {
 			political_power_gain=-0.2
 			invasion_preparation =0.5
@@ -5126,998 +3166,20 @@ inl_institute_category = {
 #NORMAL
 ####
 #EASY
-	inl_aggressiveness_school_easy  = {
-		priority = 71
-		
-		icon = GFX_decision_generic_tank
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_aggressiveness_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_army_combat has_decision = inl_aggressiveness_school_easy }
-			NOT = {has_country_flag = inl_aggressiveness_V}
-			has_country_flag=inl_easy
-		}
-
-		fire_only_once = no
-		cost = 75
-		days_remove = 35
-		modifier = {
-			army_attack_factor=-0.3
-			political_power_gain=-0.2	
-		}		
-		
-		ai_will_do = {
-			factor = 1
-		}
-		
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_aggressiveness_next_level = yes
-		}
-	}
-	inl_defensiveness_school_easy  = {
-		priority = 63
-		
-		icon = GFX_decision_generic_fortification
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_defensiveness_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_army_combat has_decision = inl_defensiveness_school_easy }
-			NOT = {has_country_flag = inl_defensiveness_V}
-			has_country_flag=inl_easy
-		}
-
-		fire_only_once = no
-		cost = 75
-		days_remove = 35
-		modifier = {
-			army_defence_factor=-0.2
-			political_power_gain=-0.2
-			
-		}
-		
-		
-		ai_will_do = {
-			factor = 1
-		}
-		
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_defensiveness_next_level = yes
-		}
-	}
-	inl_army_psychology_school_easy  = {
-		priority = 43
-		
-		icon = GFX_decision_generic_brainwash
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_army_psychology_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_army_command has_decision = inl_army_psychology_school_easy }
-			NOT = {has_country_flag = inl_army_psychology_V}
-			has_country_flag=inl_easy
-		}
-
-		fire_only_once = no
-		cost = 75
-		days_remove = 35
-		modifier = {
-			army_morale_factor=-0.4
-			army_org_regain=-0.6
-			political_power_gain=-0.2
-			
-		}
-		
-		
-		ai_will_do = {
-			factor = 1
-		}
-		
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_army_psychology_next_level = yes
-		}
-	}
-	inl_adaptability_school_easy  = {
-		priority = 80
-		
-		icon = GFX_decision_generic_mountain_fortification
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_adaptability_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_army_combat has_decision = inl_adaptability_school_easy }
-			NOT = {has_country_flag = inl_adaptability_V}
-			has_country_flag=inl_easy
-		}
-
-		fire_only_once = no
-		cost = 75
-		days_remove = 35
-		modifier = {
-			attrition=0.2
-			political_power_gain=-0.2
-		}		
-		
-		ai_will_do = {
-			factor = 1
-		}
-		
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_adaptability_next_level = yes
-		}
-	}
-	inl_anti_separatism_school_easy  = {
-		priority = 36
-		
-		icon = GFX_decision_oppression
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_anti_separatism_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_government has_decision = inl_anti_separatism_school_easy }
-			NOT = {has_country_flag = inl_anti_separatism_V}
-			has_country_flag=inl_easy
-		}
-
-		fire_only_once = no
-		cost = 75
-		days_remove = 35
-		modifier = {
-			resistance_growth=0.3
-			political_power_gain=-0.2
-		}		
-		
-		ai_will_do = {
-			factor = 1
-		}
-		
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_anti_separatism_next_level = yes
-		}
-	}
-	inl_army_trainer_school_easy  = {
-		priority = 74
-		
-		icon = GFX_decision_generic_army_support
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_army_trainer_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_army_command has_decision = inl_army_trainer_school_easy }
-			NOT = {has_country_flag = inl_army_trainer_V}
-			has_country_flag=inl_easy
-		}
-
-		fire_only_once = no
-		cost = 75
-		days_remove = 35
-		modifier = {
-			experience_loss_factor=0.25
-			political_power_gain=-0.2
-			
-		}
-		
-		
-		ai_will_do = {
-			factor = 1
-		}
-		
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_army_trainer_next_level = yes
-		}
-	}
-	inl_homeland_knowledge_school_easy  = {
-		priority = 51
-		
-		icon = GFX_decision_generic_nationalism
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_homeland_knowledge_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_army_combat has_decision = inl_homeland_knowledge_school_easy }
-			NOT = {has_country_flag = inl_homeland_knowledge_V}
-			has_country_flag=inl_easy
-		}
-
-		fire_only_once = no
-		cost = 75
-		days_remove = 35
-		modifier = {
-			army_core_attack_factor=-0.2
-			army_core_defence_factor=-0.3
-			political_power_gain=-0.2
-			
-		}
-		
-		
-		ai_will_do = {
-			base = 1
-				modifier = {
-					any_state = {
-							is_core_of=ROOT
-					}
-					add=1
-				}
-				modifier= {
-					any_country = {
-						has_wargoal_against=ROOT
-					}
-					add=3
-				}
-				modifier= {
-					any_country = {
-						is_justifying_wargoal_against=ROOT
-					}
-					add=2
-				}
-		}
-		
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_homeland_knowledge_next_level = yes
-		}
-	}
-	inl_specialization_focus_school_easy  = {
-		priority = 23
-		
-		icon = GFX_decision_generic_belgian_colonial_helmet
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_specialization_focus_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_army_combat has_decision = inl_specialization_focus_school_easy }
-			NOT = {has_country_flag = inl_specialization_focus_V}
-			has_country_flag=inl_easy
-		}
-
-		fire_only_once = no
-		cost = 75
-		days_remove = 35
-		modifier = {
-			special_forces_training_time_factor=0.6
-			political_power_gain=-0.2
-		}		
-		
-		ai_will_do = {
-			base = 0
-			modifier ={
-				OR = {
-					ai_has_role_template=mountaineers
-					ai_has_role_template=marines
-					ai_has_role_template=paratrooper
-				}
-				add=5
-			}			
-		}
-		
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_specialization_focus_next_level = yes
-		}
-	}	
-	inl_land_air_education_school_easy  = {
-		priority = 52
-		
-		icon = GFX_decision_generic_cavalry
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_land_air_education_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_air has_decision = inl_land_air_education_school_easy }
-			NOT = {has_country_flag = inl_land_air_education_V}
-			has_country_flag=inl_easy
-		}
-
-		fire_only_once = no
-		cost = 75
-		days_remove =35
-		modifier = {
-			air_superiority_bonus_in_combat=-0.35
-			cas_damage_reduction=-0.2
-			political_power_gain=-0.2
-			
-		}
-		
-		
-		ai_will_do = {
-			base = 2
-			modifier = {
-				has_deployed_air_force_size = {
-					size >0
-				}
-				add = 1
-			}
-		}
-		
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_land_air_education_next_level = yes
-		}
-	}
 	
-	inl_supplier_school_easy  = {
-		priority = 18
-		
-		icon = GFX_decision_generic_trucks
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_supplier_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_army_command has_decision = inl_supplier_school_easy }
-			NOT = {has_country_flag = inl_supplier_V}
-			has_country_flag=inl_easy
-		}
-
-		fire_only_once = no
-		cost = 75
-		days_remove = 35
-		modifier = {
-			political_power_gain=-0.2
-			supply_factor=-0.1
-		}		
-		
-		ai_will_do = {
-			base = 4			
-		}
-		
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_supplier_next_level = yes
-		}
-	}
 	
-	inl_amphibious_school_easy  = {
-		priority = 75
-		
-		icon = GFX_decision_generic_coastal_fortification
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_amphibious_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_army_combat has_decision = inl_amphibious_school_easy }
-			NOT = {has_country_flag = inl_amphibious_V}
-			has_country_flag=inl_easy
-		}
-
-		fire_only_once = no
-		cost = 75
-		days_remove = 35
-		modifier = {
-			political_power_gain=-0.1
-			invasion_preparation =0.25
-		}		
-		
-		ai_will_do = {
-			base = 0
-			modifier ={
-				OR = {
-					ai_has_role_template=marines
-				}
-				add=6
-			}			
-		}
-		
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_amphibious_next_level = yes
-		}
-	}	
+	
+	
 
 	
 #EASY
 ####
 #REALISTIC
-	inl_aggressiveness_school_realistic  = {
-		priority = 71
-		
-		icon = GFX_decision_generic_tank
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_aggressiveness_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_army_combat has_decision = inl_aggressiveness_school_realistic }
-			NOT = {has_country_flag = inl_aggressiveness_V}
-			has_country_flag=inl_realistic
-		}
-
-		fire_only_once = no
-		cost = 225
-		days_remove = 140
-		modifier = {
-			army_attack_factor=-0.3
-			political_power_gain=-0.2	
-		}		
-		
-		ai_will_do = {
-			factor = 1
-		}
-		
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_aggressiveness_next_level = yes
-		}
-	}
-	inl_defensiveness_school_realistic  = {
-		priority = 63
-		
-		icon = GFX_decision_generic_fortification
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_defensiveness_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_army_combat has_decision = inl_defensiveness_school_realistic }
-			NOT = {has_country_flag = inl_defensiveness_V}
-			has_country_flag=inl_realistic
-		}
-
-		fire_only_once = no
-		cost = 225
-		days_remove = 140
-		modifier = {
-			army_defence_factor=-0.2
-			political_power_gain=-0.2
-			
-		}
-		
-		
-		ai_will_do = {
-			factor = 1
-		}
-		
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_defensiveness_next_level = yes
-		}
-	}
-	inl_army_psychology_school_realistic  = {
-		priority = 43
-		
-		icon = GFX_decision_generic_brainwash
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_army_psychology_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_army_command has_decision = inl_army_psychology_school_realistic }
-			NOT = {has_country_flag = inl_army_psychology_V}
-			has_country_flag=inl_realistic
-		}
-
-		fire_only_once = no
-		cost = 225
-		days_remove = 140
-		modifier = {
-			army_morale_factor=-0.4
-			army_org_regain=-0.6
-			political_power_gain=-0.2
-			
-		}
-		
-		
-		ai_will_do = {
-			factor = 1
-		}
-		
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_army_psychology_next_level = yes
-		}
-	}
-	inl_adaptability_school_realistic  = {
-		priority = 80
-		
-		icon = GFX_decision_generic_mountain_fortification
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_adaptability_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_army_combat has_decision = inl_adaptability_school_realistic }
-			NOT = {has_country_flag = inl_adaptability_V}
-			has_country_flag=inl_realistic
-		}
-
-		fire_only_once = no
-		cost = 225
-		days_remove = 140
-		modifier = {
-			attrition=0.2
-			political_power_gain=-0.2
-		}		
-		
-		ai_will_do = {
-			factor = 1
-		}
-		
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_adaptability_next_level = yes
-		}
-	}
-	inl_anti_separatism_school_realistic  = {
-		priority = 36
-		
-		icon = GFX_decision_oppression
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_anti_separatism_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_government has_decision = inl_anti_separatism_school_realistic }
-			NOT = {has_country_flag = inl_anti_separatism_V}
-			has_country_flag=inl_realistic
-		}
-
-		fire_only_once = no
-		cost = 225
-		days_remove = 140
-		modifier = {
-			resistance_growth=0.3
-			political_power_gain=-0.2
-		}		
-		
-		ai_will_do = {
-			factor = 1
-		}
-		
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_anti_separatism_next_level = yes
-		}
-	}
-	inl_army_trainer_school_realistic  = {
-		priority = 74
-		
-		icon = GFX_decision_generic_army_support
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_army_trainer_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_army_command has_decision = inl_army_trainer_school_realistic }
-			NOT = {has_country_flag = inl_army_trainer_V}
-			has_country_flag=inl_realistic
-		}
-
-		fire_only_once = no
-		cost = 225
-		days_remove = 140
-		modifier = {
-			experience_loss_factor=0.25
-			political_power_gain=-0.2
-			
-		}
-		
-		
-		ai_will_do = {
-			factor = 1
-		}
-		
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_army_trainer_next_level = yes
-		}
-	}
-	inl_homeland_knowledge_school_realistic  = {
-		priority = 51
-		
-		icon = GFX_decision_generic_nationalism
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_homeland_knowledge_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_army_combat has_decision = inl_homeland_knowledge_school_realistic }
-			NOT = {has_country_flag = inl_homeland_knowledge_V}
-			has_country_flag=inl_realistic
-		}
-
-		fire_only_once = no
-		cost = 225
-		days_remove = 140
-		modifier = {
-			army_core_attack_factor=-0.2
-			army_core_defence_factor=-0.3
-			political_power_gain=-0.2
-			
-		}
-		
-		
-		ai_will_do = {
-			base = 1
-				modifier = {
-					any_state = {
-							is_core_of=ROOT
-					}
-					add=1
-				}
-				modifier= {
-					any_country = {
-						has_wargoal_against=ROOT
-					}
-					add=3
-				}
-				modifier= {
-					any_country = {
-						is_justifying_wargoal_against=ROOT
-					}
-					add=2
-				}
-		}
-		
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_homeland_knowledge_next_level = yes
-		}
-	}
-	inl_specialization_focus_school_realistic  = {
-		priority = 23
-		
-		icon = GFX_decision_generic_belgian_colonial_helmet
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_specialization_focus_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_army_combat has_decision = inl_specialization_focus_school_realistic }
-			NOT = {has_country_flag = inl_specialization_focus_V}
-			has_country_flag=inl_realistic
-		}
-
-		fire_only_once = no
-		cost = 225
-		days_remove = 140
-		modifier = {
-			special_forces_training_time_factor=0.6
-			political_power_gain=-0.2
-		}		
-		
-		ai_will_do = {
-			base = 0
-			modifier ={
-				OR = {
-					ai_has_role_template=mountaineers
-					ai_has_role_template=marines
-					ai_has_role_template=paratrooper
-				}
-				add=5
-			}			
-		}
-		
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_specialization_focus_next_level = yes
-		}
-	}	
-	inl_land_air_education_school_realistic  = {
-		priority = 52
-		
-		icon = GFX_decision_generic_cavalry
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_land_air_education_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_air has_decision = inl_land_air_education_school_realistic }
-			NOT = {has_country_flag = inl_land_air_education_V}
-			has_country_flag=inl_realistic
-		}
-
-		fire_only_once = no
-		cost = 225
-		days_remove =140
-		modifier = {
-			air_superiority_bonus_in_combat=-0.35
-			cas_damage_reduction=-0.2
-			political_power_gain=-0.2
-			
-		}
-		
-		
-		ai_will_do = {
-			base = 2
-			modifier = {
-				has_deployed_air_force_size = {
-					size >0
-				}
-				add = 1
-			}
-		}
-		
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_land_air_education_next_level = yes
-		}
-	}
 	
-	inl_supplier_school_realistic  = {
-		priority = 18
-		
-		icon = GFX_decision_generic_trucks
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_supplier_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_army_command has_decision = inl_supplier_school_realistic }
-			NOT = {has_country_flag = inl_supplier_V}
-			has_country_flag=inl_realistic
-		}
-
-		fire_only_once = no
-		cost = 225
-		days_remove = 140
-		modifier = {
-			political_power_gain=-0.2
-			supply_factor=-0.18
-		}		
-		
-		ai_will_do = {
-			base = 4			
-		}
-		
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_supplier_next_level = yes
-		}
-	}
+	
 
 	
-			inl_amphibious_school_realistic  = {
-		priority = 75
-		
-		icon = GFX_decision_generic_coastal_fortification
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_amphibious_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_army_combat has_decision = inl_amphibious_school_realistic }
-			NOT = {has_country_flag = inl_amphibious_V}
-			has_country_flag=inl_realistic
-		}
-
-		fire_only_once = no
-		cost = 225
-		days_remove = 140
-		modifier = {
-			political_power_gain=-0.3
-			invasion_preparation =0.7
-		}		
-		
-		ai_will_do = {
-			base = 0
-			modifier ={
-				OR = {
-					ai_has_role_template=marines
-				}
-				add=6
-			}			
-		}
-		
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_amphibious_next_level = yes
-		}
-	}	
+	
 
 #REALISTIC
 ###
@@ -6968,12 +4030,12 @@ inl_institute_category = {
 		visible = {
 			OR = { has_country_flag = inl_dept_agency has_decision = inl_agents_quantity_school }
 			NOT = { has_country_flag = inl_agents_quantity_V }
-			has_country_flag=inl_normal
+			OR = { has_country_flag = inl_easy has_country_flag = inl_normal has_country_flag = inl_realistic }
 		}
 
 		fire_only_once = no
-		cost = 150
-		days_remove = 70
+		cost = inl_school_cost
+		days_remove = inl_school_days
 		modifier = {
 			agency_upgrade_time=0.6
 			new_operative_slot_bonus=-4			
@@ -7018,12 +4080,12 @@ inl_institute_category = {
 		visible = {
 			OR = { has_country_flag = inl_dept_agency has_decision = inl_cryptography_school }
 			NOT = {has_country_flag = inl_cryptography_V}
-			has_country_flag=inl_normal
+			OR = { has_country_flag = inl_easy has_country_flag = inl_normal has_country_flag = inl_realistic }
 		}
 
 		fire_only_once = no
-		cost = 150
-		days_remove = 70
+		cost = inl_school_cost
+		days_remove = inl_school_days
 		modifier = {
 			decryption_factor=-0.2
 			encryption_factor=-0.2
@@ -7067,12 +4129,12 @@ inl_institute_category = {
 		visible = {
 			OR = { has_country_flag = inl_dept_agency has_decision = inl_agents_training_school }
 			NOT = {has_country_flag = inl_agents_training_V}
-			has_country_flag=inl_normal
+			OR = { has_country_flag = inl_easy has_country_flag = inl_normal has_country_flag = inl_realistic }
 		}
 
 		fire_only_once = no
-		cost = 150
-		days_remove = 70
+		cost = inl_school_cost
+		days_remove = inl_school_days
 		modifier = {
 			subversive_activites_upkeep=0.5
 			own_operative_detection_chance_factor=0.5
@@ -7117,12 +4179,12 @@ inl_institute_category = {
 		visible = {
 			OR = { has_country_flag = inl_dept_agency has_decision = inl_operations_quality_school }
 			NOT = { has_country_flag = inl_operations_quality_V }
-			has_country_flag=inl_normal
+			OR = { has_country_flag = inl_easy has_country_flag = inl_normal has_country_flag = inl_realistic }
 		}
 
 		fire_only_once = no
-		cost = 150
-		days_remove = 70
+		cost = inl_school_cost
+		days_remove = inl_school_days
 		modifier = {
 			operation_cost=1
 			operation_outcome=-0.2
@@ -7167,12 +4229,12 @@ inl_institute_category = {
 		visible = {
 			OR = { has_country_flag = inl_dept_agency has_decision = inl_counter_agency_school }
 			NOT = {has_country_flag = inl_counter_agency_V}
-			has_country_flag=inl_normal
+			OR = { has_country_flag = inl_easy has_country_flag = inl_normal has_country_flag = inl_realistic }
 		}
 
 		fire_only_once = no
-		cost = 150
-		days_remove =70
+		cost = inl_school_cost
+		days_remove = inl_school_days
 		modifier = {
 			enemy_operative_detection_chance_factor=-0.5
 			foreign_subversive_activites=0.5
@@ -7207,12 +4269,12 @@ inl_institute_category = {
 		visible = {
 			OR = { has_country_flag = inl_dept_agency has_decision = inl_iron_curtain_school }
 			NOT = {has_country_flag = inl_iron_curtain_V}
-			has_country_flag=inl_normal
+			OR = { has_country_flag = inl_easy has_country_flag = inl_normal has_country_flag = inl_realistic }
 		}
 
 		fire_only_once = no
-		cost = 150
-		days_remove = 70
+		cost = inl_school_cost
+		days_remove = inl_school_days
 		modifier = {		
 			airforce_intel_to_others=20
 			civilian_intel_to_others=20
@@ -7237,569 +4299,9 @@ inl_institute_category = {
 #NORMAL
 ####
 #EASY
-	inl_agents_quantity_school_easy  = {
-		priority = 79
-		
-		icon = GFX_decision_infiltrate_state
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_agents_quantity_V }
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_agency has_decision = inl_agents_quantity_school_easy }
-			NOT = { has_country_flag = inl_agents_quantity_V }
-			has_country_flag=inl_easy
-		}
-
-		fire_only_once = no
-		cost = 75
-		days_remove = 35
-		modifier = {
-			agency_upgrade_time=0.6
-			new_operative_slot_bonus=-4			
-			political_power_gain=-0.2			
-		}
-		
-		
-		ai_will_do = {
-			base = 1			
-			modifier = {
-				has_intelligence_agency = no	
-				factor = 0
-			}
-			modifier = {
-				num_operative_slots <1
-				factor = 5
-			}
-		}	
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_agents_quantity_next_level = yes
-		}
-	}
-	inl_cryptography_school_easy   = {
-		priority = 64
-		
-		icon = GFX_decision_generic_intelligence_operation
-
-		allowed = {
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_cryptography_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_agency has_decision = inl_cryptography_school_easy }
-			NOT = {has_country_flag = inl_cryptography_V}
-			has_country_flag=inl_easy
-		}
-
-		fire_only_once = no
-		cost = 75
-		days_remove = 35
-		modifier = {
-			decryption_factor=-0.2
-			encryption_factor=-0.2
-			political_power_gain=-0.2
-			
-		}
-
-		ai_will_do = {
-			base = 1
-			modifier = {
-				has_intelligence_agency = no				
-				factor = 0
-			}
-			modifier = {
-				has_done_agency_upgrade = form_department
-				factor = 5
-			}
-		}
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_cryptography_next_level = yes
-		}
-	}
-	inl_agents_training_school_easy   = {
-		priority = 78
-		
-		icon = GFX_decision_generic_guerilla_base
-
-		allowed = {
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_agents_training_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_agency has_decision = inl_agents_training_school_easy }
-			NOT = {has_country_flag = inl_agents_training_V}
-			has_country_flag=inl_easy
-		}
-
-		fire_only_once = no
-		cost = 75
-		days_remove = 35
-		modifier = {
-			subversive_activites_upkeep=0.5
-			own_operative_detection_chance_factor=0.5
-			political_power_gain=-0.2
-			
-		}
-
-		ai_will_do = {
-			base = 1			
-			modifier = {
-				has_intelligence_agency = no				
-				factor = 0
-			}
-			modifier = {
-				num_of_operatives >0
-				factor = 5
-			}
-		}
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_agents_training_next_level = yes
-		}
-	}
-	inl_operations_quality_school_easy   = {
-		priority = 34
-		
-		icon = GFX_decision_generic_assassination
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_operations_quality_V }
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_agency has_decision = inl_operations_quality_school_easy }
-			NOT = { has_country_flag = inl_operations_quality_V }
-		has_country_flag=inl_easy
-		}
-
-		fire_only_once = no
-		cost = 75
-		days_remove = 35
-		modifier = {
-			operation_cost=1
-			operation_outcome=-0.2
-			political_power_gain=-0.2
-			
-		}
-		
-		
-		ai_will_do = {
-			base = 1			
-			modifier = {
-				has_intelligence_agency = no				
-				factor = 0
-			}
-			modifier = {
-				num_of_operatives >0
-				factor = 5
-			}
-		}		
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_operations_quality_next_level = yes
-		}
-	}
-	inl_counter_agency_school_easy   = {
-		priority = 65
-		
-		icon = GFX_decision_generic_arrest
-
-		allowed = {
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_counter_agency_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_agency has_decision = inl_counter_agency_school_easy }
-			NOT = {has_country_flag = inl_counter_agency_V}
-		has_country_flag=inl_easy
-		}
-
-		fire_only_once = no
-		cost = 75
-		days_remove =35
-		modifier = {
-			enemy_operative_detection_chance_factor=-0.5
-			foreign_subversive_activites=0.5
-			political_power_gain=-0.2			
-		}
-
-		ai_will_do = {
-			base = 3
-		}
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_counter_agency_next_level = yes
-		}
-	}
-	inl_iron_curtain_school_easy  = {
-		priority = 25
-		
-		icon = GFX_decision_generic_protection
-
-		allowed = {
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_iron_curtain_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_agency has_decision = inl_iron_curtain_school_easy }
-			NOT = {has_country_flag = inl_iron_curtain_V}
-		has_country_flag=inl_easy
-		}
-
-		fire_only_once = no
-		cost = 75
-		days_remove = 35
-		modifier = {		
-			airforce_intel_to_others=20
-			civilian_intel_to_others=20
-			navy_intel_to_others=20
-			political_power_gain=-0.2	
-
-			
-		}
-
-		ai_will_do = {
-			base = 3
-		}
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_iron_curtain_next_level = yes
-		}
-	}
 #EASY
 ####
 #REALISTIC
-	inl_agents_quantity_school_realistic  = {
-		priority = 79
-		
-		icon = GFX_decision_infiltrate_state
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_agents_quantity_V }
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_agency has_decision = inl_agents_quantity_school_realistic }
-			NOT = { has_country_flag = inl_agents_quantity_V }
-			has_country_flag=inl_realistic
-		}
-
-		fire_only_once = no
-		cost = 225
-		days_remove = 140
-		modifier = {
-			agency_upgrade_time=0.6
-			new_operative_slot_bonus=-4			
-			political_power_gain=-0.2			
-		}
-		
-		
-		ai_will_do = {
-			base = 1			
-			modifier = {
-				has_intelligence_agency = no	
-				factor = 0
-			}
-			modifier = {
-				num_operative_slots <1
-				factor = 5
-			}
-		}
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_agents_quantity_next_level = yes
-		}
-	}
-	inl_cryptography_school_realistic  = {
-		priority = 64
-		
-		icon = GFX_decision_generic_intelligence_operation
-
-		allowed = {
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_cryptography_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_agency has_decision = inl_cryptography_school_realistic }
-			NOT = {has_country_flag = inl_cryptography_V}
-			has_country_flag=inl_realistic
-		}
-
-		fire_only_once = no
-		cost = 225
-		days_remove = 140
-		modifier = {
-			decryption_factor=-0.2
-			encryption_factor=-0.2
-			political_power_gain=-0.2
-			
-		}
-
-		ai_will_do = {
-			base = 1
-			modifier = {
-				has_intelligence_agency = no				
-				factor = 0
-			}
-			modifier = {
-				has_done_agency_upgrade = form_department
-				factor = 5
-			}
-		}
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_cryptography_next_level = yes
-		}
-	}
-	inl_agents_training_school_realistic  = {
-		priority = 78
-		
-		icon = GFX_decision_generic_guerilla_base
-
-		allowed = {
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_agents_training_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_agency has_decision = inl_agents_training_school_realistic }
-			NOT = {has_country_flag = inl_agents_training_V}
-			has_country_flag=inl_realistic
-		}
-
-		fire_only_once = no
-		cost = 225
-		days_remove = 140
-		modifier = {
-			subversive_activites_upkeep=0.5
-			own_operative_detection_chance_factor=0.5
-			political_power_gain=-0.2
-			
-		}
-
-		ai_will_do = {
-			base = 1			
-			modifier = {
-				has_intelligence_agency = no				
-				factor = 0
-			}
-			modifier = {
-				num_of_operatives >0
-				factor = 5
-			}
-		}
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_agents_training_next_level = yes
-		}
-	}
-	inl_operations_quality_school_realistic  = {
-		priority = 34
-		
-		icon = GFX_decision_generic_assassination
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_operations_quality_V }
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_agency has_decision = inl_operations_quality_school_realistic }
-			NOT = { has_country_flag = inl_operations_quality_V }
-			has_country_flag=inl_realistic
-		}
-
-		fire_only_once = no
-		cost = 225
-		days_remove = 140
-		modifier = {
-			operation_cost=1
-			operation_outcome=-0.2
-			political_power_gain=-0.2
-			
-		}
-		
-		
-		ai_will_do = {
-			base = 1			
-			modifier = {
-				has_intelligence_agency = no				
-				factor = 0
-			}
-			modifier = {
-				num_of_operatives >0
-				factor = 5
-			}
-		}
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_operations_quality_next_level = yes
-		}
-	}
-	inl_counter_agency_school_realistic  = {
-		priority = 65
-		
-		icon = GFX_decision_generic_arrest
-
-		allowed = {
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_counter_agency_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_agency has_decision = inl_counter_agency_school_realistic }
-			NOT = {has_country_flag = inl_counter_agency_V}
-			has_country_flag=inl_realistic
-		}
-
-		fire_only_once = no
-		cost = 225
-		days_remove =140
-		modifier = {
-			enemy_operative_detection_chance_factor=-0.5
-			foreign_subversive_activites=0.5
-			political_power_gain=-0.2			
-		}
-
-		ai_will_do = {
-			base = 3
-		}
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_counter_agency_next_level = yes
-		}
-	}
-	inl_iron_curtain_school_realistic  = {
-		priority = 25
-		
-		icon = GFX_decision_generic_protection
-
-		allowed = {
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_iron_curtain_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_agency has_decision = inl_iron_curtain_school_realistic }
-			NOT = {has_country_flag = inl_iron_curtain_V}
-			has_country_flag=inl_realistic
-		}
-
-		fire_only_once = no
-		cost = 225
-		days_remove = 140
-		modifier = {		
-			airforce_intel_to_others=20
-			civilian_intel_to_others=20
-			navy_intel_to_others=20
-			political_power_gain=-0.2	
-
-			
-		}
-
-		ai_will_do = {
-			base = 3
-		}
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_iron_curtain_next_level = yes
-		}
-	}
 #REALISTIC
 ###
 #CHEATS
@@ -8280,13 +4782,13 @@ inl_institute_category = {
 		visible = {
 			OR = { has_country_flag = inl_dept_air has_decision = inl_aviation_alloy_school }
 			NOT = {has_country_flag = inl_aviation_alloy_V}
-			has_country_flag=inl_normal
+			OR = { has_country_flag = inl_easy has_country_flag = inl_normal has_country_flag = inl_realistic }
 		}
 
 
 		fire_only_once = no
-		cost = 150
-		days_remove = 70
+		cost = inl_school_cost
+		days_remove = inl_school_days
 		modifier = {			
 			political_power_gain=-0.2
 			air_agility_factor=-0.4
@@ -8320,13 +4822,13 @@ inl_institute_category = {
 		visible = {
 			OR = { has_country_flag = inl_dept_air has_decision = inl_flying_carefulness_school }
 			NOT = {has_country_flag = inl_flying_carefulness_V}
-			has_country_flag=inl_normal
+			OR = { has_country_flag = inl_easy has_country_flag = inl_normal has_country_flag = inl_realistic }
 		}
 
 
 		fire_only_once = no
-		cost = 150
-		days_remove = 70
+		cost = inl_school_cost
+		days_remove = inl_school_days
 		modifier = {			
 			political_power_gain=-0.3
 			air_night_penalty =0.2
@@ -8361,13 +4863,13 @@ inl_institute_category = {
 		visible = {
 			OR = { has_country_flag = inl_dept_air has_decision = inl_avgas_efficiency_school }
 			NOT = {has_country_flag = inl_avgas_efficiency_V}
-			has_country_flag=inl_normal
+			OR = { has_country_flag = inl_easy has_country_flag = inl_normal has_country_flag = inl_realistic }
 		}
 
 
 		fire_only_once = no
-		cost = 150
-		days_remove = 70
+		cost = inl_school_cost
+		days_remove = inl_school_days
 		modifier = {			
 			political_power_gain=-0.4
 			air_fuel_consumption_factor =0.3
@@ -8401,13 +4903,13 @@ inl_institute_category = {
 		visible = {
 			OR = { has_country_flag = inl_dept_air has_decision = inl_bomber_precision_school }
 			NOT = {has_country_flag = inl_bomber_precision_V}
-			has_country_flag=inl_normal
+			OR = { has_country_flag = inl_easy has_country_flag = inl_normal has_country_flag = inl_realistic }
 		}
 
 
 		fire_only_once = no
-		cost = 150
-		days_remove = 70
+		cost = inl_school_cost
+		days_remove = inl_school_days
 		modifier = {			
 			political_power_gain=-0.2
 			air_bombing_targetting=-0.5
@@ -8428,331 +4930,9 @@ inl_institute_category = {
 #NORMAL
 
 #EASY
-	inl_aviation_alloy_school_easy  = {
-		priority = 76
-		
-		icon = GFX_decision_aluminium
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_aviation_alloy_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_air has_decision = inl_aviation_alloy_school_easy }
-			NOT = {has_country_flag = inl_aviation_alloy_V}
-			has_country_flag=inl_easy
-		}
-
-
-		fire_only_once = no
-		cost = 75
-		days_remove = 35
-		modifier = {			
-			political_power_gain=-0.1
-			air_agility_factor=-0.3
-		}
-
-		ai_will_do = {
-			base = 2
-		}
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_aviation_alloy_next_level = yes
-		}
-	}
-	inl_flying_carefulness_school_easy  = {
-		priority = 55
-		
-		icon = GFX_decision_generic_air
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_flying_carefulness_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_air has_decision = inl_flying_carefulness_school_easy }
-			NOT = {has_country_flag = inl_flying_carefulness_V}
-			has_country_flag=inl_easy
-		}
-
-
-		fire_only_once = no
-		cost = 75
-		days_remove = 35
-		modifier = {			
-			political_power_gain=-0.15
-			air_night_penalty =0.1
-			air_weather_penalty =0.15
-		}
-
-		ai_will_do = {
-			base = 2
-		}
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_flying_carefulness_next_level = yes
-		}
-	}
-	inl_avgas_efficiency_school_easy  = {
-		priority = 73
-		
-		icon = GFX_decision_oil
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_avgas_efficiency_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_air has_decision = inl_avgas_efficiency_school_easy }
-			NOT = {has_country_flag = inl_avgas_efficiency_V}
-			has_country_flag=inl_easy
-		}
-
-
-		fire_only_once = no
-		cost = 75
-		days_remove = 35
-		modifier = {			
-			political_power_gain=-0.2
-			air_fuel_consumption_factor =0.2
-		}
-
-		ai_will_do = {
-			base = 2
-		}
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_avgas_efficiency_next_level = yes
-		}
-	}
-	inl_bomber_precision_school_easy  = {
-		priority = 20
-		
-		icon = GFX_decision_generic_scorched_earth
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_bomber_precision_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_air has_decision = inl_bomber_precision_school_easy }
-			NOT = {has_country_flag = inl_bomber_precision_V}
-			has_country_flag=inl_easy
-		}
-
-
-		fire_only_once = no
-		cost = 75
-		days_remove = 35
-		modifier = {			
-			political_power_gain=-0.1
-			air_bombing_targetting=-0.25
-		}
-
-		ai_will_do = {
-			base = 2
-		}
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_bomber_precision_next_level = yes
-		}
-	}
 #EASY
 
 #REALISTIC
-	inl_aviation_alloy_school_realistic  = {
-		priority = 76
-		
-		icon = GFX_decision_aluminium
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_aviation_alloy_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_air has_decision = inl_aviation_alloy_school_realistic }
-			NOT = {has_country_flag = inl_aviation_alloy_V}
-			has_country_flag=inl_realistic
-		}
-
-
-		fire_only_once = no
-		cost = 225
-		days_remove = 140
-		modifier = {			
-			political_power_gain=-0.4
-			air_agility_factor=-0.5
-		}
-
-		ai_will_do = {
-			base = 2
-		}
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_aviation_alloy_next_level = yes
-		}
-	}
-	inl_flying_carefulness_school_realistic  = {
-		priority = 55
-		
-		icon = GFX_decision_generic_air
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_flying_carefulness_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_air has_decision = inl_flying_carefulness_school_realistic }
-			NOT = {has_country_flag = inl_flying_carefulness_V}
-			has_country_flag=inl_realistic
-		}
-
-
-		fire_only_once = no
-		cost = 225
-		days_remove = 140
-		modifier = {			
-			political_power_gain=-0.45
-			air_night_penalty =0.35
-			air_weather_penalty =0.45
-		}
-
-		ai_will_do = {
-			base = 2
-		}
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_flying_carefulness_next_level = yes
-		}
-	}
-	inl_avgas_efficiency_school_realistic  = {
-		priority = 73
-		
-		icon = GFX_decision_oil
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_avgas_efficiency_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_air has_decision = inl_avgas_efficiency_school_realistic }
-			NOT = {has_country_flag = inl_avgas_efficiency_V}
-			has_country_flag=inl_realistic
-		}
-
-
-		fire_only_once = no
-		cost = 225
-		days_remove = 140
-		modifier = {			
-			political_power_gain=-0.5
-			air_fuel_consumption_factor =0.4
-		}
-
-		ai_will_do = {
-			base = 2
-		}
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_avgas_efficiency_next_level = yes
-		}
-	}
-	inl_bomber_precision_school_realistic  = {
-		priority = 20
-		
-		icon = GFX_decision_generic_scorched_earth
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_bomber_precision_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_air has_decision = inl_bomber_precision_school_realistic }
-			NOT = {has_country_flag = inl_bomber_precision_V}
-			has_country_flag=inl_realistic
-		}
-
-
-		fire_only_once = no
-		cost = 225
-		days_remove = 140
-		modifier = {			
-			political_power_gain=-0.3
-			air_bombing_targetting=-0.6
-		}
-
-		ai_will_do = {
-			base = 2
-		}
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_bomber_precision_next_level = yes
-		}
-	}
 #REALISTIC
 
 #CHEATS
@@ -9047,13 +5227,13 @@ inl_institute_category = {
 		visible = {
 			OR = { has_country_flag = inl_dept_naval has_decision = inl_floating_airport_school }
 			NOT = {has_country_flag = inl_floating_airport_V}
-			has_country_flag=inl_normal
+			OR = { has_country_flag = inl_easy has_country_flag = inl_normal has_country_flag = inl_realistic }
 		}
 
 
 		fire_only_once = no
-		cost = 150
-		days_remove = 70
+		cost = inl_school_cost
+		days_remove = inl_school_days
 		modifier = {			
 			political_power_gain=-0.2
 			carrier_capacity_penalty_reduction=-0.5 
@@ -9088,13 +5268,13 @@ inl_institute_category = {
 		visible = {
 			OR = { has_country_flag = inl_dept_naval has_decision = inl_consolidated_fleet_school }
 			NOT = {has_country_flag = inl_consolidated_fleet_V}
-			has_country_flag=inl_normal
+			OR = { has_country_flag = inl_easy has_country_flag = inl_normal has_country_flag = inl_realistic }
 		}
 
 
 		fire_only_once = no
-		cost = 150
-		days_remove = 70
+		cost = inl_school_cost
+		days_remove = inl_school_days
 		modifier = {			
 			political_power_gain=-0.2
 			naval_morale_factor=-0.3
@@ -9128,13 +5308,13 @@ inl_institute_category = {
 		visible = {
 			OR = { has_country_flag = inl_dept_naval has_decision = inl_navy_engineers_school }
 			NOT = {has_country_flag = inl_navy_engineers_V}
-			has_country_flag=inl_normal
+			OR = { has_country_flag = inl_easy has_country_flag = inl_normal has_country_flag = inl_realistic }
 		}
 
 
 		fire_only_once = no
-		cost = 150
-		days_remove = 70
+		cost = inl_school_cost
+		days_remove = inl_school_days
 		modifier = {			
 			political_power_gain=-0.2
 			naval_attrition=0.35
@@ -9169,13 +5349,13 @@ inl_institute_category = {
 		visible = {
 			OR = { has_country_flag = inl_dept_naval has_decision = inl_fleets_diligence_school }
 			NOT = {has_country_flag = inl_fleets_diligence_V}
-			has_country_flag=inl_normal
+			OR = { has_country_flag = inl_easy has_country_flag = inl_normal has_country_flag = inl_realistic }
 		}
 
 
 		fire_only_once = no
-		cost = 150
-		days_remove = 70
+		cost = inl_school_cost
+		days_remove = inl_school_days
 		modifier = {			
 			political_power_gain=-0.25
 			naval_accidents_chance=0.6
@@ -9210,13 +5390,13 @@ inl_promptitude_school  = {
 		visible = {
 			OR = { has_country_flag = inl_dept_naval has_decision = inl_promptitude_school }
 			NOT = {has_country_flag = inl_promptitude_V}
-			has_country_flag=inl_normal
+			OR = { has_country_flag = inl_easy has_country_flag = inl_normal has_country_flag = inl_realistic }
 		}
 
 
 		fire_only_once = no
-		cost = 150
-		days_remove = 70
+		cost = inl_school_cost
+		days_remove = inl_school_days
 		modifier = {			
 			political_power_gain=-0.15
 			naval_speed_factor=-0.4
@@ -9251,13 +5431,13 @@ inl_promptitude_school  = {
 		visible = {
 			OR = { has_country_flag = inl_dept_naval has_decision = inl_convoys_practicality_school }
 			NOT = {has_country_flag = inl_convoys_practicality_V}
-			has_country_flag=inl_normal
+			OR = { has_country_flag = inl_easy has_country_flag = inl_normal has_country_flag = inl_realistic }
 		}
 
 
 		fire_only_once = no
-		cost = 150
-		days_remove = 70
+		cost = inl_school_cost
+		days_remove = inl_school_days
 		modifier = {			
 			political_power_gain=-0.2
 			transport_capacity=-0.5
@@ -9291,13 +5471,13 @@ inl_promptitude_school  = {
 		visible = {
 			OR = { has_country_flag = inl_dept_naval has_decision = inl_mine_usage_school }
 			NOT = {has_country_flag = inl_mine_usage_V}
-			has_country_flag=inl_normal
+			OR = { has_country_flag = inl_easy has_country_flag = inl_normal has_country_flag = inl_realistic }
 		}
 
 
 		fire_only_once = no
-		cost = 150
-		days_remove = 70
+		cost = inl_school_cost
+		days_remove = inl_school_days
 		modifier = {			
 			political_power_gain=-0.2
 			naval_accidents_chance=0.5
@@ -9320,580 +5500,18 @@ inl_promptitude_school  = {
 #NORMAL
 
 #EASY
-	inl_floating_airport_school_easy  = {
-		priority = 70
-		
-		icon = GFX_decision_generic_air
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_floating_airport_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_naval has_decision = inl_floating_airport_school_easy }
-			NOT = {has_country_flag = inl_floating_airport_V}
-			has_country_flag=inl_easy
-		}
-
-
-		fire_only_once = no
-		cost = 75
-		days_remove = 35
-		modifier = {			
-			political_power_gain=-0.1
-			carrier_capacity_penalty_reduction=-0.25 
-			navy_carrier_air_agility_factor =-0.2
-		}
-
-		ai_will_do = {
-			base = 2
-		}
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_floating_airport_next_level = yes
-		}
-	}
-	inl_consolidated_fleet_school_easy  = {
-		priority = 57
-		
-		icon = GFX_decision_generic_naval
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_consolidated_fleet_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_naval has_decision = inl_consolidated_fleet_school_easy }
-			NOT = {has_country_flag = inl_consolidated_fleet_V}
-			has_country_flag=inl_easy
-		}
-
-
-		fire_only_once = no
-		cost = 75
-		days_remove = 35
-		modifier = {			
-			political_power_gain=-0.1
-			naval_morale_factor=-0.15
-		}
-
-		ai_will_do = {
-			base = 2
-		}
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_consolidated_fleet_next_level = yes
-		}
-	}
-	inl_navy_engineers_school_easy  = {
-		priority = 40
-		
-		icon = GFX_decision_generic_merge_plant_ship
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_navy_engineers_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_naval has_decision = inl_navy_engineers_school_easy }
-			NOT = {has_country_flag = inl_navy_engineers_V}
-			has_country_flag=inl_easy
-		}
-
-
-		fire_only_once = no
-		cost = 75
-		days_remove = 35
-		modifier = {			
-			political_power_gain=-0.15
-			naval_attrition=0.2
-		}
-
-		ai_will_do = {
-			base = 2
-		}
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_navy_engineers_next_level = yes
-		}
-	}
 	
-		inl_fleets_diligence_school_easy  = {
-		priority = 56
-		
-		icon = GFX_decision_generic_naval
 
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_fleets_diligence_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_naval has_decision = inl_fleets_diligence_school_easy }
-			NOT = {has_country_flag = inl_fleets_diligence_V}
-			has_country_flag=inl_easy
-		}
-
-
-		fire_only_once = no
-		cost = 75
-		days_remove = 35
-		modifier = {			
-			political_power_gain=-0.2
-			naval_accidents_chance=0.5
-		}
-
-		ai_will_do = {
-			base = 2
-		}
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_fleets_diligence_next_level = yes
-		}
-	}
-
-	inl_promptitude_school_easy  = {
-		priority = 24
-		
-		icon = GFX_decision_generic_merge_plant_ship
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_promptitude_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_naval has_decision = inl_promptitude_school_easy }
-			NOT = {has_country_flag = inl_promptitude_V}
-			has_country_flag=inl_easy
-		}
-
-
-		fire_only_once = no
-		cost = 75
-		days_remove = 35
-		modifier = {			
-			political_power_gain=-0.1
-			naval_speed_factor=-0.4
-		}
-
-		ai_will_do = {
-			base = 2
-		}
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_promptitude_next_level = yes
-		}
-	}
 	
 	
 	
-	inl_convoys_practicality_school_easy  = {
-		priority = 66
-		
-		icon = GFX_decision_generic_naval
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_convoys_practicality_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_naval has_decision = inl_convoys_practicality_school_easy }
-			NOT = {has_country_flag = inl_convoys_practicality_V}
-			has_country_flag=inl_easy
-		}
-
-
-		fire_only_once = no
-		cost = 75
-		days_remove = 35
-		modifier = {			
-			political_power_gain=-0.15
-			transport_capacity=-0.35
-		}
-
-		ai_will_do = {
-			base = 2
-		}
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_convoys_practicality_next_level = yes
-		}
-	}
-	inl_mine_usage_school_easy  = {
-		priority = 45
-		
-		icon = GFX_decision_generic_naval_mine
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_mine_usage_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_naval has_decision = inl_mine_usage_school_easy }
-			NOT = {has_country_flag = inl_mine_usage_V}
-			has_country_flag=inl_easy
-		}
-
-
-		fire_only_once = no
-		cost = 75
-		days_remove = 35
-		modifier = {			
-			political_power_gain=-0.1
-			naval_accidents_chance=0.3
-		}
-
-		ai_will_do = {
-			base = 2
-		}
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_mine_usage_next_level = yes
-		}
-	}
 
 #EASY
 
 #REALISTIC
-	inl_floating_airport_school_realistic  = {
-		priority = 70
-		
-		icon = GFX_decision_generic_air
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_floating_airport_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_naval has_decision = inl_floating_airport_school_realistic }
-			NOT = {has_country_flag = inl_floating_airport_V}
-			has_country_flag=inl_realistic
-		}
-
-
-		fire_only_once = no
-		cost = 225
-		days_remove = 140
-		modifier = {			
-			political_power_gain=-0.3
-			carrier_capacity_penalty_reduction=-0.6
-			navy_carrier_air_agility_factor =-0.5
-		}
-
-		ai_will_do = {
-			base = 2
-		}
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_floating_airport_next_level = yes
-		}
-	}
-	inl_consolidated_fleet_school_realistic  = {
-		priority = 57
-		
-		icon = GFX_decision_generic_naval
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_consolidated_fleet_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_naval has_decision = inl_consolidated_fleet_school_realistic }
-			NOT = {has_country_flag = inl_consolidated_fleet_V}
-			has_country_flag=inl_realistic
-		}
-
-
-		fire_only_once = no
-		cost = 225
-		days_remove = 140
-		modifier = {			
-			political_power_gain=-0.3
-			naval_morale_factor=-0.5
-		}
-
-		ai_will_do = {
-			base = 2
-		}
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_consolidated_fleet_next_level = yes
-		}
-	}
-	inl_navy_engineers_school_realistic  = {
-		priority = 40
-		
-		icon = GFX_decision_generic_merge_plant_ship
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_navy_engineers_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_naval has_decision = inl_navy_engineers_school_realistic }
-			NOT = {has_country_flag = inl_navy_engineers_V}
-			has_country_flag=inl_realistic
-		}
-
-
-		fire_only_once = no
-		cost = 225
-		days_remove = 140
-		modifier = {			
-			political_power_gain=-0.35
-			naval_attrition=0.5
-		}
-
-		ai_will_do = {
-			base = 2
-		}
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_navy_engineers_next_level = yes
-		}
-	}
 	
-		inl_fleets_diligence_school_realistic  = {
-		priority = 56
-		
-		icon = GFX_decision_generic_naval
 
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_fleets_diligence_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_naval has_decision = inl_fleets_diligence_school_realistic }
-			NOT = {has_country_flag = inl_fleets_diligence_V}
-			has_country_flag=inl_realistic
-		}
-
-
-		fire_only_once = no
-		cost = 225
-		days_remove = 140
-		modifier = {			
-			political_power_gain=-0.3
-			naval_accidents_chance=0.6
-		}
-
-		ai_will_do = {
-			base = 2
-		}
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_fleets_diligence_next_level = yes
-		}
-	}
-
-inl_promptitude_school_realistic  = {
-		priority = 24
-		
-		icon = GFX_decision_generic_merge_plant_ship
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_promptitude_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_naval has_decision = inl_promptitude_school_realistic }
-			NOT = {has_country_flag = inl_promptitude_V}
-			has_country_flag=inl_realistic
-		}
-
-
-		fire_only_once = no
-		cost = 225
-		days_remove = 140
-		modifier = {			
-			political_power_gain=-0.25
-			naval_speed_factor=-0.4
-		}
-
-		ai_will_do = {
-			base = 2
-		}
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_promptitude_next_level = yes
-		}
-	}
 	
-	inl_convoys_practicality_school_realistic  = {
-		priority = 66
-		
-		icon = GFX_decision_generic_naval
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_convoys_practicality_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_naval has_decision = inl_convoys_practicality_school_realistic }
-			NOT = {has_country_flag = inl_convoys_practicality_V}
-			has_country_flag=inl_realistic
-		}
-
-
-		fire_only_once = no
-		cost = 225
-		days_remove = 140
-		modifier = {			
-			political_power_gain=-0.3
-			transport_capacity=-0.7
-		}
-
-		ai_will_do = {
-			base = 2
-		}
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_convoys_practicality_next_level = yes
-		}
-	}
-	inl_mine_usage_school_realistic  = {
-		priority = 45
-		
-		icon = GFX_decision_generic_naval_mine
-
-		allowed = {			
-		}
-
-		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_mine_usage_V}
-		}
-
-		visible = {
-			OR = { has_country_flag = inl_dept_naval has_decision = inl_mine_usage_school_realistic }
-			NOT = {has_country_flag = inl_mine_usage_V}
-			has_country_flag=inl_realistic
-		}
-
-
-		fire_only_once = no
-		cost = 225
-		days_remove = 140
-		modifier = {			
-			political_power_gain=-0.3
-			naval_accidents_chance=0.6
-		}
-
-		ai_will_do = {
-			base = 2
-		}
-		complete_effect = {
-			set_country_flag = inl_educating
-		}
-		
-		remove_effect = {
-			clr_country_flag = inl_educating
-			inl_mine_usage_next_level = yes
-		}
-	}
 	
 #REALISTIC
 

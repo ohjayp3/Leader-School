@@ -26,4 +26,32 @@ inl_apply_rules = {
 	else = {
 		set_country_flag = inl_cheats
 	}
+	inl_set_school_price = yes
+}
+# Price and study time of the school and Unlearn buttons for this country's difficulty.
+# One button per school reads these, so Easy, Normal and Realistic share it.
+inl_set_school_price = {
+	if = {
+		limit = { has_country_flag = inl_easy }
+		set_variable = { inl_school_cost = 75 }
+		set_variable = { inl_school_days = 35 }
+	}
+	else_if = {
+		limit = { has_country_flag = inl_realistic }
+		set_variable = { inl_school_cost = 225 }
+		set_variable = { inl_school_days = 140 }
+	}
+	else = {
+		set_variable = { inl_school_cost = 150 }
+		set_variable = { inl_school_days = 70 }
+	}
+	if = {
+		limit = { OR = { has_country_flag = inl_cheats has_country_flag = inl_cheats_max } }
+		set_variable = { inl_unlearn_cost = 0 }
+		set_variable = { inl_unlearn_all_cost = 0 }
+	}
+	else = {
+		set_variable = { inl_unlearn_cost = 50 }
+		set_variable = { inl_unlearn_all_cost = 100 }
+	}
 }

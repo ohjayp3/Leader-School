@@ -16,18 +16,16 @@ as the decision is pressed. Check `error.log` after each new release.
 
 ## To check (v4.5 code clean-up)
 
-- One school in each mode goes up a level as before (Normal timer, Cheats one level, Cheats max
-  straight to V), and the graduation pop-up still shows when messages are on.
-- My usual schools shows the right cost after a school is learned or unlearned, and after loading a save.
-- `error.log` has no "Unknown effect" lines for `inl_clear_`, `_next_level` or `inl_notify_graduation`.
+- On Easy, Normal and Realistic: a school button shows the right price and timer (75/35,
+  150/70, 225/140) and goes up one level when it finishes, with the graduation pop-up if on.
+- Cheats goes up one level, Cheats max straight to V, both instantly.
+- Unlearn costs 50 (Unlearn everything 100), and 0 in Cheats.
+- An old save made mid-study on Easy or Realistic: after loading, a new school can be started.
+- My usual schools shows the right cost after a school is learned or unlearned, and after loading.
+- `error.log` has no "Unknown effect" or "Unknown trigger" lines for the new `inl_` effects.
 
 ## Ideas
 
-- Code: merge each Unlearn button with its free Cheats twin (cost from a variable, like My usual
-  schools). Saves about 1,100 lines.
-- Code: merge the Easy, Normal and Realistic copies of each school into one button with cost and
-  days from variables. Saves about 4,000 more lines, but 13 older schools have different
-  study penalties per mode, so it needs a design choice first.
 
 - Split My usual schools into a few smaller buttons, so each can charge the true price.
 - A custom window with a grid of schools, if the tab still looks plain.
@@ -39,7 +37,8 @@ as the decision is pressed. Check `error.log` after each new release.
 
 - Schools stay separate. No merging.
 - No extra buffs or awards, no AI access, no school limit, no specialisations.
-- One price for every school, no higher tier.
+- One price for every school, no higher tier. Easy, Normal and Realistic share one button per
+  school and one study penalty (the Normal one).
 - Every school has 5 levels.
 - Percentage bonuses reach 50% at level V in 10% steps (Economist stays at -30%; Staff Planning org, Factory max efficiency, Logistics supply use,
   Air Combat and Naval Gunnery stop at 25%; Blitzkrieg and Defensive Warfare at 20%). Flat amounts, and
