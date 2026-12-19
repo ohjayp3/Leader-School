@@ -2,12 +2,31 @@
 
 ## Start of every session
 
-1. Read the newest file in `docs/handover/` (highest date in the filename). It says
-   what changed in the last release, what bugs are open and what to do next.
+1. Read the newest file in `docs/handover/`: the highest version in the filename
+   (`v4.10` comes after `v4.9`; skip `TEMPLATE.md`). It says what changed in the last
+   release, what bugs are open and what to do next.
 2. Read `PLAN.md` for what is still to do.
 3. Check open GitHub issues for bugs and planned work.
 
+## Layout
+
+- Mod files: `common/` (decisions, scripted effects/triggers/localisation, dynamic modifiers,
+  on_actions, game rules), `events/`, `localisation/`, `interface/`, `gfx/`. Every name uses
+  the `inl` prefix.
+- Localisation ships in six languages: english, french, german, polish, russian, spanish.
+- Targets HOI4 `1.20.*` (`supported_version` in `descriptor.mod`).
+
+## Commands
+
+```bash
+python3 tools/check_mod.py                           # quick checks (also after edits and in CI)
+python3 tools/school_values.py                       # every school's value per level
+python3 tools/compare_install.py . <installed_mod>   # repo vs installed copy; exit 1 if different
+```
+
 ## End of every release
+
+Run `/release`: it walks through the steps below.
 
 Write a new handover file before the release is finished:
 
