@@ -1,8 +1,19 @@
-**Institute of National Leadership** v4.6 for Hearts of Iron IV 1.20.
+**Institute of National Leadership** v4.7 for Hearts of Iron IV 1.20.
 
-## What's new in v4.6
+## What's new in v4.7
 
-Changes to make the tab easier for new players. Prices, timers and bonuses are unchanged.
+Text only, no change in play.
+
+- The tab's intro no longer says "Send your leader to school". It now says you study schools to
+  build up the Institute, and explains the level shown after each school, for example (III/V).
+- Other texts that talked about "your leader" studying now just talk about studying, in all six
+  languages.
+- The README now matches the mod, with a full list of schools by section. The credit line to
+  the original mod is gone: only the idea of studying schools carries over.
+
+## From v4.6
+
+Changes to make the tab easier for new players, and a new study penalty. Prices, timers and school bonuses are unchanged.
 
 - **Schools sit under their own section.** Opening a section lists its schools right under its
   button, which turns into a red **Hide schools: <section>** button in the same place.
@@ -346,7 +357,6 @@ Start a new game.
 - Only player countries can take the schools and get the spirit.
 - Every school has 5 levels, except Reliability and Secureness (3).
 - Bonuses grow in even steps from level to level.
-- Uses its own names throughout, so it doesn't clash with *School for leaders Remastered*.
 
 ## Install
 
@@ -355,8 +365,3 @@ Start a new game.
    If you had an earlier version, replace the old `institute_of_national_leadership` folder completely.
 3. In the HOI4 launcher, add **Institute of National Leadership** to your playset.
 4. Start a new game.
-
-## Credit
-
-Based on [School for leaders Remastered](https://steamcommunity.com/sharedfiles/filedetails/?id=3486241824)
-on the Steam Workshop.
