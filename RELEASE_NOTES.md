@@ -2,7 +2,7 @@
 
 ## What's new in v4.6
 
-Changes to make the tab easier for new players. Prices, timers and bonuses are unchanged.
+Changes to make the tab easier for new players, and a new study penalty. Prices, timers and school bonuses are unchanged.
 
 - **Schools sit under their own section.** Opening a section lists its schools right under its
   button, which turns into a red **Hide schools: <section>** button in the same place.
@@ -346,7 +346,6 @@ Start a new game.
 - Only player countries can take the schools and get the spirit.
 - Every school has 5 levels, except Reliability and Secureness (3).
 - Bonuses grow in even steps from level to level.
-- Uses its own names throughout, so it doesn't clash with *School for leaders Remastered*.
 
 ## Install
 
@@ -355,8 +354,3 @@ Start a new game.
    If you had an earlier version, replace the old `institute_of_national_leadership` folder completely.
 3. In the HOI4 launcher, add **Institute of National Leadership** to your playset.
 4. Start a new game.
-
-## Credit
-
-Based on [School for leaders Remastered](https://steamcommunity.com/sharedfiles/filedetails/?id=3486241824)
-on the Steam Workshop.

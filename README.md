@@ -47,15 +47,8 @@ decisions. Every school adds its bonuses to one national spirit, the
    You should get an `institute_of_national_leadership` folder and an
    `institute_of_national_leadership.mod` file side by side.
 3. In the HOI4 launcher, add **Institute of National Leadership** to your playset.
-   It uses its own names throughout, so it doesn't clash with *School for leaders Remastered*.
 4. Start a new game. Set **Institute difficulty** on the game rules screen if you don't want
    Cheats, the default. The spirit and the decisions are there when the game starts.
-
-## Credit
-
-Based on [School for leaders Remastered](https://steamcommunity.com/sharedfiles/filedetails/?id=3486241824)
-on the Steam Workshop. This version turns its leader traits into a national spirit
-and updates it for HOI4 1.20.
 
 ## Releases
 
