@@ -2,13 +2,13 @@
 # plus Unlearn everything and Refresh school bonuses.
 inl_institute_category = {
 	inl_officer_school = {
-		priority = 35
+		priority = 735
 		icon = GFX_decision_generic_pickelhaube
 		allowed = {
 		}
 		available = {
-			NOT = { has_country_flag = inl_educating }
-			NOT = { has_country_flag = inl_officer_training_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_studying NOT = { has_country_flag = inl_educating } }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_officer_training_V } }
 		}
 		visible = {
 			OR = { has_country_flag = inl_dept_army_command has_decision = inl_officer_school }
@@ -18,28 +18,27 @@ inl_institute_category = {
 		fire_only_once = no
 		cost = inl_school_cost
 		days_remove = inl_school_days
-		modifier = {
-			experience_gain_army_factor = -0.2
-			political_power_gain = -0.2
-		}
 		ai_will_do = {
 			base = 0
 		}
 		complete_effect = {
+			custom_effect_tooltip = inl_tt_study_penalty
+			hidden_effect = { inl_officer_training_study_start = yes }
 			set_country_flag = inl_educating
 		}
 		remove_effect = {
+			inl_study_penalty_end = yes
 			clr_country_flag = inl_educating
 			inl_officer_training_next_level = yes
 		}
 	}
 	inl_officer_school_cheats = {
-		priority = 35
+		priority = 735
 		icon = GFX_decision_generic_pickelhaube
 		allowed = {
 		}
 		available = {
-			NOT = { has_country_flag = inl_officer_training_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_officer_training_V } }
 		}
 		visible = {
 			OR = { has_country_flag = inl_dept_army_command has_decision = inl_officer_school_cheats }
@@ -58,12 +57,12 @@ inl_institute_category = {
 		}
 	}
 	inl_officer_school_cheats_max = {
-		priority = 35
+		priority = 735
 		icon = GFX_decision_generic_pickelhaube
 		allowed = {
 		}
 		available = {
-			NOT = { has_country_flag = inl_officer_training_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_officer_training_V } }
 		}
 		visible = {
 			OR = { has_country_flag = inl_dept_army_command has_decision = inl_officer_school_cheats_max }
@@ -84,7 +83,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_officer_training = {
-		priority = 35
+		priority = 135
 		icon = GFX_decision_generic_pickelhaube
 		allowed = {
 		}
@@ -102,13 +101,13 @@ inl_institute_category = {
 		}
 	}
 	inl_logistics_school = {
-		priority = 47
+		priority = 747
 		icon = GFX_decision_generic_motorized
 		allowed = {
 		}
 		available = {
-			NOT = { has_country_flag = inl_educating }
-			NOT = { has_country_flag = inl_logistics_discipline_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_studying NOT = { has_country_flag = inl_educating } }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_logistics_discipline_V } }
 		}
 		visible = {
 			OR = { has_country_flag = inl_dept_army_command has_decision = inl_logistics_school }
@@ -118,28 +117,27 @@ inl_institute_category = {
 		fire_only_once = no
 		cost = inl_school_cost
 		days_remove = inl_school_days
-		modifier = {
-			supply_consumption_factor = 0.1
-			political_power_gain = -0.2
-		}
 		ai_will_do = {
 			base = 0
 		}
 		complete_effect = {
+			custom_effect_tooltip = inl_tt_study_penalty
+			hidden_effect = { inl_logistics_discipline_study_start = yes }
 			set_country_flag = inl_educating
 		}
 		remove_effect = {
+			inl_study_penalty_end = yes
 			clr_country_flag = inl_educating
 			inl_logistics_discipline_next_level = yes
 		}
 	}
 	inl_logistics_school_cheats = {
-		priority = 47
+		priority = 747
 		icon = GFX_decision_generic_motorized
 		allowed = {
 		}
 		available = {
-			NOT = { has_country_flag = inl_logistics_discipline_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_logistics_discipline_V } }
 		}
 		visible = {
 			OR = { has_country_flag = inl_dept_army_command has_decision = inl_logistics_school_cheats }
@@ -158,12 +156,12 @@ inl_institute_category = {
 		}
 	}
 	inl_logistics_school_cheats_max = {
-		priority = 47
+		priority = 747
 		icon = GFX_decision_generic_motorized
 		allowed = {
 		}
 		available = {
-			NOT = { has_country_flag = inl_logistics_discipline_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_logistics_discipline_V } }
 		}
 		visible = {
 			OR = { has_country_flag = inl_dept_army_command has_decision = inl_logistics_school_cheats_max }
@@ -184,7 +182,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_logistics_discipline = {
-		priority = 47
+		priority = 147
 		icon = GFX_decision_generic_motorized
 		allowed = {
 		}
@@ -202,13 +200,13 @@ inl_institute_category = {
 		}
 	}
 	inl_licensing_school = {
-		priority = 48
+		priority = 548
 		icon = GFX_decision_generic_industry
 		allowed = {
 		}
 		available = {
-			NOT = { has_country_flag = inl_educating }
-			NOT = { has_country_flag = inl_licensing_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_studying NOT = { has_country_flag = inl_educating } }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_licensing_V } }
 		}
 		visible = {
 			OR = { has_country_flag = inl_dept_industry has_decision = inl_licensing_school }
@@ -218,28 +216,27 @@ inl_institute_category = {
 		fire_only_once = no
 		cost = inl_school_cost
 		days_remove = inl_school_days
-		modifier = {
-			industrial_capacity_factory = -0.1
-			political_power_gain = -0.2
-		}
 		ai_will_do = {
 			base = 0
 		}
 		complete_effect = {
+			custom_effect_tooltip = inl_tt_study_penalty
+			hidden_effect = { inl_licensing_study_start = yes }
 			set_country_flag = inl_educating
 		}
 		remove_effect = {
+			inl_study_penalty_end = yes
 			clr_country_flag = inl_educating
 			inl_licensing_next_level = yes
 		}
 	}
 	inl_licensing_school_cheats = {
-		priority = 48
+		priority = 548
 		icon = GFX_decision_generic_industry
 		allowed = {
 		}
 		available = {
-			NOT = { has_country_flag = inl_licensing_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_licensing_V } }
 		}
 		visible = {
 			OR = { has_country_flag = inl_dept_industry has_decision = inl_licensing_school_cheats }
@@ -258,12 +255,12 @@ inl_institute_category = {
 		}
 	}
 	inl_licensing_school_cheats_max = {
-		priority = 48
+		priority = 548
 		icon = GFX_decision_generic_industry
 		allowed = {
 		}
 		available = {
-			NOT = { has_country_flag = inl_licensing_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_licensing_V } }
 		}
 		visible = {
 			OR = { has_country_flag = inl_dept_industry has_decision = inl_licensing_school_cheats_max }
@@ -284,7 +281,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_licensing = {
-		priority = 48
+		priority = 148
 		icon = GFX_decision_generic_industry
 		allowed = {
 		}
@@ -302,13 +299,13 @@ inl_institute_category = {
 		}
 	}
 	inl_aces_school = {
-		priority = 58
+		priority = 958
 		icon = GFX_decision_generic_air
 		allowed = {
 		}
 		available = {
-			NOT = { has_country_flag = inl_educating }
-			NOT = { has_country_flag = inl_fighter_aces_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_studying NOT = { has_country_flag = inl_educating } }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_fighter_aces_V } }
 		}
 		visible = {
 			OR = { has_country_flag = inl_dept_air has_decision = inl_aces_school }
@@ -318,28 +315,27 @@ inl_institute_category = {
 		fire_only_once = no
 		cost = inl_school_cost
 		days_remove = inl_school_days
-		modifier = {
-			experience_gain_air_factor = -0.2
-			political_power_gain = -0.2
-		}
 		ai_will_do = {
 			base = 0
 		}
 		complete_effect = {
+			custom_effect_tooltip = inl_tt_study_penalty
+			hidden_effect = { inl_fighter_aces_study_start = yes }
 			set_country_flag = inl_educating
 		}
 		remove_effect = {
+			inl_study_penalty_end = yes
 			clr_country_flag = inl_educating
 			inl_fighter_aces_next_level = yes
 		}
 	}
 	inl_aces_school_cheats = {
-		priority = 58
+		priority = 958
 		icon = GFX_decision_generic_air
 		allowed = {
 		}
 		available = {
-			NOT = { has_country_flag = inl_fighter_aces_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_fighter_aces_V } }
 		}
 		visible = {
 			OR = { has_country_flag = inl_dept_air has_decision = inl_aces_school_cheats }
@@ -358,12 +354,12 @@ inl_institute_category = {
 		}
 	}
 	inl_aces_school_cheats_max = {
-		priority = 58
+		priority = 958
 		icon = GFX_decision_generic_air
 		allowed = {
 		}
 		available = {
-			NOT = { has_country_flag = inl_fighter_aces_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_fighter_aces_V } }
 		}
 		visible = {
 			OR = { has_country_flag = inl_dept_air has_decision = inl_aces_school_cheats_max }
@@ -384,7 +380,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_fighter_aces = {
-		priority = 58
+		priority = 158
 		icon = GFX_decision_generic_air
 		allowed = {
 		}
@@ -402,13 +398,13 @@ inl_institute_category = {
 		}
 	}
 	inl_fortification_school = {
-		priority = 54
+		priority = 854
 		icon = GFX_decision_generic_fortification
 		allowed = {
 		}
 		available = {
-			NOT = { has_country_flag = inl_educating }
-			NOT = { has_country_flag = inl_fortification_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_studying NOT = { has_country_flag = inl_educating } }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_fortification_V } }
 		}
 		visible = {
 			OR = { has_country_flag = inl_dept_army_combat has_decision = inl_fortification_school }
@@ -418,28 +414,27 @@ inl_institute_category = {
 		fire_only_once = no
 		cost = inl_school_cost
 		days_remove = inl_school_days
-		modifier = {
-			production_speed_buildings_factor = -0.1
-			political_power_gain = -0.2
-		}
 		ai_will_do = {
 			base = 0
 		}
 		complete_effect = {
+			custom_effect_tooltip = inl_tt_study_penalty
+			hidden_effect = { inl_fortification_study_start = yes }
 			set_country_flag = inl_educating
 		}
 		remove_effect = {
+			inl_study_penalty_end = yes
 			clr_country_flag = inl_educating
 			inl_fortification_next_level = yes
 		}
 	}
 	inl_fortification_school_cheats = {
-		priority = 54
+		priority = 854
 		icon = GFX_decision_generic_fortification
 		allowed = {
 		}
 		available = {
-			NOT = { has_country_flag = inl_fortification_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_fortification_V } }
 		}
 		visible = {
 			OR = { has_country_flag = inl_dept_army_combat has_decision = inl_fortification_school_cheats }
@@ -458,12 +453,12 @@ inl_institute_category = {
 		}
 	}
 	inl_fortification_school_cheats_max = {
-		priority = 54
+		priority = 854
 		icon = GFX_decision_generic_fortification
 		allowed = {
 		}
 		available = {
-			NOT = { has_country_flag = inl_fortification_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_fortification_V } }
 		}
 		visible = {
 			OR = { has_country_flag = inl_dept_army_combat has_decision = inl_fortification_school_cheats_max }
@@ -484,7 +479,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_fortification = {
-		priority = 54
+		priority = 154
 		icon = GFX_decision_generic_fortification
 		allowed = {
 		}
@@ -503,7 +498,7 @@ inl_institute_category = {
 	}
 	inl_unlearn_all = {
 		icon = GFX_decision_generic_disband_irregulars
-		priority = 91
+		priority = 191
 		allowed = {
 		}
 		visible = {
@@ -512,7 +507,7 @@ inl_institute_category = {
 		fire_only_once = no
 		cost = inl_unlearn_all_cost
 		complete_effect = {
-			inl_unlearn_all_schools = yes
+			country_event = inl.20	# asks to confirm first
 		}
 		ai_will_do = {
 			base = 0
@@ -520,7 +515,7 @@ inl_institute_category = {
 	}
 	inl_refresh_bonuses = {
 		icon = GFX_decision_generic_research
-		priority = 90
+		priority = 190
 		allowed = {
 		}
 		visible = {
@@ -536,13 +531,13 @@ inl_institute_category = {
 		}
 	}
 	inl_naval_scouting_school = {
-		priority = 38
+		priority = 338
 		icon = GFX_decision_generic_naval
 		allowed = {
 		}
 		available = {
-			NOT = { has_country_flag = inl_educating }
-			NOT = { has_country_flag = inl_naval_scouting_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_studying NOT = { has_country_flag = inl_educating } }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_naval_scouting_V } }
 		}
 		visible = {
 			OR = { has_country_flag = inl_dept_naval has_decision = inl_naval_scouting_school }
@@ -552,28 +547,27 @@ inl_institute_category = {
 		fire_only_once = no
 		cost = inl_school_cost
 		days_remove = inl_school_days
-		modifier = {
-			experience_gain_navy_factor = -0.2
-			political_power_gain = -0.2
-		}
 		ai_will_do = {
 			base = 0
 		}
 		complete_effect = {
+			custom_effect_tooltip = inl_tt_study_penalty
+			hidden_effect = { inl_naval_scouting_study_start = yes }
 			set_country_flag = inl_educating
 		}
 		remove_effect = {
+			inl_study_penalty_end = yes
 			clr_country_flag = inl_educating
 			inl_naval_scouting_next_level = yes
 		}
 	}
 	inl_naval_scouting_school_cheats = {
-		priority = 38
+		priority = 338
 		icon = GFX_decision_generic_naval
 		allowed = {
 		}
 		available = {
-			NOT = { has_country_flag = inl_naval_scouting_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_naval_scouting_V } }
 		}
 		visible = {
 			OR = { has_country_flag = inl_dept_naval has_decision = inl_naval_scouting_school_cheats }
@@ -592,12 +586,12 @@ inl_institute_category = {
 		}
 	}
 	inl_naval_scouting_school_cheats_max = {
-		priority = 38
+		priority = 338
 		icon = GFX_decision_generic_naval
 		allowed = {
 		}
 		available = {
-			NOT = { has_country_flag = inl_naval_scouting_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_naval_scouting_V } }
 		}
 		visible = {
 			OR = { has_country_flag = inl_dept_naval has_decision = inl_naval_scouting_school_cheats_max }
@@ -618,7 +612,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_naval_scouting = {
-		priority = 38
+		priority = 138
 		icon = GFX_decision_generic_naval
 		allowed = {
 		}

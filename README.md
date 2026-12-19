@@ -19,21 +19,23 @@ decisions. Every school adds its bonuses to one national spirit, the
 - Officer Training, Logistics Discipline, Licensing, Fighter Aces and Fortification schools.
 - Amphibious Landing also raises how many naval invasions you can plan and their size.
 - Fuel Production covers oil and refinery fuel, and Special Projects also boosts scientists.
-- Each school has an icon and shows your level next to its name.
+- Each school has an icon and shows your level next to its name, for example (III/V).
+- Each section's schools are listed right under its Show button, which turns into Hide while open.
 - Each school's description has its own line of wartime flavour text.
 - The spirit's description lists every school you've graduated and its level.
 - Each school's description shows what its next level gives before you start it.
-- A **My usual schools** button takes a fixed list of 14 schools to set levels in one go
+- An **Author's picks** button takes the mod author's usual list of 14 schools to set levels in one go
   (capped at 2,000 political power and 730 days; free and instant in the Cheats modes).
 - An **Unlearn schools** button lets you reset any school to level 0 for 50
   political power (free in the Cheats modes), so you can change your build mid-game.
-- **Unlearn everything** resets all schools for 100 political power, and a free **Refresh school
+- **Unlearn everything** asks you to confirm, then resets all schools for 100 political power, and a free **Refresh school
   bonuses** button re-applies your levels after an update.
 - Every school has 5 levels and costs the same per level: 75 political power and 35 days on
   Easy, 150 and 70 on Normal, 225 and 140 on Realistic.
 - Five difficulty modes: Easy, Normal, Realistic, Cheats (default) and Cheats max level. The host
   picks one as a game rule before the game starts; there are no pop-ups.
-- Graduation messages are off unless you turn them on with the button in the tab.
+- Graduation messages are off unless you turn them on with the button in the tab. Each message
+  names the school that finished.
 - Only player countries can take the schools and get the spirit. AI countries never do.
 - Text in English, French, German, Polish, Russian and Spanish.
 

@@ -1,13 +1,13 @@
 # Factory Management, Military Doctrine and Energy schools
 inl_institute_category = {
 	inl_factory_management_school = {
-		priority = 59
+		priority = 559
 		icon = GFX_decision_generic_industry
 		allowed = {
 		}
 		available = {
-			NOT = { has_country_flag = inl_educating }
-			NOT = { has_country_flag = inl_factory_manager_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_studying NOT = { has_country_flag = inl_educating } }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_factory_manager_V } }
 		}
 		visible = {
 			OR = { has_country_flag = inl_dept_industry has_decision = inl_factory_management_school }
@@ -17,28 +17,27 @@ inl_institute_category = {
 		fire_only_once = no
 		cost = inl_school_cost
 		days_remove = inl_school_days
-		modifier = {
-			industrial_capacity_factory = -0.1
-			political_power_gain = -0.2
-		}
 		ai_will_do = {
 			base = 0
 		}
 		complete_effect = {
+			custom_effect_tooltip = inl_tt_study_penalty
+			hidden_effect = { inl_factory_manager_study_start = yes }
 			set_country_flag = inl_educating
 		}
 		remove_effect = {
+			inl_study_penalty_end = yes
 			clr_country_flag = inl_educating
 			inl_factory_manager_next_level = yes
 		}
 	}
 	inl_factory_management_school_cheats = {
-		priority = 59
+		priority = 559
 		icon = GFX_decision_generic_industry
 		allowed = {
 		}
 		available = {
-			NOT = { has_country_flag = inl_factory_manager_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_factory_manager_V } }
 		}
 		visible = {
 			OR = { has_country_flag = inl_dept_industry has_decision = inl_factory_management_school_cheats }
@@ -57,12 +56,12 @@ inl_institute_category = {
 		}
 	}
 	inl_factory_management_school_cheats_max = {
-		priority = 59
+		priority = 559
 		icon = GFX_decision_generic_industry
 		allowed = {
 		}
 		available = {
-			NOT = { has_country_flag = inl_factory_manager_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_factory_manager_V } }
 		}
 		visible = {
 			OR = { has_country_flag = inl_dept_industry has_decision = inl_factory_management_school_cheats_max }
@@ -83,13 +82,13 @@ inl_institute_category = {
 		}
 	}
 	inl_doctrine_school = {
-		priority = 46
+		priority = 246
 		icon = GFX_decision_generic_military
 		allowed = {
 		}
 		available = {
-			NOT = { has_country_flag = inl_educating }
-			NOT = { has_country_flag = inl_doctrine_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_studying NOT = { has_country_flag = inl_educating } }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_doctrine_V } }
 		}
 		visible = {
 			OR = { has_country_flag = inl_dept_research has_decision = inl_doctrine_school }
@@ -99,30 +98,27 @@ inl_institute_category = {
 		fire_only_once = no
 		cost = inl_school_cost
 		days_remove = inl_school_days
-		modifier = {
-			land_doctrine_cost_factor = 0.2
-			naval_doctrine_cost_factor = 0.2
-			air_doctrine_cost_factor = 0.2
-			political_power_gain = -0.2
-		}
 		ai_will_do = {
 			base = 0
 		}
 		complete_effect = {
+			custom_effect_tooltip = inl_tt_study_penalty
+			hidden_effect = { inl_doctrine_study_start = yes }
 			set_country_flag = inl_educating
 		}
 		remove_effect = {
+			inl_study_penalty_end = yes
 			clr_country_flag = inl_educating
 			inl_doctrine_next_level = yes
 		}
 	}
 	inl_doctrine_school_cheats = {
-		priority = 46
+		priority = 246
 		icon = GFX_decision_generic_military
 		allowed = {
 		}
 		available = {
-			NOT = { has_country_flag = inl_doctrine_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_doctrine_V } }
 		}
 		visible = {
 			OR = { has_country_flag = inl_dept_research has_decision = inl_doctrine_school_cheats }
@@ -141,12 +137,12 @@ inl_institute_category = {
 		}
 	}
 	inl_doctrine_school_cheats_max = {
-		priority = 46
+		priority = 246
 		icon = GFX_decision_generic_military
 		allowed = {
 		}
 		available = {
-			NOT = { has_country_flag = inl_doctrine_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_doctrine_V } }
 		}
 		visible = {
 			OR = { has_country_flag = inl_dept_research has_decision = inl_doctrine_school_cheats_max }
@@ -167,13 +163,13 @@ inl_institute_category = {
 		}
 	}
 	inl_energy_school = {
-		priority = 61
+		priority = 561
 		icon = GFX_decision_generic_electricity
 		allowed = {
 		}
 		available = {
-			NOT = { has_country_flag = inl_educating }
-			NOT = { has_country_flag = inl_energy_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_studying NOT = { has_country_flag = inl_educating } }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_energy_V } }
 		}
 		visible = {
 			OR = { has_country_flag = inl_dept_industry has_decision = inl_energy_school }
@@ -183,28 +179,27 @@ inl_institute_category = {
 		fire_only_once = no
 		cost = inl_school_cost
 		days_remove = inl_school_days
-		modifier = {
-			factory_energy_consumption = 0.1
-			political_power_gain = -0.2
-		}
 		ai_will_do = {
 			base = 0
 		}
 		complete_effect = {
+			custom_effect_tooltip = inl_tt_study_penalty
+			hidden_effect = { inl_energy_study_start = yes }
 			set_country_flag = inl_educating
 		}
 		remove_effect = {
+			inl_study_penalty_end = yes
 			clr_country_flag = inl_educating
 			inl_energy_next_level = yes
 		}
 	}
 	inl_energy_school_cheats = {
-		priority = 61
+		priority = 561
 		icon = GFX_decision_generic_electricity
 		allowed = {
 		}
 		available = {
-			NOT = { has_country_flag = inl_energy_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_energy_V } }
 		}
 		visible = {
 			OR = { has_country_flag = inl_dept_industry has_decision = inl_energy_school_cheats }
@@ -223,12 +218,12 @@ inl_institute_category = {
 		}
 	}
 	inl_energy_school_cheats_max = {
-		priority = 61
+		priority = 561
 		icon = GFX_decision_generic_electricity
 		allowed = {
 		}
 		available = {
-			NOT = { has_country_flag = inl_energy_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_energy_V } }
 		}
 		visible = {
 			OR = { has_country_flag = inl_dept_industry has_decision = inl_energy_school_cheats_max }

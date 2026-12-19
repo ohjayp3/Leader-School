@@ -14,6 +14,18 @@ as the decision is pressed. Check `error.log` after each new release.
 - Content left over from the original mod: Army Training also gives air and navy experience;
   Recycling includes a lack-of-resources production penalty.
 
+## To check (v4.6 new-player UI)
+
+- Open each section: its schools appear right under its button, which shows Hide in the same
+  place. The studying school still shows when its section is closed.
+- Greyed-out buttons show the new plain-English reasons, not flag names.
+- Author's picks: new name, list one per line, in every language.
+- Graduation message names the school (and the generic text after Author's picks).
+- Unlearn everything: the pop-up appears; No gives back 100 political power, Yes resets all.
+- Study penalty: start Science I on Normal; the spirit list shows *Studying at the Institute* with
+  -5% research speed, and it disappears when the course ends. Try one school at level IV too.
+- `error.log` has nothing about `inl.20`, `inl_last_school`, `inl_study_penalty` or `custom_trigger_tooltip`.
+
 ## To check (v4.5 code clean-up)
 
 - On Easy, Normal and Realistic: a school button shows the right price and timer (75/35,
@@ -38,10 +50,14 @@ as the decision is pressed. Check `error.log` after each new release.
 - Schools stay separate. No merging.
 - No extra buffs or awards, no AI access, no school limit, no specialisations.
 - One price for every school, no higher tier. Easy, Normal and Realistic share one button per
-  school and one study penalty (the Normal one).
+  school.
+- Study penalty (Oli, 2026-12-19): while level N is studied, that level's bonuses apply at half
+  strength the other way round (`inl_study_penalty`). Slots are never taken away. Author's picks
+  adds up the penalties of the schools it still has to take (`inl_bundle_study_start`). Regenerate `inl_study_penalty_effects.txt` if bonuses change.
 - Every school has 5 levels.
 - Percentage bonuses reach 50% at level V in 10% steps (Economist stays at -30%; Staff Planning org, Factory max efficiency, Logistics supply use,
   Air Combat and Naval Gunnery stop at 25%; Blitzkrieg and Defensive Warfare at 20%). Flat amounts, and
   non-core manpower (adds to the base rate, +10% at V), are set by hand.
 - Similar bonuses within a school share one level V value.
-- A new school needs the alphabetical `priority` ranks redone.
+- A new school needs the alphabetical `priority` ranks redone, inside its department's band of
+  100 (see the comment at the top of `inl_department_decisions.txt`).

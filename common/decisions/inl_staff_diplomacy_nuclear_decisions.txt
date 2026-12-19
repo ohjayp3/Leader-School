@@ -1,13 +1,13 @@
 # Staff Planning, Diplomacy and Nuclear Research schools
 inl_institute_category = {
 	inl_staff_planning_school = {
-		priority = 21
+		priority = 721
 		icon = GFX_decision_generic_operation
 		allowed = {
 		}
 		available = {
-			NOT = { has_country_flag = inl_educating }
-			NOT = { has_country_flag = inl_staff_planning_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_studying NOT = { has_country_flag = inl_educating } }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_staff_planning_V } }
 		}
 		visible = {
 			OR = { has_country_flag = inl_dept_army_command has_decision = inl_staff_planning_school }
@@ -17,28 +17,27 @@ inl_institute_category = {
 		fire_only_once = no
 		cost = inl_school_cost
 		days_remove = inl_school_days
-		modifier = {
-			planning_speed = -0.2
-			political_power_gain = -0.2
-		}
 		ai_will_do = {
 			base = 0
 		}
 		complete_effect = {
+			custom_effect_tooltip = inl_tt_study_penalty
+			hidden_effect = { inl_staff_planning_study_start = yes }
 			set_country_flag = inl_educating
 		}
 		remove_effect = {
+			inl_study_penalty_end = yes
 			clr_country_flag = inl_educating
 			inl_staff_planning_next_level = yes
 		}
 	}
 	inl_staff_planning_school_cheats = {
-		priority = 21
+		priority = 721
 		icon = GFX_decision_generic_operation
 		allowed = {
 		}
 		available = {
-			NOT = { has_country_flag = inl_staff_planning_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_staff_planning_V } }
 		}
 		visible = {
 			OR = { has_country_flag = inl_dept_army_command has_decision = inl_staff_planning_school_cheats }
@@ -57,12 +56,12 @@ inl_institute_category = {
 		}
 	}
 	inl_staff_planning_school_cheats_max = {
-		priority = 21
+		priority = 721
 		icon = GFX_decision_generic_operation
 		allowed = {
 		}
 		available = {
-			NOT = { has_country_flag = inl_staff_planning_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_staff_planning_V } }
 		}
 		visible = {
 			OR = { has_country_flag = inl_dept_army_command has_decision = inl_staff_planning_school_cheats_max }
@@ -83,13 +82,13 @@ inl_institute_category = {
 		}
 	}
 	inl_diplomacy_school = {
-		priority = 62
+		priority = 662
 		icon = GFX_decision_generic_speech
 		allowed = {
 		}
 		available = {
-			NOT = { has_country_flag = inl_educating }
-			NOT = { has_country_flag = inl_diplomacy_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_studying NOT = { has_country_flag = inl_educating } }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_diplomacy_V } }
 		}
 		visible = {
 			OR = { has_country_flag = inl_dept_government has_decision = inl_diplomacy_school }
@@ -99,28 +98,27 @@ inl_institute_category = {
 		fire_only_once = no
 		cost = inl_school_cost
 		days_remove = inl_school_days
-		modifier = {
-			trade_opinion_factor = -0.2
-			political_power_gain = -0.2
-		}
 		ai_will_do = {
 			base = 0
 		}
 		complete_effect = {
+			custom_effect_tooltip = inl_tt_study_penalty
+			hidden_effect = { inl_diplomacy_study_start = yes }
 			set_country_flag = inl_educating
 		}
 		remove_effect = {
+			inl_study_penalty_end = yes
 			clr_country_flag = inl_educating
 			inl_diplomacy_next_level = yes
 		}
 	}
 	inl_diplomacy_school_cheats = {
-		priority = 62
+		priority = 662
 		icon = GFX_decision_generic_speech
 		allowed = {
 		}
 		available = {
-			NOT = { has_country_flag = inl_diplomacy_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_diplomacy_V } }
 		}
 		visible = {
 			OR = { has_country_flag = inl_dept_government has_decision = inl_diplomacy_school_cheats }
@@ -139,12 +137,12 @@ inl_institute_category = {
 		}
 	}
 	inl_diplomacy_school_cheats_max = {
-		priority = 62
+		priority = 662
 		icon = GFX_decision_generic_speech
 		allowed = {
 		}
 		available = {
-			NOT = { has_country_flag = inl_diplomacy_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_diplomacy_V } }
 		}
 		visible = {
 			OR = { has_country_flag = inl_dept_government has_decision = inl_diplomacy_school_cheats_max }
@@ -165,13 +163,13 @@ inl_institute_category = {
 		}
 	}
 	inl_nuclear_school = {
-		priority = 37
+		priority = 237
 		icon = GFX_decision_chromium
 		allowed = {
 		}
 		available = {
-			NOT = { has_country_flag = inl_educating }
-			NOT = { has_country_flag = inl_nuclear_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_studying NOT = { has_country_flag = inl_educating } }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_nuclear_V } }
 		}
 		visible = {
 			OR = { has_country_flag = inl_dept_research has_decision = inl_nuclear_school }
@@ -181,28 +179,27 @@ inl_institute_category = {
 		fire_only_once = no
 		cost = inl_school_cost
 		days_remove = inl_school_days
-		modifier = {
-			research_speed_factor = -0.1
-			political_power_gain = -0.2
-		}
 		ai_will_do = {
 			base = 0
 		}
 		complete_effect = {
+			custom_effect_tooltip = inl_tt_study_penalty
+			hidden_effect = { inl_nuclear_study_start = yes }
 			set_country_flag = inl_educating
 		}
 		remove_effect = {
+			inl_study_penalty_end = yes
 			clr_country_flag = inl_educating
 			inl_nuclear_next_level = yes
 		}
 	}
 	inl_nuclear_school_cheats = {
-		priority = 37
+		priority = 237
 		icon = GFX_decision_chromium
 		allowed = {
 		}
 		available = {
-			NOT = { has_country_flag = inl_nuclear_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_nuclear_V } }
 		}
 		visible = {
 			OR = { has_country_flag = inl_dept_research has_decision = inl_nuclear_school_cheats }
@@ -221,12 +218,12 @@ inl_institute_category = {
 		}
 	}
 	inl_nuclear_school_cheats_max = {
-		priority = 37
+		priority = 237
 		icon = GFX_decision_chromium
 		allowed = {
 		}
 		available = {
-			NOT = { has_country_flag = inl_nuclear_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_nuclear_V } }
 		}
 		visible = {
 			OR = { has_country_flag = inl_dept_research has_decision = inl_nuclear_school_cheats_max }

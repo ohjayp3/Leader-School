@@ -1,6 +1,30 @@
-**Institute of National Leadership** v4.5 for Hearts of Iron IV 1.20.
+**Institute of National Leadership** v4.6 for Hearts of Iron IV 1.20.
 
-## What's new in v4.5
+## What's new in v4.6
+
+Changes to make the tab easier for new players. Prices, timers and bonuses are unchanged.
+
+- **Schools sit under their own section.** Opening a section lists its schools right under its
+  button, which turns into a red **Hide schools: <section>** button in the same place.
+- **Plain reasons on greyed-out buttons:** "Your leader is not studying another school (one at a
+  time)", "This school is below level V" and, for Author's picks, "At least one of these schools
+  is below its level in the list", instead of flag and variable names.
+- **My usual schools is now Author's picks**, and its description lists the 14 schools one per line.
+- **Graduation messages:** the button says what it does, for example *Graduation messages: OFF
+  (click to turn on)*, and the message names the school that just finished.
+- **Levels in Roman numerals everywhere:** button names show (III/V) instead of 3/5, and the
+  next-level text says its numbers are totals at that level.
+- **Unlearn everything asks first.** A pop-up asks you to confirm. Saying no changes nothing and
+  gives the political power back.
+- **New study penalty (Easy, Normal and Realistic).** While your leader studies a school, half of
+  the level being studied works the other way round until the course ends. For example, studying
+  Science III gives -15% research speed, and studying Consumer Economy raises consumer goods.
+  The penalty grows with the level. Research and operative slots are never taken away.
+  The old flat penalties (mostly -20% political power gain) are gone. Author's picks adds up the
+  penalties of every school it still has to take.
+- **Difficulty rule text** now says that you study one school at a time and explains the penalty.
+
+## From v4.5
 
 A code clean-up, about 13,700 fewer lines of script. Prices, timers and bonuses are unchanged,
 apart from the study penalties below.

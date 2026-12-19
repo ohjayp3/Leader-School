@@ -5,6 +5,7 @@ inl_notify_graduation = {
 	if = { limit = { has_country_flag = inl_notify } country_event = inl.9 }
 }
 inl_adaptability_next_level = {
+	set_variable = { inl_last_school = 1 }
 	inl_notify_graduation = yes
 	if = { limit = { has_country_flag = inl_adaptability_IV } inl_grant_adaptability_V = yes }
 	else_if = { limit = { has_country_flag = inl_adaptability_III } inl_grant_adaptability_IV = yes }
@@ -13,6 +14,7 @@ inl_adaptability_next_level = {
 	else_if = { limit = { NOT = { has_country_flag = inl_adaptability_V } } inl_grant_adaptability_I = yes }
 }
 inl_agents_quantity_next_level = {
+	set_variable = { inl_last_school = 2 }
 	inl_notify_graduation = yes
 	if = { limit = { has_country_flag = inl_agents_quantity_IV } inl_grant_agents_quantity_V = yes }
 	else_if = { limit = { has_country_flag = inl_agents_quantity_III } inl_grant_agents_quantity_IV = yes }
@@ -21,6 +23,7 @@ inl_agents_quantity_next_level = {
 	else_if = { limit = { NOT = { has_country_flag = inl_agents_quantity_V } } inl_grant_agents_quantity_I = yes }
 }
 inl_agents_training_next_level = {
+	set_variable = { inl_last_school = 3 }
 	inl_notify_graduation = yes
 	if = { limit = { has_country_flag = inl_agents_training_IV } inl_grant_agents_training_V = yes }
 	else_if = { limit = { has_country_flag = inl_agents_training_III } inl_grant_agents_training_IV = yes }
@@ -29,6 +32,7 @@ inl_agents_training_next_level = {
 	else_if = { limit = { NOT = { has_country_flag = inl_agents_training_V } } inl_grant_agents_training_I = yes }
 }
 inl_aggressiveness_next_level = {
+	set_variable = { inl_last_school = 4 }
 	inl_notify_graduation = yes
 	if = { limit = { has_country_flag = inl_aggressiveness_IV } inl_grant_aggressiveness_V = yes }
 	else_if = { limit = { has_country_flag = inl_aggressiveness_III } inl_grant_aggressiveness_IV = yes }
@@ -37,6 +41,7 @@ inl_aggressiveness_next_level = {
 	else_if = { limit = { NOT = { has_country_flag = inl_aggressiveness_V } } inl_grant_aggressiveness_I = yes }
 }
 inl_air_combat_next_level = {
+	set_variable = { inl_last_school = 5 }
 	inl_notify_graduation = yes
 	if = { limit = { has_country_flag = inl_air_combat_IV } inl_grant_air_combat_V = yes }
 	else_if = { limit = { has_country_flag = inl_air_combat_III } inl_grant_air_combat_IV = yes }
@@ -45,6 +50,7 @@ inl_air_combat_next_level = {
 	else_if = { limit = { NOT = { has_country_flag = inl_air_combat_V } } inl_grant_air_combat_I = yes }
 }
 inl_amphibious_next_level = {
+	set_variable = { inl_last_school = 6 }
 	inl_notify_graduation = yes
 	if = { limit = { has_country_flag = inl_amphibious_IV } inl_grant_amphibious_V = yes }
 	else_if = { limit = { has_country_flag = inl_amphibious_III } inl_grant_amphibious_IV = yes }
@@ -53,6 +59,7 @@ inl_amphibious_next_level = {
 	else_if = { limit = { NOT = { has_country_flag = inl_amphibious_V } } inl_grant_amphibious_I = yes }
 }
 inl_anti_separatism_next_level = {
+	set_variable = { inl_last_school = 7 }
 	inl_notify_graduation = yes
 	if = { limit = { has_country_flag = inl_anti_separatism_IV } inl_grant_anti_separatism_V = yes }
 	else_if = { limit = { has_country_flag = inl_anti_separatism_III } inl_grant_anti_separatism_IV = yes }
@@ -61,6 +68,7 @@ inl_anti_separatism_next_level = {
 	else_if = { limit = { NOT = { has_country_flag = inl_anti_separatism_V } } inl_grant_anti_separatism_I = yes }
 }
 inl_army_psychology_next_level = {
+	set_variable = { inl_last_school = 8 }
 	inl_notify_graduation = yes
 	if = { limit = { has_country_flag = inl_army_psychology_IV } inl_grant_army_psychology_V = yes }
 	else_if = { limit = { has_country_flag = inl_army_psychology_III } inl_grant_army_psychology_IV = yes }
@@ -69,6 +77,7 @@ inl_army_psychology_next_level = {
 	else_if = { limit = { NOT = { has_country_flag = inl_army_psychology_V } } inl_grant_army_psychology_I = yes }
 }
 inl_army_trainer_next_level = {
+	set_variable = { inl_last_school = 9 }
 	inl_notify_graduation = yes
 	if = { limit = { has_country_flag = inl_army_trainer_IV } inl_grant_army_trainer_V = yes }
 	else_if = { limit = { has_country_flag = inl_army_trainer_III } inl_grant_army_trainer_IV = yes }
@@ -77,6 +86,7 @@ inl_army_trainer_next_level = {
 	else_if = { limit = { NOT = { has_country_flag = inl_army_trainer_V } } inl_grant_army_trainer_I = yes }
 }
 inl_avgas_efficiency_next_level = {
+	set_variable = { inl_last_school = 10 }
 	inl_notify_graduation = yes
 	if = { limit = { has_country_flag = inl_avgas_efficiency_IV } inl_grant_avgas_efficiency_V = yes }
 	else_if = { limit = { has_country_flag = inl_avgas_efficiency_III } inl_grant_avgas_efficiency_IV = yes }
@@ -85,6 +95,7 @@ inl_avgas_efficiency_next_level = {
 	else_if = { limit = { NOT = { has_country_flag = inl_avgas_efficiency_V } } inl_grant_avgas_efficiency_I = yes }
 }
 inl_aviation_alloy_next_level = {
+	set_variable = { inl_last_school = 11 }
 	inl_notify_graduation = yes
 	if = { limit = { has_country_flag = inl_aviation_alloy_IV } inl_grant_aviation_alloy_V = yes }
 	else_if = { limit = { has_country_flag = inl_aviation_alloy_III } inl_grant_aviation_alloy_IV = yes }
@@ -93,6 +104,7 @@ inl_aviation_alloy_next_level = {
 	else_if = { limit = { NOT = { has_country_flag = inl_aviation_alloy_V } } inl_grant_aviation_alloy_I = yes }
 }
 inl_bomber_precision_next_level = {
+	set_variable = { inl_last_school = 12 }
 	inl_notify_graduation = yes
 	if = { limit = { has_country_flag = inl_bomber_precision_IV } inl_grant_bomber_precision_V = yes }
 	else_if = { limit = { has_country_flag = inl_bomber_precision_III } inl_grant_bomber_precision_IV = yes }
@@ -101,6 +113,7 @@ inl_bomber_precision_next_level = {
 	else_if = { limit = { NOT = { has_country_flag = inl_bomber_precision_V } } inl_grant_bomber_precision_I = yes }
 }
 inl_commander_next_level = {
+	set_variable = { inl_last_school = 13 }
 	inl_notify_graduation = yes
 	if = { limit = { has_country_flag = inl_commander_IV } inl_grant_commander_V = yes }
 	else_if = { limit = { has_country_flag = inl_commander_III } inl_grant_commander_IV = yes }
@@ -109,6 +122,7 @@ inl_commander_next_level = {
 	else_if = { limit = { NOT = { has_country_flag = inl_commander_V } } inl_grant_commander_I = yes }
 }
 inl_compactness_next_level = {
+	set_variable = { inl_last_school = 14 }
 	inl_notify_graduation = yes
 	if = { limit = { has_country_flag = inl_compactness_IV } inl_grant_compactness_V = yes }
 	else_if = { limit = { has_country_flag = inl_compactness_III } inl_grant_compactness_IV = yes }
@@ -117,6 +131,7 @@ inl_compactness_next_level = {
 	else_if = { limit = { NOT = { has_country_flag = inl_compactness_V } } inl_grant_compactness_I = yes }
 }
 inl_consolidated_fleet_next_level = {
+	set_variable = { inl_last_school = 15 }
 	inl_notify_graduation = yes
 	if = { limit = { has_country_flag = inl_consolidated_fleet_IV } inl_grant_consolidated_fleet_V = yes }
 	else_if = { limit = { has_country_flag = inl_consolidated_fleet_III } inl_grant_consolidated_fleet_IV = yes }
@@ -125,6 +140,7 @@ inl_consolidated_fleet_next_level = {
 	else_if = { limit = { NOT = { has_country_flag = inl_consolidated_fleet_V } } inl_grant_consolidated_fleet_I = yes }
 }
 inl_convoys_practicality_next_level = {
+	set_variable = { inl_last_school = 16 }
 	inl_notify_graduation = yes
 	if = { limit = { has_country_flag = inl_convoys_practicality_IV } inl_grant_convoys_practicality_V = yes }
 	else_if = { limit = { has_country_flag = inl_convoys_practicality_III } inl_grant_convoys_practicality_IV = yes }
@@ -133,6 +149,7 @@ inl_convoys_practicality_next_level = {
 	else_if = { limit = { NOT = { has_country_flag = inl_convoys_practicality_V } } inl_grant_convoys_practicality_I = yes }
 }
 inl_counter_agency_next_level = {
+	set_variable = { inl_last_school = 17 }
 	inl_notify_graduation = yes
 	if = { limit = { has_country_flag = inl_counter_agency_IV } inl_grant_counter_agency_V = yes }
 	else_if = { limit = { has_country_flag = inl_counter_agency_III } inl_grant_counter_agency_IV = yes }
@@ -141,6 +158,7 @@ inl_counter_agency_next_level = {
 	else_if = { limit = { NOT = { has_country_flag = inl_counter_agency_V } } inl_grant_counter_agency_I = yes }
 }
 inl_cryptography_next_level = {
+	set_variable = { inl_last_school = 18 }
 	inl_notify_graduation = yes
 	if = { limit = { has_country_flag = inl_cryptography_IV } inl_grant_cryptography_V = yes }
 	else_if = { limit = { has_country_flag = inl_cryptography_III } inl_grant_cryptography_IV = yes }
@@ -149,6 +167,7 @@ inl_cryptography_next_level = {
 	else_if = { limit = { NOT = { has_country_flag = inl_cryptography_V } } inl_grant_cryptography_I = yes }
 }
 inl_defensiveness_next_level = {
+	set_variable = { inl_last_school = 19 }
 	inl_notify_graduation = yes
 	if = { limit = { has_country_flag = inl_defensiveness_IV } inl_grant_defensiveness_V = yes }
 	else_if = { limit = { has_country_flag = inl_defensiveness_III } inl_grant_defensiveness_IV = yes }
@@ -157,6 +176,7 @@ inl_defensiveness_next_level = {
 	else_if = { limit = { NOT = { has_country_flag = inl_defensiveness_V } } inl_grant_defensiveness_I = yes }
 }
 inl_diplomacy_next_level = {
+	set_variable = { inl_last_school = 20 }
 	inl_notify_graduation = yes
 	if = { limit = { has_country_flag = inl_diplomacy_IV } inl_grant_diplomacy_V = yes }
 	else_if = { limit = { has_country_flag = inl_diplomacy_III } inl_grant_diplomacy_IV = yes }
@@ -165,6 +185,7 @@ inl_diplomacy_next_level = {
 	else_if = { limit = { NOT = { has_country_flag = inl_diplomacy_V } } inl_grant_diplomacy_I = yes }
 }
 inl_doctrine_next_level = {
+	set_variable = { inl_last_school = 21 }
 	inl_notify_graduation = yes
 	if = { limit = { has_country_flag = inl_doctrine_IV } inl_grant_doctrine_V = yes }
 	else_if = { limit = { has_country_flag = inl_doctrine_III } inl_grant_doctrine_IV = yes }
@@ -173,6 +194,7 @@ inl_doctrine_next_level = {
 	else_if = { limit = { NOT = { has_country_flag = inl_doctrine_V } } inl_grant_doctrine_I = yes }
 }
 inl_economist_next_level = {
+	set_variable = { inl_last_school = 22 }
 	inl_notify_graduation = yes
 	if = { limit = { has_country_flag = inl_economist_IV } inl_grant_economist_V = yes }
 	else_if = { limit = { has_country_flag = inl_economist_III } inl_grant_economist_IV = yes }
@@ -181,6 +203,7 @@ inl_economist_next_level = {
 	else_if = { limit = { NOT = { has_country_flag = inl_economist_V } } inl_grant_economist_I = yes }
 }
 inl_endurance_next_level = {
+	set_variable = { inl_last_school = 23 }
 	inl_notify_graduation = yes
 	if = { limit = { has_country_flag = inl_endurance_IV } inl_grant_endurance_V = yes }
 	else_if = { limit = { has_country_flag = inl_endurance_III } inl_grant_endurance_IV = yes }
@@ -189,6 +212,7 @@ inl_endurance_next_level = {
 	else_if = { limit = { NOT = { has_country_flag = inl_endurance_V } } inl_grant_endurance_I = yes }
 }
 inl_energy_next_level = {
+	set_variable = { inl_last_school = 24 }
 	inl_notify_graduation = yes
 	if = { limit = { has_country_flag = inl_energy_IV } inl_grant_energy_V = yes }
 	else_if = { limit = { has_country_flag = inl_energy_III } inl_grant_energy_IV = yes }
@@ -197,6 +221,7 @@ inl_energy_next_level = {
 	else_if = { limit = { NOT = { has_country_flag = inl_energy_V } } inl_grant_energy_I = yes }
 }
 inl_engineer_next_level = {
+	set_variable = { inl_last_school = 25 }
 	inl_notify_graduation = yes
 	if = { limit = { has_country_flag = inl_engineer_IV } inl_grant_engineer_V = yes }
 	else_if = { limit = { has_country_flag = inl_engineer_III } inl_grant_engineer_IV = yes }
@@ -205,6 +230,7 @@ inl_engineer_next_level = {
 	else_if = { limit = { NOT = { has_country_flag = inl_engineer_V } } inl_grant_engineer_I = yes }
 }
 inl_factory_manager_next_level = {
+	set_variable = { inl_last_school = 26 }
 	inl_notify_graduation = yes
 	if = { limit = { has_country_flag = inl_factory_manager_IV } inl_grant_factory_manager_V = yes }
 	else_if = { limit = { has_country_flag = inl_factory_manager_III } inl_grant_factory_manager_IV = yes }
@@ -213,6 +239,7 @@ inl_factory_manager_next_level = {
 	else_if = { limit = { NOT = { has_country_flag = inl_factory_manager_V } } inl_grant_factory_manager_I = yes }
 }
 inl_fertility_next_level = {
+	set_variable = { inl_last_school = 27 }
 	inl_notify_graduation = yes
 	if = { limit = { has_country_flag = inl_fertility_IV } inl_grant_fertility_V = yes }
 	else_if = { limit = { has_country_flag = inl_fertility_III } inl_grant_fertility_IV = yes }
@@ -221,6 +248,7 @@ inl_fertility_next_level = {
 	else_if = { limit = { NOT = { has_country_flag = inl_fertility_V } } inl_grant_fertility_I = yes }
 }
 inl_fighter_aces_next_level = {
+	set_variable = { inl_last_school = 28 }
 	inl_notify_graduation = yes
 	if = { limit = { has_country_flag = inl_fighter_aces_IV } inl_grant_fighter_aces_V = yes }
 	else_if = { limit = { has_country_flag = inl_fighter_aces_III } inl_grant_fighter_aces_IV = yes }
@@ -229,6 +257,7 @@ inl_fighter_aces_next_level = {
 	else_if = { limit = { NOT = { has_country_flag = inl_fighter_aces_V } } inl_grant_fighter_aces_I = yes }
 }
 inl_fleets_diligence_next_level = {
+	set_variable = { inl_last_school = 29 }
 	inl_notify_graduation = yes
 	if = { limit = { has_country_flag = inl_fleets_diligence_IV } inl_grant_fleets_diligence_V = yes }
 	else_if = { limit = { has_country_flag = inl_fleets_diligence_III } inl_grant_fleets_diligence_IV = yes }
@@ -237,6 +266,7 @@ inl_fleets_diligence_next_level = {
 	else_if = { limit = { NOT = { has_country_flag = inl_fleets_diligence_V } } inl_grant_fleets_diligence_I = yes }
 }
 inl_floating_airport_next_level = {
+	set_variable = { inl_last_school = 30 }
 	inl_notify_graduation = yes
 	if = { limit = { has_country_flag = inl_floating_airport_IV } inl_grant_floating_airport_V = yes }
 	else_if = { limit = { has_country_flag = inl_floating_airport_III } inl_grant_floating_airport_IV = yes }
@@ -245,6 +275,7 @@ inl_floating_airport_next_level = {
 	else_if = { limit = { NOT = { has_country_flag = inl_floating_airport_V } } inl_grant_floating_airport_I = yes }
 }
 inl_flying_carefulness_next_level = {
+	set_variable = { inl_last_school = 31 }
 	inl_notify_graduation = yes
 	if = { limit = { has_country_flag = inl_flying_carefulness_IV } inl_grant_flying_carefulness_V = yes }
 	else_if = { limit = { has_country_flag = inl_flying_carefulness_III } inl_grant_flying_carefulness_IV = yes }
@@ -253,6 +284,7 @@ inl_flying_carefulness_next_level = {
 	else_if = { limit = { NOT = { has_country_flag = inl_flying_carefulness_V } } inl_grant_flying_carefulness_I = yes }
 }
 inl_fortification_next_level = {
+	set_variable = { inl_last_school = 32 }
 	inl_notify_graduation = yes
 	if = { limit = { has_country_flag = inl_fortification_IV } inl_grant_fortification_V = yes }
 	else_if = { limit = { has_country_flag = inl_fortification_III } inl_grant_fortification_IV = yes }
@@ -261,6 +293,7 @@ inl_fortification_next_level = {
 	else_if = { limit = { NOT = { has_country_flag = inl_fortification_V } } inl_grant_fortification_I = yes }
 }
 inl_helper_next_level = {
+	set_variable = { inl_last_school = 33 }
 	inl_notify_graduation = yes
 	if = { limit = { has_country_flag = inl_helper_IV } inl_grant_helper_V = yes }
 	else_if = { limit = { has_country_flag = inl_helper_III } inl_grant_helper_IV = yes }
@@ -269,6 +302,7 @@ inl_helper_next_level = {
 	else_if = { limit = { NOT = { has_country_flag = inl_helper_V } } inl_grant_helper_I = yes }
 }
 inl_homeland_knowledge_next_level = {
+	set_variable = { inl_last_school = 34 }
 	inl_notify_graduation = yes
 	if = { limit = { has_country_flag = inl_homeland_knowledge_IV } inl_grant_homeland_knowledge_V = yes }
 	else_if = { limit = { has_country_flag = inl_homeland_knowledge_III } inl_grant_homeland_knowledge_IV = yes }
@@ -277,6 +311,7 @@ inl_homeland_knowledge_next_level = {
 	else_if = { limit = { NOT = { has_country_flag = inl_homeland_knowledge_V } } inl_grant_homeland_knowledge_I = yes }
 }
 inl_industrialist_next_level = {
+	set_variable = { inl_last_school = 35 }
 	inl_notify_graduation = yes
 	if = { limit = { has_country_flag = inl_industrialist_IV } inl_grant_industrialist_V = yes }
 	else_if = { limit = { has_country_flag = inl_industrialist_III } inl_grant_industrialist_IV = yes }
@@ -285,6 +320,7 @@ inl_industrialist_next_level = {
 	else_if = { limit = { NOT = { has_country_flag = inl_industrialist_V } } inl_grant_industrialist_I = yes }
 }
 inl_inventor_next_level = {
+	set_variable = { inl_last_school = 36 }
 	inl_notify_graduation = yes
 	if = { limit = { has_country_flag = inl_inventor_IV } inl_grant_inventor_V = yes }
 	else_if = { limit = { has_country_flag = inl_inventor_III } inl_grant_inventor_IV = yes }
@@ -293,6 +329,7 @@ inl_inventor_next_level = {
 	else_if = { limit = { NOT = { has_country_flag = inl_inventor_V } } inl_grant_inventor_I = yes }
 }
 inl_iron_curtain_next_level = {
+	set_variable = { inl_last_school = 37 }
 	inl_notify_graduation = yes
 	if = { limit = { has_country_flag = inl_iron_curtain_IV } inl_grant_iron_curtain_V = yes }
 	else_if = { limit = { has_country_flag = inl_iron_curtain_III } inl_grant_iron_curtain_IV = yes }
@@ -301,6 +338,7 @@ inl_iron_curtain_next_level = {
 	else_if = { limit = { NOT = { has_country_flag = inl_iron_curtain_V } } inl_grant_iron_curtain_I = yes }
 }
 inl_land_air_education_next_level = {
+	set_variable = { inl_last_school = 38 }
 	inl_notify_graduation = yes
 	if = { limit = { has_country_flag = inl_land_air_education_IV } inl_grant_land_air_education_V = yes }
 	else_if = { limit = { has_country_flag = inl_land_air_education_III } inl_grant_land_air_education_IV = yes }
@@ -309,6 +347,7 @@ inl_land_air_education_next_level = {
 	else_if = { limit = { NOT = { has_country_flag = inl_land_air_education_V } } inl_grant_land_air_education_I = yes }
 }
 inl_licensing_next_level = {
+	set_variable = { inl_last_school = 39 }
 	inl_notify_graduation = yes
 	if = { limit = { has_country_flag = inl_licensing_IV } inl_grant_licensing_V = yes }
 	else_if = { limit = { has_country_flag = inl_licensing_III } inl_grant_licensing_IV = yes }
@@ -317,6 +356,7 @@ inl_licensing_next_level = {
 	else_if = { limit = { NOT = { has_country_flag = inl_licensing_V } } inl_grant_licensing_I = yes }
 }
 inl_logistics_discipline_next_level = {
+	set_variable = { inl_last_school = 40 }
 	inl_notify_graduation = yes
 	if = { limit = { has_country_flag = inl_logistics_discipline_IV } inl_grant_logistics_discipline_V = yes }
 	else_if = { limit = { has_country_flag = inl_logistics_discipline_III } inl_grant_logistics_discipline_IV = yes }
@@ -325,6 +365,7 @@ inl_logistics_discipline_next_level = {
 	else_if = { limit = { NOT = { has_country_flag = inl_logistics_discipline_V } } inl_grant_logistics_discipline_I = yes }
 }
 inl_mine_usage_next_level = {
+	set_variable = { inl_last_school = 41 }
 	inl_notify_graduation = yes
 	if = { limit = { has_country_flag = inl_mine_usage_IV } inl_grant_mine_usage_V = yes }
 	else_if = { limit = { has_country_flag = inl_mine_usage_III } inl_grant_mine_usage_IV = yes }
@@ -333,6 +374,7 @@ inl_mine_usage_next_level = {
 	else_if = { limit = { NOT = { has_country_flag = inl_mine_usage_V } } inl_grant_mine_usage_I = yes }
 }
 inl_naval_gunnery_next_level = {
+	set_variable = { inl_last_school = 42 }
 	inl_notify_graduation = yes
 	if = { limit = { has_country_flag = inl_naval_gunnery_IV } inl_grant_naval_gunnery_V = yes }
 	else_if = { limit = { has_country_flag = inl_naval_gunnery_III } inl_grant_naval_gunnery_IV = yes }
@@ -341,6 +383,7 @@ inl_naval_gunnery_next_level = {
 	else_if = { limit = { NOT = { has_country_flag = inl_naval_gunnery_V } } inl_grant_naval_gunnery_I = yes }
 }
 inl_naval_scouting_next_level = {
+	set_variable = { inl_last_school = 43 }
 	inl_notify_graduation = yes
 	if = { limit = { has_country_flag = inl_naval_scouting_IV } inl_grant_naval_scouting_V = yes }
 	else_if = { limit = { has_country_flag = inl_naval_scouting_III } inl_grant_naval_scouting_IV = yes }
@@ -349,6 +392,7 @@ inl_naval_scouting_next_level = {
 	else_if = { limit = { NOT = { has_country_flag = inl_naval_scouting_V } } inl_grant_naval_scouting_I = yes }
 }
 inl_navy_engineers_next_level = {
+	set_variable = { inl_last_school = 44 }
 	inl_notify_graduation = yes
 	if = { limit = { has_country_flag = inl_navy_engineers_IV } inl_grant_navy_engineers_V = yes }
 	else_if = { limit = { has_country_flag = inl_navy_engineers_III } inl_grant_navy_engineers_IV = yes }
@@ -357,6 +401,7 @@ inl_navy_engineers_next_level = {
 	else_if = { limit = { NOT = { has_country_flag = inl_navy_engineers_V } } inl_grant_navy_engineers_I = yes }
 }
 inl_nuclear_next_level = {
+	set_variable = { inl_last_school = 45 }
 	inl_notify_graduation = yes
 	if = { limit = { has_country_flag = inl_nuclear_IV } inl_grant_nuclear_V = yes }
 	else_if = { limit = { has_country_flag = inl_nuclear_III } inl_grant_nuclear_IV = yes }
@@ -365,6 +410,7 @@ inl_nuclear_next_level = {
 	else_if = { limit = { NOT = { has_country_flag = inl_nuclear_V } } inl_grant_nuclear_I = yes }
 }
 inl_officer_training_next_level = {
+	set_variable = { inl_last_school = 46 }
 	inl_notify_graduation = yes
 	if = { limit = { has_country_flag = inl_officer_training_IV } inl_grant_officer_training_V = yes }
 	else_if = { limit = { has_country_flag = inl_officer_training_III } inl_grant_officer_training_IV = yes }
@@ -373,6 +419,7 @@ inl_officer_training_next_level = {
 	else_if = { limit = { NOT = { has_country_flag = inl_officer_training_V } } inl_grant_officer_training_I = yes }
 }
 inl_oil_magnate_next_level = {
+	set_variable = { inl_last_school = 47 }
 	inl_notify_graduation = yes
 	if = { limit = { has_country_flag = inl_oil_magnate_IV } inl_grant_oil_magnate_V = yes }
 	else_if = { limit = { has_country_flag = inl_oil_magnate_III } inl_grant_oil_magnate_IV = yes }
@@ -381,6 +428,7 @@ inl_oil_magnate_next_level = {
 	else_if = { limit = { NOT = { has_country_flag = inl_oil_magnate_V } } inl_grant_oil_magnate_I = yes }
 }
 inl_operations_quality_next_level = {
+	set_variable = { inl_last_school = 48 }
 	inl_notify_graduation = yes
 	if = { limit = { has_country_flag = inl_operations_quality_IV } inl_grant_operations_quality_V = yes }
 	else_if = { limit = { has_country_flag = inl_operations_quality_III } inl_grant_operations_quality_IV = yes }
@@ -389,6 +437,7 @@ inl_operations_quality_next_level = {
 	else_if = { limit = { NOT = { has_country_flag = inl_operations_quality_V } } inl_grant_operations_quality_I = yes }
 }
 inl_persuasiveness_next_level = {
+	set_variable = { inl_last_school = 49 }
 	inl_notify_graduation = yes
 	if = { limit = { has_country_flag = inl_persuasiveness_IV } inl_grant_persuasiveness_V = yes }
 	else_if = { limit = { has_country_flag = inl_persuasiveness_III } inl_grant_persuasiveness_IV = yes }
@@ -397,6 +446,7 @@ inl_persuasiveness_next_level = {
 	else_if = { limit = { NOT = { has_country_flag = inl_persuasiveness_V } } inl_grant_persuasiveness_I = yes }
 }
 inl_productivity_next_level = {
+	set_variable = { inl_last_school = 50 }
 	inl_notify_graduation = yes
 	if = { limit = { has_country_flag = inl_productivity_IV } inl_grant_productivity_V = yes }
 	else_if = { limit = { has_country_flag = inl_productivity_III } inl_grant_productivity_IV = yes }
@@ -405,6 +455,7 @@ inl_productivity_next_level = {
 	else_if = { limit = { NOT = { has_country_flag = inl_productivity_V } } inl_grant_productivity_I = yes }
 }
 inl_promptitude_next_level = {
+	set_variable = { inl_last_school = 51 }
 	inl_notify_graduation = yes
 	if = { limit = { has_country_flag = inl_promptitude_IV } inl_grant_promptitude_V = yes }
 	else_if = { limit = { has_country_flag = inl_promptitude_III } inl_grant_promptitude_IV = yes }
@@ -413,6 +464,7 @@ inl_promptitude_next_level = {
 	else_if = { limit = { NOT = { has_country_flag = inl_promptitude_V } } inl_grant_promptitude_I = yes }
 }
 inl_puppet_master_next_level = {
+	set_variable = { inl_last_school = 52 }
 	inl_notify_graduation = yes
 	if = { limit = { has_country_flag = inl_puppet_master_IV } inl_grant_puppet_master_V = yes }
 	else_if = { limit = { has_country_flag = inl_puppet_master_III } inl_grant_puppet_master_IV = yes }
@@ -421,6 +473,7 @@ inl_puppet_master_next_level = {
 	else_if = { limit = { NOT = { has_country_flag = inl_puppet_master_V } } inl_grant_puppet_master_I = yes }
 }
 inl_quality_mining_next_level = {
+	set_variable = { inl_last_school = 53 }
 	inl_notify_graduation = yes
 	if = { limit = { has_country_flag = inl_quality_mining_IV } inl_grant_quality_mining_V = yes }
 	else_if = { limit = { has_country_flag = inl_quality_mining_III } inl_grant_quality_mining_IV = yes }
@@ -429,6 +482,7 @@ inl_quality_mining_next_level = {
 	else_if = { limit = { NOT = { has_country_flag = inl_quality_mining_V } } inl_grant_quality_mining_I = yes }
 }
 inl_railwayman_next_level = {
+	set_variable = { inl_last_school = 54 }
 	inl_notify_graduation = yes
 	if = { limit = { has_country_flag = inl_railwayman_IV } inl_grant_railwayman_V = yes }
 	else_if = { limit = { has_country_flag = inl_railwayman_III } inl_grant_railwayman_IV = yes }
@@ -437,6 +491,7 @@ inl_railwayman_next_level = {
 	else_if = { limit = { NOT = { has_country_flag = inl_railwayman_V } } inl_grant_railwayman_I = yes }
 }
 inl_recruiter_next_level = {
+	set_variable = { inl_last_school = 55 }
 	inl_notify_graduation = yes
 	if = { limit = { has_country_flag = inl_recruiter_IV } inl_grant_recruiter_V = yes }
 	else_if = { limit = { has_country_flag = inl_recruiter_III } inl_grant_recruiter_IV = yes }
@@ -445,6 +500,7 @@ inl_recruiter_next_level = {
 	else_if = { limit = { NOT = { has_country_flag = inl_recruiter_V } } inl_grant_recruiter_I = yes }
 }
 inl_reliability_next_level = {
+	set_variable = { inl_last_school = 56 }
 	inl_notify_graduation = yes
 	if = { limit = { has_country_flag = inl_reliability_IV } inl_grant_reliability_V = yes }
 	else_if = { limit = { has_country_flag = inl_reliability_III } inl_grant_reliability_IV = yes }
@@ -453,6 +509,7 @@ inl_reliability_next_level = {
 	else_if = { limit = { NOT = { has_country_flag = inl_reliability_V } } inl_grant_reliability_I = yes }
 }
 inl_scavenger_next_level = {
+	set_variable = { inl_last_school = 57 }
 	inl_notify_graduation = yes
 	if = { limit = { has_country_flag = inl_scavenger_IV } inl_grant_scavenger_V = yes }
 	else_if = { limit = { has_country_flag = inl_scavenger_III } inl_grant_scavenger_IV = yes }
@@ -461,6 +518,7 @@ inl_scavenger_next_level = {
 	else_if = { limit = { NOT = { has_country_flag = inl_scavenger_V } } inl_grant_scavenger_I = yes }
 }
 inl_scientist_next_level = {
+	set_variable = { inl_last_school = 58 }
 	inl_notify_graduation = yes
 	if = { limit = { has_country_flag = inl_scientist_IV } inl_grant_scientist_V = yes }
 	else_if = { limit = { has_country_flag = inl_scientist_III } inl_grant_scientist_IV = yes }
@@ -469,6 +527,7 @@ inl_scientist_next_level = {
 	else_if = { limit = { NOT = { has_country_flag = inl_scientist_V } } inl_grant_scientist_I = yes }
 }
 inl_scrapping_next_level = {
+	set_variable = { inl_last_school = 59 }
 	inl_notify_graduation = yes
 	if = { limit = { has_country_flag = inl_scrapping_IV } inl_grant_scrapping_V = yes }
 	else_if = { limit = { has_country_flag = inl_scrapping_III } inl_grant_scrapping_IV = yes }
@@ -477,6 +536,7 @@ inl_scrapping_next_level = {
 	else_if = { limit = { NOT = { has_country_flag = inl_scrapping_V } } inl_grant_scrapping_I = yes }
 }
 inl_secureness_next_level = {
+	set_variable = { inl_last_school = 60 }
 	inl_notify_graduation = yes
 	if = { limit = { has_country_flag = inl_secureness_IV } inl_grant_secureness_V = yes }
 	else_if = { limit = { has_country_flag = inl_secureness_III } inl_grant_secureness_IV = yes }
@@ -485,6 +545,7 @@ inl_secureness_next_level = {
 	else_if = { limit = { NOT = { has_country_flag = inl_secureness_V } } inl_grant_secureness_I = yes }
 }
 inl_specialization_focus_next_level = {
+	set_variable = { inl_last_school = 61 }
 	inl_notify_graduation = yes
 	if = { limit = { has_country_flag = inl_specialization_focus_IV } inl_grant_specialization_focus_V = yes }
 	else_if = { limit = { has_country_flag = inl_specialization_focus_III } inl_grant_specialization_focus_IV = yes }
@@ -493,6 +554,7 @@ inl_specialization_focus_next_level = {
 	else_if = { limit = { NOT = { has_country_flag = inl_specialization_focus_V } } inl_grant_specialization_focus_I = yes }
 }
 inl_staff_planning_next_level = {
+	set_variable = { inl_last_school = 62 }
 	inl_notify_graduation = yes
 	if = { limit = { has_country_flag = inl_staff_planning_IV } inl_grant_staff_planning_V = yes }
 	else_if = { limit = { has_country_flag = inl_staff_planning_III } inl_grant_staff_planning_IV = yes }
@@ -501,6 +563,7 @@ inl_staff_planning_next_level = {
 	else_if = { limit = { NOT = { has_country_flag = inl_staff_planning_V } } inl_grant_staff_planning_I = yes }
 }
 inl_submarine_warfare_next_level = {
+	set_variable = { inl_last_school = 63 }
 	inl_notify_graduation = yes
 	if = { limit = { has_country_flag = inl_submarine_warfare_IV } inl_grant_submarine_warfare_V = yes }
 	else_if = { limit = { has_country_flag = inl_submarine_warfare_III } inl_grant_submarine_warfare_IV = yes }
@@ -509,6 +572,7 @@ inl_submarine_warfare_next_level = {
 	else_if = { limit = { NOT = { has_country_flag = inl_submarine_warfare_V } } inl_grant_submarine_warfare_I = yes }
 }
 inl_supplier_next_level = {
+	set_variable = { inl_last_school = 64 }
 	inl_notify_graduation = yes
 	if = { limit = { has_country_flag = inl_supplier_IV } inl_grant_supplier_V = yes }
 	else_if = { limit = { has_country_flag = inl_supplier_III } inl_grant_supplier_IV = yes }
@@ -517,6 +581,7 @@ inl_supplier_next_level = {
 	else_if = { limit = { NOT = { has_country_flag = inl_supplier_V } } inl_grant_supplier_I = yes }
 }
 inl_visionary_next_level = {
+	set_variable = { inl_last_school = 65 }
 	inl_notify_graduation = yes
 	if = { limit = { has_country_flag = inl_visionary_IV } inl_grant_visionary_V = yes }
 	else_if = { limit = { has_country_flag = inl_visionary_III } inl_grant_visionary_IV = yes }
@@ -525,6 +590,7 @@ inl_visionary_next_level = {
 	else_if = { limit = { NOT = { has_country_flag = inl_visionary_V } } inl_grant_visionary_I = yes }
 }
 inl_warmonger_next_level = {
+	set_variable = { inl_last_school = 66 }
 	inl_notify_graduation = yes
 	if = { limit = { has_country_flag = inl_warmonger_IV } inl_grant_warmonger_V = yes }
 	else_if = { limit = { has_country_flag = inl_warmonger_III } inl_grant_warmonger_IV = yes }

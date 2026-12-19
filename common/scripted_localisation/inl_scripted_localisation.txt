@@ -2447,3 +2447,74 @@ defined_text = {
 		localization_key = inl_grant_railwayman_I_tt
 	}
 }
+# Name of the school that just finished, for the graduation pop-up (inl.9).
+# inl_last_school is set by each inl_<school>_next_level effect.
+defined_text = {
+	name = inl_last_school_name
+	text = { trigger = { check_variable = { inl_last_school = 1 } } localization_key = inl_name_adaptability }
+	text = { trigger = { check_variable = { inl_last_school = 2 } } localization_key = inl_name_agents_quantity }
+	text = { trigger = { check_variable = { inl_last_school = 3 } } localization_key = inl_name_agents_training }
+	text = { trigger = { check_variable = { inl_last_school = 4 } } localization_key = inl_name_aggressiveness }
+	text = { trigger = { check_variable = { inl_last_school = 5 } } localization_key = inl_name_air_combat }
+	text = { trigger = { check_variable = { inl_last_school = 6 } } localization_key = inl_name_amphibious }
+	text = { trigger = { check_variable = { inl_last_school = 7 } } localization_key = inl_name_anti_separatism }
+	text = { trigger = { check_variable = { inl_last_school = 8 } } localization_key = inl_name_army_psychology }
+	text = { trigger = { check_variable = { inl_last_school = 9 } } localization_key = inl_name_army_trainer }
+	text = { trigger = { check_variable = { inl_last_school = 10 } } localization_key = inl_name_avgas_efficiency }
+	text = { trigger = { check_variable = { inl_last_school = 11 } } localization_key = inl_name_aviation_alloy }
+	text = { trigger = { check_variable = { inl_last_school = 12 } } localization_key = inl_name_bomber_precision }
+	text = { trigger = { check_variable = { inl_last_school = 13 } } localization_key = inl_name_commander }
+	text = { trigger = { check_variable = { inl_last_school = 14 } } localization_key = inl_name_compactness }
+	text = { trigger = { check_variable = { inl_last_school = 15 } } localization_key = inl_name_consolidated_fleet }
+	text = { trigger = { check_variable = { inl_last_school = 16 } } localization_key = inl_name_convoys_practicality }
+	text = { trigger = { check_variable = { inl_last_school = 17 } } localization_key = inl_name_counter_agency }
+	text = { trigger = { check_variable = { inl_last_school = 18 } } localization_key = inl_name_cryptography }
+	text = { trigger = { check_variable = { inl_last_school = 19 } } localization_key = inl_name_defensiveness }
+	text = { trigger = { check_variable = { inl_last_school = 20 } } localization_key = inl_name_diplomacy }
+	text = { trigger = { check_variable = { inl_last_school = 21 } } localization_key = inl_name_doctrine }
+	text = { trigger = { check_variable = { inl_last_school = 22 } } localization_key = inl_name_economist }
+	text = { trigger = { check_variable = { inl_last_school = 23 } } localization_key = inl_name_endurance }
+	text = { trigger = { check_variable = { inl_last_school = 24 } } localization_key = inl_name_energy }
+	text = { trigger = { check_variable = { inl_last_school = 25 } } localization_key = inl_name_engineer }
+	text = { trigger = { check_variable = { inl_last_school = 26 } } localization_key = inl_name_factory_manager }
+	text = { trigger = { check_variable = { inl_last_school = 27 } } localization_key = inl_name_fertility }
+	text = { trigger = { check_variable = { inl_last_school = 28 } } localization_key = inl_name_fighter_aces }
+	text = { trigger = { check_variable = { inl_last_school = 29 } } localization_key = inl_name_fleets_diligence }
+	text = { trigger = { check_variable = { inl_last_school = 30 } } localization_key = inl_name_floating_airport }
+	text = { trigger = { check_variable = { inl_last_school = 31 } } localization_key = inl_name_flying_carefulness }
+	text = { trigger = { check_variable = { inl_last_school = 32 } } localization_key = inl_name_fortification }
+	text = { trigger = { check_variable = { inl_last_school = 33 } } localization_key = inl_name_helper }
+	text = { trigger = { check_variable = { inl_last_school = 34 } } localization_key = inl_name_homeland_knowledge }
+	text = { trigger = { check_variable = { inl_last_school = 35 } } localization_key = inl_name_industrialist }
+	text = { trigger = { check_variable = { inl_last_school = 36 } } localization_key = inl_name_inventor }
+	text = { trigger = { check_variable = { inl_last_school = 37 } } localization_key = inl_name_iron_curtain }
+	text = { trigger = { check_variable = { inl_last_school = 38 } } localization_key = inl_name_land_air_education }
+	text = { trigger = { check_variable = { inl_last_school = 39 } } localization_key = inl_name_licensing }
+	text = { trigger = { check_variable = { inl_last_school = 40 } } localization_key = inl_name_logistics_discipline }
+	text = { trigger = { check_variable = { inl_last_school = 41 } } localization_key = inl_name_mine_usage }
+	text = { trigger = { check_variable = { inl_last_school = 42 } } localization_key = inl_name_naval_gunnery }
+	text = { trigger = { check_variable = { inl_last_school = 43 } } localization_key = inl_name_naval_scouting }
+	text = { trigger = { check_variable = { inl_last_school = 44 } } localization_key = inl_name_navy_engineers }
+	text = { trigger = { check_variable = { inl_last_school = 45 } } localization_key = inl_name_nuclear }
+	text = { trigger = { check_variable = { inl_last_school = 46 } } localization_key = inl_name_officer_training }
+	text = { trigger = { check_variable = { inl_last_school = 47 } } localization_key = inl_name_oil_magnate }
+	text = { trigger = { check_variable = { inl_last_school = 48 } } localization_key = inl_name_operations_quality }
+	text = { trigger = { check_variable = { inl_last_school = 49 } } localization_key = inl_name_persuasiveness }
+	text = { trigger = { check_variable = { inl_last_school = 50 } } localization_key = inl_name_productivity }
+	text = { trigger = { check_variable = { inl_last_school = 51 } } localization_key = inl_name_promptitude }
+	text = { trigger = { check_variable = { inl_last_school = 52 } } localization_key = inl_name_puppet_master }
+	text = { trigger = { check_variable = { inl_last_school = 53 } } localization_key = inl_name_quality_mining }
+	text = { trigger = { check_variable = { inl_last_school = 54 } } localization_key = inl_name_railwayman }
+	text = { trigger = { check_variable = { inl_last_school = 55 } } localization_key = inl_name_recruiter }
+	text = { trigger = { check_variable = { inl_last_school = 56 } } localization_key = inl_name_reliability }
+	text = { trigger = { check_variable = { inl_last_school = 57 } } localization_key = inl_name_scavenger }
+	text = { trigger = { check_variable = { inl_last_school = 58 } } localization_key = inl_name_scientist }
+	text = { trigger = { check_variable = { inl_last_school = 59 } } localization_key = inl_name_scrapping }
+	text = { trigger = { check_variable = { inl_last_school = 60 } } localization_key = inl_name_secureness }
+	text = { trigger = { check_variable = { inl_last_school = 61 } } localization_key = inl_name_specialization_focus }
+	text = { trigger = { check_variable = { inl_last_school = 62 } } localization_key = inl_name_staff_planning }
+	text = { trigger = { check_variable = { inl_last_school = 63 } } localization_key = inl_name_submarine_warfare }
+	text = { trigger = { check_variable = { inl_last_school = 64 } } localization_key = inl_name_supplier }
+	text = { trigger = { check_variable = { inl_last_school = 65 } } localization_key = inl_name_visionary }
+	text = { trigger = { check_variable = { inl_last_school = 66 } } localization_key = inl_name_warmonger }
+}
