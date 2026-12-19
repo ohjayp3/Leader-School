@@ -58,9 +58,3 @@ bonuses to that spirit.
 3. In the HOI4 launcher, add **Institute of National Leadership** to your playset.
 4. Start a new game. Set **Institute difficulty** on the game rules screen if you don't want
    Cheats, the default. The spirit and the decisions are there when the game starts.
-
-## Releases
-
-To publish, create a release on github.com with a new tag such as `v4.6` that matches the
-version in `descriptor.mod`. The workflow in `.github/workflows/release.yml` then builds the zip
-and attaches it to the release. Pushing a tag works too.
