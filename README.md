@@ -1,43 +1,52 @@
 # Institute of National Leadership
 
-A Hearts of Iron IV mod (game version 1.20). Send your leader to school through
-decisions. Every school adds its bonuses to one national spirit, the
-**Institute of National Leadership**, instead of giving the leader a trait.
+A Hearts of Iron IV mod (game version 1.20). Study schools through decisions to build up one
+national spirit, the **Institute of National Leadership**. Every school you study adds its
+bonuses to that spirit.
 
-- 66 schools in one decision tab, split into eight sections: Air, Army Combat,
-  Army Command, Government, Industry, Intelligence, Naval and Research. Pick a section to show
-  only its schools, listed alphabetically.
-- Schools for newer mechanics: Industrial Partnerships (military industrial
-  organizations, needs *Arms Against Tyranny*), Special Projects (special projects,
-  needs *Götterdämmerung*) and Railways (railway and supply hub building). A school
-  whose DLC you don't own is hidden.
-- Factory Management, Military Doctrine and Energy schools for production efficiency,
-  doctrines and factory energy.
-- Staff Planning, Diplomacy and Nuclear Research schools for planning, foreign relations and
-  bomb production.
-- Air Combat, Naval Gunnery, Naval Scouting and Submarine Warfare schools for air and naval war.
-- Officer Training, Logistics Discipline, Licensing, Fighter Aces and Fortification schools.
-- Amphibious Landing also raises how many naval invasions you can plan and their size.
-- Fuel Production covers oil and refinery fuel, and Special Projects also boosts scientists.
-- Each school has an icon and shows your level next to its name, for example (III/V).
-- Each section's schools are listed right under its Show button, which turns into Hide while open.
-- Each school's description has its own line of wartime flavour text.
+## How it works
+
+- 66 schools in one decision tab, split into eight sections: Air, Army Combat, Army Command,
+  Government, Industry, Intelligence, Naval and Research. Press a section's **Show schools**
+  button to list its schools right under it, alphabetically. The button turns into **Hide**
+  while the section is open.
+- Every school has 5 levels, shown next to its name, for example (III/V). Its description shows
+  what the next level gives (totals at that level) and has its own line of wartime flavour text.
 - The spirit's description lists every school you've graduated and its level.
-- Each school's description shows what its next level gives before you start it.
-- An **Author's picks** button takes the mod author's usual list of 14 schools to set levels in one go
-  (capped at 2,000 political power and 730 days; free and instant in the Cheats modes).
-- An **Unlearn schools** button lets you reset any school to level 0 for 50
-  political power (free in the Cheats modes), so you can change your build mid-game.
-- **Unlearn everything** asks you to confirm, then resets all schools for 100 political power, and a free **Refresh school
-  bonuses** button re-applies your levels after an update.
-- Every school has 5 levels and costs the same per level: 75 political power and 35 days on
-  Easy, 150 and 70 on Normal, 225 and 140 on Realistic.
-- Five difficulty modes: Easy, Normal, Realistic, Cheats (default) and Cheats max level. The host
-  picks one as a game rule before the game starts; there are no pop-ups.
-- Graduation messages are off unless you turn them on with the button in the tab. Each message
-  names the school that finished.
+- Five difficulty modes, picked by the host as a game rule (**Institute difficulty**) before the
+  game starts:
+  - **Easy**, **Normal** and **Realistic**: each level costs 75, 150 or 225 political power and
+    takes 35, 70 or 140 days. You study one school at a time. While you study, half of the level
+    you're studying works the other way round until the course ends (for example -15% research
+    speed while studying Science III). Research and operative slots are never taken away.
+  - **Cheats** (the default): schools are free and instant, one level at a time.
+  - **Cheats max level**: schools are free, instant and go straight to level V.
+- **Author's picks** takes the mod author's usual list of 14 schools to set levels in one go
+  (capped at 2,000 political power and 730 days; free and instant in the Cheats modes). While it
+  is studied, the penalties of every school it still has to take are added together.
+- The **Unlearn schools** section lets you reset any school to level 0 for 50 political power
+  (free in the Cheats modes), so you can change your build mid-game. **Unlearn everything** asks
+  you to confirm, then resets all schools for 100 political power. A free **Refresh school
+  bonuses** button re-applies your levels after a mod update.
+- Greyed-out buttons say why, for example when another school is already being studied.
+- Graduation messages are off unless you turn them on with the button at the bottom of the tab.
+  Each message names the school that finished.
 - Only player countries can take the schools and get the spirit. AI countries never do.
 - Text in English, French, German, Polish, Russian and Spanish.
+
+## Schools
+
+- **Air:** Air Combat, Aircraft Design, Aviation Fuel, Fighter Aces, Flight Safety, Ground Support, Strategic Bombing.
+- **Army Combat:** Adaptability, Amphibious Landing, Battlefield Salvage, Blitzkrieg, Defensive Warfare, Fortification, Homeland Defence, Special Forces.
+- **Army Command:** Army Training, Command and Staff, Logistics Discipline, Morale, Officer Training, Staff Planning, Supply.
+- **Government:** Diplomacy, Mobilization, National Resilience, National Security, Occupation, Political Science, Population, Public Order, Puppet Administration, Volunteer Corps, War Justification.
+- **Industry:** Construction, Consumer Economy, Energy, Factory Management, Fuel Production, Industrial Partnerships (DLC), Industry, Licensing, Railways, Recycling, Resource Extraction, Urban Planning.
+- **Intelligence:** Agency Expansion, Agent Training, Counter Intelligence, Cryptography, Operations, Secrecy.
+- **Naval:** Carrier Operations, Convoy Management, Fleet Command, Fleet Discipline, Mine Warfare, Naval Engineering, Naval Gunnery, Naval Scouting, Ship Speed and Repair, Submarine Warfare.
+- **Research:** Equipment Design, Military Doctrine, Nuclear Research, Science, Special Projects (DLC).
+
+(DLC) schools need *Arms Against Tyranny* (Industrial Partnerships) or *Götterdämmerung*
+(Special Projects) and are hidden without it.
 
 ## Install
 
@@ -52,5 +61,6 @@ decisions. Every school adds its bonuses to one national spirit, the
 
 ## Releases
 
-Pushing a tag such as `v2.0` builds the zip and publishes a GitHub release
-(see `.github/workflows/release.yml`).
+To publish, create a release on github.com with a new tag such as `v4.6` that matches the
+version in `descriptor.mod`. The workflow in `.github/workflows/release.yml` then builds the zip
+and attaches it to the release. Pushing a tag works too.
