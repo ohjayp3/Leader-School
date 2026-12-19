@@ -7,12 +7,12 @@
 inl_institute_category = {
 	inl_usual_schools = {
 		icon = GFX_decision_generic_fundraising
-		priority = 102
+		priority = 2000
 		allowed = {
 		}
 		available = {
-			NOT = { has_country_flag = inl_educating }
-			check_variable = { inl_bundle_missing > 0 }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_studying NOT = { has_country_flag = inl_educating } }
+			custom_trigger_tooltip = { tooltip = inl_tt_bundle_missing check_variable = { inl_bundle_missing > 0 } }
 		}
 		visible = {
 			NOT = { has_country_flag = inl_cheats }
@@ -36,7 +36,7 @@ inl_institute_category = {
 		}
 		remove_effect = {
 			clr_country_flag = inl_educating
-			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
+			ROOT = { set_variable = { inl_last_school = 0 } if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
 			ROOT = {
 				inl_bundle_grant = yes
 				inl_bundle_recalc = yes
@@ -46,11 +46,11 @@ inl_institute_category = {
 
 	inl_usual_schools_cheats = {
 		icon = GFX_decision_generic_fundraising
-		priority = 102
+		priority = 2000
 		allowed = {
 		}
 		available = {
-			check_variable = { inl_bundle_missing > 0 }
+			custom_trigger_tooltip = { tooltip = inl_tt_bundle_missing check_variable = { inl_bundle_missing > 0 } }
 		}
 		visible = {
 			OR = {
@@ -67,6 +67,7 @@ inl_institute_category = {
 		complete_effect = {
 			inl_bundle_grant = yes
 			inl_bundle_recalc = yes
+			set_variable = { inl_last_school = 0 }
 			if = { limit = { has_country_flag = inl_notify } country_event = inl.9 }
 		}
 	}

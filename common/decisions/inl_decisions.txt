@@ -3,15 +3,15 @@ inl_institute_category = {
 	#Country Upgrades
 #NORMAL
 	inl_science_school  = {
-		priority = 26
+		priority = 226
 		icon = GFX_decision_generic_research
 
 		allowed = {			
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_scientist_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_studying NOT = { has_country_flag = inl_educating } }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_scientist_V } }
 		}
 
 		visible = {
@@ -53,7 +53,7 @@ inl_institute_category = {
 		}
 	}
 	inl_industrial_school  = {
-		priority = 49
+		priority = 549
 		
 		icon = GFX_decision_generic_factory
 
@@ -61,8 +61,8 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_productivity_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_studying NOT = { has_country_flag = inl_educating } }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_productivity_V } }
 		}
 
 		visible = {
@@ -94,7 +94,7 @@ inl_institute_category = {
 		}
 	}
 	inl_engineer_school  = {
-		priority = 68
+		priority = 568
 		
 		icon = GFX_decision_generic_construction
 
@@ -102,8 +102,8 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_engineer_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_studying NOT = { has_country_flag = inl_educating } }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_engineer_V } }
 		}
 
 		visible = {
@@ -140,7 +140,7 @@ inl_institute_category = {
 		}
 	}
 	inl_train_persuasiveness  = {
-		priority = 33
+		priority = 633
 		
 		icon = GFX_decision_generic_political_address
 
@@ -148,8 +148,8 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_persuasiveness_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_studying NOT = { has_country_flag = inl_educating } }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_persuasiveness_V } }
 		}
 
 		visible = {
@@ -190,7 +190,7 @@ inl_institute_category = {
 		}
 	}
 	inl_economy_school  = {
-		priority = 67
+		priority = 567
 		
 		icon = GFX_decision_generic_consumer_goods
 
@@ -198,8 +198,8 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_economist_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_studying NOT = { has_country_flag = inl_educating } }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_economist_V } }
 		}
 
 		visible = {
@@ -234,7 +234,7 @@ inl_institute_category = {
 		}
 	}
 	inl_read_about_reliability  = {
-		priority = 31
+		priority = 631
 		
 		icon = GFX_decision_generic_police_action
 
@@ -242,8 +242,8 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_reliability_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_studying NOT = { has_country_flag = inl_educating } }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_reliability_V } }
 		}
 
 		visible = {
@@ -287,7 +287,7 @@ inl_institute_category = {
 	}
 	
 	inl_scrapper_school  = {
-		priority = 28
+		priority = 528
 		
 		icon = GFX_decision_aluminium
 
@@ -295,8 +295,8 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_scrapping_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_studying NOT = { has_country_flag = inl_educating } }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_scrapping_V } }
 		}
 
 		visible = {
@@ -328,7 +328,7 @@ inl_institute_category = {
 
 	
 	inl_secureness_school  = {
-		priority = 41
+		priority = 641
 		
 		icon = GFX_decision_generic_protection
 
@@ -336,8 +336,8 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_secureness_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_studying NOT = { has_country_flag = inl_educating } }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_secureness_V } }
 		}
 
 		visible = {
@@ -380,7 +380,7 @@ inl_institute_category = {
 		}
 	}
 	inl_resources_school = {
-		priority = 27
+		priority = 527
 		
 		icon = GFX_decision_coal
 
@@ -388,8 +388,8 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_quality_mining_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_studying NOT = { has_country_flag = inl_educating } }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_quality_mining_V } }
 		}
 
 		visible = {
@@ -452,7 +452,7 @@ inl_institute_category = {
 		}
 	}
 	inl_endurance_training = {
-		priority = 42
+		priority = 642
 		
 		icon = GFX_decision_generic_prepare_civil_war
 
@@ -460,8 +460,8 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_endurance_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_studying NOT = { has_country_flag = inl_educating } }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_endurance_V } }
 		}
 
 		visible = {
@@ -502,7 +502,7 @@ inl_institute_category = {
 		}
 	}
 	inl_fertility_school  = {
-		priority = 32
+		priority = 632
 		
 		icon = GFX_decision_generic_welfare
 
@@ -510,8 +510,8 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_fertility_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_studying NOT = { has_country_flag = inl_educating } }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_fertility_V } }
 		}
 
 		visible = {
@@ -553,7 +553,7 @@ inl_institute_category = {
 		}
 	}
 	inl_puppet_master_school  = {
-		priority = 30
+		priority = 630
 		
 		icon = GFX_decision_generic_colonial_administration
 
@@ -561,8 +561,8 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_puppet_master_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_studying NOT = { has_country_flag = inl_educating } }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_puppet_master_V } }
 		}
 
 		visible = {
@@ -600,7 +600,7 @@ inl_institute_category = {
 		}
 	}
 	inl_play_tetris  = {
-		priority = 17
+		priority = 517
 
 		
 		icon = GFX_decision_generic_civil_support
@@ -609,8 +609,8 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_compactness_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_studying NOT = { has_country_flag = inl_educating } }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_compactness_V } }
 		}
 
 		visible = {
@@ -654,7 +654,7 @@ inl_institute_category = {
 		}
 	}
 	inl_oil_tycoon_school  = {
-		priority = 53
+		priority = 553
 		
 		icon = GFX_decision_oil
 
@@ -662,8 +662,8 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_oil_magnate_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_studying NOT = { has_country_flag = inl_educating } }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_oil_magnate_V } }
 		}
 
 		visible = {
@@ -727,7 +727,7 @@ inl_institute_category = {
 ###
 #CHEATS
 	inl_science_school_cheats  = {
-		priority = 26
+		priority = 226
 		
 		icon = GFX_decision_generic_research
 
@@ -735,7 +735,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_scientist_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_scientist_V } }
 		}
 
 		visible = {
@@ -768,7 +768,7 @@ inl_institute_category = {
 		
 	}
 	inl_industrial_school_cheats  = {
-		priority = 49
+		priority = 549
 		
 		icon = GFX_decision_generic_factory
 
@@ -776,7 +776,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_productivity_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_productivity_V } }
 		}
 
 		visible = {
@@ -799,7 +799,7 @@ inl_institute_category = {
 		
 	}
 	inl_engineer_school_cheats  = {
-		priority = 68
+		priority = 568
 		
 		icon = GFX_decision_generic_construction
 
@@ -807,7 +807,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_engineer_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_engineer_V } }
 		}
 
 		visible = {
@@ -835,7 +835,7 @@ inl_institute_category = {
 		
 	}
 	inl_train_persuasiveness_cheats  = {
-		priority = 33
+		priority = 633
 		
 		icon = GFX_decision_generic_political_address
 
@@ -843,7 +843,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_persuasiveness_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_persuasiveness_V } }
 		}
 
 		visible = {
@@ -876,7 +876,7 @@ inl_institute_category = {
 		
 	}
 	inl_economy_school_cheats  = {
-		priority = 67
+		priority = 567
 		
 		icon = GFX_decision_generic_consumer_goods
 
@@ -884,7 +884,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_economist_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_economist_V } }
 		}
 
 		visible = {
@@ -911,7 +911,7 @@ inl_institute_category = {
 		
 	}
 	inl_read_about_reliability_cheats  = {
-		priority = 31
+		priority = 631
 		
 		icon = GFX_decision_generic_police_action
 
@@ -919,7 +919,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_reliability_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_reliability_V } }
 		}
 
 		visible = {
@@ -955,7 +955,7 @@ inl_institute_category = {
 	}
 	
 	inl_scrapper_school_cheats  = {
-		priority = 28
+		priority = 528
 		
 		icon = GFX_decision_aluminium
 
@@ -963,7 +963,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_scrapping_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_scrapping_V } }
 		}
 
 		visible = {
@@ -989,7 +989,7 @@ inl_institute_category = {
 	
 	
 	inl_secureness_school_cheats  = {
-		priority = 41
+		priority = 641
 		
 		icon = GFX_decision_generic_protection
 
@@ -997,7 +997,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_secureness_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_secureness_V } }
 		}
 
 		visible = {
@@ -1034,7 +1034,7 @@ inl_institute_category = {
 	
 	
 	inl_resources_school_cheats = {
-		priority = 27
+		priority = 527
 		
 		icon = GFX_decision_coal
 
@@ -1042,7 +1042,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_quality_mining_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_quality_mining_V } }
 		}
 
 		visible = {
@@ -1098,7 +1098,7 @@ inl_institute_category = {
 		
 	}	
 	inl_endurance_training_cheats = {
-		priority = 42
+		priority = 642
 		
 		icon = GFX_decision_generic_prepare_civil_war
 
@@ -1106,7 +1106,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_endurance_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_endurance_V } }
 		}
 
 		visible = {
@@ -1139,7 +1139,7 @@ inl_institute_category = {
 		
 	}
 	inl_fertility_school_cheats  = {
-		priority = 32
+		priority = 632
 		
 		icon = GFX_decision_generic_welfare
 
@@ -1147,7 +1147,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_fertility_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_fertility_V } }
 		}
 
 		visible = {
@@ -1180,7 +1180,7 @@ inl_institute_category = {
 		
 	}
 	inl_puppet_master_school_cheats  = {
-		priority = 30
+		priority = 630
 		
 		icon = GFX_decision_generic_colonial_administration
 
@@ -1188,7 +1188,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_puppet_master_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_puppet_master_V } }
 		}
 
 		visible = {
@@ -1218,7 +1218,7 @@ inl_institute_category = {
 		
 	}
 	inl_play_tetris_cheats  = {
-		priority = 17
+		priority = 517
 
 		
 		icon = GFX_decision_generic_civil_support
@@ -1227,7 +1227,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_compactness_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_compactness_V } }
 		}
 
 		visible = {
@@ -1262,7 +1262,7 @@ inl_institute_category = {
 		
 	}
 	inl_oil_tycoon_school_cheats  = {
-		priority = 53
+		priority = 553
 		
 		icon = GFX_decision_oil
 
@@ -1270,7 +1270,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_oil_magnate_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_oil_magnate_V } }
 		}
 
 		visible = {
@@ -1308,7 +1308,7 @@ inl_institute_category = {
 #CHEATS_MAX
 
 	inl_science_school_cheats_max  = {
-		priority = 26
+		priority = 226
 		
 		icon = GFX_decision_generic_research
 
@@ -1316,7 +1316,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_scientist_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_scientist_V } }
 		}
 
 		visible = {
@@ -1351,7 +1351,7 @@ inl_institute_category = {
 		
 	}
 	inl_industrial_school_cheats_max  = {
-		priority = 49
+		priority = 549
 		
 		icon = GFX_decision_generic_factory
 
@@ -1359,7 +1359,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_productivity_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_productivity_V } }
 		}
 
 		visible = {
@@ -1384,7 +1384,7 @@ inl_institute_category = {
 		
 	}
 	inl_engineer_school_cheats_max  = {
-		priority = 68
+		priority = 568
 		
 		icon = GFX_decision_generic_construction
 
@@ -1392,7 +1392,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_engineer_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_engineer_V } }
 		}
 
 		visible = {
@@ -1422,7 +1422,7 @@ inl_institute_category = {
 		
 	}
 	inl_train_persuasiveness_cheats_max  = {
-		priority = 33
+		priority = 633
 		
 		icon = GFX_decision_generic_political_address
 
@@ -1430,7 +1430,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_persuasiveness_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_persuasiveness_V } }
 		}
 
 		visible = {
@@ -1465,7 +1465,7 @@ inl_institute_category = {
 		
 	}
 	inl_economy_school_cheats_max  = {
-		priority = 67
+		priority = 567
 		
 		icon = GFX_decision_generic_consumer_goods
 
@@ -1473,7 +1473,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_economist_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_economist_V } }
 		}
 
 		visible = {
@@ -1502,7 +1502,7 @@ inl_institute_category = {
 		
 	}
 	inl_read_about_reliability_cheats_max  = {
-		priority = 31
+		priority = 631
 		
 		icon = GFX_decision_generic_police_action
 
@@ -1510,7 +1510,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_reliability_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_reliability_V } }
 		}
 
 		visible = {
@@ -1548,7 +1548,7 @@ inl_institute_category = {
 	}
 	
 	inl_scrapper_school_cheats_max  = {
-		priority = 28
+		priority = 528
 		
 		icon = GFX_decision_aluminium
 
@@ -1556,7 +1556,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_scrapping_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_scrapping_V } }
 		}
 
 		visible = {
@@ -1582,7 +1582,7 @@ inl_institute_category = {
 	}
 	
 	inl_secureness_school_cheats_max  = {
-		priority = 41
+		priority = 641
 		
 		icon = GFX_decision_generic_protection
 
@@ -1590,7 +1590,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_secureness_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_secureness_V } }
 		}
 
 		visible = {
@@ -1629,7 +1629,7 @@ inl_institute_category = {
 	
 	
 	inl_resources_school_cheats_max = {
-		priority = 27
+		priority = 527
 		
 		icon = GFX_decision_coal
 
@@ -1637,7 +1637,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_quality_mining_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_quality_mining_V } }
 		}
 
 		visible = {
@@ -1695,7 +1695,7 @@ inl_institute_category = {
 		
 	}	
 	inl_endurance_training_cheats_max = {
-		priority = 42
+		priority = 642
 		
 		icon = GFX_decision_generic_prepare_civil_war
 
@@ -1703,7 +1703,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_endurance_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_endurance_V } }
 		}
 
 		visible = {
@@ -1738,7 +1738,7 @@ inl_institute_category = {
 		
 	}
 	inl_fertility_school_cheats_max  = {
-		priority = 32
+		priority = 632
 		
 		icon = GFX_decision_generic_welfare
 
@@ -1746,7 +1746,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_fertility_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_fertility_V } }
 		}
 
 		visible = {
@@ -1781,7 +1781,7 @@ inl_institute_category = {
 		
 	}
 	inl_puppet_master_school_cheats_max  = {
-		priority = 30
+		priority = 630
 		
 		icon = GFX_decision_generic_colonial_administration
 
@@ -1789,7 +1789,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_puppet_master_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_puppet_master_V } }
 		}
 
 		visible = {
@@ -1821,7 +1821,7 @@ inl_institute_category = {
 		
 	}
 	inl_play_tetris_cheats_max  = {
-		priority = 17
+		priority = 517
 
 		
 		icon = GFX_decision_generic_civil_support
@@ -1830,7 +1830,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_compactness_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_compactness_V } }
 		}
 
 		visible = {
@@ -1867,7 +1867,7 @@ inl_institute_category = {
 		
 	}
 	inl_oil_tycoon_school_cheats_max  = {
-		priority = 53
+		priority = 553
 		
 		icon = GFX_decision_oil
 
@@ -1875,7 +1875,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_oil_magnate_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_oil_magnate_V } }
 		}
 
 		visible = {
@@ -1918,7 +1918,7 @@ inl_institute_category = {
 	#Warfare Upgrades
 #NORMAL
 	inl_warmonger_school  = {
-		priority = 15
+		priority = 615
 		
 		icon = GFX_decision_generic_break_treaty
 
@@ -1926,8 +1926,8 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_warmonger_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_studying NOT = { has_country_flag = inl_educating } }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_warmonger_V } }
 		}
 
 		visible = {
@@ -1962,7 +1962,7 @@ inl_institute_category = {
 		}
 	}
 	inl_recruiter_school  = {
-		priority = 44
+		priority = 644
 		
 		icon = GFX_decision_generic_political_rally
 
@@ -1970,8 +1970,8 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_recruiter_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_studying NOT = { has_country_flag = inl_educating } }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_recruiter_V } }
 		}
 
 		visible = {
@@ -2011,7 +2011,7 @@ inl_institute_category = {
 		}
 	}
 	inl_scavenger_school  = {
-		priority = 72
+		priority = 872
 		
 		icon = GFX_decision_generic_confiscation
 
@@ -2019,8 +2019,8 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_scavenger_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_studying NOT = { has_country_flag = inl_educating } }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_scavenger_V } }
 		}
 
 		visible = {
@@ -2054,7 +2054,7 @@ inl_institute_category = {
 		}
 	}
 	inl_inventor_school  = {
-		priority = 60
+		priority = 260
 		
 		icon = GFX_decision_generic_merge_plant_tank
 
@@ -2062,8 +2062,8 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_inventor_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_studying NOT = { has_country_flag = inl_educating } }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_inventor_V } }
 		}
 
 		visible = {
@@ -2105,7 +2105,7 @@ inl_institute_category = {
 		}
 	}
 	inl_commander_school  = {
-		priority = 69
+		priority = 769
 		
 		icon = GFX_decision_generic_pickelhaube
 
@@ -2113,8 +2113,8 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_commander_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_studying NOT = { has_country_flag = inl_educating } }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_commander_V } }
 		}
 
 		visible = {
@@ -2154,7 +2154,7 @@ inl_institute_category = {
 		}
 	}
 	inl_helper_school  = {
-		priority = 16
+		priority = 616
 		
 		icon = GFX_decision_generic_independence
 
@@ -2162,8 +2162,8 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_helper_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_studying NOT = { has_country_flag = inl_educating } }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_helper_V } }
 		}
 
 		visible = {
@@ -2206,7 +2206,7 @@ inl_institute_category = {
 ###
 #CHEATS
 	inl_warmonger_school_cheats  = {
-		priority = 15
+		priority = 615
 		
 		icon = GFX_decision_generic_break_treaty
 
@@ -2214,7 +2214,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_warmonger_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_warmonger_V } }
 		}
 
 		visible = {
@@ -2239,7 +2239,7 @@ inl_institute_category = {
 		
 	}
 	inl_recruiter_school_cheats = {
-		priority = 44
+		priority = 644
 		
 		icon = GFX_decision_generic_political_rally
 
@@ -2247,7 +2247,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_recruiter_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_recruiter_V } }
 		}
 
 		visible = {
@@ -2279,7 +2279,7 @@ inl_institute_category = {
 		
 	}
 	inl_scavenger_school_cheats  = {
-		priority = 72
+		priority = 872
 		
 		icon = GFX_decision_generic_confiscation
 
@@ -2287,7 +2287,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_scavenger_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_scavenger_V } }
 		}
 
 		visible = {
@@ -2312,7 +2312,7 @@ inl_institute_category = {
 		
 	}
 	inl_inventor_school_cheats  = {
-		priority = 60
+		priority = 260
 		
 		icon = GFX_decision_generic_merge_plant_tank
 
@@ -2320,7 +2320,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_inventor_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_inventor_V } }
 		}
 
 		visible = {
@@ -2353,7 +2353,7 @@ inl_institute_category = {
 		
 	}
 	inl_commander_school_cheats  = {
-		priority = 69
+		priority = 769
 		
 		icon = GFX_decision_generic_pickelhaube
 
@@ -2361,7 +2361,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_commander_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_commander_V } }
 		}
 
 		visible = {
@@ -2394,7 +2394,7 @@ inl_institute_category = {
 		
 	}
 	inl_helper_school_cheats = {
-		priority = 16
+		priority = 616
 		
 		icon = GFX_decision_generic_independence
 
@@ -2402,7 +2402,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_helper_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_helper_V } }
 		}
 
 		visible = {
@@ -2430,7 +2430,7 @@ inl_institute_category = {
 
 #CHEATS_MAX
 	inl_warmonger_school_cheats_max  = {
-		priority = 15
+		priority = 615
 		
 		icon = GFX_decision_generic_break_treaty
 
@@ -2438,7 +2438,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_warmonger_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_warmonger_V } }
 		}
 
 		visible = {
@@ -2465,7 +2465,7 @@ inl_institute_category = {
 		
 	}
 	inl_recruiter_school_cheats_max = {
-		priority = 44
+		priority = 644
 		
 		icon = GFX_decision_generic_political_rally
 
@@ -2473,7 +2473,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_recruiter_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_recruiter_V } }
 		}
 
 		visible = {
@@ -2507,7 +2507,7 @@ inl_institute_category = {
 		
 	}
 	inl_scavenger_school_cheats_max  = {
-		priority = 72
+		priority = 872
 		
 		icon = GFX_decision_generic_confiscation
 
@@ -2515,7 +2515,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_scavenger_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_scavenger_V } }
 		}
 
 		visible = {
@@ -2542,7 +2542,7 @@ inl_institute_category = {
 		
 	}
 	inl_inventor_school_cheats_max  = {
-		priority = 60
+		priority = 260
 		
 		icon = GFX_decision_generic_merge_plant_tank
 
@@ -2550,7 +2550,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_inventor_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_inventor_V } }
 		}
 
 		visible = {
@@ -2585,7 +2585,7 @@ inl_institute_category = {
 		
 	}
 	inl_commander_school_cheats_max  = {
-		priority = 69
+		priority = 769
 		
 		icon = GFX_decision_generic_pickelhaube
 
@@ -2593,7 +2593,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_commander_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_commander_V } }
 		}
 
 		visible = {
@@ -2628,7 +2628,7 @@ inl_institute_category = {
 		
 	}
 	inl_helper_school_cheats_max = {
-		priority = 16
+		priority = 616
 		
 		icon = GFX_decision_generic_independence
 
@@ -2636,7 +2636,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_helper_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_helper_V } }
 		}
 
 		visible = {
@@ -2669,7 +2669,7 @@ inl_institute_category = {
 	#Army Upgrades
 #NORMAL
 	inl_aggressiveness_school  = {
-		priority = 71
+		priority = 871
 		
 		icon = GFX_decision_generic_tank
 
@@ -2677,8 +2677,8 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_aggressiveness_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_studying NOT = { has_country_flag = inl_educating } }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_aggressiveness_V } }
 		}
 
 		visible = {
@@ -2709,7 +2709,7 @@ inl_institute_category = {
 		}
 	}
 	inl_defensiveness_school  = {
-		priority = 63
+		priority = 863
 		
 		icon = GFX_decision_generic_fortification
 
@@ -2717,8 +2717,8 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_defensiveness_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_studying NOT = { has_country_flag = inl_educating } }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_defensiveness_V } }
 		}
 
 		visible = {
@@ -2751,7 +2751,7 @@ inl_institute_category = {
 		}
 	}
 	inl_army_psychology_school  = {
-		priority = 43
+		priority = 743
 		
 		icon = GFX_decision_generic_brainwash
 
@@ -2759,8 +2759,8 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_army_psychology_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_studying NOT = { has_country_flag = inl_educating } }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_army_psychology_V } }
 		}
 
 		visible = {
@@ -2794,7 +2794,7 @@ inl_institute_category = {
 		}
 	}
 	inl_adaptability_school  = {
-		priority = 80
+		priority = 880
 		
 		icon = GFX_decision_generic_mountain_fortification
 
@@ -2802,8 +2802,8 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_adaptability_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_studying NOT = { has_country_flag = inl_educating } }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_adaptability_V } }
 		}
 
 		visible = {
@@ -2834,7 +2834,7 @@ inl_institute_category = {
 		}
 	}
 	inl_anti_separatism_school  = {
-		priority = 36
+		priority = 636
 		
 		icon = GFX_decision_oppression
 
@@ -2842,8 +2842,8 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_anti_separatism_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_studying NOT = { has_country_flag = inl_educating } }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_anti_separatism_V } }
 		}
 
 		visible = {
@@ -2874,7 +2874,7 @@ inl_institute_category = {
 		}
 	}
 	inl_army_trainer_school  = {
-		priority = 74
+		priority = 774
 		
 		icon = GFX_decision_generic_army_support
 
@@ -2882,8 +2882,8 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_army_trainer_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_studying NOT = { has_country_flag = inl_educating } }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_army_trainer_V } }
 		}
 
 		visible = {
@@ -2916,7 +2916,7 @@ inl_institute_category = {
 		}
 	}
 	inl_homeland_knowledge_school  = {
-		priority = 51
+		priority = 851
 		
 		icon = GFX_decision_generic_nationalism
 
@@ -2924,8 +2924,8 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_homeland_knowledge_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_studying NOT = { has_country_flag = inl_educating } }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_homeland_knowledge_V } }
 		}
 
 		visible = {
@@ -2977,7 +2977,7 @@ inl_institute_category = {
 		}
 	}
 	inl_specialization_focus_school  = {
-		priority = 23
+		priority = 823
 		
 		icon = GFX_decision_generic_belgian_colonial_helmet
 
@@ -2985,8 +2985,8 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_specialization_focus_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_studying NOT = { has_country_flag = inl_educating } }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_specialization_focus_V } }
 		}
 
 		visible = {
@@ -3025,7 +3025,7 @@ inl_institute_category = {
 		}
 	}	
 	inl_land_air_education_school  = {
-		priority = 52
+		priority = 952
 		
 		icon = GFX_decision_generic_cavalry
 
@@ -3033,8 +3033,8 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_land_air_education_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_studying NOT = { has_country_flag = inl_educating } }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_land_air_education_V } }
 		}
 
 		visible = {
@@ -3075,7 +3075,7 @@ inl_institute_category = {
 	}
 
 	inl_supplier_school  = {
-		priority = 18
+		priority = 718
 		
 		icon = GFX_decision_generic_trucks
 
@@ -3083,8 +3083,8 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_supplier_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_studying NOT = { has_country_flag = inl_educating } }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_supplier_V } }
 		}
 
 		visible = {
@@ -3117,7 +3117,7 @@ inl_institute_category = {
 
 
 	inl_amphibious_school  = {
-		priority = 75
+		priority = 875
 		
 		icon = GFX_decision_generic_coastal_fortification
 
@@ -3125,8 +3125,8 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_amphibious_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_studying NOT = { has_country_flag = inl_educating } }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_amphibious_V } }
 		}
 
 		visible = {
@@ -3185,7 +3185,7 @@ inl_institute_category = {
 ###
 #CHEATS
 	inl_aggressiveness_school_cheats  = {
-		priority = 71
+		priority = 871
 		
 		icon = GFX_decision_generic_tank
 
@@ -3193,7 +3193,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_aggressiveness_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_aggressiveness_V } }
 		}
 
 		visible = {
@@ -3217,7 +3217,7 @@ inl_institute_category = {
 		
 	}
 	inl_defensiveness_school_cheats  = {
-		priority = 63
+		priority = 863
 		
 		icon = GFX_decision_generic_fortification
 
@@ -3225,7 +3225,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_defensiveness_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_defensiveness_V } }
 		}
 
 		visible = {
@@ -3250,7 +3250,7 @@ inl_institute_category = {
 		
 	}
 	inl_army_psychology_school_cheats  = {
-		priority = 43
+		priority = 743
 		
 		icon = GFX_decision_generic_brainwash
 
@@ -3258,7 +3258,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_army_psychology_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_army_psychology_V } }
 		}
 
 		visible = {
@@ -3283,7 +3283,7 @@ inl_institute_category = {
 		
 	}
 	inl_adaptability_school_cheats  = {
-		priority = 80
+		priority = 880
 		
 		icon = GFX_decision_generic_mountain_fortification
 
@@ -3291,7 +3291,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_adaptability_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_adaptability_V } }
 		}
 
 		visible = {
@@ -3315,7 +3315,7 @@ inl_institute_category = {
 		
 	}
 	inl_anti_separatism_school_cheats  = {
-		priority = 36
+		priority = 636
 		
 		icon = GFX_decision_oppression
 
@@ -3323,7 +3323,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_anti_separatism_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_anti_separatism_V } }
 		}
 
 		visible = {
@@ -3347,7 +3347,7 @@ inl_institute_category = {
 		
 	}
 	inl_army_trainer_school_cheats  = {
-		priority = 74
+		priority = 774
 		
 		icon = GFX_decision_generic_army_support
 
@@ -3355,7 +3355,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_army_trainer_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_army_trainer_V } }
 		}
 
 		visible = {
@@ -3380,7 +3380,7 @@ inl_institute_category = {
 		
 	}
 	inl_homeland_knowledge_school_cheats  = {
-		priority = 51
+		priority = 851
 		
 		icon = GFX_decision_generic_nationalism
 
@@ -3388,7 +3388,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_homeland_knowledge_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_homeland_knowledge_V } }
 		}
 
 		visible = {
@@ -3431,7 +3431,7 @@ inl_institute_category = {
 		
 	}
 	inl_specialization_focus_school_cheats  = {
-		priority = 23
+		priority = 823
 		
 		icon = GFX_decision_generic_belgian_colonial_helmet
 
@@ -3439,7 +3439,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_specialization_focus_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_specialization_focus_V } }
 		}
 
 		visible = {
@@ -3471,7 +3471,7 @@ inl_institute_category = {
 		
 	}	
 	inl_land_air_education_school_cheats  = {
-		priority = 52
+		priority = 952
 		
 		icon = GFX_decision_generic_cavalry
 
@@ -3479,7 +3479,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_land_air_education_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_land_air_education_V } }
 		}
 
 		visible = {
@@ -3511,7 +3511,7 @@ inl_institute_category = {
 	}
 	
 	inl_supplier_school_cheats  = {
-		priority = 18
+		priority = 718
 		
 		icon = GFX_decision_generic_trucks
 
@@ -3519,7 +3519,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_supplier_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_supplier_V } }
 		}
 
 		visible = {
@@ -3545,7 +3545,7 @@ inl_institute_category = {
 	
 	
 		inl_amphibious_school_cheats  = {
-		priority = 75
+		priority = 875
 		
 		icon = GFX_decision_generic_coastal_fortification
 
@@ -3553,7 +3553,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_amphibious_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_amphibious_V } }
 		}
 
 		visible = {
@@ -3587,7 +3587,7 @@ inl_institute_category = {
 
 #CHEATS_MAX
 	inl_aggressiveness_school_cheats_max  = {
-		priority = 71
+		priority = 871
 		
 		icon = GFX_decision_generic_tank
 
@@ -3595,7 +3595,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_aggressiveness_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_aggressiveness_V } }
 		}
 
 		visible = {
@@ -3621,7 +3621,7 @@ inl_institute_category = {
 		
 	}
 	inl_defensiveness_school_cheats_max  = {
-		priority = 63
+		priority = 863
 		
 		icon = GFX_decision_generic_fortification
 
@@ -3629,7 +3629,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_defensiveness_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_defensiveness_V } }
 		}
 
 		visible = {
@@ -3656,7 +3656,7 @@ inl_institute_category = {
 		
 	}
 	inl_army_psychology_school_cheats_max  = {
-		priority = 43
+		priority = 743
 		
 		icon = GFX_decision_generic_brainwash
 
@@ -3664,7 +3664,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_army_psychology_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_army_psychology_V } }
 		}
 
 		visible = {
@@ -3691,7 +3691,7 @@ inl_institute_category = {
 		
 	}
 	inl_adaptability_school_cheats_max  = {
-		priority = 80
+		priority = 880
 		
 		icon = GFX_decision_generic_mountain_fortification
 
@@ -3699,7 +3699,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_adaptability_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_adaptability_V } }
 		}
 
 		visible = {
@@ -3725,7 +3725,7 @@ inl_institute_category = {
 		
 	}
 	inl_anti_separatism_school_cheats_max  = {
-		priority = 36
+		priority = 636
 		
 		icon = GFX_decision_oppression
 
@@ -3733,7 +3733,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_anti_separatism_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_anti_separatism_V } }
 		}
 
 		visible = {
@@ -3759,7 +3759,7 @@ inl_institute_category = {
 		
 	}
 	inl_army_trainer_school_cheats_max  = {
-		priority = 74
+		priority = 774
 		
 		icon = GFX_decision_generic_army_support
 
@@ -3767,7 +3767,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_army_trainer_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_army_trainer_V } }
 		}
 
 		visible = {
@@ -3794,7 +3794,7 @@ inl_institute_category = {
 		
 	}
 	inl_homeland_knowledge_school_cheats_max  = {
-		priority = 51
+		priority = 851
 		
 		icon = GFX_decision_generic_nationalism
 
@@ -3802,7 +3802,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_homeland_knowledge_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_homeland_knowledge_V } }
 		}
 
 		visible = {
@@ -3847,7 +3847,7 @@ inl_institute_category = {
 		
 	}
 	inl_specialization_focus_school_cheats_max  = {
-		priority = 23
+		priority = 823
 		
 		icon = GFX_decision_generic_belgian_colonial_helmet
 
@@ -3855,7 +3855,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_specialization_focus_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_specialization_focus_V } }
 		}
 
 		visible = {
@@ -3889,7 +3889,7 @@ inl_institute_category = {
 		
 	}	
 	inl_land_air_education_school_cheats_max  = {
-		priority = 52
+		priority = 952
 		
 		icon = GFX_decision_generic_cavalry
 
@@ -3897,7 +3897,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_land_air_education_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_land_air_education_V } }
 		}
 
 		visible = {
@@ -3931,7 +3931,7 @@ inl_institute_category = {
 	}
 	
 	inl_supplier_school_cheats_max  = {
-		priority = 18
+		priority = 718
 		
 		icon = GFX_decision_generic_trucks
 
@@ -3939,7 +3939,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_supplier_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_supplier_V } }
 		}
 
 		visible = {
@@ -3967,7 +3967,7 @@ inl_institute_category = {
 	
 	
 		inl_amphibious_school_cheats_max  = {
-		priority = 75
+		priority = 875
 		
 		icon = GFX_decision_generic_coastal_fortification
 
@@ -3975,7 +3975,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_amphibious_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_amphibious_V } }
 		}
 
 		visible = {
@@ -4015,7 +4015,7 @@ inl_institute_category = {
 	#Agency Upgrades
 #NORMAL
 	inl_agents_quantity_school  = {
-		priority = 79
+		priority = 479
 		
 		icon = GFX_decision_infiltrate_state
 
@@ -4023,8 +4023,8 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_agents_quantity_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_studying NOT = { has_country_flag = inl_educating } }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_agents_quantity_V } }
 		}
 
 		visible = {
@@ -4065,7 +4065,7 @@ inl_institute_category = {
 		}
 	}
 	inl_cryptography_school  = {
-		priority = 64
+		priority = 464
 		
 		icon = GFX_decision_generic_intelligence_operation
 
@@ -4073,8 +4073,8 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_cryptography_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_studying NOT = { has_country_flag = inl_educating } }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_cryptography_V } }
 		}
 
 		visible = {
@@ -4114,7 +4114,7 @@ inl_institute_category = {
 		}
 	}
 	inl_agents_training_school  = {
-		priority = 78
+		priority = 478
 		
 		icon = GFX_decision_generic_guerilla_base
 
@@ -4122,8 +4122,8 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_agents_training_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_studying NOT = { has_country_flag = inl_educating } }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_agents_training_V } }
 		}
 
 		visible = {
@@ -4164,7 +4164,7 @@ inl_institute_category = {
 		}
 	}
 	inl_operations_quality_school  = {
-		priority = 34
+		priority = 434
 		
 		icon = GFX_decision_generic_assassination
 
@@ -4172,8 +4172,8 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_operations_quality_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_studying NOT = { has_country_flag = inl_educating } }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_operations_quality_V } }
 		}
 
 		visible = {
@@ -4214,7 +4214,7 @@ inl_institute_category = {
 		}
 	}
 	inl_counter_agency_school  = {
-		priority = 65
+		priority = 465
 		
 		icon = GFX_decision_generic_arrest
 
@@ -4222,8 +4222,8 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_counter_agency_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_studying NOT = { has_country_flag = inl_educating } }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_counter_agency_V } }
 		}
 
 		visible = {
@@ -4254,7 +4254,7 @@ inl_institute_category = {
 		}
 	}
 	inl_iron_curtain_school  = {
-		priority = 25
+		priority = 425
 		
 		icon = GFX_decision_generic_protection
 
@@ -4262,8 +4262,8 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_iron_curtain_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_studying NOT = { has_country_flag = inl_educating } }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_iron_curtain_V } }
 		}
 
 		visible = {
@@ -4306,7 +4306,7 @@ inl_institute_category = {
 ###
 #CHEATS
 	inl_agents_quantity_school_cheats  = {
-		priority = 79
+		priority = 479
 		
 		icon = GFX_decision_infiltrate_state
 
@@ -4314,7 +4314,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_agents_quantity_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_agents_quantity_V } }
 		}
 
 		visible = {
@@ -4346,7 +4346,7 @@ inl_institute_category = {
 		
 	}
 	inl_cryptography_school_cheats  = {
-		priority = 64
+		priority = 464
 		
 		icon = GFX_decision_generic_intelligence_operation
 
@@ -4354,7 +4354,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_cryptography_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_cryptography_V } }
 		}
 
 		visible = {
@@ -4385,7 +4385,7 @@ inl_institute_category = {
 		
 	}
 	inl_agents_training_school_cheats  = {
-		priority = 78
+		priority = 478
 		
 		icon = GFX_decision_generic_guerilla_base
 
@@ -4393,7 +4393,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_agents_training_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_agents_training_V } }
 		}
 
 		visible = {
@@ -4424,7 +4424,7 @@ inl_institute_category = {
 		
 	}
 	inl_operations_quality_school_cheats  = {
-		priority = 34
+		priority = 434
 		
 		icon = GFX_decision_generic_assassination
 
@@ -4432,7 +4432,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_operations_quality_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_operations_quality_V } }
 		}
 
 		visible = {
@@ -4464,7 +4464,7 @@ inl_institute_category = {
 		
 	}
 	inl_counter_agency_school_cheats  = {
-		priority = 65
+		priority = 465
 		
 		icon = GFX_decision_generic_arrest
 
@@ -4472,7 +4472,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_counter_agency_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_counter_agency_V } }
 		}
 
 		visible = {
@@ -4495,7 +4495,7 @@ inl_institute_category = {
 		
 	}
 	inl_iron_curtain_school_cheats  = {
-		priority = 25
+		priority = 425
 		
 		icon = GFX_decision_generic_protection
 
@@ -4503,7 +4503,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_iron_curtain_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_iron_curtain_V } }
 		}
 
 		visible = {
@@ -4529,7 +4529,7 @@ inl_institute_category = {
 
 #CHEATS_MAX
 	inl_agents_quantity_school_cheats_max  = {
-		priority = 79
+		priority = 479
 		
 		icon = GFX_decision_infiltrate_state
 
@@ -4537,7 +4537,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_agents_quantity_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_agents_quantity_V } }
 		}
 
 		visible = {
@@ -4571,7 +4571,7 @@ inl_institute_category = {
 		
 	}
 	inl_cryptography_school_cheats_max  = {
-		priority = 64
+		priority = 464
 		
 		icon = GFX_decision_generic_intelligence_operation
 
@@ -4579,7 +4579,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_cryptography_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_cryptography_V } }
 		}
 
 		visible = {
@@ -4612,7 +4612,7 @@ inl_institute_category = {
 		
 	}
 	inl_agents_training_school_cheats_max  = {
-		priority = 78
+		priority = 478
 		
 		icon = GFX_decision_generic_guerilla_base
 
@@ -4620,7 +4620,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_agents_training_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_agents_training_V } }
 		}
 
 		visible = {
@@ -4653,7 +4653,7 @@ inl_institute_category = {
 		
 	}
 	inl_operations_quality_school_cheats_max  = {
-		priority = 34
+		priority = 434
 		
 		icon = GFX_decision_generic_assassination
 
@@ -4661,7 +4661,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_operations_quality_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_operations_quality_V } }
 		}
 
 		visible = {
@@ -4695,7 +4695,7 @@ inl_institute_category = {
 		
 	}
 	inl_counter_agency_school_cheats_max  = {
-		priority = 65
+		priority = 465
 		
 		icon = GFX_decision_generic_arrest
 
@@ -4703,7 +4703,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_counter_agency_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_counter_agency_V } }
 		}
 
 		visible = {
@@ -4728,7 +4728,7 @@ inl_institute_category = {
 		
 	}
 	inl_iron_curtain_school_cheats_max  = {
-		priority = 25
+		priority = 425
 		
 		icon = GFX_decision_generic_protection
 
@@ -4736,7 +4736,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_iron_curtain_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_iron_curtain_V } }
 		}
 
 		visible = {
@@ -4767,7 +4767,7 @@ inl_institute_category = {
 ########################### AIR
 #NORMAL
 	inl_aviation_alloy_school  = {
-		priority = 76
+		priority = 976
 		
 		icon = GFX_decision_aluminium
 
@@ -4775,8 +4775,8 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_aviation_alloy_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_studying NOT = { has_country_flag = inl_educating } }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_aviation_alloy_V } }
 		}
 
 		visible = {
@@ -4807,7 +4807,7 @@ inl_institute_category = {
 		}
 	}
 	inl_flying_carefulness_school  = {
-		priority = 55
+		priority = 955
 		
 		icon = GFX_decision_generic_air
 
@@ -4815,8 +4815,8 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_flying_carefulness_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_studying NOT = { has_country_flag = inl_educating } }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_flying_carefulness_V } }
 		}
 
 		visible = {
@@ -4848,7 +4848,7 @@ inl_institute_category = {
 		}
 	}
 	inl_avgas_efficiency_school  = {
-		priority = 73
+		priority = 973
 		
 		icon = GFX_decision_oil
 
@@ -4856,8 +4856,8 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_avgas_efficiency_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_studying NOT = { has_country_flag = inl_educating } }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_avgas_efficiency_V } }
 		}
 
 		visible = {
@@ -4888,7 +4888,7 @@ inl_institute_category = {
 		}
 	}
 	inl_bomber_precision_school  = {
-		priority = 20
+		priority = 920
 		
 		icon = GFX_decision_generic_scorched_earth
 
@@ -4896,8 +4896,8 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_bomber_precision_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_studying NOT = { has_country_flag = inl_educating } }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_bomber_precision_V } }
 		}
 
 		visible = {
@@ -4937,7 +4937,7 @@ inl_institute_category = {
 
 #CHEATS
 	inl_aviation_alloy_school_cheats  = {
-		priority = 76
+		priority = 976
 		
 		icon = GFX_decision_aluminium
 
@@ -4945,7 +4945,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_aviation_alloy_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_aviation_alloy_V } }
 		}
 
 		visible = {
@@ -4969,7 +4969,7 @@ inl_institute_category = {
 		
 	}
 	inl_flying_carefulness_school_cheats  = {
-		priority = 55
+		priority = 955
 		
 		icon = GFX_decision_generic_air
 
@@ -4977,7 +4977,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_flying_carefulness_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_flying_carefulness_V } }
 		}
 
 		visible = {
@@ -5001,7 +5001,7 @@ inl_institute_category = {
 		
 	}
 	inl_avgas_efficiency_school_cheats = {
-		priority = 73
+		priority = 973
 		
 		icon = GFX_decision_oil
 
@@ -5009,7 +5009,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_avgas_efficiency_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_avgas_efficiency_V } }
 		}
 
 		visible = {
@@ -5033,7 +5033,7 @@ inl_institute_category = {
 		
 	}
 	inl_bomber_precision_school_cheats  = {
-		priority = 20
+		priority = 920
 		
 		icon = GFX_decision_generic_scorched_earth
 
@@ -5041,7 +5041,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_bomber_precision_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_bomber_precision_V } }
 		}
 
 		visible = {
@@ -5068,7 +5068,7 @@ inl_institute_category = {
 
 #CHEATS_MAX
 	inl_aviation_alloy_school_cheats_max  = {
-		priority = 76
+		priority = 976
 		
 		icon = GFX_decision_aluminium
 
@@ -5076,7 +5076,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_aviation_alloy_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_aviation_alloy_V } }
 		}
 
 		visible = {
@@ -5102,7 +5102,7 @@ inl_institute_category = {
 		
 	}
 	inl_flying_carefulness_school_cheats_max  = {
-		priority = 55
+		priority = 955
 		
 		icon = GFX_decision_generic_air
 
@@ -5110,7 +5110,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_flying_carefulness_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_flying_carefulness_V } }
 		}
 
 		visible = {
@@ -5136,7 +5136,7 @@ inl_institute_category = {
 		
 	}
 	inl_avgas_efficiency_school_cheats_max = {
-		priority = 73
+		priority = 973
 		
 		icon = GFX_decision_oil
 
@@ -5144,7 +5144,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_avgas_efficiency_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_avgas_efficiency_V } }
 		}
 
 		visible = {
@@ -5170,7 +5170,7 @@ inl_institute_category = {
 		
 	}
 	inl_bomber_precision_school_cheats_max  = {
-		priority = 20
+		priority = 920
 		
 		icon = GFX_decision_generic_scorched_earth
 
@@ -5178,7 +5178,7 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_bomber_precision_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_bomber_precision_V } }
 		}
 
 		visible = {
@@ -5212,7 +5212,7 @@ inl_institute_category = {
 
 #NORMAL
 	inl_floating_airport_school  = {
-		priority = 70
+		priority = 370
 		
 		icon = GFX_decision_generic_air
 
@@ -5220,8 +5220,8 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_floating_airport_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_studying NOT = { has_country_flag = inl_educating } }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_floating_airport_V } }
 		}
 
 		visible = {
@@ -5253,7 +5253,7 @@ inl_institute_category = {
 		}
 	}
 	inl_consolidated_fleet_school  = {
-		priority = 57
+		priority = 357
 		
 		icon = GFX_decision_generic_naval
 
@@ -5261,8 +5261,8 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_consolidated_fleet_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_studying NOT = { has_country_flag = inl_educating } }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_consolidated_fleet_V } }
 		}
 
 		visible = {
@@ -5293,7 +5293,7 @@ inl_institute_category = {
 		}
 	}
 	inl_navy_engineers_school  = {
-		priority = 40
+		priority = 340
 		
 		icon = GFX_decision_generic_merge_plant_ship
 
@@ -5301,8 +5301,8 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_navy_engineers_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_studying NOT = { has_country_flag = inl_educating } }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_navy_engineers_V } }
 		}
 
 		visible = {
@@ -5334,7 +5334,7 @@ inl_institute_category = {
 	}
 	
 		inl_fleets_diligence_school  = {
-		priority = 56
+		priority = 356
 		
 		icon = GFX_decision_generic_naval
 
@@ -5342,8 +5342,8 @@ inl_institute_category = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_fleets_diligence_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_studying NOT = { has_country_flag = inl_educating } }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_fleets_diligence_V } }
 		}
 
 		visible = {
@@ -5375,7 +5375,7 @@ inl_institute_category = {
 	}
 
 inl_promptitude_school  = {
-		priority = 24
+		priority = 324
 		
 		icon = GFX_decision_generic_merge_plant_ship
 
@@ -5383,8 +5383,8 @@ inl_promptitude_school  = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_promptitude_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_studying NOT = { has_country_flag = inl_educating } }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_promptitude_V } }
 		}
 
 		visible = {
@@ -5416,7 +5416,7 @@ inl_promptitude_school  = {
 	}
 	
 	inl_convoys_practicality_school  = {
-		priority = 66
+		priority = 366
 		
 		icon = GFX_decision_generic_naval
 
@@ -5424,8 +5424,8 @@ inl_promptitude_school  = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_convoys_practicality_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_studying NOT = { has_country_flag = inl_educating } }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_convoys_practicality_V } }
 		}
 
 		visible = {
@@ -5456,7 +5456,7 @@ inl_promptitude_school  = {
 		}
 	}
 	inl_mine_usage_school  = {
-		priority = 45
+		priority = 345
 		
 		icon = GFX_decision_generic_naval_mine
 
@@ -5464,8 +5464,8 @@ inl_promptitude_school  = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_educating}
-			NOT = { has_country_flag = inl_mine_usage_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_studying NOT = { has_country_flag = inl_educating } }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_mine_usage_V } }
 		}
 
 		visible = {
@@ -5517,7 +5517,7 @@ inl_promptitude_school  = {
 
 #CHEATS
 	inl_floating_airport_school_cheats  = {
-		priority = 70
+		priority = 370
 		
 		icon = GFX_decision_generic_air
 
@@ -5525,7 +5525,7 @@ inl_promptitude_school  = {
 		}
 
 		available = {			
-			NOT = { has_country_flag = inl_floating_airport_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_floating_airport_V } }
 		}
 
 		visible = {
@@ -5549,7 +5549,7 @@ inl_promptitude_school  = {
 		
 	}
 	inl_consolidated_fleet_school_cheats  = {
-		priority = 57
+		priority = 357
 		
 		icon = GFX_decision_generic_naval
 
@@ -5557,7 +5557,7 @@ inl_promptitude_school  = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_consolidated_fleet_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_consolidated_fleet_V } }
 		}
 
 		visible = {
@@ -5581,7 +5581,7 @@ inl_promptitude_school  = {
 		
 	}
 	inl_navy_engineers_school_cheats  = {
-		priority = 40
+		priority = 340
 		
 		icon = GFX_decision_generic_merge_plant_ship
 
@@ -5589,7 +5589,7 @@ inl_promptitude_school  = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_navy_engineers_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_navy_engineers_V } }
 		}
 
 		visible = {
@@ -5614,7 +5614,7 @@ inl_promptitude_school  = {
 	}
 	
 		inl_fleets_diligence_school_cheats = {
-		priority = 56
+		priority = 356
 		
 		icon = GFX_decision_generic_naval
 
@@ -5622,7 +5622,7 @@ inl_promptitude_school  = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_fleets_diligence_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_fleets_diligence_V } }
 		}
 
 		visible = {
@@ -5648,7 +5648,7 @@ inl_promptitude_school  = {
 	}
 
 inl_promptitude_school_cheats  = {
-		priority = 24
+		priority = 324
 		
 		icon = GFX_decision_generic_merge_plant_ship
 
@@ -5656,7 +5656,7 @@ inl_promptitude_school_cheats  = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_promptitude_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_promptitude_V } }
 		}
 
 		visible = {
@@ -5683,7 +5683,7 @@ inl_promptitude_school_cheats  = {
 	
 	
 	inl_convoys_practicality_school_cheats  = {
-		priority = 66
+		priority = 366
 		
 		icon = GFX_decision_generic_naval
 
@@ -5691,7 +5691,7 @@ inl_promptitude_school_cheats  = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_convoys_practicality_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_convoys_practicality_V } }
 		}
 
 		visible = {
@@ -5715,7 +5715,7 @@ inl_promptitude_school_cheats  = {
 		
 	}
 	inl_mine_usage_school_cheats  = {
-		priority = 45
+		priority = 345
 		
 		icon = GFX_decision_generic_naval_mine
 
@@ -5723,7 +5723,7 @@ inl_promptitude_school_cheats  = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_mine_usage_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_mine_usage_V } }
 		}
 
 		visible = {
@@ -5752,7 +5752,7 @@ inl_promptitude_school_cheats  = {
 
 #CHEATS_MAX
 	inl_floating_airport_school_cheats_max  = {
-		priority = 70
+		priority = 370
 		
 		icon = GFX_decision_generic_air
 
@@ -5760,7 +5760,7 @@ inl_promptitude_school_cheats  = {
 		}
 
 		available = {			
-			NOT = { has_country_flag = inl_floating_airport_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_floating_airport_V } }
 		}
 
 		visible = {
@@ -5786,7 +5786,7 @@ inl_promptitude_school_cheats  = {
 		
 	}
 	inl_consolidated_fleet_school_cheats_max  = {
-		priority = 57
+		priority = 357
 		
 		icon = GFX_decision_generic_naval
 
@@ -5794,7 +5794,7 @@ inl_promptitude_school_cheats  = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_consolidated_fleet_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_consolidated_fleet_V } }
 		}
 
 		visible = {
@@ -5820,7 +5820,7 @@ inl_promptitude_school_cheats  = {
 		
 	}
 	inl_navy_engineers_school_cheats_max  = {
-		priority = 40
+		priority = 340
 		
 		icon = GFX_decision_generic_merge_plant_ship
 
@@ -5828,7 +5828,7 @@ inl_promptitude_school_cheats  = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_navy_engineers_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_navy_engineers_V } }
 		}
 
 		visible = {
@@ -5855,7 +5855,7 @@ inl_promptitude_school_cheats  = {
 	}
 	
 		inl_fleets_diligence_school_cheats_max  = {
-		priority = 56
+		priority = 356
 		
 		icon = GFX_decision_generic_naval
 
@@ -5863,7 +5863,7 @@ inl_promptitude_school_cheats  = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_fleets_diligence_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_fleets_diligence_V } }
 		}
 
 		visible = {
@@ -5890,7 +5890,7 @@ inl_promptitude_school_cheats  = {
 	}
 
 	inl_promptitude_school_cheats_max  = {
-		priority = 24
+		priority = 324
 		
 		icon = GFX_decision_generic_merge_plant_ship
 
@@ -5898,7 +5898,7 @@ inl_promptitude_school_cheats  = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_promptitude_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_promptitude_V } }
 		}
 
 		visible = {
@@ -5926,7 +5926,7 @@ inl_promptitude_school_cheats  = {
 	
 	
 	inl_convoys_practicality_school_cheats_max  = {
-		priority = 66
+		priority = 366
 		
 		icon = GFX_decision_generic_naval
 
@@ -5934,7 +5934,7 @@ inl_promptitude_school_cheats  = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_convoys_practicality_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_convoys_practicality_V } }
 		}
 
 		visible = {
@@ -5960,7 +5960,7 @@ inl_promptitude_school_cheats  = {
 		
 	}
 	inl_mine_usage_school_cheats_max  = {
-		priority = 45
+		priority = 345
 		
 		icon = GFX_decision_generic_naval_mine
 
@@ -5968,7 +5968,7 @@ inl_promptitude_school_cheats  = {
 		}
 
 		available = {
-			NOT = { has_country_flag = inl_mine_usage_V}
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_mine_usage_V } }
 		}
 
 		visible = {

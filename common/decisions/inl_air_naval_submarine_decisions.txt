@@ -1,13 +1,13 @@
 # Air Combat, Naval Gunnery and Submarine Warfare schools
 inl_institute_category = {
 	inl_air_combat_school = {
-		priority = 77
+		priority = 977
 		icon = GFX_decision_generic_air
 		allowed = {
 		}
 		available = {
-			NOT = { has_country_flag = inl_educating }
-			NOT = { has_country_flag = inl_air_combat_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_studying NOT = { has_country_flag = inl_educating } }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_air_combat_V } }
 		}
 		visible = {
 			OR = { has_country_flag = inl_dept_air has_decision = inl_air_combat_school }
@@ -33,12 +33,12 @@ inl_institute_category = {
 		}
 	}
 	inl_air_combat_school_cheats = {
-		priority = 77
+		priority = 977
 		icon = GFX_decision_generic_air
 		allowed = {
 		}
 		available = {
-			NOT = { has_country_flag = inl_air_combat_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_air_combat_V } }
 		}
 		visible = {
 			OR = { has_country_flag = inl_dept_air has_decision = inl_air_combat_school_cheats }
@@ -57,12 +57,12 @@ inl_institute_category = {
 		}
 	}
 	inl_air_combat_school_cheats_max = {
-		priority = 77
+		priority = 977
 		icon = GFX_decision_generic_air
 		allowed = {
 		}
 		available = {
-			NOT = { has_country_flag = inl_air_combat_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_air_combat_V } }
 		}
 		visible = {
 			OR = { has_country_flag = inl_dept_air has_decision = inl_air_combat_school_cheats_max }
@@ -83,13 +83,13 @@ inl_institute_category = {
 		}
 	}
 	inl_naval_gunnery_school = {
-		priority = 39
+		priority = 339
 		icon = GFX_decision_generic_naval
 		allowed = {
 		}
 		available = {
-			NOT = { has_country_flag = inl_educating }
-			NOT = { has_country_flag = inl_naval_gunnery_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_studying NOT = { has_country_flag = inl_educating } }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_naval_gunnery_V } }
 		}
 		visible = {
 			OR = { has_country_flag = inl_dept_naval has_decision = inl_naval_gunnery_school }
@@ -115,12 +115,12 @@ inl_institute_category = {
 		}
 	}
 	inl_naval_gunnery_school_cheats = {
-		priority = 39
+		priority = 339
 		icon = GFX_decision_generic_naval
 		allowed = {
 		}
 		available = {
-			NOT = { has_country_flag = inl_naval_gunnery_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_naval_gunnery_V } }
 		}
 		visible = {
 			OR = { has_country_flag = inl_dept_naval has_decision = inl_naval_gunnery_school_cheats }
@@ -139,12 +139,12 @@ inl_institute_category = {
 		}
 	}
 	inl_naval_gunnery_school_cheats_max = {
-		priority = 39
+		priority = 339
 		icon = GFX_decision_generic_naval
 		allowed = {
 		}
 		available = {
-			NOT = { has_country_flag = inl_naval_gunnery_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_naval_gunnery_V } }
 		}
 		visible = {
 			OR = { has_country_flag = inl_dept_naval has_decision = inl_naval_gunnery_school_cheats_max }
@@ -165,13 +165,13 @@ inl_institute_category = {
 		}
 	}
 	inl_submarine_warfare_school = {
-		priority = 19
+		priority = 319
 		icon = GFX_decision_generic_human_torpedo
 		allowed = {
 		}
 		available = {
-			NOT = { has_country_flag = inl_educating }
-			NOT = { has_country_flag = inl_submarine_warfare_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_studying NOT = { has_country_flag = inl_educating } }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_submarine_warfare_V } }
 		}
 		visible = {
 			OR = { has_country_flag = inl_dept_naval has_decision = inl_submarine_warfare_school }
@@ -197,12 +197,12 @@ inl_institute_category = {
 		}
 	}
 	inl_submarine_warfare_school_cheats = {
-		priority = 19
+		priority = 319
 		icon = GFX_decision_generic_human_torpedo
 		allowed = {
 		}
 		available = {
-			NOT = { has_country_flag = inl_submarine_warfare_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_submarine_warfare_V } }
 		}
 		visible = {
 			OR = { has_country_flag = inl_dept_naval has_decision = inl_submarine_warfare_school_cheats }
@@ -221,12 +221,12 @@ inl_institute_category = {
 		}
 	}
 	inl_submarine_warfare_school_cheats_max = {
-		priority = 19
+		priority = 319
 		icon = GFX_decision_generic_human_torpedo
 		allowed = {
 		}
 		available = {
-			NOT = { has_country_flag = inl_submarine_warfare_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_submarine_warfare_V } }
 		}
 		visible = {
 			OR = { has_country_flag = inl_dept_naval has_decision = inl_submarine_warfare_school_cheats_max }

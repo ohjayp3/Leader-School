@@ -3,13 +3,13 @@
 inl_institute_category = {
 	# ---- normal ----
 	inl_partnership_school = {
-		priority = 50
+		priority = 550
 		icon = GFX_decision_generic_merge_plant_materiel
 		allowed = {
 		}
 		available = {
-			NOT = { has_country_flag = inl_educating }
-			NOT = { has_country_flag = inl_industrialist_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_studying NOT = { has_country_flag = inl_educating } }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_industrialist_V } }
 		}
 		visible = {
 			OR = { has_country_flag = inl_dept_industry has_decision = inl_partnership_school }
@@ -36,13 +36,13 @@ inl_institute_category = {
 		}
 	}
 	inl_grand_projects_school = {
-		priority = 22
+		priority = 222
 		icon = GFX_decision_generic_merge_plant_aircraft
 		allowed = {
 		}
 		available = {
-			NOT = { has_country_flag = inl_educating }
-			NOT = { has_country_flag = inl_visionary_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_studying NOT = { has_country_flag = inl_educating } }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_visionary_V } }
 		}
 		visible = {
 			OR = { has_country_flag = inl_dept_research has_decision = inl_grand_projects_school }
@@ -69,13 +69,13 @@ inl_institute_category = {
 		}
 	}
 	inl_railways_school = {
-		priority = 29
+		priority = 529
 		icon = GFX_decision_generic_train
 		allowed = {
 		}
 		available = {
-			NOT = { has_country_flag = inl_educating }
-			NOT = { has_country_flag = inl_railwayman_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_studying NOT = { has_country_flag = inl_educating } }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_railwayman_V } }
 		}
 		visible = {
 			OR = { has_country_flag = inl_dept_industry has_decision = inl_railways_school }
@@ -105,12 +105,12 @@ inl_institute_category = {
 	# ---- realistic ----
 	# ---- cheats ----
 	inl_partnership_school_cheats = {
-		priority = 50
+		priority = 550
 		icon = GFX_decision_generic_merge_plant_materiel
 		allowed = {
 		}
 		available = {
-			NOT = { has_country_flag = inl_industrialist_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_industrialist_V } }
 		}
 		visible = {
 			OR = { has_country_flag = inl_dept_industry has_decision = inl_partnership_school_cheats }
@@ -130,12 +130,12 @@ inl_institute_category = {
 		}
 	}
 	inl_grand_projects_school_cheats = {
-		priority = 22
+		priority = 222
 		icon = GFX_decision_generic_merge_plant_aircraft
 		allowed = {
 		}
 		available = {
-			NOT = { has_country_flag = inl_visionary_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_visionary_V } }
 		}
 		visible = {
 			OR = { has_country_flag = inl_dept_research has_decision = inl_grand_projects_school_cheats }
@@ -155,12 +155,12 @@ inl_institute_category = {
 		}
 	}
 	inl_railways_school_cheats = {
-		priority = 29
+		priority = 529
 		icon = GFX_decision_generic_train
 		allowed = {
 		}
 		available = {
-			NOT = { has_country_flag = inl_railwayman_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_railwayman_V } }
 		}
 		visible = {
 			OR = { has_country_flag = inl_dept_industry has_decision = inl_railways_school_cheats }
@@ -180,12 +180,12 @@ inl_institute_category = {
 	}
 	# ---- cheats_max ----
 	inl_partnership_school_cheats_max = {
-		priority = 50
+		priority = 550
 		icon = GFX_decision_generic_merge_plant_materiel
 		allowed = {
 		}
 		available = {
-			NOT = { has_country_flag = inl_industrialist_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_industrialist_V } }
 		}
 		visible = {
 			OR = { has_country_flag = inl_dept_industry has_decision = inl_partnership_school_cheats_max }
@@ -206,12 +206,12 @@ inl_institute_category = {
 		}
 	}
 	inl_grand_projects_school_cheats_max = {
-		priority = 22
+		priority = 222
 		icon = GFX_decision_generic_merge_plant_aircraft
 		allowed = {
 		}
 		available = {
-			NOT = { has_country_flag = inl_visionary_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_visionary_V } }
 		}
 		visible = {
 			OR = { has_country_flag = inl_dept_research has_decision = inl_grand_projects_school_cheats_max }
@@ -232,12 +232,12 @@ inl_institute_category = {
 		}
 	}
 	inl_railways_school_cheats_max = {
-		priority = 29
+		priority = 529
 		icon = GFX_decision_generic_train
 		allowed = {
 		}
 		available = {
-			NOT = { has_country_flag = inl_railwayman_V }
+			custom_trigger_tooltip = { tooltip = inl_tt_not_top_level NOT = { has_country_flag = inl_railwayman_V } }
 		}
 		visible = {
 			OR = { has_country_flag = inl_dept_industry has_decision = inl_railways_school_cheats_max }

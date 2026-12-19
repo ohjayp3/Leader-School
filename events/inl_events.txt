@@ -5,7 +5,9 @@ country_event = {
 	
 	id = inl.9
 	title = inl.9.t
-	desc = inl.9.d
+	# inl_last_school: 0 = Author's picks bundle (generic text), 1+ = one school (named)
+	desc = { text = inl.9.d trigger = { NOT = { check_variable = { inl_last_school > 0 } } } }
+	desc = { text = inl.9.d_school trigger = { check_variable = { inl_last_school > 0 } } }
 	picture = GFX_report_event_generic_read_write
 	
 	timeout_days=5
@@ -17,4 +19,28 @@ country_event = {
 		name = inl.9.a
 	}
 
+}
+
+# Confirmation for Unlearn everything (decision inl_unlearn_all).
+# The decision has already charged inl_unlearn_all_cost, so No gives it back.
+country_event = {
+	id = inl.20
+	title = inl.20.t
+	desc = inl.20.d
+	picture = GFX_report_event_generic_read_write
+
+	fire_only_once = no
+	is_triggered_only = yes
+
+	option = {
+		name = inl.20.a
+		inl_unlearn_all_schools = yes
+	}
+	option = {
+		name = inl.20.b
+		if = {
+			limit = { check_variable = { inl_unlearn_all_cost > 0 } }
+			add_political_power = var:inl_unlearn_all_cost
+		}
+	}
 }
