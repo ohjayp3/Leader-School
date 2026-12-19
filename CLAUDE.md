@@ -17,6 +17,9 @@ Write a new handover file before the release is finished:
 - Open a GitHub issue for every bug that is still open or planned work that is
   not done, and link it from the handover.
 - Update `PLAN.md`, `RELEASE_NOTES.md` and the version in `descriptor.mod` as usual.
+- Publishing: Oli creates a release on github.com with a new tag (such as `v4.7`) matching
+  `descriptor.mod`; `.github/workflows/release.yml` builds and attaches the zip. Claude can't
+  create releases or tags from its sessions.
 
 ## What goes where
 
