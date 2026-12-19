@@ -27,3 +27,18 @@ Write a new handover file before the release is finished:
 - `PLAN.md`: only work still to do. Remove an item once it is done.
 - `docs/handover/`: one short file per release, for the next session only.
 - GitHub issues: open bugs and planned work.
+
+## Automations in this repo
+
+- `tools/check_mod.py`: quick checks (braces, UTF-8, localisation keys in all six languages,
+  BOM and `l_<lang>:` header, `inl` prefix). A hook in `.claude/settings.json` runs it after
+  every edit to a `.txt`, `.yml` or `.gfx` file; CI runs it on every PR.
+- `.github/workflows/check.yml`: the check above plus CWTools, which comments on lines that
+  use unknown effects, triggers or modifiers (warning only for now).
+- Stop hook: won't let a session finish while `descriptor.mod`'s version has no handover
+  file or `RELEASE_NOTES.md` section.
+- `tools/school_values.py`: every school's value per level. `tools/compare_install.py`:
+  compares the repo with an installed copy.
+- Skills: `/release` (release checklist), `/sync-install` (update Oli's installed copy and
+  read `error.log`), `hoi4-balance-rules` (Oli's balance decisions, loaded automatically).
+- Agents: `code-reviewer`, `balance-auditor` (checks values against the balance rules).

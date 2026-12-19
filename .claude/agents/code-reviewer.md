@@ -22,5 +22,9 @@ look for:
 - Every name in the code uses the `inl` prefix (files, decisions, flags,
   variables, effects, events, text keys, sprites), so the mod never clashes
   with School for leaders Remastered. New names must keep it.
-- `common/decisions/inl_decisions.txt` uses a legacy encoding
-  and CRLF line endings. Edits must keep both.
+- Script files (`.txt`) are UTF-8 with LF line endings. (`inl_decisions.txt`
+  used a legacy encoding and CRLF before v4.5; that is no longer true.)
+
+Start by running `python3 tools/check_mod.py`: it already checks braces,
+localisation keys in all six languages, BOMs and the `inl` prefix, so spend
+the review on what it can't see.
