@@ -3,11 +3,7 @@ inl_grant_officer_training_I = {
 	custom_effect_tooltip = inl_grant_officer_training_I_tt
 	hidden_effect = {
 		inl_init_institute = yes
-		clr_country_flag = inl_officer_training_I
-		clr_country_flag = inl_officer_training_II
-		clr_country_flag = inl_officer_training_III
-		clr_country_flag = inl_officer_training_IV
-		clr_country_flag = inl_officer_training_V
+		inl_clear_officer_training_levels = yes
 		set_country_flag = inl_officer_training_I
 		set_variable = { inl_army_leader_start_level = 1 }
 		set_variable = { inl_army_leader_start_attack_level = 0 }
@@ -22,11 +18,7 @@ inl_grant_officer_training_II = {
 	custom_effect_tooltip = inl_grant_officer_training_II_tt
 	hidden_effect = {
 		inl_init_institute = yes
-		clr_country_flag = inl_officer_training_I
-		clr_country_flag = inl_officer_training_II
-		clr_country_flag = inl_officer_training_III
-		clr_country_flag = inl_officer_training_IV
-		clr_country_flag = inl_officer_training_V
+		inl_clear_officer_training_levels = yes
 		set_country_flag = inl_officer_training_II
 		set_variable = { inl_army_leader_start_level = 1 }
 		set_variable = { inl_army_leader_start_attack_level = 1 }
@@ -41,11 +33,7 @@ inl_grant_officer_training_III = {
 	custom_effect_tooltip = inl_grant_officer_training_III_tt
 	hidden_effect = {
 		inl_init_institute = yes
-		clr_country_flag = inl_officer_training_I
-		clr_country_flag = inl_officer_training_II
-		clr_country_flag = inl_officer_training_III
-		clr_country_flag = inl_officer_training_IV
-		clr_country_flag = inl_officer_training_V
+		inl_clear_officer_training_levels = yes
 		set_country_flag = inl_officer_training_III
 		set_variable = { inl_army_leader_start_level = 1 }
 		set_variable = { inl_army_leader_start_attack_level = 1 }
@@ -60,11 +48,7 @@ inl_grant_officer_training_IV = {
 	custom_effect_tooltip = inl_grant_officer_training_IV_tt
 	hidden_effect = {
 		inl_init_institute = yes
-		clr_country_flag = inl_officer_training_I
-		clr_country_flag = inl_officer_training_II
-		clr_country_flag = inl_officer_training_III
-		clr_country_flag = inl_officer_training_IV
-		clr_country_flag = inl_officer_training_V
+		inl_clear_officer_training_levels = yes
 		set_country_flag = inl_officer_training_IV
 		set_variable = { inl_army_leader_start_level = 1 }
 		set_variable = { inl_army_leader_start_attack_level = 1 }
@@ -79,11 +63,7 @@ inl_grant_officer_training_V = {
 	custom_effect_tooltip = inl_grant_officer_training_V_tt
 	hidden_effect = {
 		inl_init_institute = yes
-		clr_country_flag = inl_officer_training_I
-		clr_country_flag = inl_officer_training_II
-		clr_country_flag = inl_officer_training_III
-		clr_country_flag = inl_officer_training_IV
-		clr_country_flag = inl_officer_training_V
+		inl_clear_officer_training_levels = yes
 		set_country_flag = inl_officer_training_V
 		set_variable = { inl_army_leader_start_level = 2 }
 		set_variable = { inl_army_leader_start_attack_level = 1 }
@@ -98,11 +78,7 @@ inl_reset_officer_training = {
 	custom_effect_tooltip = inl_unlearn_tt
 	hidden_effect = {
 		inl_init_institute = yes
-		clr_country_flag = inl_officer_training_I
-		clr_country_flag = inl_officer_training_II
-		clr_country_flag = inl_officer_training_III
-		clr_country_flag = inl_officer_training_IV
-		clr_country_flag = inl_officer_training_V
+		inl_clear_officer_training_levels = yes
 		set_variable = { inl_army_leader_start_level = 0 }
 		set_variable = { inl_army_leader_start_attack_level = 0 }
 		set_variable = { inl_army_leader_start_defense_level = 0 }
@@ -116,11 +92,7 @@ inl_grant_logistics_discipline_I = {
 	custom_effect_tooltip = inl_grant_logistics_discipline_I_tt
 	hidden_effect = {
 		inl_init_institute = yes
-		clr_country_flag = inl_logistics_discipline_I
-		clr_country_flag = inl_logistics_discipline_II
-		clr_country_flag = inl_logistics_discipline_III
-		clr_country_flag = inl_logistics_discipline_IV
-		clr_country_flag = inl_logistics_discipline_V
+		inl_clear_logistics_discipline_levels = yes
 		set_country_flag = inl_logistics_discipline_I
 		set_variable = { inl_supply_consumption_factor = -0.05 }
 		set_variable = { inl_army_fuel_consumption_factor = -0.1 }
@@ -132,11 +104,7 @@ inl_grant_logistics_discipline_II = {
 	custom_effect_tooltip = inl_grant_logistics_discipline_II_tt
 	hidden_effect = {
 		inl_init_institute = yes
-		clr_country_flag = inl_logistics_discipline_I
-		clr_country_flag = inl_logistics_discipline_II
-		clr_country_flag = inl_logistics_discipline_III
-		clr_country_flag = inl_logistics_discipline_IV
-		clr_country_flag = inl_logistics_discipline_V
+		inl_clear_logistics_discipline_levels = yes
 		set_country_flag = inl_logistics_discipline_II
 		set_variable = { inl_supply_consumption_factor = -0.1 }
 		set_variable = { inl_army_fuel_consumption_factor = -0.2 }
@@ -148,11 +116,7 @@ inl_grant_logistics_discipline_III = {
 	custom_effect_tooltip = inl_grant_logistics_discipline_III_tt
 	hidden_effect = {
 		inl_init_institute = yes
-		clr_country_flag = inl_logistics_discipline_I
-		clr_country_flag = inl_logistics_discipline_II
-		clr_country_flag = inl_logistics_discipline_III
-		clr_country_flag = inl_logistics_discipline_IV
-		clr_country_flag = inl_logistics_discipline_V
+		inl_clear_logistics_discipline_levels = yes
 		set_country_flag = inl_logistics_discipline_III
 		set_variable = { inl_supply_consumption_factor = -0.15 }
 		set_variable = { inl_army_fuel_consumption_factor = -0.3 }
@@ -164,11 +128,7 @@ inl_grant_logistics_discipline_IV = {
 	custom_effect_tooltip = inl_grant_logistics_discipline_IV_tt
 	hidden_effect = {
 		inl_init_institute = yes
-		clr_country_flag = inl_logistics_discipline_I
-		clr_country_flag = inl_logistics_discipline_II
-		clr_country_flag = inl_logistics_discipline_III
-		clr_country_flag = inl_logistics_discipline_IV
-		clr_country_flag = inl_logistics_discipline_V
+		inl_clear_logistics_discipline_levels = yes
 		set_country_flag = inl_logistics_discipline_IV
 		set_variable = { inl_supply_consumption_factor = -0.2 }
 		set_variable = { inl_army_fuel_consumption_factor = -0.4 }
@@ -180,11 +140,7 @@ inl_grant_logistics_discipline_V = {
 	custom_effect_tooltip = inl_grant_logistics_discipline_V_tt
 	hidden_effect = {
 		inl_init_institute = yes
-		clr_country_flag = inl_logistics_discipline_I
-		clr_country_flag = inl_logistics_discipline_II
-		clr_country_flag = inl_logistics_discipline_III
-		clr_country_flag = inl_logistics_discipline_IV
-		clr_country_flag = inl_logistics_discipline_V
+		inl_clear_logistics_discipline_levels = yes
 		set_country_flag = inl_logistics_discipline_V
 		set_variable = { inl_supply_consumption_factor = -0.25 }
 		set_variable = { inl_army_fuel_consumption_factor = -0.5 }
@@ -196,11 +152,7 @@ inl_reset_logistics_discipline = {
 	custom_effect_tooltip = inl_unlearn_tt
 	hidden_effect = {
 		inl_init_institute = yes
-		clr_country_flag = inl_logistics_discipline_I
-		clr_country_flag = inl_logistics_discipline_II
-		clr_country_flag = inl_logistics_discipline_III
-		clr_country_flag = inl_logistics_discipline_IV
-		clr_country_flag = inl_logistics_discipline_V
+		inl_clear_logistics_discipline_levels = yes
 		set_variable = { inl_supply_consumption_factor = 0 }
 		set_variable = { inl_army_fuel_consumption_factor = 0 }
 		force_update_dynamic_modifier = yes
@@ -211,11 +163,7 @@ inl_grant_licensing_I = {
 	custom_effect_tooltip = inl_grant_licensing_I_tt
 	hidden_effect = {
 		inl_init_institute = yes
-		clr_country_flag = inl_licensing_I
-		clr_country_flag = inl_licensing_II
-		clr_country_flag = inl_licensing_III
-		clr_country_flag = inl_licensing_IV
-		clr_country_flag = inl_licensing_V
+		inl_clear_licensing_levels = yes
 		set_country_flag = inl_licensing_I
 		set_variable = { inl_license_production_speed = 0.1 }
 		set_variable = { inl_license_purchase_cost = -0.1 }
@@ -228,11 +176,7 @@ inl_grant_licensing_II = {
 	custom_effect_tooltip = inl_grant_licensing_II_tt
 	hidden_effect = {
 		inl_init_institute = yes
-		clr_country_flag = inl_licensing_I
-		clr_country_flag = inl_licensing_II
-		clr_country_flag = inl_licensing_III
-		clr_country_flag = inl_licensing_IV
-		clr_country_flag = inl_licensing_V
+		inl_clear_licensing_levels = yes
 		set_country_flag = inl_licensing_II
 		set_variable = { inl_license_production_speed = 0.2 }
 		set_variable = { inl_license_purchase_cost = -0.2 }
@@ -245,11 +189,7 @@ inl_grant_licensing_III = {
 	custom_effect_tooltip = inl_grant_licensing_III_tt
 	hidden_effect = {
 		inl_init_institute = yes
-		clr_country_flag = inl_licensing_I
-		clr_country_flag = inl_licensing_II
-		clr_country_flag = inl_licensing_III
-		clr_country_flag = inl_licensing_IV
-		clr_country_flag = inl_licensing_V
+		inl_clear_licensing_levels = yes
 		set_country_flag = inl_licensing_III
 		set_variable = { inl_license_production_speed = 0.3 }
 		set_variable = { inl_license_purchase_cost = -0.3 }
@@ -262,11 +202,7 @@ inl_grant_licensing_IV = {
 	custom_effect_tooltip = inl_grant_licensing_IV_tt
 	hidden_effect = {
 		inl_init_institute = yes
-		clr_country_flag = inl_licensing_I
-		clr_country_flag = inl_licensing_II
-		clr_country_flag = inl_licensing_III
-		clr_country_flag = inl_licensing_IV
-		clr_country_flag = inl_licensing_V
+		inl_clear_licensing_levels = yes
 		set_country_flag = inl_licensing_IV
 		set_variable = { inl_license_production_speed = 0.4 }
 		set_variable = { inl_license_purchase_cost = -0.4 }
@@ -279,11 +215,7 @@ inl_grant_licensing_V = {
 	custom_effect_tooltip = inl_grant_licensing_V_tt
 	hidden_effect = {
 		inl_init_institute = yes
-		clr_country_flag = inl_licensing_I
-		clr_country_flag = inl_licensing_II
-		clr_country_flag = inl_licensing_III
-		clr_country_flag = inl_licensing_IV
-		clr_country_flag = inl_licensing_V
+		inl_clear_licensing_levels = yes
 		set_country_flag = inl_licensing_V
 		set_variable = { inl_license_production_speed = 0.5 }
 		set_variable = { inl_license_purchase_cost = -0.5 }
@@ -296,11 +228,7 @@ inl_reset_licensing = {
 	custom_effect_tooltip = inl_unlearn_tt
 	hidden_effect = {
 		inl_init_institute = yes
-		clr_country_flag = inl_licensing_I
-		clr_country_flag = inl_licensing_II
-		clr_country_flag = inl_licensing_III
-		clr_country_flag = inl_licensing_IV
-		clr_country_flag = inl_licensing_V
+		inl_clear_licensing_levels = yes
 		set_variable = { inl_license_production_speed = 0 }
 		set_variable = { inl_license_purchase_cost = 0 }
 		set_variable = { inl_license_tech_difference_speed = 0 }
@@ -312,11 +240,7 @@ inl_grant_fighter_aces_I = {
 	custom_effect_tooltip = inl_grant_fighter_aces_I_tt
 	hidden_effect = {
 		inl_init_institute = yes
-		clr_country_flag = inl_fighter_aces_I
-		clr_country_flag = inl_fighter_aces_II
-		clr_country_flag = inl_fighter_aces_III
-		clr_country_flag = inl_fighter_aces_IV
-		clr_country_flag = inl_fighter_aces_V
+		inl_clear_fighter_aces_levels = yes
 		set_country_flag = inl_fighter_aces_I
 		set_variable = { inl_air_ace_generation_chance_factor = 0.1 }
 		set_variable = { inl_ace_effectiveness_factor = 0.1 }
@@ -328,11 +252,7 @@ inl_grant_fighter_aces_II = {
 	custom_effect_tooltip = inl_grant_fighter_aces_II_tt
 	hidden_effect = {
 		inl_init_institute = yes
-		clr_country_flag = inl_fighter_aces_I
-		clr_country_flag = inl_fighter_aces_II
-		clr_country_flag = inl_fighter_aces_III
-		clr_country_flag = inl_fighter_aces_IV
-		clr_country_flag = inl_fighter_aces_V
+		inl_clear_fighter_aces_levels = yes
 		set_country_flag = inl_fighter_aces_II
 		set_variable = { inl_air_ace_generation_chance_factor = 0.2 }
 		set_variable = { inl_ace_effectiveness_factor = 0.2 }
@@ -344,11 +264,7 @@ inl_grant_fighter_aces_III = {
 	custom_effect_tooltip = inl_grant_fighter_aces_III_tt
 	hidden_effect = {
 		inl_init_institute = yes
-		clr_country_flag = inl_fighter_aces_I
-		clr_country_flag = inl_fighter_aces_II
-		clr_country_flag = inl_fighter_aces_III
-		clr_country_flag = inl_fighter_aces_IV
-		clr_country_flag = inl_fighter_aces_V
+		inl_clear_fighter_aces_levels = yes
 		set_country_flag = inl_fighter_aces_III
 		set_variable = { inl_air_ace_generation_chance_factor = 0.3 }
 		set_variable = { inl_ace_effectiveness_factor = 0.3 }
@@ -360,11 +276,7 @@ inl_grant_fighter_aces_IV = {
 	custom_effect_tooltip = inl_grant_fighter_aces_IV_tt
 	hidden_effect = {
 		inl_init_institute = yes
-		clr_country_flag = inl_fighter_aces_I
-		clr_country_flag = inl_fighter_aces_II
-		clr_country_flag = inl_fighter_aces_III
-		clr_country_flag = inl_fighter_aces_IV
-		clr_country_flag = inl_fighter_aces_V
+		inl_clear_fighter_aces_levels = yes
 		set_country_flag = inl_fighter_aces_IV
 		set_variable = { inl_air_ace_generation_chance_factor = 0.4 }
 		set_variable = { inl_ace_effectiveness_factor = 0.4 }
@@ -376,11 +288,7 @@ inl_grant_fighter_aces_V = {
 	custom_effect_tooltip = inl_grant_fighter_aces_V_tt
 	hidden_effect = {
 		inl_init_institute = yes
-		clr_country_flag = inl_fighter_aces_I
-		clr_country_flag = inl_fighter_aces_II
-		clr_country_flag = inl_fighter_aces_III
-		clr_country_flag = inl_fighter_aces_IV
-		clr_country_flag = inl_fighter_aces_V
+		inl_clear_fighter_aces_levels = yes
 		set_country_flag = inl_fighter_aces_V
 		set_variable = { inl_air_ace_generation_chance_factor = 0.5 }
 		set_variable = { inl_ace_effectiveness_factor = 0.5 }
@@ -392,11 +300,7 @@ inl_reset_fighter_aces = {
 	custom_effect_tooltip = inl_unlearn_tt
 	hidden_effect = {
 		inl_init_institute = yes
-		clr_country_flag = inl_fighter_aces_I
-		clr_country_flag = inl_fighter_aces_II
-		clr_country_flag = inl_fighter_aces_III
-		clr_country_flag = inl_fighter_aces_IV
-		clr_country_flag = inl_fighter_aces_V
+		inl_clear_fighter_aces_levels = yes
 		set_variable = { inl_air_ace_generation_chance_factor = 0 }
 		set_variable = { inl_ace_effectiveness_factor = 0 }
 		force_update_dynamic_modifier = yes
@@ -407,11 +311,7 @@ inl_grant_fortification_I = {
 	custom_effect_tooltip = inl_grant_fortification_I_tt
 	hidden_effect = {
 		inl_init_institute = yes
-		clr_country_flag = inl_fortification_I
-		clr_country_flag = inl_fortification_II
-		clr_country_flag = inl_fortification_III
-		clr_country_flag = inl_fortification_IV
-		clr_country_flag = inl_fortification_V
+		inl_clear_fortification_levels = yes
 		set_country_flag = inl_fortification_I
 		set_variable = { inl_production_speed_bunker_factor = 0.1 }
 		set_variable = { inl_production_speed_coastal_bunker_factor = 0.1 }
@@ -423,11 +323,7 @@ inl_grant_fortification_II = {
 	custom_effect_tooltip = inl_grant_fortification_II_tt
 	hidden_effect = {
 		inl_init_institute = yes
-		clr_country_flag = inl_fortification_I
-		clr_country_flag = inl_fortification_II
-		clr_country_flag = inl_fortification_III
-		clr_country_flag = inl_fortification_IV
-		clr_country_flag = inl_fortification_V
+		inl_clear_fortification_levels = yes
 		set_country_flag = inl_fortification_II
 		set_variable = { inl_production_speed_bunker_factor = 0.2 }
 		set_variable = { inl_production_speed_coastal_bunker_factor = 0.2 }
@@ -439,11 +335,7 @@ inl_grant_fortification_III = {
 	custom_effect_tooltip = inl_grant_fortification_III_tt
 	hidden_effect = {
 		inl_init_institute = yes
-		clr_country_flag = inl_fortification_I
-		clr_country_flag = inl_fortification_II
-		clr_country_flag = inl_fortification_III
-		clr_country_flag = inl_fortification_IV
-		clr_country_flag = inl_fortification_V
+		inl_clear_fortification_levels = yes
 		set_country_flag = inl_fortification_III
 		set_variable = { inl_production_speed_bunker_factor = 0.3 }
 		set_variable = { inl_production_speed_coastal_bunker_factor = 0.3 }
@@ -455,11 +347,7 @@ inl_grant_fortification_IV = {
 	custom_effect_tooltip = inl_grant_fortification_IV_tt
 	hidden_effect = {
 		inl_init_institute = yes
-		clr_country_flag = inl_fortification_I
-		clr_country_flag = inl_fortification_II
-		clr_country_flag = inl_fortification_III
-		clr_country_flag = inl_fortification_IV
-		clr_country_flag = inl_fortification_V
+		inl_clear_fortification_levels = yes
 		set_country_flag = inl_fortification_IV
 		set_variable = { inl_production_speed_bunker_factor = 0.4 }
 		set_variable = { inl_production_speed_coastal_bunker_factor = 0.4 }
@@ -471,11 +359,7 @@ inl_grant_fortification_V = {
 	custom_effect_tooltip = inl_grant_fortification_V_tt
 	hidden_effect = {
 		inl_init_institute = yes
-		clr_country_flag = inl_fortification_I
-		clr_country_flag = inl_fortification_II
-		clr_country_flag = inl_fortification_III
-		clr_country_flag = inl_fortification_IV
-		clr_country_flag = inl_fortification_V
+		inl_clear_fortification_levels = yes
 		set_country_flag = inl_fortification_V
 		set_variable = { inl_production_speed_bunker_factor = 0.5 }
 		set_variable = { inl_production_speed_coastal_bunker_factor = 0.5 }
@@ -487,11 +371,7 @@ inl_reset_fortification = {
 	custom_effect_tooltip = inl_unlearn_tt
 	hidden_effect = {
 		inl_init_institute = yes
-		clr_country_flag = inl_fortification_I
-		clr_country_flag = inl_fortification_II
-		clr_country_flag = inl_fortification_III
-		clr_country_flag = inl_fortification_IV
-		clr_country_flag = inl_fortification_V
+		inl_clear_fortification_levels = yes
 		set_variable = { inl_production_speed_bunker_factor = 0 }
 		set_variable = { inl_production_speed_coastal_bunker_factor = 0 }
 		force_update_dynamic_modifier = yes
@@ -1113,11 +993,7 @@ inl_grant_naval_scouting_I = {
 	custom_effect_tooltip = inl_grant_naval_scouting_I_tt
 	hidden_effect = {
 		inl_init_institute = yes
-		clr_country_flag = inl_naval_scouting_I
-		clr_country_flag = inl_naval_scouting_II
-		clr_country_flag = inl_naval_scouting_III
-		clr_country_flag = inl_naval_scouting_IV
-		clr_country_flag = inl_naval_scouting_V
+		inl_clear_naval_scouting_levels = yes
 		set_country_flag = inl_naval_scouting_I
 		set_variable = { inl_naval_detection = 0.1 }
 		set_variable = { inl_spotting_chance = 0.1 }
@@ -1131,11 +1007,7 @@ inl_grant_naval_scouting_II = {
 	custom_effect_tooltip = inl_grant_naval_scouting_II_tt
 	hidden_effect = {
 		inl_init_institute = yes
-		clr_country_flag = inl_naval_scouting_I
-		clr_country_flag = inl_naval_scouting_II
-		clr_country_flag = inl_naval_scouting_III
-		clr_country_flag = inl_naval_scouting_IV
-		clr_country_flag = inl_naval_scouting_V
+		inl_clear_naval_scouting_levels = yes
 		set_country_flag = inl_naval_scouting_II
 		set_variable = { inl_naval_detection = 0.2 }
 		set_variable = { inl_spotting_chance = 0.2 }
@@ -1149,11 +1021,7 @@ inl_grant_naval_scouting_III = {
 	custom_effect_tooltip = inl_grant_naval_scouting_III_tt
 	hidden_effect = {
 		inl_init_institute = yes
-		clr_country_flag = inl_naval_scouting_I
-		clr_country_flag = inl_naval_scouting_II
-		clr_country_flag = inl_naval_scouting_III
-		clr_country_flag = inl_naval_scouting_IV
-		clr_country_flag = inl_naval_scouting_V
+		inl_clear_naval_scouting_levels = yes
 		set_country_flag = inl_naval_scouting_III
 		set_variable = { inl_naval_detection = 0.3 }
 		set_variable = { inl_spotting_chance = 0.3 }
@@ -1167,11 +1035,7 @@ inl_grant_naval_scouting_IV = {
 	custom_effect_tooltip = inl_grant_naval_scouting_IV_tt
 	hidden_effect = {
 		inl_init_institute = yes
-		clr_country_flag = inl_naval_scouting_I
-		clr_country_flag = inl_naval_scouting_II
-		clr_country_flag = inl_naval_scouting_III
-		clr_country_flag = inl_naval_scouting_IV
-		clr_country_flag = inl_naval_scouting_V
+		inl_clear_naval_scouting_levels = yes
 		set_country_flag = inl_naval_scouting_IV
 		set_variable = { inl_naval_detection = 0.4 }
 		set_variable = { inl_spotting_chance = 0.4 }
@@ -1185,11 +1049,7 @@ inl_grant_naval_scouting_V = {
 	custom_effect_tooltip = inl_grant_naval_scouting_V_tt
 	hidden_effect = {
 		inl_init_institute = yes
-		clr_country_flag = inl_naval_scouting_I
-		clr_country_flag = inl_naval_scouting_II
-		clr_country_flag = inl_naval_scouting_III
-		clr_country_flag = inl_naval_scouting_IV
-		clr_country_flag = inl_naval_scouting_V
+		inl_clear_naval_scouting_levels = yes
 		set_country_flag = inl_naval_scouting_V
 		set_variable = { inl_naval_detection = 0.5 }
 		set_variable = { inl_spotting_chance = 0.5 }
@@ -1203,11 +1063,7 @@ inl_reset_naval_scouting = {
 	custom_effect_tooltip = inl_unlearn_tt
 	hidden_effect = {
 		inl_init_institute = yes
-		clr_country_flag = inl_naval_scouting_I
-		clr_country_flag = inl_naval_scouting_II
-		clr_country_flag = inl_naval_scouting_III
-		clr_country_flag = inl_naval_scouting_IV
-		clr_country_flag = inl_naval_scouting_V
+		inl_clear_naval_scouting_levels = yes
 		set_variable = { inl_naval_detection = 0 }
 		set_variable = { inl_spotting_chance = 0 }
 		set_variable = { inl_screening_efficiency = 0 }

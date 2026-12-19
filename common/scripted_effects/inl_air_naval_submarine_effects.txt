@@ -2,11 +2,7 @@ inl_grant_air_combat_I = {
 	custom_effect_tooltip = inl_grant_air_combat_I_tt
 	hidden_effect = {
 		inl_init_institute = yes
-		clr_country_flag = inl_air_combat_I
-		clr_country_flag = inl_air_combat_II
-		clr_country_flag = inl_air_combat_III
-		clr_country_flag = inl_air_combat_IV
-		clr_country_flag = inl_air_combat_V
+		inl_clear_air_combat_levels = yes
 		set_country_flag = inl_air_combat_I
 		set_variable = { inl_air_attack_factor = 0.05 }
 		set_variable = { inl_air_cas_efficiency = 0.05 }
@@ -18,11 +14,7 @@ inl_grant_air_combat_II = {
 	custom_effect_tooltip = inl_grant_air_combat_II_tt
 	hidden_effect = {
 		inl_init_institute = yes
-		clr_country_flag = inl_air_combat_I
-		clr_country_flag = inl_air_combat_II
-		clr_country_flag = inl_air_combat_III
-		clr_country_flag = inl_air_combat_IV
-		clr_country_flag = inl_air_combat_V
+		inl_clear_air_combat_levels = yes
 		set_country_flag = inl_air_combat_II
 		set_variable = { inl_air_attack_factor = 0.1 }
 		set_variable = { inl_air_cas_efficiency = 0.1 }
@@ -34,11 +26,7 @@ inl_grant_air_combat_III = {
 	custom_effect_tooltip = inl_grant_air_combat_III_tt
 	hidden_effect = {
 		inl_init_institute = yes
-		clr_country_flag = inl_air_combat_I
-		clr_country_flag = inl_air_combat_II
-		clr_country_flag = inl_air_combat_III
-		clr_country_flag = inl_air_combat_IV
-		clr_country_flag = inl_air_combat_V
+		inl_clear_air_combat_levels = yes
 		set_country_flag = inl_air_combat_III
 		set_variable = { inl_air_attack_factor = 0.15 }
 		set_variable = { inl_air_cas_efficiency = 0.15 }
@@ -50,11 +38,7 @@ inl_grant_air_combat_IV = {
 	custom_effect_tooltip = inl_grant_air_combat_IV_tt
 	hidden_effect = {
 		inl_init_institute = yes
-		clr_country_flag = inl_air_combat_I
-		clr_country_flag = inl_air_combat_II
-		clr_country_flag = inl_air_combat_III
-		clr_country_flag = inl_air_combat_IV
-		clr_country_flag = inl_air_combat_V
+		inl_clear_air_combat_levels = yes
 		set_country_flag = inl_air_combat_IV
 		set_variable = { inl_air_attack_factor = 0.2 }
 		set_variable = { inl_air_cas_efficiency = 0.2 }
@@ -66,11 +50,7 @@ inl_grant_air_combat_V = {
 	custom_effect_tooltip = inl_grant_air_combat_V_tt
 	hidden_effect = {
 		inl_init_institute = yes
-		clr_country_flag = inl_air_combat_I
-		clr_country_flag = inl_air_combat_II
-		clr_country_flag = inl_air_combat_III
-		clr_country_flag = inl_air_combat_IV
-		clr_country_flag = inl_air_combat_V
+		inl_clear_air_combat_levels = yes
 		set_country_flag = inl_air_combat_V
 		set_variable = { inl_air_attack_factor = 0.25 }
 		set_variable = { inl_air_cas_efficiency = 0.25 }
@@ -82,11 +62,7 @@ inl_reset_air_combat = {
 	custom_effect_tooltip = inl_unlearn_tt
 	hidden_effect = {
 		inl_init_institute = yes
-		clr_country_flag = inl_air_combat_I
-		clr_country_flag = inl_air_combat_II
-		clr_country_flag = inl_air_combat_III
-		clr_country_flag = inl_air_combat_IV
-		clr_country_flag = inl_air_combat_V
+		inl_clear_air_combat_levels = yes
 		set_variable = { inl_air_attack_factor = 0 }
 		set_variable = { inl_air_cas_efficiency = 0 }
 		force_update_dynamic_modifier = yes
@@ -97,11 +73,7 @@ inl_grant_naval_gunnery_I = {
 	custom_effect_tooltip = inl_grant_naval_gunnery_I_tt
 	hidden_effect = {
 		inl_init_institute = yes
-		clr_country_flag = inl_naval_gunnery_I
-		clr_country_flag = inl_naval_gunnery_II
-		clr_country_flag = inl_naval_gunnery_III
-		clr_country_flag = inl_naval_gunnery_IV
-		clr_country_flag = inl_naval_gunnery_V
+		inl_clear_naval_gunnery_levels = yes
 		set_country_flag = inl_naval_gunnery_I
 		set_variable = { inl_naval_damage_factor = 0.05 }
 		set_variable = { inl_navy_capital_ship_attack_factor = 0.05 }
@@ -113,11 +85,7 @@ inl_grant_naval_gunnery_II = {
 	custom_effect_tooltip = inl_grant_naval_gunnery_II_tt
 	hidden_effect = {
 		inl_init_institute = yes
-		clr_country_flag = inl_naval_gunnery_I
-		clr_country_flag = inl_naval_gunnery_II
-		clr_country_flag = inl_naval_gunnery_III
-		clr_country_flag = inl_naval_gunnery_IV
-		clr_country_flag = inl_naval_gunnery_V
+		inl_clear_naval_gunnery_levels = yes
 		set_country_flag = inl_naval_gunnery_II
 		set_variable = { inl_naval_damage_factor = 0.1 }
 		set_variable = { inl_navy_capital_ship_attack_factor = 0.1 }
@@ -129,11 +97,7 @@ inl_grant_naval_gunnery_III = {
 	custom_effect_tooltip = inl_grant_naval_gunnery_III_tt
 	hidden_effect = {
 		inl_init_institute = yes
-		clr_country_flag = inl_naval_gunnery_I
-		clr_country_flag = inl_naval_gunnery_II
-		clr_country_flag = inl_naval_gunnery_III
-		clr_country_flag = inl_naval_gunnery_IV
-		clr_country_flag = inl_naval_gunnery_V
+		inl_clear_naval_gunnery_levels = yes
 		set_country_flag = inl_naval_gunnery_III
 		set_variable = { inl_naval_damage_factor = 0.15 }
 		set_variable = { inl_navy_capital_ship_attack_factor = 0.15 }
@@ -145,11 +109,7 @@ inl_grant_naval_gunnery_IV = {
 	custom_effect_tooltip = inl_grant_naval_gunnery_IV_tt
 	hidden_effect = {
 		inl_init_institute = yes
-		clr_country_flag = inl_naval_gunnery_I
-		clr_country_flag = inl_naval_gunnery_II
-		clr_country_flag = inl_naval_gunnery_III
-		clr_country_flag = inl_naval_gunnery_IV
-		clr_country_flag = inl_naval_gunnery_V
+		inl_clear_naval_gunnery_levels = yes
 		set_country_flag = inl_naval_gunnery_IV
 		set_variable = { inl_naval_damage_factor = 0.2 }
 		set_variable = { inl_navy_capital_ship_attack_factor = 0.2 }
@@ -161,11 +121,7 @@ inl_grant_naval_gunnery_V = {
 	custom_effect_tooltip = inl_grant_naval_gunnery_V_tt
 	hidden_effect = {
 		inl_init_institute = yes
-		clr_country_flag = inl_naval_gunnery_I
-		clr_country_flag = inl_naval_gunnery_II
-		clr_country_flag = inl_naval_gunnery_III
-		clr_country_flag = inl_naval_gunnery_IV
-		clr_country_flag = inl_naval_gunnery_V
+		inl_clear_naval_gunnery_levels = yes
 		set_country_flag = inl_naval_gunnery_V
 		set_variable = { inl_naval_damage_factor = 0.25 }
 		set_variable = { inl_navy_capital_ship_attack_factor = 0.25 }
@@ -177,11 +133,7 @@ inl_reset_naval_gunnery = {
 	custom_effect_tooltip = inl_unlearn_tt
 	hidden_effect = {
 		inl_init_institute = yes
-		clr_country_flag = inl_naval_gunnery_I
-		clr_country_flag = inl_naval_gunnery_II
-		clr_country_flag = inl_naval_gunnery_III
-		clr_country_flag = inl_naval_gunnery_IV
-		clr_country_flag = inl_naval_gunnery_V
+		inl_clear_naval_gunnery_levels = yes
 		set_variable = { inl_naval_damage_factor = 0 }
 		set_variable = { inl_navy_capital_ship_attack_factor = 0 }
 		force_update_dynamic_modifier = yes
@@ -192,11 +144,7 @@ inl_grant_submarine_warfare_I = {
 	custom_effect_tooltip = inl_grant_submarine_warfare_I_tt
 	hidden_effect = {
 		inl_init_institute = yes
-		clr_country_flag = inl_submarine_warfare_I
-		clr_country_flag = inl_submarine_warfare_II
-		clr_country_flag = inl_submarine_warfare_III
-		clr_country_flag = inl_submarine_warfare_IV
-		clr_country_flag = inl_submarine_warfare_V
+		inl_clear_submarine_warfare_levels = yes
 		set_country_flag = inl_submarine_warfare_I
 		set_variable = { inl_convoy_raiding_efficiency_factor = 0.1 }
 		set_variable = { inl_navy_submarine_attack_factor = 0.1 }
@@ -208,11 +156,7 @@ inl_grant_submarine_warfare_II = {
 	custom_effect_tooltip = inl_grant_submarine_warfare_II_tt
 	hidden_effect = {
 		inl_init_institute = yes
-		clr_country_flag = inl_submarine_warfare_I
-		clr_country_flag = inl_submarine_warfare_II
-		clr_country_flag = inl_submarine_warfare_III
-		clr_country_flag = inl_submarine_warfare_IV
-		clr_country_flag = inl_submarine_warfare_V
+		inl_clear_submarine_warfare_levels = yes
 		set_country_flag = inl_submarine_warfare_II
 		set_variable = { inl_convoy_raiding_efficiency_factor = 0.2 }
 		set_variable = { inl_navy_submarine_attack_factor = 0.2 }
@@ -224,11 +168,7 @@ inl_grant_submarine_warfare_III = {
 	custom_effect_tooltip = inl_grant_submarine_warfare_III_tt
 	hidden_effect = {
 		inl_init_institute = yes
-		clr_country_flag = inl_submarine_warfare_I
-		clr_country_flag = inl_submarine_warfare_II
-		clr_country_flag = inl_submarine_warfare_III
-		clr_country_flag = inl_submarine_warfare_IV
-		clr_country_flag = inl_submarine_warfare_V
+		inl_clear_submarine_warfare_levels = yes
 		set_country_flag = inl_submarine_warfare_III
 		set_variable = { inl_convoy_raiding_efficiency_factor = 0.3 }
 		set_variable = { inl_navy_submarine_attack_factor = 0.3 }
@@ -240,11 +180,7 @@ inl_grant_submarine_warfare_IV = {
 	custom_effect_tooltip = inl_grant_submarine_warfare_IV_tt
 	hidden_effect = {
 		inl_init_institute = yes
-		clr_country_flag = inl_submarine_warfare_I
-		clr_country_flag = inl_submarine_warfare_II
-		clr_country_flag = inl_submarine_warfare_III
-		clr_country_flag = inl_submarine_warfare_IV
-		clr_country_flag = inl_submarine_warfare_V
+		inl_clear_submarine_warfare_levels = yes
 		set_country_flag = inl_submarine_warfare_IV
 		set_variable = { inl_convoy_raiding_efficiency_factor = 0.4 }
 		set_variable = { inl_navy_submarine_attack_factor = 0.4 }
@@ -256,11 +192,7 @@ inl_grant_submarine_warfare_V = {
 	custom_effect_tooltip = inl_grant_submarine_warfare_V_tt
 	hidden_effect = {
 		inl_init_institute = yes
-		clr_country_flag = inl_submarine_warfare_I
-		clr_country_flag = inl_submarine_warfare_II
-		clr_country_flag = inl_submarine_warfare_III
-		clr_country_flag = inl_submarine_warfare_IV
-		clr_country_flag = inl_submarine_warfare_V
+		inl_clear_submarine_warfare_levels = yes
 		set_country_flag = inl_submarine_warfare_V
 		set_variable = { inl_convoy_raiding_efficiency_factor = 0.5 }
 		set_variable = { inl_navy_submarine_attack_factor = 0.5 }
@@ -272,11 +204,7 @@ inl_reset_submarine_warfare = {
 	custom_effect_tooltip = inl_unlearn_tt
 	hidden_effect = {
 		inl_init_institute = yes
-		clr_country_flag = inl_submarine_warfare_I
-		clr_country_flag = inl_submarine_warfare_II
-		clr_country_flag = inl_submarine_warfare_III
-		clr_country_flag = inl_submarine_warfare_IV
-		clr_country_flag = inl_submarine_warfare_V
+		inl_clear_submarine_warfare_levels = yes
 		set_variable = { inl_convoy_raiding_efficiency_factor = 0 }
 		set_variable = { inl_navy_submarine_attack_factor = 0 }
 		force_update_dynamic_modifier = yes

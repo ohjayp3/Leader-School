@@ -1,6 +1,27 @@
-**Institute of National Leadership** v4.4 for Hearts of Iron IV 1.20.
+**Institute of National Leadership** v4.5 for Hearts of Iron IV 1.20.
 
-## What's new in v4.4
+## What's new in v4.5
+
+A code clean-up, about 13,700 fewer lines of script. Prices, timers and bonuses are unchanged,
+apart from the study penalties below.
+
+- **One button per school for Easy, Normal and Realistic.** It reads its price and timer from
+  your difficulty: 75, 150 or 225 political power and 35, 70 or 140 days, as before.
+- **Same study penalty on every difficulty.** Thirteen older schools used to have a milder
+  penalty while studying on Easy and a harsher one on Realistic. They now all use the Normal
+  penalty, like every other school: Supply, Amphibious Landing, Aircraft Design, Flight Safety,
+  Aviation Fuel, Strategic Bombing, Carrier Operations, Fleet Command, Naval Engineering, Fleet
+  Discipline, Ship Speed and Repair, Convoy Management and Mine Warfare.
+- **One Unlearn button per school.** It costs 50 political power (Unlearn everything 100), or
+  nothing in the Cheats modes, as before.
+- **Saved games:** if you were studying a school on Easy or Realistic when you saved, that study
+  is cancelled when you load (its old button no longer exists) and you can start a new one.
+  Studies on Normal, and My usual schools, carry on as normal.
+- **Less work every day:** the My usual schools cost is no longer worked out again every day,
+  only when a school level changes and when a game is loaded.
+- **Cheats max** school buttons go straight to level V (same result, simpler script).
+
+## From v4.4
 
 - **Hide buttons for each section:** the single *Hide schools* button at the top of the tab is
   gone. When you open a section with *Show schools*, a red **Hide schools: <section>** button

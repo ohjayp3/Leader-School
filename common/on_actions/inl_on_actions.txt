@@ -11,50 +11,63 @@ on_actions = {
 					inl_apply_rules = yes
 				}
 				inl_init_institute = yes
+				inl_set_school_price = yes
 				inl_bundle_recalc = yes
 			}
 		}
 	}
 	on_daily = {
 		effect = {
-			# A player country not set up yet (joined late or switched country)
+			# Players only: AI countries stop at the first check
 			if = {
-				limit = { is_ai = no NOT = { has_country_flag = inl_institute_initialised } }
-				inl_apply_rules = yes
-				inl_init_institute = yes
-				inl_bundle_recalc = yes
-			}
-			# Saves from before Reliability and Secureness had five levels: old III was the maximum
-			if = {
-				limit = {
-					is_ai = no
-					has_country_flag = inl_institute_initialised
-					NOT = { has_country_flag = inl_five_levels_ready }
+				limit = { is_ai = no }
+				# A player country not set up yet (joined late or switched country)
+				if = {
+					limit = { NOT = { has_country_flag = inl_institute_initialised } }
+					inl_apply_rules = yes
+					inl_init_institute = yes
+					inl_bundle_recalc = yes
 				}
-				if = { limit = { has_country_flag = inl_reliability_III } inl_grant_reliability_V = yes }
-				if = { limit = { has_country_flag = inl_secureness_III } inl_grant_secureness_V = yes }
-				set_country_flag = inl_five_levels_ready
-			}
-			# Cheats modes: clear a stuck My usual schools button (a click made before the fix never finished)
-			if = {
-				limit = {
-					is_ai = no
-					OR = {
-						has_country_flag = inl_cheats
-						has_country_flag = inl_cheats_max
+				# Saves from before Reliability and Secureness had five levels: old III was the maximum
+				else_if = {
+					limit = { NOT = { has_country_flag = inl_five_levels_ready } }
+					if = { limit = { has_country_flag = inl_reliability_III } inl_grant_reliability_V = yes }
+					if = { limit = { has_country_flag = inl_secureness_III } inl_grant_secureness_V = yes }
+					set_country_flag = inl_five_levels_ready
+				}
+				# Saves from before v4.6, when Easy and Realistic had their own school buttons:
+				# set the shared price, and if a study was running on a button that no longer
+				# exists, free the Institute so a new school can be started.
+				if = {
+					limit = { NOT = { has_variable = inl_school_cost } }
+					inl_set_school_price = yes
+				}
+				if = {
+					limit = { NOT = { has_country_flag = inl_shared_buttons_ready } }
+					if = {
+						limit = {
+							has_country_flag = inl_educating
+							NOT = { inl_any_school_studying = yes }
+						}
+						clr_country_flag = inl_educating
 					}
-					has_decision = inl_usual_schools
+					set_country_flag = inl_shared_buttons_ready
 				}
-				remove_decision = inl_usual_schools
-				clr_country_flag = inl_educating
-			}
-			# Keeps the My usual schools cost, days and missing levels up to date
-			if = {
-				limit = {
-					is_ai = no
-					has_country_flag = inl_institute_initialised
+				# Cheats modes: clear a stuck My usual schools button (a click made before the fix never finished)
+				if = {
+					limit = {
+						has_decision = inl_usual_schools
+						OR = {
+							has_country_flag = inl_cheats
+							has_country_flag = inl_cheats_max
+						}
+					}
+					remove_decision = inl_usual_schools
+					clr_country_flag = inl_educating
 				}
-				inl_bundle_recalc = yes
+				# The My usual schools cost and days are no longer worked out here every day:
+				# every grant and unlearn effect already calls inl_bundle_recalc, and on_startup
+				# does it once when a game or save is loaded.
 			}
 		}
 	}
