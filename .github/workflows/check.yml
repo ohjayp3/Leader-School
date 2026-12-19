@@ -1,0 +1,46 @@
+name: Check mod
+
+# Runs on every pull request and every push to main.
+# - check_mod: this repo's own quick checks (braces, localisation in all six languages,
+#   UTF-8/BOM, inl_ prefix). Must pass.
+# - CWTools: the standard HOI4 script validator. Knows which effects, triggers and
+#   modifiers exist in the game and in which scope, and comments on the changed lines of a
+#   pull request. Shown as a warning only for now (continue-on-error), because it checks
+#   against cached game data that can lag behind a new game patch.
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+  checks: write
+  pull-requests: write
+
+jobs:
+  check_mod:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Quick checks
+        run: python3 tools/check_mod.py
+
+  cwtools:
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: cwtools/cwtools-action@v1.1.0
+        with:
+          game: hoi4
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Upload CWTools log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: cwtools_output
+          path: output.json
+          if-no-files-found: ignore
