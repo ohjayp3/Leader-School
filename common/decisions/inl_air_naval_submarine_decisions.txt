@@ -29,29 +29,7 @@ inl_institute_category = {
 		}
 		remove_effect = {
 			clr_country_flag = inl_educating
-			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
-			ROOT = {
-				if = {
-					limit = { has_country_flag = inl_air_combat_IV }
-					inl_grant_air_combat_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_air_combat_III }
-					inl_grant_air_combat_IV = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_air_combat_II }
-					inl_grant_air_combat_III = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_air_combat_I }
-					inl_grant_air_combat_II = yes
-				}
-				else_if = {
-					limit = { NOT = { has_country_flag = inl_air_combat_V } }
-					inl_grant_air_combat_I = yes
-				}
-			}
+			inl_air_combat_next_level = yes
 		}
 	}
 	inl_air_combat_school = {
@@ -83,29 +61,7 @@ inl_institute_category = {
 		}
 		remove_effect = {
 			clr_country_flag = inl_educating
-			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
-			ROOT = {
-				if = {
-					limit = { has_country_flag = inl_air_combat_IV }
-					inl_grant_air_combat_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_air_combat_III }
-					inl_grant_air_combat_IV = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_air_combat_II }
-					inl_grant_air_combat_III = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_air_combat_I }
-					inl_grant_air_combat_II = yes
-				}
-				else_if = {
-					limit = { NOT = { has_country_flag = inl_air_combat_V } }
-					inl_grant_air_combat_I = yes
-				}
-			}
+			inl_air_combat_next_level = yes
 		}
 	}
 	inl_air_combat_school_realistic = {
@@ -137,29 +93,7 @@ inl_institute_category = {
 		}
 		remove_effect = {
 			clr_country_flag = inl_educating
-			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
-			ROOT = {
-				if = {
-					limit = { has_country_flag = inl_air_combat_IV }
-					inl_grant_air_combat_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_air_combat_III }
-					inl_grant_air_combat_IV = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_air_combat_II }
-					inl_grant_air_combat_III = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_air_combat_I }
-					inl_grant_air_combat_II = yes
-				}
-				else_if = {
-					limit = { NOT = { has_country_flag = inl_air_combat_V } }
-					inl_grant_air_combat_I = yes
-				}
-			}
+			inl_air_combat_next_level = yes
 		}
 	}
 	inl_air_combat_school_cheats = {
@@ -183,29 +117,7 @@ inl_institute_category = {
 			base = 0
 		}
 		complete_effect = {
-			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
-			ROOT = {
-				if = {
-					limit = { has_country_flag = inl_air_combat_IV }
-					inl_grant_air_combat_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_air_combat_III }
-					inl_grant_air_combat_IV = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_air_combat_II }
-					inl_grant_air_combat_III = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_air_combat_I }
-					inl_grant_air_combat_II = yes
-				}
-				else_if = {
-					limit = { NOT = { has_country_flag = inl_air_combat_V } }
-					inl_grant_air_combat_I = yes
-				}
-			}
+			inl_air_combat_next_level = yes
 		}
 	}
 	inl_air_combat_school_cheats_max = {
@@ -230,29 +142,8 @@ inl_institute_category = {
 			base = 0
 		}
 		complete_effect = {
-			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
-			ROOT = {
-				if = {
-					limit = { has_country_flag = inl_air_combat_IV }
-					inl_grant_air_combat_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_air_combat_III }
-					inl_grant_air_combat_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_air_combat_II }
-					inl_grant_air_combat_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_air_combat_I }
-					inl_grant_air_combat_V = yes
-				}
-				else_if = {
-					limit = { NOT = { has_country_flag = inl_air_combat_V } }
-					inl_grant_air_combat_V = yes
-				}
-			}
+			inl_notify_graduation = yes
+			inl_grant_air_combat_V = yes
 		}
 	}
 	inl_naval_gunnery_school_easy = {
@@ -284,29 +175,7 @@ inl_institute_category = {
 		}
 		remove_effect = {
 			clr_country_flag = inl_educating
-			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
-			ROOT = {
-				if = {
-					limit = { has_country_flag = inl_naval_gunnery_IV }
-					inl_grant_naval_gunnery_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_naval_gunnery_III }
-					inl_grant_naval_gunnery_IV = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_naval_gunnery_II }
-					inl_grant_naval_gunnery_III = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_naval_gunnery_I }
-					inl_grant_naval_gunnery_II = yes
-				}
-				else_if = {
-					limit = { NOT = { has_country_flag = inl_naval_gunnery_V } }
-					inl_grant_naval_gunnery_I = yes
-				}
-			}
+			inl_naval_gunnery_next_level = yes
 		}
 	}
 	inl_naval_gunnery_school = {
@@ -338,29 +207,7 @@ inl_institute_category = {
 		}
 		remove_effect = {
 			clr_country_flag = inl_educating
-			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
-			ROOT = {
-				if = {
-					limit = { has_country_flag = inl_naval_gunnery_IV }
-					inl_grant_naval_gunnery_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_naval_gunnery_III }
-					inl_grant_naval_gunnery_IV = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_naval_gunnery_II }
-					inl_grant_naval_gunnery_III = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_naval_gunnery_I }
-					inl_grant_naval_gunnery_II = yes
-				}
-				else_if = {
-					limit = { NOT = { has_country_flag = inl_naval_gunnery_V } }
-					inl_grant_naval_gunnery_I = yes
-				}
-			}
+			inl_naval_gunnery_next_level = yes
 		}
 	}
 	inl_naval_gunnery_school_realistic = {
@@ -392,29 +239,7 @@ inl_institute_category = {
 		}
 		remove_effect = {
 			clr_country_flag = inl_educating
-			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
-			ROOT = {
-				if = {
-					limit = { has_country_flag = inl_naval_gunnery_IV }
-					inl_grant_naval_gunnery_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_naval_gunnery_III }
-					inl_grant_naval_gunnery_IV = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_naval_gunnery_II }
-					inl_grant_naval_gunnery_III = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_naval_gunnery_I }
-					inl_grant_naval_gunnery_II = yes
-				}
-				else_if = {
-					limit = { NOT = { has_country_flag = inl_naval_gunnery_V } }
-					inl_grant_naval_gunnery_I = yes
-				}
-			}
+			inl_naval_gunnery_next_level = yes
 		}
 	}
 	inl_naval_gunnery_school_cheats = {
@@ -438,29 +263,7 @@ inl_institute_category = {
 			base = 0
 		}
 		complete_effect = {
-			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
-			ROOT = {
-				if = {
-					limit = { has_country_flag = inl_naval_gunnery_IV }
-					inl_grant_naval_gunnery_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_naval_gunnery_III }
-					inl_grant_naval_gunnery_IV = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_naval_gunnery_II }
-					inl_grant_naval_gunnery_III = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_naval_gunnery_I }
-					inl_grant_naval_gunnery_II = yes
-				}
-				else_if = {
-					limit = { NOT = { has_country_flag = inl_naval_gunnery_V } }
-					inl_grant_naval_gunnery_I = yes
-				}
-			}
+			inl_naval_gunnery_next_level = yes
 		}
 	}
 	inl_naval_gunnery_school_cheats_max = {
@@ -485,29 +288,8 @@ inl_institute_category = {
 			base = 0
 		}
 		complete_effect = {
-			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
-			ROOT = {
-				if = {
-					limit = { has_country_flag = inl_naval_gunnery_IV }
-					inl_grant_naval_gunnery_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_naval_gunnery_III }
-					inl_grant_naval_gunnery_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_naval_gunnery_II }
-					inl_grant_naval_gunnery_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_naval_gunnery_I }
-					inl_grant_naval_gunnery_V = yes
-				}
-				else_if = {
-					limit = { NOT = { has_country_flag = inl_naval_gunnery_V } }
-					inl_grant_naval_gunnery_V = yes
-				}
-			}
+			inl_notify_graduation = yes
+			inl_grant_naval_gunnery_V = yes
 		}
 	}
 	inl_submarine_warfare_school_easy = {
@@ -539,29 +321,7 @@ inl_institute_category = {
 		}
 		remove_effect = {
 			clr_country_flag = inl_educating
-			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
-			ROOT = {
-				if = {
-					limit = { has_country_flag = inl_submarine_warfare_IV }
-					inl_grant_submarine_warfare_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_submarine_warfare_III }
-					inl_grant_submarine_warfare_IV = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_submarine_warfare_II }
-					inl_grant_submarine_warfare_III = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_submarine_warfare_I }
-					inl_grant_submarine_warfare_II = yes
-				}
-				else_if = {
-					limit = { NOT = { has_country_flag = inl_submarine_warfare_V } }
-					inl_grant_submarine_warfare_I = yes
-				}
-			}
+			inl_submarine_warfare_next_level = yes
 		}
 	}
 	inl_submarine_warfare_school = {
@@ -593,29 +353,7 @@ inl_institute_category = {
 		}
 		remove_effect = {
 			clr_country_flag = inl_educating
-			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
-			ROOT = {
-				if = {
-					limit = { has_country_flag = inl_submarine_warfare_IV }
-					inl_grant_submarine_warfare_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_submarine_warfare_III }
-					inl_grant_submarine_warfare_IV = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_submarine_warfare_II }
-					inl_grant_submarine_warfare_III = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_submarine_warfare_I }
-					inl_grant_submarine_warfare_II = yes
-				}
-				else_if = {
-					limit = { NOT = { has_country_flag = inl_submarine_warfare_V } }
-					inl_grant_submarine_warfare_I = yes
-				}
-			}
+			inl_submarine_warfare_next_level = yes
 		}
 	}
 	inl_submarine_warfare_school_realistic = {
@@ -647,29 +385,7 @@ inl_institute_category = {
 		}
 		remove_effect = {
 			clr_country_flag = inl_educating
-			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
-			ROOT = {
-				if = {
-					limit = { has_country_flag = inl_submarine_warfare_IV }
-					inl_grant_submarine_warfare_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_submarine_warfare_III }
-					inl_grant_submarine_warfare_IV = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_submarine_warfare_II }
-					inl_grant_submarine_warfare_III = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_submarine_warfare_I }
-					inl_grant_submarine_warfare_II = yes
-				}
-				else_if = {
-					limit = { NOT = { has_country_flag = inl_submarine_warfare_V } }
-					inl_grant_submarine_warfare_I = yes
-				}
-			}
+			inl_submarine_warfare_next_level = yes
 		}
 	}
 	inl_submarine_warfare_school_cheats = {
@@ -693,29 +409,7 @@ inl_institute_category = {
 			base = 0
 		}
 		complete_effect = {
-			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
-			ROOT = {
-				if = {
-					limit = { has_country_flag = inl_submarine_warfare_IV }
-					inl_grant_submarine_warfare_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_submarine_warfare_III }
-					inl_grant_submarine_warfare_IV = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_submarine_warfare_II }
-					inl_grant_submarine_warfare_III = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_submarine_warfare_I }
-					inl_grant_submarine_warfare_II = yes
-				}
-				else_if = {
-					limit = { NOT = { has_country_flag = inl_submarine_warfare_V } }
-					inl_grant_submarine_warfare_I = yes
-				}
-			}
+			inl_submarine_warfare_next_level = yes
 		}
 	}
 	inl_submarine_warfare_school_cheats_max = {
@@ -740,29 +434,8 @@ inl_institute_category = {
 			base = 0
 		}
 		complete_effect = {
-			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
-			ROOT = {
-				if = {
-					limit = { has_country_flag = inl_submarine_warfare_IV }
-					inl_grant_submarine_warfare_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_submarine_warfare_III }
-					inl_grant_submarine_warfare_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_submarine_warfare_II }
-					inl_grant_submarine_warfare_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_submarine_warfare_I }
-					inl_grant_submarine_warfare_V = yes
-				}
-				else_if = {
-					limit = { NOT = { has_country_flag = inl_submarine_warfare_V } }
-					inl_grant_submarine_warfare_V = yes
-				}
-			}
+			inl_notify_graduation = yes
+			inl_grant_submarine_warfare_V = yes
 		}
 	}
 }

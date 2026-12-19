@@ -14,7 +14,20 @@ as the decision is pressed. Check `error.log` after each new release.
 - Content left over from the original mod: Army Training also gives air and navy experience;
   Recycling includes a lack-of-resources production penalty.
 
+## To check (v4.5 code clean-up)
+
+- One school in each mode goes up a level as before (Normal timer, Cheats one level, Cheats max
+  straight to V), and the graduation pop-up still shows when messages are on.
+- My usual schools shows the right cost after a school is learned or unlearned, and after loading a save.
+- `error.log` has no "Unknown effect" lines for `inl_clear_`, `_next_level` or `inl_notify_graduation`.
+
 ## Ideas
+
+- Code: merge each Unlearn button with its free Cheats twin (cost from a variable, like My usual
+  schools). Saves about 1,100 lines.
+- Code: merge the Easy, Normal and Realistic copies of each school into one button with cost and
+  days from variables. Saves about 4,000 more lines, but 13 older schools have different
+  study penalties per mode, so it needs a design choice first.
 
 - Split My usual schools into a few smaller buttons, so each can charge the true price.
 - A custom window with a grid of schools, if the tab still looks plain.

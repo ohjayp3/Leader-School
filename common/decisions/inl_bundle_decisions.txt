@@ -1,5 +1,5 @@
 # My usual schools: one decision that takes a fixed list of schools to chosen levels.
-# Cost and days are worked out daily by inl_bundle_recalc (see inl_bundle_effects.txt):
+# Cost and days are worked out by inl_bundle_recalc (see inl_bundle_effects.txt), which every grant and unlearn effect runs, and on_startup runs on load:
 # the normal per-level cost of every level still missing, capped at 2000 political power
 # and 730 days. Schools already at or above their target are skipped.
 # In the Cheats modes a second decision (inl_usual_schools_cheats) does it instantly and

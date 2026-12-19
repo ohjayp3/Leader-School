@@ -32,29 +32,7 @@ inl_institute_category = {
 		}
 		remove_effect = {
 			clr_country_flag = inl_educating
-			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
-			ROOT = {
-				if = {
-					limit = { has_country_flag = inl_industrialist_IV }
-					inl_grant_industrialist_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_industrialist_III }
-					inl_grant_industrialist_IV = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_industrialist_II }
-					inl_grant_industrialist_III = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_industrialist_I }
-					inl_grant_industrialist_II = yes
-				}
-				else_if = {
-					limit = { NOT = { has_country_flag = inl_industrialist_V } }
-					inl_grant_industrialist_I = yes
-				}
-			}
+			inl_industrialist_next_level = yes
 		}
 	}
 	inl_grand_projects_school = {
@@ -87,29 +65,7 @@ inl_institute_category = {
 		}
 		remove_effect = {
 			clr_country_flag = inl_educating
-			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
-			ROOT = {
-				if = {
-					limit = { has_country_flag = inl_visionary_IV }
-					inl_grant_visionary_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_visionary_III }
-					inl_grant_visionary_IV = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_visionary_II }
-					inl_grant_visionary_III = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_visionary_I }
-					inl_grant_visionary_II = yes
-				}
-				else_if = {
-					limit = { NOT = { has_country_flag = inl_visionary_V } }
-					inl_grant_visionary_I = yes
-				}
-			}
+			inl_visionary_next_level = yes
 		}
 	}
 	inl_railways_school = {
@@ -142,29 +98,7 @@ inl_institute_category = {
 		}
 		remove_effect = {
 			clr_country_flag = inl_educating
-			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
-			ROOT = {
-				if = {
-					limit = { has_country_flag = inl_railwayman_IV }
-					inl_grant_railwayman_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_railwayman_III }
-					inl_grant_railwayman_IV = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_railwayman_II }
-					inl_grant_railwayman_III = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_railwayman_I }
-					inl_grant_railwayman_II = yes
-				}
-				else_if = {
-					limit = { NOT = { has_country_flag = inl_railwayman_V } }
-					inl_grant_railwayman_I = yes
-				}
-			}
+			inl_railwayman_next_level = yes
 		}
 	}
 	# ---- easy ----
@@ -198,29 +132,7 @@ inl_institute_category = {
 		}
 		remove_effect = {
 			clr_country_flag = inl_educating
-			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
-			ROOT = {
-				if = {
-					limit = { has_country_flag = inl_industrialist_IV }
-					inl_grant_industrialist_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_industrialist_III }
-					inl_grant_industrialist_IV = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_industrialist_II }
-					inl_grant_industrialist_III = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_industrialist_I }
-					inl_grant_industrialist_II = yes
-				}
-				else_if = {
-					limit = { NOT = { has_country_flag = inl_industrialist_V } }
-					inl_grant_industrialist_I = yes
-				}
-			}
+			inl_industrialist_next_level = yes
 		}
 	}
 	inl_grand_projects_school_easy = {
@@ -253,29 +165,7 @@ inl_institute_category = {
 		}
 		remove_effect = {
 			clr_country_flag = inl_educating
-			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
-			ROOT = {
-				if = {
-					limit = { has_country_flag = inl_visionary_IV }
-					inl_grant_visionary_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_visionary_III }
-					inl_grant_visionary_IV = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_visionary_II }
-					inl_grant_visionary_III = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_visionary_I }
-					inl_grant_visionary_II = yes
-				}
-				else_if = {
-					limit = { NOT = { has_country_flag = inl_visionary_V } }
-					inl_grant_visionary_I = yes
-				}
-			}
+			inl_visionary_next_level = yes
 		}
 	}
 	inl_railways_school_easy = {
@@ -308,29 +198,7 @@ inl_institute_category = {
 		}
 		remove_effect = {
 			clr_country_flag = inl_educating
-			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
-			ROOT = {
-				if = {
-					limit = { has_country_flag = inl_railwayman_IV }
-					inl_grant_railwayman_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_railwayman_III }
-					inl_grant_railwayman_IV = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_railwayman_II }
-					inl_grant_railwayman_III = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_railwayman_I }
-					inl_grant_railwayman_II = yes
-				}
-				else_if = {
-					limit = { NOT = { has_country_flag = inl_railwayman_V } }
-					inl_grant_railwayman_I = yes
-				}
-			}
+			inl_railwayman_next_level = yes
 		}
 	}
 	# ---- realistic ----
@@ -364,29 +232,7 @@ inl_institute_category = {
 		}
 		remove_effect = {
 			clr_country_flag = inl_educating
-			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
-			ROOT = {
-				if = {
-					limit = { has_country_flag = inl_industrialist_IV }
-					inl_grant_industrialist_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_industrialist_III }
-					inl_grant_industrialist_IV = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_industrialist_II }
-					inl_grant_industrialist_III = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_industrialist_I }
-					inl_grant_industrialist_II = yes
-				}
-				else_if = {
-					limit = { NOT = { has_country_flag = inl_industrialist_V } }
-					inl_grant_industrialist_I = yes
-				}
-			}
+			inl_industrialist_next_level = yes
 		}
 	}
 	inl_grand_projects_school_realistic = {
@@ -419,29 +265,7 @@ inl_institute_category = {
 		}
 		remove_effect = {
 			clr_country_flag = inl_educating
-			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
-			ROOT = {
-				if = {
-					limit = { has_country_flag = inl_visionary_IV }
-					inl_grant_visionary_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_visionary_III }
-					inl_grant_visionary_IV = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_visionary_II }
-					inl_grant_visionary_III = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_visionary_I }
-					inl_grant_visionary_II = yes
-				}
-				else_if = {
-					limit = { NOT = { has_country_flag = inl_visionary_V } }
-					inl_grant_visionary_I = yes
-				}
-			}
+			inl_visionary_next_level = yes
 		}
 	}
 	inl_railways_school_realistic = {
@@ -474,29 +298,7 @@ inl_institute_category = {
 		}
 		remove_effect = {
 			clr_country_flag = inl_educating
-			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
-			ROOT = {
-				if = {
-					limit = { has_country_flag = inl_railwayman_IV }
-					inl_grant_railwayman_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_railwayman_III }
-					inl_grant_railwayman_IV = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_railwayman_II }
-					inl_grant_railwayman_III = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_railwayman_I }
-					inl_grant_railwayman_II = yes
-				}
-				else_if = {
-					limit = { NOT = { has_country_flag = inl_railwayman_V } }
-					inl_grant_railwayman_I = yes
-				}
-			}
+			inl_railwayman_next_level = yes
 		}
 	}
 	# ---- cheats ----
@@ -522,29 +324,7 @@ inl_institute_category = {
 			base = 0
 		}
 		complete_effect = {
-			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
-			ROOT = {
-				if = {
-					limit = { has_country_flag = inl_industrialist_IV }
-					inl_grant_industrialist_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_industrialist_III }
-					inl_grant_industrialist_IV = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_industrialist_II }
-					inl_grant_industrialist_III = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_industrialist_I }
-					inl_grant_industrialist_II = yes
-				}
-				else_if = {
-					limit = { NOT = { has_country_flag = inl_industrialist_V } }
-					inl_grant_industrialist_I = yes
-				}
-			}
+			inl_industrialist_next_level = yes
 		}
 	}
 	inl_grand_projects_school_cheats = {
@@ -569,29 +349,7 @@ inl_institute_category = {
 			base = 0
 		}
 		complete_effect = {
-			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
-			ROOT = {
-				if = {
-					limit = { has_country_flag = inl_visionary_IV }
-					inl_grant_visionary_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_visionary_III }
-					inl_grant_visionary_IV = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_visionary_II }
-					inl_grant_visionary_III = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_visionary_I }
-					inl_grant_visionary_II = yes
-				}
-				else_if = {
-					limit = { NOT = { has_country_flag = inl_visionary_V } }
-					inl_grant_visionary_I = yes
-				}
-			}
+			inl_visionary_next_level = yes
 		}
 	}
 	inl_railways_school_cheats = {
@@ -615,29 +373,7 @@ inl_institute_category = {
 			base = 0
 		}
 		complete_effect = {
-			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
-			ROOT = {
-				if = {
-					limit = { has_country_flag = inl_railwayman_IV }
-					inl_grant_railwayman_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_railwayman_III }
-					inl_grant_railwayman_IV = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_railwayman_II }
-					inl_grant_railwayman_III = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_railwayman_I }
-					inl_grant_railwayman_II = yes
-				}
-				else_if = {
-					limit = { NOT = { has_country_flag = inl_railwayman_V } }
-					inl_grant_railwayman_I = yes
-				}
-			}
+			inl_railwayman_next_level = yes
 		}
 	}
 	# ---- cheats_max ----
@@ -663,29 +399,8 @@ inl_institute_category = {
 			base = 0
 		}
 		complete_effect = {
-			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
-			ROOT = {
-				if = {
-					limit = { has_country_flag = inl_industrialist_IV }
-					inl_grant_industrialist_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_industrialist_III }
-					inl_grant_industrialist_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_industrialist_II }
-					inl_grant_industrialist_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_industrialist_I }
-					inl_grant_industrialist_V = yes
-				}
-				else_if = {
-					limit = { NOT = { has_country_flag = inl_industrialist_V } }
-					inl_grant_industrialist_V = yes
-				}
-			}
+			inl_notify_graduation = yes
+			inl_grant_industrialist_V = yes
 		}
 	}
 	inl_grand_projects_school_cheats_max = {
@@ -710,29 +425,8 @@ inl_institute_category = {
 			base = 0
 		}
 		complete_effect = {
-			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
-			ROOT = {
-				if = {
-					limit = { has_country_flag = inl_visionary_IV }
-					inl_grant_visionary_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_visionary_III }
-					inl_grant_visionary_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_visionary_II }
-					inl_grant_visionary_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_visionary_I }
-					inl_grant_visionary_V = yes
-				}
-				else_if = {
-					limit = { NOT = { has_country_flag = inl_visionary_V } }
-					inl_grant_visionary_V = yes
-				}
-			}
+			inl_notify_graduation = yes
+			inl_grant_visionary_V = yes
 		}
 	}
 	inl_railways_school_cheats_max = {
@@ -756,29 +450,8 @@ inl_institute_category = {
 			base = 0
 		}
 		complete_effect = {
-			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
-			ROOT = {
-				if = {
-					limit = { has_country_flag = inl_railwayman_IV }
-					inl_grant_railwayman_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_railwayman_III }
-					inl_grant_railwayman_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_railwayman_II }
-					inl_grant_railwayman_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_railwayman_I }
-					inl_grant_railwayman_V = yes
-				}
-				else_if = {
-					limit = { NOT = { has_country_flag = inl_railwayman_V } }
-					inl_grant_railwayman_V = yes
-				}
-			}
+			inl_notify_graduation = yes
+			inl_grant_railwayman_V = yes
 		}
 	}
 }

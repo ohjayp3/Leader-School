@@ -1,6 +1,17 @@
-**Institute of National Leadership** v4.4 for Hearts of Iron IV 1.20.
+**Institute of National Leadership** v4.5 for Hearts of Iron IV 1.20.
 
-## What's new in v4.4
+## What's new in v4.5
+
+A code clean-up. Nothing changes in play: every school, cost, timer and bonus works as before.
+
+- **About 11,500 fewer lines of script.** The "go up one level" step that every school button
+  repeated is now written once per school, and so is the step that clears a school's levels.
+- **Less work every day:** the My usual schools cost was being worked out again every single day.
+  It is now worked out only when a school level changes and when a game is loaded.
+- **Cheats max** school buttons go straight to level V (same result, simpler script).
+- Removed three old comments with a broken character in them.
+
+## From v4.4
 
 - **Hide buttons for each section:** the single *Hide schools* button at the top of the tab is
   gone. When you open a section with *Show schools*, a red **Hide schools: <section>** button

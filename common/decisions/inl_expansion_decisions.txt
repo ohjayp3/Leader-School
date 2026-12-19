@@ -30,29 +30,7 @@ inl_institute_category = {
 		}
 		remove_effect = {
 			clr_country_flag = inl_educating
-			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
-			ROOT = {
-				if = {
-					limit = { has_country_flag = inl_officer_training_IV }
-					inl_grant_officer_training_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_officer_training_III }
-					inl_grant_officer_training_IV = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_officer_training_II }
-					inl_grant_officer_training_III = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_officer_training_I }
-					inl_grant_officer_training_II = yes
-				}
-				else_if = {
-					limit = { NOT = { has_country_flag = inl_officer_training_V } }
-					inl_grant_officer_training_I = yes
-				}
-			}
+			inl_officer_training_next_level = yes
 		}
 	}
 	inl_officer_school = {
@@ -84,29 +62,7 @@ inl_institute_category = {
 		}
 		remove_effect = {
 			clr_country_flag = inl_educating
-			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
-			ROOT = {
-				if = {
-					limit = { has_country_flag = inl_officer_training_IV }
-					inl_grant_officer_training_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_officer_training_III }
-					inl_grant_officer_training_IV = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_officer_training_II }
-					inl_grant_officer_training_III = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_officer_training_I }
-					inl_grant_officer_training_II = yes
-				}
-				else_if = {
-					limit = { NOT = { has_country_flag = inl_officer_training_V } }
-					inl_grant_officer_training_I = yes
-				}
-			}
+			inl_officer_training_next_level = yes
 		}
 	}
 	inl_officer_school_realistic = {
@@ -138,29 +94,7 @@ inl_institute_category = {
 		}
 		remove_effect = {
 			clr_country_flag = inl_educating
-			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
-			ROOT = {
-				if = {
-					limit = { has_country_flag = inl_officer_training_IV }
-					inl_grant_officer_training_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_officer_training_III }
-					inl_grant_officer_training_IV = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_officer_training_II }
-					inl_grant_officer_training_III = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_officer_training_I }
-					inl_grant_officer_training_II = yes
-				}
-				else_if = {
-					limit = { NOT = { has_country_flag = inl_officer_training_V } }
-					inl_grant_officer_training_I = yes
-				}
-			}
+			inl_officer_training_next_level = yes
 		}
 	}
 	inl_officer_school_cheats = {
@@ -184,29 +118,7 @@ inl_institute_category = {
 			base = 0
 		}
 		complete_effect = {
-			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
-			ROOT = {
-				if = {
-					limit = { has_country_flag = inl_officer_training_IV }
-					inl_grant_officer_training_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_officer_training_III }
-					inl_grant_officer_training_IV = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_officer_training_II }
-					inl_grant_officer_training_III = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_officer_training_I }
-					inl_grant_officer_training_II = yes
-				}
-				else_if = {
-					limit = { NOT = { has_country_flag = inl_officer_training_V } }
-					inl_grant_officer_training_I = yes
-				}
-			}
+			inl_officer_training_next_level = yes
 		}
 	}
 	inl_officer_school_cheats_max = {
@@ -231,29 +143,8 @@ inl_institute_category = {
 			base = 0
 		}
 		complete_effect = {
-			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
-			ROOT = {
-				if = {
-					limit = { has_country_flag = inl_officer_training_IV }
-					inl_grant_officer_training_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_officer_training_III }
-					inl_grant_officer_training_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_officer_training_II }
-					inl_grant_officer_training_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_officer_training_I }
-					inl_grant_officer_training_V = yes
-				}
-				else_if = {
-					limit = { NOT = { has_country_flag = inl_officer_training_V } }
-					inl_grant_officer_training_V = yes
-				}
-			}
+			inl_notify_graduation = yes
+			inl_grant_officer_training_V = yes
 		}
 	}
 	inl_unlearn_officer_training = {
@@ -324,29 +215,7 @@ inl_institute_category = {
 		}
 		remove_effect = {
 			clr_country_flag = inl_educating
-			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
-			ROOT = {
-				if = {
-					limit = { has_country_flag = inl_logistics_discipline_IV }
-					inl_grant_logistics_discipline_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_logistics_discipline_III }
-					inl_grant_logistics_discipline_IV = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_logistics_discipline_II }
-					inl_grant_logistics_discipline_III = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_logistics_discipline_I }
-					inl_grant_logistics_discipline_II = yes
-				}
-				else_if = {
-					limit = { NOT = { has_country_flag = inl_logistics_discipline_V } }
-					inl_grant_logistics_discipline_I = yes
-				}
-			}
+			inl_logistics_discipline_next_level = yes
 		}
 	}
 	inl_logistics_school = {
@@ -378,29 +247,7 @@ inl_institute_category = {
 		}
 		remove_effect = {
 			clr_country_flag = inl_educating
-			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
-			ROOT = {
-				if = {
-					limit = { has_country_flag = inl_logistics_discipline_IV }
-					inl_grant_logistics_discipline_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_logistics_discipline_III }
-					inl_grant_logistics_discipline_IV = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_logistics_discipline_II }
-					inl_grant_logistics_discipline_III = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_logistics_discipline_I }
-					inl_grant_logistics_discipline_II = yes
-				}
-				else_if = {
-					limit = { NOT = { has_country_flag = inl_logistics_discipline_V } }
-					inl_grant_logistics_discipline_I = yes
-				}
-			}
+			inl_logistics_discipline_next_level = yes
 		}
 	}
 	inl_logistics_school_realistic = {
@@ -432,29 +279,7 @@ inl_institute_category = {
 		}
 		remove_effect = {
 			clr_country_flag = inl_educating
-			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
-			ROOT = {
-				if = {
-					limit = { has_country_flag = inl_logistics_discipline_IV }
-					inl_grant_logistics_discipline_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_logistics_discipline_III }
-					inl_grant_logistics_discipline_IV = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_logistics_discipline_II }
-					inl_grant_logistics_discipline_III = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_logistics_discipline_I }
-					inl_grant_logistics_discipline_II = yes
-				}
-				else_if = {
-					limit = { NOT = { has_country_flag = inl_logistics_discipline_V } }
-					inl_grant_logistics_discipline_I = yes
-				}
-			}
+			inl_logistics_discipline_next_level = yes
 		}
 	}
 	inl_logistics_school_cheats = {
@@ -478,29 +303,7 @@ inl_institute_category = {
 			base = 0
 		}
 		complete_effect = {
-			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
-			ROOT = {
-				if = {
-					limit = { has_country_flag = inl_logistics_discipline_IV }
-					inl_grant_logistics_discipline_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_logistics_discipline_III }
-					inl_grant_logistics_discipline_IV = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_logistics_discipline_II }
-					inl_grant_logistics_discipline_III = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_logistics_discipline_I }
-					inl_grant_logistics_discipline_II = yes
-				}
-				else_if = {
-					limit = { NOT = { has_country_flag = inl_logistics_discipline_V } }
-					inl_grant_logistics_discipline_I = yes
-				}
-			}
+			inl_logistics_discipline_next_level = yes
 		}
 	}
 	inl_logistics_school_cheats_max = {
@@ -525,29 +328,8 @@ inl_institute_category = {
 			base = 0
 		}
 		complete_effect = {
-			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
-			ROOT = {
-				if = {
-					limit = { has_country_flag = inl_logistics_discipline_IV }
-					inl_grant_logistics_discipline_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_logistics_discipline_III }
-					inl_grant_logistics_discipline_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_logistics_discipline_II }
-					inl_grant_logistics_discipline_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_logistics_discipline_I }
-					inl_grant_logistics_discipline_V = yes
-				}
-				else_if = {
-					limit = { NOT = { has_country_flag = inl_logistics_discipline_V } }
-					inl_grant_logistics_discipline_V = yes
-				}
-			}
+			inl_notify_graduation = yes
+			inl_grant_logistics_discipline_V = yes
 		}
 	}
 	inl_unlearn_logistics_discipline = {
@@ -618,29 +400,7 @@ inl_institute_category = {
 		}
 		remove_effect = {
 			clr_country_flag = inl_educating
-			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
-			ROOT = {
-				if = {
-					limit = { has_country_flag = inl_licensing_IV }
-					inl_grant_licensing_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_licensing_III }
-					inl_grant_licensing_IV = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_licensing_II }
-					inl_grant_licensing_III = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_licensing_I }
-					inl_grant_licensing_II = yes
-				}
-				else_if = {
-					limit = { NOT = { has_country_flag = inl_licensing_V } }
-					inl_grant_licensing_I = yes
-				}
-			}
+			inl_licensing_next_level = yes
 		}
 	}
 	inl_licensing_school = {
@@ -672,29 +432,7 @@ inl_institute_category = {
 		}
 		remove_effect = {
 			clr_country_flag = inl_educating
-			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
-			ROOT = {
-				if = {
-					limit = { has_country_flag = inl_licensing_IV }
-					inl_grant_licensing_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_licensing_III }
-					inl_grant_licensing_IV = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_licensing_II }
-					inl_grant_licensing_III = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_licensing_I }
-					inl_grant_licensing_II = yes
-				}
-				else_if = {
-					limit = { NOT = { has_country_flag = inl_licensing_V } }
-					inl_grant_licensing_I = yes
-				}
-			}
+			inl_licensing_next_level = yes
 		}
 	}
 	inl_licensing_school_realistic = {
@@ -726,29 +464,7 @@ inl_institute_category = {
 		}
 		remove_effect = {
 			clr_country_flag = inl_educating
-			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
-			ROOT = {
-				if = {
-					limit = { has_country_flag = inl_licensing_IV }
-					inl_grant_licensing_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_licensing_III }
-					inl_grant_licensing_IV = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_licensing_II }
-					inl_grant_licensing_III = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_licensing_I }
-					inl_grant_licensing_II = yes
-				}
-				else_if = {
-					limit = { NOT = { has_country_flag = inl_licensing_V } }
-					inl_grant_licensing_I = yes
-				}
-			}
+			inl_licensing_next_level = yes
 		}
 	}
 	inl_licensing_school_cheats = {
@@ -772,29 +488,7 @@ inl_institute_category = {
 			base = 0
 		}
 		complete_effect = {
-			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
-			ROOT = {
-				if = {
-					limit = { has_country_flag = inl_licensing_IV }
-					inl_grant_licensing_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_licensing_III }
-					inl_grant_licensing_IV = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_licensing_II }
-					inl_grant_licensing_III = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_licensing_I }
-					inl_grant_licensing_II = yes
-				}
-				else_if = {
-					limit = { NOT = { has_country_flag = inl_licensing_V } }
-					inl_grant_licensing_I = yes
-				}
-			}
+			inl_licensing_next_level = yes
 		}
 	}
 	inl_licensing_school_cheats_max = {
@@ -819,29 +513,8 @@ inl_institute_category = {
 			base = 0
 		}
 		complete_effect = {
-			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
-			ROOT = {
-				if = {
-					limit = { has_country_flag = inl_licensing_IV }
-					inl_grant_licensing_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_licensing_III }
-					inl_grant_licensing_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_licensing_II }
-					inl_grant_licensing_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_licensing_I }
-					inl_grant_licensing_V = yes
-				}
-				else_if = {
-					limit = { NOT = { has_country_flag = inl_licensing_V } }
-					inl_grant_licensing_V = yes
-				}
-			}
+			inl_notify_graduation = yes
+			inl_grant_licensing_V = yes
 		}
 	}
 	inl_unlearn_licensing = {
@@ -912,29 +585,7 @@ inl_institute_category = {
 		}
 		remove_effect = {
 			clr_country_flag = inl_educating
-			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
-			ROOT = {
-				if = {
-					limit = { has_country_flag = inl_fighter_aces_IV }
-					inl_grant_fighter_aces_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_fighter_aces_III }
-					inl_grant_fighter_aces_IV = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_fighter_aces_II }
-					inl_grant_fighter_aces_III = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_fighter_aces_I }
-					inl_grant_fighter_aces_II = yes
-				}
-				else_if = {
-					limit = { NOT = { has_country_flag = inl_fighter_aces_V } }
-					inl_grant_fighter_aces_I = yes
-				}
-			}
+			inl_fighter_aces_next_level = yes
 		}
 	}
 	inl_aces_school = {
@@ -966,29 +617,7 @@ inl_institute_category = {
 		}
 		remove_effect = {
 			clr_country_flag = inl_educating
-			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
-			ROOT = {
-				if = {
-					limit = { has_country_flag = inl_fighter_aces_IV }
-					inl_grant_fighter_aces_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_fighter_aces_III }
-					inl_grant_fighter_aces_IV = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_fighter_aces_II }
-					inl_grant_fighter_aces_III = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_fighter_aces_I }
-					inl_grant_fighter_aces_II = yes
-				}
-				else_if = {
-					limit = { NOT = { has_country_flag = inl_fighter_aces_V } }
-					inl_grant_fighter_aces_I = yes
-				}
-			}
+			inl_fighter_aces_next_level = yes
 		}
 	}
 	inl_aces_school_realistic = {
@@ -1020,29 +649,7 @@ inl_institute_category = {
 		}
 		remove_effect = {
 			clr_country_flag = inl_educating
-			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
-			ROOT = {
-				if = {
-					limit = { has_country_flag = inl_fighter_aces_IV }
-					inl_grant_fighter_aces_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_fighter_aces_III }
-					inl_grant_fighter_aces_IV = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_fighter_aces_II }
-					inl_grant_fighter_aces_III = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_fighter_aces_I }
-					inl_grant_fighter_aces_II = yes
-				}
-				else_if = {
-					limit = { NOT = { has_country_flag = inl_fighter_aces_V } }
-					inl_grant_fighter_aces_I = yes
-				}
-			}
+			inl_fighter_aces_next_level = yes
 		}
 	}
 	inl_aces_school_cheats = {
@@ -1066,29 +673,7 @@ inl_institute_category = {
 			base = 0
 		}
 		complete_effect = {
-			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
-			ROOT = {
-				if = {
-					limit = { has_country_flag = inl_fighter_aces_IV }
-					inl_grant_fighter_aces_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_fighter_aces_III }
-					inl_grant_fighter_aces_IV = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_fighter_aces_II }
-					inl_grant_fighter_aces_III = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_fighter_aces_I }
-					inl_grant_fighter_aces_II = yes
-				}
-				else_if = {
-					limit = { NOT = { has_country_flag = inl_fighter_aces_V } }
-					inl_grant_fighter_aces_I = yes
-				}
-			}
+			inl_fighter_aces_next_level = yes
 		}
 	}
 	inl_aces_school_cheats_max = {
@@ -1113,29 +698,8 @@ inl_institute_category = {
 			base = 0
 		}
 		complete_effect = {
-			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
-			ROOT = {
-				if = {
-					limit = { has_country_flag = inl_fighter_aces_IV }
-					inl_grant_fighter_aces_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_fighter_aces_III }
-					inl_grant_fighter_aces_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_fighter_aces_II }
-					inl_grant_fighter_aces_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_fighter_aces_I }
-					inl_grant_fighter_aces_V = yes
-				}
-				else_if = {
-					limit = { NOT = { has_country_flag = inl_fighter_aces_V } }
-					inl_grant_fighter_aces_V = yes
-				}
-			}
+			inl_notify_graduation = yes
+			inl_grant_fighter_aces_V = yes
 		}
 	}
 	inl_unlearn_fighter_aces = {
@@ -1206,29 +770,7 @@ inl_institute_category = {
 		}
 		remove_effect = {
 			clr_country_flag = inl_educating
-			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
-			ROOT = {
-				if = {
-					limit = { has_country_flag = inl_fortification_IV }
-					inl_grant_fortification_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_fortification_III }
-					inl_grant_fortification_IV = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_fortification_II }
-					inl_grant_fortification_III = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_fortification_I }
-					inl_grant_fortification_II = yes
-				}
-				else_if = {
-					limit = { NOT = { has_country_flag = inl_fortification_V } }
-					inl_grant_fortification_I = yes
-				}
-			}
+			inl_fortification_next_level = yes
 		}
 	}
 	inl_fortification_school = {
@@ -1260,29 +802,7 @@ inl_institute_category = {
 		}
 		remove_effect = {
 			clr_country_flag = inl_educating
-			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
-			ROOT = {
-				if = {
-					limit = { has_country_flag = inl_fortification_IV }
-					inl_grant_fortification_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_fortification_III }
-					inl_grant_fortification_IV = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_fortification_II }
-					inl_grant_fortification_III = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_fortification_I }
-					inl_grant_fortification_II = yes
-				}
-				else_if = {
-					limit = { NOT = { has_country_flag = inl_fortification_V } }
-					inl_grant_fortification_I = yes
-				}
-			}
+			inl_fortification_next_level = yes
 		}
 	}
 	inl_fortification_school_realistic = {
@@ -1314,29 +834,7 @@ inl_institute_category = {
 		}
 		remove_effect = {
 			clr_country_flag = inl_educating
-			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
-			ROOT = {
-				if = {
-					limit = { has_country_flag = inl_fortification_IV }
-					inl_grant_fortification_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_fortification_III }
-					inl_grant_fortification_IV = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_fortification_II }
-					inl_grant_fortification_III = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_fortification_I }
-					inl_grant_fortification_II = yes
-				}
-				else_if = {
-					limit = { NOT = { has_country_flag = inl_fortification_V } }
-					inl_grant_fortification_I = yes
-				}
-			}
+			inl_fortification_next_level = yes
 		}
 	}
 	inl_fortification_school_cheats = {
@@ -1360,29 +858,7 @@ inl_institute_category = {
 			base = 0
 		}
 		complete_effect = {
-			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
-			ROOT = {
-				if = {
-					limit = { has_country_flag = inl_fortification_IV }
-					inl_grant_fortification_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_fortification_III }
-					inl_grant_fortification_IV = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_fortification_II }
-					inl_grant_fortification_III = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_fortification_I }
-					inl_grant_fortification_II = yes
-				}
-				else_if = {
-					limit = { NOT = { has_country_flag = inl_fortification_V } }
-					inl_grant_fortification_I = yes
-				}
-			}
+			inl_fortification_next_level = yes
 		}
 	}
 	inl_fortification_school_cheats_max = {
@@ -1407,29 +883,8 @@ inl_institute_category = {
 			base = 0
 		}
 		complete_effect = {
-			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
-			ROOT = {
-				if = {
-					limit = { has_country_flag = inl_fortification_IV }
-					inl_grant_fortification_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_fortification_III }
-					inl_grant_fortification_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_fortification_II }
-					inl_grant_fortification_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_fortification_I }
-					inl_grant_fortification_V = yes
-				}
-				else_if = {
-					limit = { NOT = { has_country_flag = inl_fortification_V } }
-					inl_grant_fortification_V = yes
-				}
-			}
+			inl_notify_graduation = yes
+			inl_grant_fortification_V = yes
 		}
 	}
 	inl_unlearn_fortification = {
@@ -1554,29 +1009,7 @@ inl_institute_category = {
 		}
 		remove_effect = {
 			clr_country_flag = inl_educating
-			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
-			ROOT = {
-				if = {
-					limit = { has_country_flag = inl_naval_scouting_IV }
-					inl_grant_naval_scouting_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_naval_scouting_III }
-					inl_grant_naval_scouting_IV = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_naval_scouting_II }
-					inl_grant_naval_scouting_III = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_naval_scouting_I }
-					inl_grant_naval_scouting_II = yes
-				}
-				else_if = {
-					limit = { NOT = { has_country_flag = inl_naval_scouting_V } }
-					inl_grant_naval_scouting_I = yes
-				}
-			}
+			inl_naval_scouting_next_level = yes
 		}
 	}
 	inl_naval_scouting_school = {
@@ -1608,29 +1041,7 @@ inl_institute_category = {
 		}
 		remove_effect = {
 			clr_country_flag = inl_educating
-			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
-			ROOT = {
-				if = {
-					limit = { has_country_flag = inl_naval_scouting_IV }
-					inl_grant_naval_scouting_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_naval_scouting_III }
-					inl_grant_naval_scouting_IV = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_naval_scouting_II }
-					inl_grant_naval_scouting_III = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_naval_scouting_I }
-					inl_grant_naval_scouting_II = yes
-				}
-				else_if = {
-					limit = { NOT = { has_country_flag = inl_naval_scouting_V } }
-					inl_grant_naval_scouting_I = yes
-				}
-			}
+			inl_naval_scouting_next_level = yes
 		}
 	}
 	inl_naval_scouting_school_realistic = {
@@ -1662,29 +1073,7 @@ inl_institute_category = {
 		}
 		remove_effect = {
 			clr_country_flag = inl_educating
-			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
-			ROOT = {
-				if = {
-					limit = { has_country_flag = inl_naval_scouting_IV }
-					inl_grant_naval_scouting_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_naval_scouting_III }
-					inl_grant_naval_scouting_IV = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_naval_scouting_II }
-					inl_grant_naval_scouting_III = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_naval_scouting_I }
-					inl_grant_naval_scouting_II = yes
-				}
-				else_if = {
-					limit = { NOT = { has_country_flag = inl_naval_scouting_V } }
-					inl_grant_naval_scouting_I = yes
-				}
-			}
+			inl_naval_scouting_next_level = yes
 		}
 	}
 	inl_naval_scouting_school_cheats = {
@@ -1708,29 +1097,7 @@ inl_institute_category = {
 			base = 0
 		}
 		complete_effect = {
-			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
-			ROOT = {
-				if = {
-					limit = { has_country_flag = inl_naval_scouting_IV }
-					inl_grant_naval_scouting_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_naval_scouting_III }
-					inl_grant_naval_scouting_IV = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_naval_scouting_II }
-					inl_grant_naval_scouting_III = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_naval_scouting_I }
-					inl_grant_naval_scouting_II = yes
-				}
-				else_if = {
-					limit = { NOT = { has_country_flag = inl_naval_scouting_V } }
-					inl_grant_naval_scouting_I = yes
-				}
-			}
+			inl_naval_scouting_next_level = yes
 		}
 	}
 	inl_naval_scouting_school_cheats_max = {
@@ -1755,29 +1122,8 @@ inl_institute_category = {
 			base = 0
 		}
 		complete_effect = {
-			ROOT = { if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
-			ROOT = {
-				if = {
-					limit = { has_country_flag = inl_naval_scouting_IV }
-					inl_grant_naval_scouting_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_naval_scouting_III }
-					inl_grant_naval_scouting_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_naval_scouting_II }
-					inl_grant_naval_scouting_V = yes
-				}
-				else_if = {
-					limit = { has_country_flag = inl_naval_scouting_I }
-					inl_grant_naval_scouting_V = yes
-				}
-				else_if = {
-					limit = { NOT = { has_country_flag = inl_naval_scouting_V } }
-					inl_grant_naval_scouting_V = yes
-				}
-			}
+			inl_notify_graduation = yes
+			inl_grant_naval_scouting_V = yes
 		}
 	}
 	inl_unlearn_naval_scouting = {
