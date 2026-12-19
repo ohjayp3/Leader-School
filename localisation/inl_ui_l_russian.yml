@@ -92,3 +92,4 @@
  inl_name_warmonger:0 "School of War Justification"
  inl_tt_study_penalty:0 "§RWhile studying:§! half of the next level's bonuses apply the other way round until the course ends (see the next level below). Research and operative slots are not taken away."
  inl_study_penalty:0 "Studying at the Institute"
+ inl_tt_bundle_penalty:0 "§RWhile studying:§! every school in the list that is still below its level works against you, at half of that level, the other way round, until the course ends. Research and operative slots are not taken away."

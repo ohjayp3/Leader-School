@@ -25,16 +25,16 @@ inl_institute_category = {
 		fire_only_once = no
 		cost = inl_bundle_cost
 		days_remove = inl_bundle_days
-		modifier = {
-			political_power_gain = -0.2
-		}
 		ai_will_do = {
 			base = 0
 		}
 		complete_effect = {
+			custom_effect_tooltip = inl_tt_bundle_penalty
+			hidden_effect = { inl_bundle_study_start = yes }
 			set_country_flag = inl_educating
 		}
 		remove_effect = {
+			inl_study_penalty_end = yes
 			clr_country_flag = inl_educating
 			ROOT = { set_variable = { inl_last_school = 0 } if = { limit = { has_country_flag = inl_notify } country_event = inl.9 } }
 			ROOT = {

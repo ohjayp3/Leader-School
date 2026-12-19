@@ -92,3 +92,4 @@
  inl_name_warmonger:0 "Escuela: Justificación de guerra"
  inl_tt_study_penalty:0 "§RMientras estudias:§! la mitad de las bonificaciones del siguiente nivel se aplica al revés hasta que acaba el curso (ver el siguiente nivel abajo). Las ranuras de investigación y de agentes no se quitan."
  inl_study_penalty:0 "Estudiando en el Instituto"
+ inl_tt_bundle_penalty:0 "§RMientras estudias:§! cada escuela de la lista que aún está por debajo de su nivel juega en tu contra, con la mitad de ese nivel al revés, hasta que acaba el curso. Las ranuras de investigación y de agentes no se quitan."

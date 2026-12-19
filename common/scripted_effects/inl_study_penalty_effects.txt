@@ -2398,3 +2398,89 @@ inl_warmonger_study_start = {
 	add_dynamic_modifier = { modifier = inl_study_penalty }
 	force_update_dynamic_modifier = yes
 }
+
+# Study penalty for Author's picks: the penalties of every school it still has to take,
+# added together (each at half of its target level, the other way round). Same limits as
+# inl_bundle_grant. Slots are left out.
+inl_bundle_study_start = {
+	inl_study_penalty_end = yes
+	if = {
+		limit = { NOT = { has_country_flag = inl_compactness_V } }
+		add_to_variable = { inl_pen_global_building_slots_factor = -0.25 }
+	}
+	if = {
+		limit = { NOT = { has_country_flag = inl_economist_V } }
+		add_to_variable = { inl_pen_consumer_goods_factor = 0.15 }
+	}
+	if = {
+		limit = { NOT = { has_country_flag = inl_engineer_V } }
+		add_to_variable = { inl_pen_production_speed_buildings_factor = -0.25 }
+		add_to_variable = { inl_pen_industry_repair_factor = -0.25 }
+	}
+	if = {
+		limit = { NOT = { has_country_flag = inl_quality_mining_V } }
+		add_to_variable = { inl_pen_local_resources_factor = -0.25 }
+		add_to_variable = { inl_pen_min_export = 0.25 }
+	}
+	if = {
+		limit = { NOT = { has_country_flag = inl_industrialist_V } has_dlc = "Arms Against Tyranny" }
+		add_to_variable = { inl_pen_military_industrial_organization_funds_gain = -0.25 }
+		add_to_variable = { inl_pen_military_industrial_organization_size_up_requirement = 0.25 }
+		add_to_variable = { inl_pen_military_industrial_organization_research_bonus = -0.25 }
+	}
+	if = {
+		limit = { NOT = { has_country_flag = inl_oil_magnate_V } }
+		add_to_variable = { inl_pen_base_fuel_gain_factor = -0.25 }
+		add_to_variable = { inl_pen_max_fuel_factor = -0.25 }
+		add_to_variable = { inl_pen_fuel_gain_factor = -0.25 }
+		add_to_variable = { inl_pen_fuel_gain_factor_from_states = -0.25 }
+	}
+	if = {
+		limit = { NOT = { OR = { has_country_flag = inl_persuasiveness_II has_country_flag = inl_persuasiveness_III has_country_flag = inl_persuasiveness_IV has_country_flag = inl_persuasiveness_V } } }
+		add_to_variable = { inl_pen_political_power_factor = -0.1 }
+		add_to_variable = { inl_pen_political_power_gain = -0.15 }
+	}
+	if = {
+		limit = { NOT = { has_country_flag = inl_railwayman_V } }
+		add_to_variable = { inl_pen_production_speed_rail_way_factor = -0.25 }
+		add_to_variable = { inl_pen_production_speed_supply_node_factor = -0.25 }
+	}
+	if = {
+		limit = { NOT = { has_country_flag = inl_scientist_V } }
+		add_to_variable = { inl_pen_research_speed_factor = -0.25 }
+	}
+	if = {
+		limit = { NOT = { OR = { has_country_flag = inl_secureness_I has_country_flag = inl_secureness_II has_country_flag = inl_secureness_III has_country_flag = inl_secureness_IV has_country_flag = inl_secureness_V } } }
+		add_to_variable = { inl_pen_war_support_weekly = -0.001 }
+	}
+	if = {
+		limit = { NOT = { OR = { has_country_flag = inl_reliability_I has_country_flag = inl_reliability_II has_country_flag = inl_reliability_III has_country_flag = inl_reliability_IV has_country_flag = inl_reliability_V } } }
+		add_to_variable = { inl_pen_stability_weekly = -0.001 }
+	}
+	if = {
+		limit = { NOT = { has_country_flag = inl_visionary_V } has_dlc = "Gotterdammerung" }
+		add_to_variable = { inl_pen_special_project_speed_factor = -0.25 }
+		add_to_variable = { inl_pen_special_project_facility_supply_consumption_factor = 0.25 }
+		add_to_variable = { inl_pen_scientist_research_bonus_factor = -0.25 }
+		add_to_variable = { inl_pen_scientist_breakthrough_bonus_factor = -0.25 }
+		add_to_variable = { inl_pen_scientist_xp_gain_factor = -0.25 }
+	}
+	if = {
+		limit = { NOT = { OR = { has_country_flag = inl_recruiter_II has_country_flag = inl_recruiter_III has_country_flag = inl_recruiter_IV has_country_flag = inl_recruiter_V } } }
+		add_to_variable = { inl_pen_conscription = -0.01 }
+		add_to_variable = { inl_pen_weekly_manpower = -350 }
+	}
+	if = {
+		limit = { NOT = { has_country_flag = inl_amphibious_V } }
+		add_to_variable = { inl_pen_amphibious_invasion = -0.25 }
+		add_to_variable = { inl_pen_amphibious_invasion_defence = -0.25 }
+		add_to_variable = { inl_pen_invasion_preparation = 0.25 }
+		add_to_variable = { inl_pen_naval_invasion_capacity = -10 }
+		add_to_variable = { inl_pen_naval_invasion_plan_cap = -2 }
+		add_to_variable = { inl_pen_naval_invasion_division_cap = -3.5 }
+		add_to_variable = { inl_pen_naval_invasion_penalty = 0.25 }
+		add_to_variable = { inl_pen_naval_invasion_planning_bonus_speed = -0.25 }
+	}
+	add_dynamic_modifier = { modifier = inl_study_penalty }
+	force_update_dynamic_modifier = yes
+}

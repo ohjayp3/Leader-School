@@ -53,7 +53,7 @@ as the decision is pressed. Check `error.log` after each new release.
   school.
 - Study penalty (Oli, 2026-12-19): while level N is studied, that level's bonuses apply at half
   strength the other way round (`inl_study_penalty`). Slots are never taken away. Author's picks
-  keeps its flat -20% political power gain. Regenerate `inl_study_penalty_effects.txt` if bonuses change.
+  adds up the penalties of the schools it still has to take (`inl_bundle_study_start`). Regenerate `inl_study_penalty_effects.txt` if bonuses change.
 - Every school has 5 levels.
 - Percentage bonuses reach 50% at level V in 10% steps (Economist stays at -30%; Staff Planning org, Factory max efficiency, Logistics supply use,
   Air Combat and Naval Gunnery stop at 25%; Blitzkrieg and Defensive Warfare at 20%). Flat amounts, and

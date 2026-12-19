@@ -92,3 +92,4 @@
  inl_name_warmonger:0 "Szkoła: Uzasadnianie wojny"
  inl_tt_study_penalty:0 "§RW czasie nauki:§! połowa premii następnego poziomu działa w przeciwną stronę do końca kursu (zob. następny poziom poniżej). Miejsca badań i agentów nie są odbierane."
  inl_study_penalty:0 "Nauka w Instytucie"
+ inl_tt_bundle_penalty:0 "§RW czasie nauki:§! każda szkoła z listy, która jest jeszcze poniżej swojego poziomu, działa przeciw tobie, połową tego poziomu w przeciwną stronę, do końca kursu. Miejsca badań i agentów nie są odbierane."

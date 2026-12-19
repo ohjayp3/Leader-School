@@ -20,8 +20,8 @@ Changes to make the tab easier for new players. Prices, timers and bonuses are u
   the level being studied works the other way round until the course ends. For example, studying
   Science III gives -15% research speed, and studying Consumer Economy raises consumer goods.
   The penalty grows with the level. Research and operative slots are never taken away.
-  The old flat penalties (mostly -20% political power gain) are gone. Author's picks keeps its
-  -20% political power gain.
+  The old flat penalties (mostly -20% political power gain) are gone. Author's picks adds up the
+  penalties of every school it still has to take.
 - **Difficulty rule text** now says that you study one school at a time and explains the penalty.
 
 ## From v4.5
