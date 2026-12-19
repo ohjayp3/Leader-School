@@ -1,6 +1,17 @@
-**Institute of National Leadership** v4.6 for Hearts of Iron IV 1.20.
+**Institute of National Leadership** v4.7 for Hearts of Iron IV 1.20.
 
-## What's new in v4.6
+## What's new in v4.7
+
+Text only, no change in play.
+
+- The tab's intro no longer says "Send your leader to school". It now says you study schools to
+  build up the Institute, and explains the level shown after each school, for example (III/V).
+- Other texts that talked about "your leader" studying now just talk about studying, in all six
+  languages.
+- The README now matches the mod, with a full list of schools by section. The credit line to
+  the original mod is gone: only the idea of studying schools carries over.
+
+## From v4.6
 
 Changes to make the tab easier for new players, and a new study penalty. Prices, timers and school bonuses are unchanged.
 

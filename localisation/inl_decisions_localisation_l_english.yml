@@ -18,7 +18,7 @@
  inl_show_naval:0 "§YShow schools: Naval§!"
  inl_show_agency:0 "§YShow schools: Intelligence§!"
  
- inl_educating:0 "Leader in school" 
+ inl_educating:0 "Studying a school"
  #Country Upgrades
  
  #NORMAL
