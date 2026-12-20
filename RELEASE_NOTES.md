@@ -1,6 +1,14 @@
-**Institute of National Leadership** v4.7 for Hearts of Iron IV 1.20.
+**Institute of National Leadership** v4.8 for Hearts of Iron IV 1.20.
 
-## What's new in v4.7
+## What's new in v4.8
+
+A bug fix, no change in play.
+
+- **Cheats max graduation messages name the right school.** With messages turned on, taking a
+  school straight to level V in Cheats max showed the generic text or the name of an older
+  school. It now names the school that just finished.
+
+## From v4.7
 
 Text only, no change in play.
 
