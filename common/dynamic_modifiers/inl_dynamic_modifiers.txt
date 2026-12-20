@@ -154,6 +154,8 @@ inl_institute_of_national_leadership = {
 	# quality_mining
 	local_resources_factor = inl_local_resources_factor
 	min_export = inl_min_export
+	country_resource_oil = inl_country_resource_oil
+	country_resource_rubber = inl_country_resource_rubber
 
 	# amphibious
 	amphibious_invasion = inl_amphibious_invasion

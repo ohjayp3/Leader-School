@@ -1,6 +1,11 @@
-**Institute of National Leadership** v4.8 for Hearts of Iron IV 1.20.
+**Institute of National Leadership** v4.9 for Hearts of Iron IV 1.20.
 
-## What's new in v4.8
+## What's new in v4.9
+
+- **School of Resource Extraction V now also gives +1 oil and +1 rubber**, a small flat bonus
+  like the synthetic refinery techs. Levels I to IV are unchanged.
+
+## From v4.8
 
 A bug fix, no change in play.
 

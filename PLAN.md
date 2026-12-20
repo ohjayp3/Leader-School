@@ -14,6 +14,11 @@ as the decision is pressed. Check `error.log` after each new release.
 - Content left over from the original mod: Army Training also gives air and navy experience;
   Recycling includes a lack-of-resources production penalty.
 
+## To check (v4.9)
+
+- Resource Extraction V: the resource panel shows +1 oil and +1 rubber, the tooltip lists both
+  lines, and Unlearn takes them away. `error.log` has nothing about `country_resource_`.
+
 ## To check (v4.8)
 
 - Cheats max with graduation messages on: take any school; the message names that school.
