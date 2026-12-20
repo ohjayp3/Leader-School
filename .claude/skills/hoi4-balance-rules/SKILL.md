@@ -28,6 +28,8 @@ Resilience, `floating_airport` = Carrier Operations, `aggressiveness` = Blitzkri
 - **School of Science** gives research slots: +1 in total at III and IV, +2 at V (Oli plays
   majors; 2 extra slots is the most they want).
 - Each level is a total, not an addition: level V sets the final value.
+- **Resource Extraction V** also gives +1 oil and +1 rubber (`country_resource_oil`/`_rubber`,
+  Oli's pick on 2026-12-20; levels I to IV give none). Like research slots, it has no study penalty.
 
 ## Signs to watch
 

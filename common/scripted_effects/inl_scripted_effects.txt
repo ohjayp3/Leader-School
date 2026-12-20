@@ -139,6 +139,8 @@ inl_init_institute = {
 		set_variable = { inl_operation_cost = 0 }
 		set_variable = { inl_operation_outcome = 0 }
 		set_variable = { inl_local_resources_factor = 0 }
+		set_variable = { inl_country_resource_oil = 0 }
+		set_variable = { inl_country_resource_rubber = 0 }
 		set_variable = { inl_min_export = 0 }
 		set_variable = { inl_amphibious_invasion = 0 }
 		set_variable = { inl_amphibious_invasion_defence = 0 }
@@ -2554,6 +2556,8 @@ inl_grant_quality_mining_I = {
 		inl_clear_quality_mining_levels = yes
 		set_country_flag = inl_quality_mining_I
 		set_variable = { inl_local_resources_factor = 0.1 }
+		set_variable = { inl_country_resource_oil = 0 }
+		set_variable = { inl_country_resource_rubber = 0 }
 		set_variable = { inl_min_export = -0.1 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
@@ -2567,6 +2571,8 @@ inl_grant_quality_mining_II = {
 		inl_clear_quality_mining_levels = yes
 		set_country_flag = inl_quality_mining_II
 		set_variable = { inl_local_resources_factor = 0.2 }
+		set_variable = { inl_country_resource_oil = 0 }
+		set_variable = { inl_country_resource_rubber = 0 }
 		set_variable = { inl_min_export = -0.2 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
@@ -2580,6 +2586,8 @@ inl_grant_quality_mining_III = {
 		inl_clear_quality_mining_levels = yes
 		set_country_flag = inl_quality_mining_III
 		set_variable = { inl_local_resources_factor = 0.3 }
+		set_variable = { inl_country_resource_oil = 0 }
+		set_variable = { inl_country_resource_rubber = 0 }
 		set_variable = { inl_min_export = -0.3 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
@@ -2593,6 +2601,8 @@ inl_grant_quality_mining_IV = {
 		inl_clear_quality_mining_levels = yes
 		set_country_flag = inl_quality_mining_IV
 		set_variable = { inl_local_resources_factor = 0.4 }
+		set_variable = { inl_country_resource_oil = 0 }
+		set_variable = { inl_country_resource_rubber = 0 }
 		set_variable = { inl_min_export = -0.4 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
@@ -2606,6 +2616,8 @@ inl_grant_quality_mining_V = {
 		inl_clear_quality_mining_levels = yes
 		set_country_flag = inl_quality_mining_V
 		set_variable = { inl_local_resources_factor = 0.5 }
+		set_variable = { inl_country_resource_oil = 1 }
+		set_variable = { inl_country_resource_rubber = 1 }
 		set_variable = { inl_min_export = -0.5 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
@@ -4213,6 +4225,8 @@ inl_reset_quality_mining = {
 		inl_init_institute = yes
 		inl_clear_quality_mining_levels = yes
 		set_variable = { inl_local_resources_factor = 0 }
+		set_variable = { inl_country_resource_oil = 0 }
+		set_variable = { inl_country_resource_rubber = 0 }
 		set_variable = { inl_min_export = 0 }
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
