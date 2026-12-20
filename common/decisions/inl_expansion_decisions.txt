@@ -78,6 +78,7 @@ inl_institute_category = {
 			base = 0
 		}
 		complete_effect = {
+			set_variable = { inl_last_school = 46 }
 			inl_notify_graduation = yes
 			inl_grant_officer_training_V = yes
 		}
@@ -177,6 +178,7 @@ inl_institute_category = {
 			base = 0
 		}
 		complete_effect = {
+			set_variable = { inl_last_school = 40 }
 			inl_notify_graduation = yes
 			inl_grant_logistics_discipline_V = yes
 		}
@@ -276,6 +278,7 @@ inl_institute_category = {
 			base = 0
 		}
 		complete_effect = {
+			set_variable = { inl_last_school = 39 }
 			inl_notify_graduation = yes
 			inl_grant_licensing_V = yes
 		}
@@ -375,6 +378,7 @@ inl_institute_category = {
 			base = 0
 		}
 		complete_effect = {
+			set_variable = { inl_last_school = 28 }
 			inl_notify_graduation = yes
 			inl_grant_fighter_aces_V = yes
 		}
@@ -474,6 +478,7 @@ inl_institute_category = {
 			base = 0
 		}
 		complete_effect = {
+			set_variable = { inl_last_school = 32 }
 			inl_notify_graduation = yes
 			inl_grant_fortification_V = yes
 		}
@@ -607,6 +612,7 @@ inl_institute_category = {
 			base = 0
 		}
 		complete_effect = {
+			set_variable = { inl_last_school = 43 }
 			inl_notify_graduation = yes
 			inl_grant_naval_scouting_V = yes
 		}

@@ -1312,6 +1312,7 @@ inl_institute_category = {
 		}
 		
 		complete_effect = {
+			set_variable = { inl_last_school = 58 }
 			inl_notify_graduation = yes
 			inl_grant_scientist_V = yes
 		}
@@ -1345,6 +1346,7 @@ inl_institute_category = {
 			factor = 2
 		}
 		complete_effect = {
+			set_variable = { inl_last_school = 50 }
 			inl_notify_graduation = yes
 			inl_grant_productivity_V = yes
 		}
@@ -1383,6 +1385,7 @@ inl_institute_category = {
 			}
 		}
 		complete_effect = {
+			set_variable = { inl_last_school = 25 }
 			inl_notify_graduation = yes
 			inl_grant_engineer_V = yes
 		}
@@ -1426,6 +1429,7 @@ inl_institute_category = {
 		}
 		
 		complete_effect = {
+			set_variable = { inl_last_school = 49 }
 			inl_notify_graduation = yes
 			inl_grant_persuasiveness_V = yes
 		}
@@ -1463,6 +1467,7 @@ inl_institute_category = {
 			}
 		}
 		complete_effect = {
+			set_variable = { inl_last_school = 22 }
 			inl_notify_graduation = yes
 			inl_grant_economist_V = yes
 		}
@@ -1508,6 +1513,7 @@ inl_institute_category = {
 			}
 		}
 		complete_effect = {
+			set_variable = { inl_last_school = 56 }
 			inl_notify_graduation = yes
 			inl_grant_reliability_V = yes
 		}
@@ -1542,6 +1548,7 @@ inl_institute_category = {
 			factor = 2
 		}
 		complete_effect = {
+			set_variable = { inl_last_school = 59 }
 			inl_notify_graduation = yes
 			inl_grant_scrapping_V = yes
 		}
@@ -1588,6 +1595,7 @@ inl_institute_category = {
 			}
 		}
 		complete_effect = {
+			set_variable = { inl_last_school = 60 }
 			inl_notify_graduation = yes
 			inl_grant_secureness_V = yes
 		}
@@ -1656,6 +1664,7 @@ inl_institute_category = {
 		}
 		
 		complete_effect = {
+			set_variable = { inl_last_school = 53 }
 			inl_notify_graduation = yes
 			inl_grant_quality_mining_V = yes
 		}
@@ -1699,6 +1708,7 @@ inl_institute_category = {
 		}
 		
 		complete_effect = {
+			set_variable = { inl_last_school = 23 }
 			inl_notify_graduation = yes
 			inl_grant_endurance_V = yes
 		}
@@ -1742,6 +1752,7 @@ inl_institute_category = {
 		}
 		
 		complete_effect = {
+			set_variable = { inl_last_school = 27 }
 			inl_notify_graduation = yes
 			inl_grant_fertility_V = yes
 		}
@@ -1782,6 +1793,7 @@ inl_institute_category = {
 		}
 		
 		complete_effect = {
+			set_variable = { inl_last_school = 52 }
 			inl_notify_graduation = yes
 			inl_grant_puppet_master_V = yes
 		}
@@ -1828,6 +1840,7 @@ inl_institute_category = {
 		}
 		
 		complete_effect = {
+			set_variable = { inl_last_school = 14 }
 			inl_notify_graduation = yes
 			inl_grant_compactness_V = yes
 		}
@@ -1871,6 +1884,7 @@ inl_institute_category = {
 		}
 		
 		complete_effect = {
+			set_variable = { inl_last_school = 47 }
 			inl_notify_graduation = yes
 			inl_grant_oil_magnate_V = yes
 		}
@@ -2410,6 +2424,7 @@ inl_institute_category = {
 		}
 		
 		complete_effect = {
+			set_variable = { inl_last_school = 66 }
 			inl_notify_graduation = yes
 			inl_grant_warmonger_V = yes
 		}
@@ -2452,6 +2467,7 @@ inl_institute_category = {
 		}
 		
 		complete_effect = {
+			set_variable = { inl_last_school = 55 }
 			inl_notify_graduation = yes
 			inl_grant_recruiter_V = yes
 		}
@@ -2487,6 +2503,7 @@ inl_institute_category = {
 		}
 		
 		complete_effect = {
+			set_variable = { inl_last_school = 57 }
 			inl_notify_graduation = yes
 			inl_grant_scavenger_V = yes
 		}
@@ -2530,6 +2547,7 @@ inl_institute_category = {
 		}
 		
 		complete_effect = {
+			set_variable = { inl_last_school = 36 }
 			inl_notify_graduation = yes
 			inl_grant_inventor_V = yes
 		}
@@ -2573,6 +2591,7 @@ inl_institute_category = {
 		}
 		
 		complete_effect = {
+			set_variable = { inl_last_school = 13 }
 			inl_notify_graduation = yes
 			inl_grant_commander_V = yes
 		}
@@ -2608,6 +2627,7 @@ inl_institute_category = {
 		}
 		
 		complete_effect = {
+			set_variable = { inl_last_school = 33 }
 			inl_notify_graduation = yes
 			inl_grant_helper_V = yes
 		}
@@ -3547,6 +3567,7 @@ inl_institute_category = {
 		}
 		
 		complete_effect = {
+			set_variable = { inl_last_school = 4 }
 			inl_notify_graduation = yes
 			inl_grant_aggressiveness_V = yes
 		}
@@ -3582,6 +3603,7 @@ inl_institute_category = {
 		}
 		
 		complete_effect = {
+			set_variable = { inl_last_school = 19 }
 			inl_notify_graduation = yes
 			inl_grant_defensiveness_V = yes
 		}
@@ -3617,6 +3639,7 @@ inl_institute_category = {
 		}
 		
 		complete_effect = {
+			set_variable = { inl_last_school = 8 }
 			inl_notify_graduation = yes
 			inl_grant_army_psychology_V = yes
 		}
@@ -3651,6 +3674,7 @@ inl_institute_category = {
 		}
 		
 		complete_effect = {
+			set_variable = { inl_last_school = 1 }
 			inl_notify_graduation = yes
 			inl_grant_adaptability_V = yes
 		}
@@ -3685,6 +3709,7 @@ inl_institute_category = {
 		}
 		
 		complete_effect = {
+			set_variable = { inl_last_school = 7 }
 			inl_notify_graduation = yes
 			inl_grant_anti_separatism_V = yes
 		}
@@ -3720,6 +3745,7 @@ inl_institute_category = {
 		}
 		
 		complete_effect = {
+			set_variable = { inl_last_school = 9 }
 			inl_notify_graduation = yes
 			inl_grant_army_trainer_V = yes
 		}
@@ -3773,6 +3799,7 @@ inl_institute_category = {
 		}
 		
 		complete_effect = {
+			set_variable = { inl_last_school = 34 }
 			inl_notify_graduation = yes
 			inl_grant_homeland_knowledge_V = yes
 		}
@@ -3815,6 +3842,7 @@ inl_institute_category = {
 		}
 		
 		complete_effect = {
+			set_variable = { inl_last_school = 61 }
 			inl_notify_graduation = yes
 			inl_grant_specialization_focus_V = yes
 		}
@@ -3856,6 +3884,7 @@ inl_institute_category = {
 		}
 		
 		complete_effect = {
+			set_variable = { inl_last_school = 38 }
 			inl_notify_graduation = yes
 			inl_grant_land_air_education_V = yes
 		}
@@ -3891,6 +3920,7 @@ inl_institute_category = {
 		}
 		
 		complete_effect = {
+			set_variable = { inl_last_school = 64 }
 			inl_notify_graduation = yes
 			inl_grant_supplier_V = yes
 		}
@@ -3933,6 +3963,7 @@ inl_institute_category = {
 		}
 		
 		complete_effect = {
+			set_variable = { inl_last_school = 6 }
 			inl_notify_graduation = yes
 			inl_grant_amphibious_V = yes
 		}
@@ -4479,6 +4510,7 @@ inl_institute_category = {
 			}
 		}
 		complete_effect = {
+			set_variable = { inl_last_school = 2 }
 			inl_notify_graduation = yes
 			inl_grant_agents_quantity_V = yes
 		}
@@ -4520,6 +4552,7 @@ inl_institute_category = {
 			}
 		}
 		complete_effect = {
+			set_variable = { inl_last_school = 18 }
 			inl_notify_graduation = yes
 			inl_grant_cryptography_V = yes
 		}
@@ -4561,6 +4594,7 @@ inl_institute_category = {
 			}
 		}
 		complete_effect = {
+			set_variable = { inl_last_school = 3 }
 			inl_notify_graduation = yes
 			inl_grant_agents_training_V = yes
 		}
@@ -4603,6 +4637,7 @@ inl_institute_category = {
 			}
 		}
 		complete_effect = {
+			set_variable = { inl_last_school = 48 }
 			inl_notify_graduation = yes
 			inl_grant_operations_quality_V = yes
 		}
@@ -4636,6 +4671,7 @@ inl_institute_category = {
 			base = 3
 		}
 		complete_effect = {
+			set_variable = { inl_last_school = 17 }
 			inl_notify_graduation = yes
 			inl_grant_counter_agency_V = yes
 		}
@@ -4669,6 +4705,7 @@ inl_institute_category = {
 			base = 3
 		}
 		complete_effect = {
+			set_variable = { inl_last_school = 37 }
 			inl_notify_graduation = yes
 			inl_grant_iron_curtain_V = yes
 		}
@@ -5005,6 +5042,7 @@ inl_institute_category = {
 			base = 2
 		}
 		complete_effect = {
+			set_variable = { inl_last_school = 11 }
 			inl_notify_graduation = yes
 			inl_grant_aviation_alloy_V = yes
 		}
@@ -5039,6 +5077,7 @@ inl_institute_category = {
 			base = 2
 		}
 		complete_effect = {
+			set_variable = { inl_last_school = 31 }
 			inl_notify_graduation = yes
 			inl_grant_flying_carefulness_V = yes
 		}
@@ -5073,6 +5112,7 @@ inl_institute_category = {
 			base = 2
 		}
 		complete_effect = {
+			set_variable = { inl_last_school = 10 }
 			inl_notify_graduation = yes
 			inl_grant_avgas_efficiency_V = yes
 		}
@@ -5107,6 +5147,7 @@ inl_institute_category = {
 			base = 2
 		}
 		complete_effect = {
+			set_variable = { inl_last_school = 12 }
 			inl_notify_graduation = yes
 			inl_grant_bomber_precision_V = yes
 		}
@@ -5681,6 +5722,7 @@ inl_promptitude_school_cheats  = {
 			base = 2
 		}
 		complete_effect = {
+			set_variable = { inl_last_school = 30 }
 			inl_notify_graduation = yes
 			inl_grant_floating_airport_V = yes
 		}
@@ -5715,6 +5757,7 @@ inl_promptitude_school_cheats  = {
 			base = 2
 		}
 		complete_effect = {
+			set_variable = { inl_last_school = 15 }
 			inl_notify_graduation = yes
 			inl_grant_consolidated_fleet_V = yes
 		}
@@ -5749,6 +5792,7 @@ inl_promptitude_school_cheats  = {
 			base = 2
 		}
 		complete_effect = {
+			set_variable = { inl_last_school = 44 }
 			inl_notify_graduation = yes
 			inl_grant_navy_engineers_V = yes
 		}
@@ -5784,6 +5828,7 @@ inl_promptitude_school_cheats  = {
 			base = 2
 		}
 		complete_effect = {
+			set_variable = { inl_last_school = 29 }
 			inl_notify_graduation = yes
 			inl_grant_fleets_diligence_V = yes
 		}
@@ -5819,6 +5864,7 @@ inl_promptitude_school_cheats  = {
 			base = 2
 		}
 		complete_effect = {
+			set_variable = { inl_last_school = 51 }
 			inl_notify_graduation = yes
 			inl_grant_promptitude_V = yes
 		}
@@ -5855,6 +5901,7 @@ inl_promptitude_school_cheats  = {
 			base = 2
 		}
 		complete_effect = {
+			set_variable = { inl_last_school = 16 }
 			inl_notify_graduation = yes
 			inl_grant_convoys_practicality_V = yes
 		}
@@ -5889,6 +5936,7 @@ inl_promptitude_school_cheats  = {
 			base = 2
 		}
 		complete_effect = {
+			set_variable = { inl_last_school = 41 }
 			inl_notify_graduation = yes
 			inl_grant_mine_usage_V = yes
 		}

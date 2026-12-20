@@ -77,6 +77,7 @@ inl_institute_category = {
 			base = 0
 		}
 		complete_effect = {
+			set_variable = { inl_last_school = 26 }
 			inl_notify_graduation = yes
 			inl_grant_factory_manager_V = yes
 		}
@@ -158,6 +159,7 @@ inl_institute_category = {
 			base = 0
 		}
 		complete_effect = {
+			set_variable = { inl_last_school = 21 }
 			inl_notify_graduation = yes
 			inl_grant_doctrine_V = yes
 		}
@@ -239,6 +241,7 @@ inl_institute_category = {
 			base = 0
 		}
 		complete_effect = {
+			set_variable = { inl_last_school = 24 }
 			inl_notify_graduation = yes
 			inl_grant_energy_V = yes
 		}

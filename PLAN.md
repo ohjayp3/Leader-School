@@ -14,6 +14,11 @@ as the decision is pressed. Check `error.log` after each new release.
 - Content left over from the original mod: Army Training also gives air and navy experience;
   Recycling includes a lack-of-resources production penalty.
 
+## To check (v4.8)
+
+- Cheats max with graduation messages on: take any school; the message names that school.
+- The tab icon (`decision_category_usa_congress.dds`, from the base game) shows in 1.20.
+
 ## To check (v4.6 new-player UI)
 
 - Open each section: its schools appear right under its button, which shows Hide in the same
