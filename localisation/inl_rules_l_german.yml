@@ -1,4 +1,5 @@
 ﻿l_german:
+ INL_RULE_GROUP:0 "Institute of National Leadership"
  INL_RULE_DIFFICULTY:0 "Schwierigkeit des Instituts"
  INL_OPT_EASY:0 "Leicht"
  INL_OPT_EASY_DESC:0 "Jede Stufe kostet 75 politische Macht und dauert 35 Tage. Immer nur ein Amt. Während des Lernens wirkt das Amt gegen Sie: die Hälfte der gelernten Stufe, in die andere Richtung, bis der Lehrgang endet. Plätze werden nie weggenommen."

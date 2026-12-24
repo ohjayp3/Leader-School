@@ -1,4 +1,5 @@
 ﻿l_spanish:
+ INL_RULE_GROUP:0 "Institute of National Leadership"
  INL_RULE_DIFFICULTY:0 "Dificultad del Instituto"
  INL_OPT_EASY:0 "Fácil"
  INL_OPT_EASY_DESC:0 "Cada nivel cuesta 75 de poder político y tarda 35 días. Una oficina cada vez. Mientras estudias, la oficina juega en tu contra: la mitad del nivel que se estudia, al revés, hasta que acaba el curso. Las ranuras nunca se quitan."

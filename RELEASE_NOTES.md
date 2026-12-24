@@ -1,6 +1,13 @@
-**Institute of National Leadership** v4.13 for Hearts of Iron IV 1.20.
+**Institute of National Leadership** v4.14 for Hearts of Iron IV 1.20.
 
-## What's new in v4.13
+## What's new in v4.14
+
+- **The game rule has its own section.** *Institute difficulty* now sits under its own
+  *Institute of National Leadership* heading on the game rules screen, instead of at the end of
+  the country rules.
+- The five difficulties and the default (Cheats) are the same, and saves carry on.
+
+## From v4.13
 
 - **Author's picks takes three more bureaus**, all to level 5: *Industrial Expansion*, *Nuclear
   Research* and *Agency Expansion*. That makes 17 bureaus.

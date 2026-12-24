@@ -1,7 +1,7 @@
 # Institute of National Leadership settings, chosen by the host before the game starts
 inl_difficulty = {
 	name = "INL_RULE_DIFFICULTY"
-	group = "RULE_GROUP_GAME_SETUP"
+	group = "INL_RULE_GROUP"
 	option = {
 		name = inl_opt_easy
 		text = "INL_OPT_EASY"
