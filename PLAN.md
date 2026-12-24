@@ -16,12 +16,13 @@ as the decision is pressed. Check `error.log` after each new release.
 
 ## To check (v4.10)
 
-- Hover a school at level 0, II and IV: each bonus shows now -> next, with no raw key names, and
+- Hover a school at level 0, 2 and 4: each bonus shows now -> next, with no raw key names, and
   the *What it does* list fits on screen (Amphibious Landing is the longest).
 - Section buttons show (levels/total) and go up after a school, a pick, Unlearn and Unlearn everything.
+- No Roman numeral is left in a school name, tooltip, the spirit or a message.
 - Section tooltips list each school with its level. Without a DLC, its school is not listed or counted.
 - Economy, Army, Air and Navy picks: right cost and days on Normal, free and instant in Cheats,
-  and gone once all six schools are at V.
+  and gone once all six schools are at 5.
 - An old save shows the right counts within a day of loading.
 - `error.log` has nothing about `inl_step_`, `inl_top_`, `inl_prog_` or `inl_picks_`.
 
@@ -67,6 +68,8 @@ as the decision is pressed. Check `error.log` after each new release.
 
 ## Decisions to keep
 
+- Players see levels as 1 to 5, never Roman numerals (Oli, 2026-12-24). Flags, effects and text keys
+  keep their `_I` to `_V` names, so old saves work.
 - Schools stay separate. No merging.
 - No extra buffs or awards, no AI access, no school limit, no specialisations.
 - One price for every school, no higher tier. Easy, Normal and Realistic share one button per

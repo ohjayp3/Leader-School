@@ -9,7 +9,7 @@
  INL_OPT_CHEATS:0 "Triche"
  INL_OPT_CHEATS_DESC:0 "Les écoles sont gratuites et immédiates, un niveau à la fois."
  INL_OPT_CHEATS_MAX:0 "Triche : niveau maximal"
- INL_OPT_CHEATS_MAX_DESC:0 "Les écoles sont gratuites, immédiates et passent directement au niveau V."
+ INL_OPT_CHEATS_MAX_DESC:0 "Les écoles sont gratuites, immédiates et passent directement au niveau 5."
  inl_messages_turn_on:0 "Messages de fin de formation : NON (cliquer pour activer)"
  inl_messages_turn_on_desc:0 "Cliquez pour recevoir un message à chaque formation terminée."
  inl_messages_turn_off:0 "Messages de fin de formation : OUI (cliquer pour désactiver)"
