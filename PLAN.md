@@ -14,6 +14,11 @@ as the decision is pressed. Check `error.log` after each new release.
 - Content left over from the original mod: Army Training also gives air and navy experience;
   Recycling includes a lack-of-resources production penalty.
 
+## To check (v4.14)
+
+- The game rules screen shows an "Institute of National Leadership" heading with only Institute
+  difficulty under it, and the chosen difficulty still applies in a new game.
+
 ## To check (v4.13)
 
 - Author's picks lists 17 bureaus and the whole tooltip fits on screen.
