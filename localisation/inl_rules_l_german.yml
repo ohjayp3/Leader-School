@@ -9,7 +9,7 @@
  INL_OPT_CHEATS:0 "Cheats"
  INL_OPT_CHEATS_DESC:0 "Schulen sind kostenlos und sofort fertig, eine Stufe nach der anderen."
  INL_OPT_CHEATS_MAX:0 "Cheats: höchste Stufe"
- INL_OPT_CHEATS_MAX_DESC:0 "Schulen sind kostenlos, sofort fertig und gehen direkt auf Stufe V."
+ INL_OPT_CHEATS_MAX_DESC:0 "Schulen sind kostenlos, sofort fertig und gehen direkt auf Stufe 5."
  inl_messages_turn_on:0 "Abschlussmeldungen: AUS (klicken zum Einschalten)"
  inl_messages_turn_on_desc:0 "Klicken, um bei jedem Abschluss eine Meldung zu erhalten."
  inl_messages_turn_off:0 "Abschlussmeldungen: AN (klicken zum Ausschalten)"

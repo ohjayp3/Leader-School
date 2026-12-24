@@ -3,7 +3,7 @@
 ## What's new in v4.11
 
 - **New school: Industrial Expansion** (Industry section). Each level gives 10 civilian factories,
-  10 military factories and 10 dockyards, up to 50 of each at level V, spread at random over the
+  10 military factories and 10 dockyards, up to 50 of each at level 5, spread at random over the
   core states you own and control. Each one brings its own building slot, so your free slots stay
   free.
 - The game allows 25 building slots per state, so a very small country gets as many as fit.
@@ -18,13 +18,15 @@
 Clearer tooltips and menus. Prices, timers and school bonuses are unchanged.
 
 - **Your current bonus next to the next one.** Each school now shows lines like *Construction
-  Speed: +20% -> +30%* instead of only the next level. In Cheats max it compares with level V.
+  Speed: +20% -> +30%* instead of only the next level. In Cheats max it compares with level 5.
+- **Levels are numbers again.** Schools show (3/5) instead of (III/V), and every other text uses
+  level 1 to 5 too, in all six languages.
 - **What each bonus does, in plain words.** Every school has a short *What it does* list, in
   English, French, German, Polish and Spanish (Russian still shows English).
 - **Progress for each section.** The Show and Hide buttons count the levels you have taken, for
   example *Show schools: Industry (12/60)*. Hover for every school in the section and its level.
 - **Economy, Army, Air and Navy picks.** Four smaller versions of Author's picks. Each takes six
-  schools to level V in one go, with the same 2,000 political power and 730 day caps, and free
+  schools to level 5 in one go, with the same 2,000 political power and 730 day caps, and free
   and instant in the Cheats modes.
 
 ## From v4.9

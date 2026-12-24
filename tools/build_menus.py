@@ -40,35 +40,35 @@ PICKS = {
               "submarine_warfare"]),
 }
 
-# Texts that are the same for every section or pick. Russian ships in English for now.
+# Texts that are the same for every section or pick. Players see levels as 1 to 5; only script names use I to V. Russian ships in English for now.
 T = {
     "english": dict(
-        section="Schools at level V: {done} of {total}\\nLevels taken: {levels} of {max}",
-        desc="Takes these schools to level V in one go:\\n{list}\\nSchools already at level V are skipped.",
+        section="Schools at level 5: {done} of {total}\\nLevels taken: {levels} of {max}",
+        desc="Takes these schools to level 5 in one go:\\n{list}\\nSchools already at level 5 are skipped.",
         left="Levels still to take:", cost="Cost:", pp="political power", time="Time:", days="days",
         picks=dict(economy="Economy picks", army="Army picks", air="Air picks", navy="Navy picks")),
     "french": dict(
-        section="Écoles au niveau V : {done} sur {total}\\nNiveaux acquis : {levels} sur {max}",
-        desc="Amène ces écoles au niveau V d'un seul coup :\\n{list}\\nLes écoles déjà au niveau V sont ignorées.",
+        section="Écoles au niveau 5 : {done} sur {total}\\nNiveaux acquis : {levels} sur {max}",
+        desc="Amène ces écoles au niveau 5 d'un seul coup :\\n{list}\\nLes écoles déjà au niveau 5 sont ignorées.",
         left="Niveaux restants :", cost="Coût :", pp="pouvoir politique", time="Durée :", days="jours",
         picks=dict(economy="Sélection Économie", army="Sélection Armée", air="Sélection Aviation",
                    navy="Sélection Marine")),
     "german": dict(
-        section="Schulen auf Stufe V: {done} von {total}\\nErreichte Stufen: {levels} von {max}",
-        desc="Bringt diese Schulen auf einmal auf Stufe V:\\n{list}\\nSchulen, die schon auf Stufe V sind, werden "
+        section="Schulen auf Stufe 5: {done} von {total}\\nErreichte Stufen: {levels} von {max}",
+        desc="Bringt diese Schulen auf einmal auf Stufe 5:\\n{list}\\nSchulen, die schon auf Stufe 5 sind, werden "
              "übersprungen.",
         left="Fehlende Stufen:", cost="Kosten:", pp="politische Macht", time="Dauer:", days="Tage",
         picks=dict(economy="Auswahl: Wirtschaft", army="Auswahl: Heer", air="Auswahl: Luftwaffe",
                    navy="Auswahl: Marine")),
     "polish": dict(
-        section="Szkoły na poziomie V: {done} z {total}\\nZdobyte poziomy: {levels} z {max}",
-        desc="Od razu podnosi te szkoły do poziomu V:\\n{list}\\nSzkoły, które mają już poziom V, są pomijane.",
+        section="Szkoły na poziomie 5: {done} z {total}\\nZdobyte poziomy: {levels} z {max}",
+        desc="Od razu podnosi te szkoły do poziomu 5:\\n{list}\\nSzkoły, które mają już poziom 5, są pomijane.",
         left="Pozostałe poziomy:", cost="Koszt:", pp="punktów politycznych", time="Czas:", days="dni",
         picks=dict(economy="Zestaw: gospodarka", army="Zestaw: armia", air="Zestaw: lotnictwo",
                    navy="Zestaw: marynarka")),
     "spanish": dict(
-        section="Escuelas en el nivel V: {done} de {total}\\nNiveles obtenidos: {levels} de {max}",
-        desc="Lleva estas escuelas al nivel V de una vez:\\n{list}\\nLas escuelas que ya están en el nivel V se omiten.",
+        section="Escuelas en el nivel 5: {done} de {total}\\nNiveles obtenidos: {levels} de {max}",
+        desc="Lleva estas escuelas al nivel 5 de una vez:\\n{list}\\nLas escuelas que ya están en el nivel 5 se omiten.",
         left="Niveles pendientes:", cost="Coste:", pp="poder político", time="Duración:", days="días",
         picks=dict(economy="Selección: Economía", army="Selección: Ejército", air="Selección: Aviación",
                    navy="Selección: Marina")),

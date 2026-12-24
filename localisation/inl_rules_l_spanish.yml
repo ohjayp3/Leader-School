@@ -9,7 +9,7 @@
  INL_OPT_CHEATS:0 "Trucos"
  INL_OPT_CHEATS_DESC:0 "Las escuelas son gratis e instantáneas, de nivel en nivel."
  INL_OPT_CHEATS_MAX:0 "Trucos: nivel máximo"
- INL_OPT_CHEATS_MAX_DESC:0 "Las escuelas son gratis, instantáneas y suben directamente al nivel V."
+ INL_OPT_CHEATS_MAX_DESC:0 "Las escuelas son gratis, instantáneas y suben directamente al nivel 5."
  inl_messages_turn_on:0 "Mensajes de graduación: NO (pulsa para activar)"
  inl_messages_turn_on_desc:0 "Haz clic para recibir un mensaje cada vez que se termine una escuela."
  inl_messages_turn_off:0 "Mensajes de graduación: SÍ (pulsa para desactivar)"
