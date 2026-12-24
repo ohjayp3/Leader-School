@@ -13,6 +13,8 @@
 - Mod files: `common/` (decisions, scripted effects/triggers/localisation, dynamic modifiers,
   on_actions, game rules), `events/`, `localisation/`, `interface/`, `gfx/`. Every name uses
   the `inl` prefix.
+- What scripts, keys and these docs call a school is shown to players as a **Bureau** (since v4.12).
+  Player texts never say school; script names keep it so old saves work.
 - Localisation ships in six languages: english, french, german, polish, russian, spanish.
 - Targets HOI4 `1.20.*` (`supported_version` in `descriptor.mod`).
 
