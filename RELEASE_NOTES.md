@@ -1,6 +1,15 @@
-**Institute of National Leadership** v4.9 for Hearts of Iron IV 1.20.
+**Institute of National Leadership** v4.10 for Hearts of Iron IV 1.20.
 
-## What's new in v4.9
+## What's new in v4.10
+
+- **School of Industry V now also gives 50 civilian factories, 50 military factories and 50
+  dockyards.** They are off-map, so they use no building slots and can't be bombed. Unlearning
+  the school takes them away again. Levels I to IV are unchanged.
+- Already at Industry V in a running game? Press **Refresh school bonuses** once to get them.
+- To allow this many, the mod now replaces the game's `common/buildings/00_buildings.txt`. It may
+  clash with other mods that change buildings, including most overhaul mods.
+
+## From v4.9
 
 - **School of Resource Extraction V now also gives +1 oil and +1 rubber**, a small flat bonus
   like the synthetic refinery techs. Levels I to IV are unchanged.

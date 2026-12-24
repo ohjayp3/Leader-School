@@ -459,8 +459,37 @@ inl_grant_productivity_V = {
 		set_country_flag = inl_productivity_V
 		set_variable = { inl_industrial_capacity_dockyard = 0.5 }
 		set_variable = { inl_industrial_capacity_factory = 0.5 }
+		inl_sync_industry_factories = yes
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
+	}
+}
+
+# Off-map factories from the School of Industry: 50 civilian factories, 50 military
+# factories and 50 dockyards at level V. They come from an effect, not a modifier, so
+# the flag inl_industry_factories_given remembers that they were handed out: Refresh
+# can't give them twice, and Unlearn takes back exactly what was given.
+# More than 20 of a type needs the raised state_max in common/buildings/00_buildings.txt.
+inl_sync_industry_factories = {
+	if = {
+		limit = {
+			has_country_flag = inl_productivity_V
+			NOT = { has_country_flag = inl_industry_factories_given }
+		}
+		set_country_flag = inl_industry_factories_given
+		add_offsite_building = { type = industrial_complex level = 50 }
+		add_offsite_building = { type = arms_factory level = 50 }
+		add_offsite_building = { type = dockyard level = 50 }
+	}
+	else_if = {
+		limit = {
+			has_country_flag = inl_industry_factories_given
+			NOT = { has_country_flag = inl_productivity_V }
+		}
+		clr_country_flag = inl_industry_factories_given
+		add_offsite_building = { type = industrial_complex level = -50 }
+		add_offsite_building = { type = arms_factory level = -50 }
+		add_offsite_building = { type = dockyard level = -50 }
 	}
 }
 
@@ -3863,6 +3892,7 @@ inl_reset_productivity = {
 		inl_clear_productivity_levels = yes
 		set_variable = { inl_industrial_capacity_dockyard = 0 }
 		set_variable = { inl_industrial_capacity_factory = 0 }
+		inl_sync_industry_factories = yes
 		force_update_dynamic_modifier = yes
 		inl_bundle_recalc = yes
 	}

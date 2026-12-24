@@ -30,6 +30,8 @@ Resilience, `floating_airport` = Carrier Operations, `aggressiveness` = Blitzkri
 - Each level is a total, not an addition: level V sets the final value.
 - **Resource Extraction V** also gives +1 oil and +1 rubber (`country_resource_oil`/`_rubber`,
   Oli's pick on 2026-12-20; levels I to IV give none). Like research slots, it has no study penalty.
+- **School of Industry V** also gives 50 civilian factories, 50 military factories and 50
+  dockyards off the map (Oli's pick on 2026-12-24; levels I to IV give none, no study penalty).
 
 ## Signs to watch
 
@@ -48,7 +50,7 @@ school needs its penalty added in `inl_study_penalty_effects.txt`.
 
 ## Ideas Oli has turned down
 
-Don't propose these again: extra building slots, one-off research boosts, free factories,
+Don't propose these again: extra building slots, one-off research boosts,
 one-off command power or political power, cheaper generals, party popularity to stability,
 research sharing, advisor slots, and merging schools together (schools stay separate).
 Still open: Armoured Warfare, Artillery, Infantry and Air Defence schools.

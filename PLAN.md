@@ -14,6 +14,13 @@ as the decision is pressed. Check `error.log` after each new release.
 - Content left over from the original mod: Army Training also gives air and navy experience;
   Recycling includes a lack-of-resources production penalty.
 
+## To check (v4.10)
+
+- Industry V: note the civilian, military and dockyard totals, take the school, and each goes up
+  by 50 (not just to 20). Unlearn brings all three back to the old totals.
+- Refresh school bonuses at Industry V doesn't add another 50.
+- `error.log` has nothing about `00_buildings.txt` or `add_offsite_building`.
+
 ## To check (v4.9)
 
 - Resource Extraction V: the resource panel shows +1 oil and +1 rubber, the tooltip lists both

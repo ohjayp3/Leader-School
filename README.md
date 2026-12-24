@@ -48,6 +48,10 @@ bonuses to that spirit.
 (DLC) schools need *Arms Against Tyranny* (Industrial Partnerships) or *Götterdämmerung*
 (Special Projects) and are hidden without it.
 
+School of Industry V also gives 50 civilian factories, 50 military factories and 50 dockyards
+off the map. For that the mod replaces the game's `common/buildings/00_buildings.txt`, so it may
+clash with other mods that change buildings.
+
 ## Install
 
 1. Download `Institute-of-National-Leadership.zip` from the latest
