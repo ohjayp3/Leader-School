@@ -27,8 +27,6 @@ MOD_DIRS = ["common", "events", "interface", "localisation", "gfx"]
 ALLOWED_TOP_LEVEL = {"country_event", "news_event", "state_event", "unit_leader_event",
                      "operative_leader_event", "defined_text", "on_actions", "spriteTypes",
                      "add_namespace"}
-# Base game files the mod replaces on purpose: they keep the game's file and block names.
-BASE_GAME_OVERRIDES = {"common/buildings/00_buildings.txt"}
 KEY_LINE = re.compile(r'^(\s*)([A-Za-z0-9_.\-]+):\d*\s*"')
 
 
@@ -74,8 +72,6 @@ def check_script(path, rel, problems):
         problems.append(f"{rel}:{first_bad}: closing brace with no opening brace")
     elif depth != 0:
         problems.append(f"{rel}: {depth} unclosed brace(s) at end of file")
-    if rel in BASE_GAME_OVERRIDES:
-        return
     for n, name in top_level:
         if name in ALLOWED_TOP_LEVEL or name.startswith("@"):
             continue
@@ -133,8 +129,6 @@ def main():
 
     for d in MOD_DIRS:
         for p in sorted((root / d).rglob("*")):
-            if str(p.relative_to(root)) in BASE_GAME_OVERRIDES:
-                continue
             if p.is_file() and not p.name.lower().startswith("inl"):
                 problems.append(f"{p.relative_to(root)}: file name does not use the inl_ prefix")
 

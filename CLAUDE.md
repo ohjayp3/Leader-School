@@ -14,9 +14,6 @@
   on_actions, game rules), `events/`, `localisation/`, `interface/`, `gfx/`. Every name uses
   the `inl` prefix.
 - Localisation ships in six languages: english, french, german, polish, russian, spanish.
-- `common/buildings/00_buildings.txt` replaces the base game file (the one exception to the
-  `inl` prefix), because the game's limit of 20 per type also covers off-map factories. After
-  every game update, copy the new base game file and redo the three lines marked `INL`.
 - Targets HOI4 `1.20.*` (`supported_version` in `descriptor.mod`).
 
 ## Commands

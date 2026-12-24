@@ -465,31 +465,171 @@ inl_grant_productivity_V = {
 	}
 }
 
-# Off-map factories from the School of Industry: 50 civilian factories, 50 military
-# factories and 50 dockyards at level V. They come from an effect, not a modifier, so
-# the flag inl_industry_factories_given remembers that they were handed out: Refresh
-# can't give them twice, and Unlearn takes back exactly what was given.
-# More than 20 of a type needs the raised state_max in common/buildings/00_buildings.txt.
+# Factories from the School of Industry: 50 civilian factories, 50 military factories and
+# 50 dockyards at level V, one at a time in random core states. Each one brings its own
+# building slot, so it doesn't use up the player's free slots. A state must have room under
+# the game's limits (25 shared slots, 20 of a type), and dockyards need a coast.
+# Country variables inl_ind_<type>_given count what was handed out: Refresh can't give
+# them twice, and gives the rest later if there wasn't room for everything.
+# State variables inl_ind_<type> count what each state got, for the country in
+# inl_ind_owner, so Unlearn takes back exactly those.
 inl_sync_industry_factories = {
 	if = {
-		limit = {
-			has_country_flag = inl_productivity_V
-			NOT = { has_country_flag = inl_industry_factories_given }
+		limit = { has_country_flag = inl_productivity_V }
+		for_loop_effect = {
+			start = 0
+			end = 50
+			inl_give_industry_dock = yes
+			inl_give_industry_civ = yes
+			inl_give_industry_mil = yes
 		}
-		set_country_flag = inl_industry_factories_given
-		add_offsite_building = { type = industrial_complex level = 50 }
-		add_offsite_building = { type = arms_factory level = 50 }
-		add_offsite_building = { type = dockyard level = 50 }
 	}
-	else_if = {
-		limit = {
-			has_country_flag = inl_industry_factories_given
-			NOT = { has_country_flag = inl_productivity_V }
+	else = {
+		every_owned_state = {
+			limit = { check_variable = { inl_ind_owner = PREV } }
+			inl_take_industry_dock = yes
+			inl_take_industry_civ = yes
+			inl_take_industry_mil = yes
+			clear_variable = inl_ind_owner
 		}
-		clr_country_flag = inl_industry_factories_given
-		add_offsite_building = { type = industrial_complex level = -50 }
-		add_offsite_building = { type = arms_factory level = -50 }
-		add_offsite_building = { type = dockyard level = -50 }
+		set_variable = { inl_ind_dock_given = 0 }
+		set_variable = { inl_ind_civ_given = 0 }
+		set_variable = { inl_ind_mil_given = 0 }
+	}
+}
+
+# State scope, PREV = the country: start this state's counts afresh if they belong to
+# another country (the state changed hands).
+inl_claim_industry_state = {
+	if = {
+		limit = { NOT = { check_variable = { inl_ind_owner = PREV } } }
+		set_variable = { inl_ind_owner = PREV }
+		set_variable = { inl_ind_dock = 0 }
+		set_variable = { inl_ind_civ = 0 }
+		set_variable = { inl_ind_mil = 0 }
+	}
+}
+
+# Country scope: one more dockyard in a random core state, up to 50 in total.
+inl_give_industry_dock = {
+	if = {
+		limit = { check_variable = { inl_ind_dock_given < 50 } }
+		random_core_state = {
+			limit = {
+				is_owned_by = PREV
+				is_controlled_by = PREV
+				is_coastal = yes
+				dockyard < 20
+				free_building_slots = {
+					building = dockyard
+					size > 0
+					include_locked = yes
+				}
+			}
+			inl_claim_industry_state = yes
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = dockyard
+				level = 1
+				instant_build = yes
+			}
+			add_to_variable = { inl_ind_dock = 1 }
+			PREV = { add_to_variable = { inl_ind_dock_given = 1 } }
+		}
+	}
+}
+
+# Country scope: one more industrial_complex in a random core state, up to 50 in total.
+inl_give_industry_civ = {
+	if = {
+		limit = { check_variable = { inl_ind_civ_given < 50 } }
+		random_core_state = {
+			limit = {
+				is_owned_by = PREV
+				is_controlled_by = PREV
+				industrial_complex < 20
+				free_building_slots = {
+					building = industrial_complex
+					size > 0
+					include_locked = yes
+				}
+			}
+			inl_claim_industry_state = yes
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = industrial_complex
+				level = 1
+				instant_build = yes
+			}
+			add_to_variable = { inl_ind_civ = 1 }
+			PREV = { add_to_variable = { inl_ind_civ_given = 1 } }
+		}
+	}
+}
+
+# Country scope: one more arms_factory in a random core state, up to 50 in total.
+inl_give_industry_mil = {
+	if = {
+		limit = { check_variable = { inl_ind_mil_given < 50 } }
+		random_core_state = {
+			limit = {
+				is_owned_by = PREV
+				is_controlled_by = PREV
+				is_demilitarized_zone = no
+				arms_factory < 20
+				free_building_slots = {
+					building = arms_factory
+					size > 0
+					include_locked = yes
+				}
+			}
+			inl_claim_industry_state = yes
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+			}
+			add_to_variable = { inl_ind_mil = 1 }
+			PREV = { add_to_variable = { inl_ind_mil_given = 1 } }
+		}
+	}
+}
+
+# State scope: take back the factories the school put here, and their slots.
+inl_take_industry_dock = {
+	while_loop_effect = {
+		limit = { check_variable = { inl_ind_dock > 0 } }
+		if = {
+			limit = { dockyard > 0 }
+			remove_building = { type = dockyard level = 1 }
+		}
+		add_extra_state_shared_building_slots = -1
+		subtract_from_variable = { inl_ind_dock = 1 }
+	}
+}
+
+inl_take_industry_civ = {
+	while_loop_effect = {
+		limit = { check_variable = { inl_ind_civ > 0 } }
+		if = {
+			limit = { industrial_complex > 0 }
+			remove_building = { type = industrial_complex level = 1 }
+		}
+		add_extra_state_shared_building_slots = -1
+		subtract_from_variable = { inl_ind_civ = 1 }
+	}
+}
+
+inl_take_industry_mil = {
+	while_loop_effect = {
+		limit = { check_variable = { inl_ind_mil > 0 } }
+		if = {
+			limit = { arms_factory > 0 }
+			remove_building = { type = arms_factory level = 1 }
+		}
+		add_extra_state_shared_building_slots = -1
+		subtract_from_variable = { inl_ind_mil = 1 }
 	}
 }
 
