@@ -437,6 +437,7 @@ inl_unlearn_all_schools = {
 		inl_reset_puppet_master = yes
 		inl_reset_quality_mining = yes
 		inl_reset_railwayman = yes
+		inl_reset_factory_builder = yes
 		inl_reset_recruiter = yes
 		inl_reset_reliability = yes
 		inl_reset_scavenger = yes
@@ -920,6 +921,11 @@ inl_refresh_schools = {
 		else_if = { limit = { has_country_flag = inl_railwayman_III } inl_grant_railwayman_III = yes }
 		else_if = { limit = { has_country_flag = inl_railwayman_II } inl_grant_railwayman_II = yes }
 		else_if = { limit = { has_country_flag = inl_railwayman_I } inl_grant_railwayman_I = yes }
+		if = { limit = { has_country_flag = inl_factory_builder_V } inl_grant_factory_builder_V = yes }
+		else_if = { limit = { has_country_flag = inl_factory_builder_IV } inl_grant_factory_builder_IV = yes }
+		else_if = { limit = { has_country_flag = inl_factory_builder_III } inl_grant_factory_builder_III = yes }
+		else_if = { limit = { has_country_flag = inl_factory_builder_II } inl_grant_factory_builder_II = yes }
+		else_if = { limit = { has_country_flag = inl_factory_builder_I } inl_grant_factory_builder_I = yes }
 		if = { limit = { has_country_flag = inl_recruiter_V } inl_grant_recruiter_V = yes }
 		else_if = { limit = { has_country_flag = inl_recruiter_IV } inl_grant_recruiter_IV = yes }
 		else_if = { limit = { has_country_flag = inl_recruiter_III } inl_grant_recruiter_III = yes }

@@ -432,6 +432,15 @@ defined_text = {
 	text = { localization_key = inl_rank_0 }
 }
 defined_text = {
+	name = inl_rank_factory_builder
+	text = { trigger = { has_country_flag = inl_factory_builder_V } localization_key = inl_rank_5 }
+	text = { trigger = { has_country_flag = inl_factory_builder_IV } localization_key = inl_rank_4 }
+	text = { trigger = { has_country_flag = inl_factory_builder_III } localization_key = inl_rank_3 }
+	text = { trigger = { has_country_flag = inl_factory_builder_II } localization_key = inl_rank_2 }
+	text = { trigger = { has_country_flag = inl_factory_builder_I } localization_key = inl_rank_1 }
+	text = { localization_key = inl_rank_0 }
+}
+defined_text = {
 	name = inl_rank_recruiter
 	text = { trigger = { has_country_flag = inl_recruiter_V } localization_key = inl_rank_5 }
 	text = { trigger = { has_country_flag = inl_recruiter_IV } localization_key = inl_rank_4 }

@@ -543,6 +543,8 @@ inl_bundle_recalc = {
 			# 1 day, not 0: a 0-day timer can leave the decision stuck on screen
 			set_variable = { inl_bundle_days = 1 }
 		}
+		# Section progress and the four section picks (generated, inl_00_progress_effects.txt)
+		inl_progress_recalc = yes
 	}
 }
 

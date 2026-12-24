@@ -16,12 +16,24 @@ as the decision is pressed. Check `error.log` after each new release.
 
 ## To check (v4.11)
 
-- Industry V with a major: civilian, military and dockyard totals each go up by 50, spread over
-  several core states, and no state goes over 25 slots.
+- Industrial Expansion with a major: each level adds 10 to the civilian, military and dockyard
+  totals, spread over several core states, and no state goes over 25 slots. Cheats max adds 50.
 - Unlearn brings all three totals and the states' slots back to what they were.
-- Refresh school bonuses at Industry V doesn't add another 50.
+- Refresh school bonuses doesn't add more than the level gives.
 - A small country (Luxembourg): gets what fits, with no dockyards and no errors.
-- `error.log` has nothing about `inl_ind_` or `inl_give_industry_`.
+- The school shows in the Industry section, the spirit's list and the Unlearn section.
+- `error.log` has nothing about `inl_ind_`, `inl_give_industry_` or `inl_factory_builder`.
+
+## To check (v4.10)
+
+- Hover a school at level 0, II and IV: each bonus shows now -> next, with no raw key names, and
+  the *What it does* list fits on screen (Amphibious Landing is the longest).
+- Section buttons show (levels/total) and go up after a school, a pick, Unlearn and Unlearn everything.
+- Section tooltips list each school with its level. Without a DLC, its school is not listed or counted.
+- Economy, Army, Air and Navy picks: right cost and days on Normal, free and instant in Cheats,
+  and gone once all six schools are at V.
+- An old save shows the right counts within a day of loading.
+- `error.log` has nothing about `inl_step_`, `inl_top_`, `inl_prog_` or `inl_picks_`.
 
 ## To check (v4.9)
 
@@ -58,7 +70,6 @@ as the decision is pressed. Check `error.log` after each new release.
 ## Ideas
 
 
-- Split My usual schools into a few smaller buttons, so each can charge the true price.
 - A custom window with a grid of schools, if the tab still looks plain.
 
 - More schools (#2): Faction Leadership, World Trade, Statecraft, Field Command.

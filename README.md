@@ -6,12 +6,15 @@ bonuses to that spirit.
 
 ## How it works
 
-- 66 schools in one decision tab, split into eight sections: Air, Army Combat, Army Command,
+- 67 schools in one decision tab, split into eight sections: Air, Army Combat, Army Command,
   Government, Industry, Intelligence, Naval and Research. Press a section's **Show schools**
   button to list its schools right under it, alphabetically. The button turns into **Hide**
   while the section is open.
 - Every school has 5 levels, shown next to its name, for example (III/V). Its description shows
-  what the next level gives (totals at that level) and has its own line of wartime flavour text.
+  your current bonuses beside the next level's (for example +20% -> +30%), explains each bonus in
+  plain words and has its own line of wartime flavour text.
+- Each section's button counts the levels you have taken there, for example (12/60). Its tooltip
+  lists every school in the section with its level.
 - The spirit's description lists every school you've graduated and its level.
 - Five difficulty modes, picked by the host as a game rule (**Institute difficulty**) before the
   game starts:
@@ -24,6 +27,12 @@ bonuses to that spirit.
 - **Author's picks** takes the mod author's usual list of 14 schools to set levels in one go
   (capped at 2,000 political power and 730 days; free and instant in the Cheats modes). While it
   is studied, the penalties of every school it still has to take are added together.
+- **Economy**, **Army**, **Air** and **Navy picks** are smaller versions of it: each takes six
+  schools to level V, with the same caps.
+  - Economy: Urban Planning, Consumer Economy, Construction, Factory Management, Industry, Resource Extraction.
+  - Army: Blitzkrieg, Morale, Army Training, Defensive Warfare, Staff Planning, Supply.
+  - Air: Air Combat, Aircraft Design, Aviation Fuel, Fighter Aces, Flight Safety, Ground Support.
+  - Navy: Fleet Command, Naval Gunnery, Naval Scouting, Naval Engineering, Ship Speed and Repair, Submarine Warfare.
 - The **Unlearn schools** section lets you reset any school to level 0 for 50 political power
   (free in the Cheats modes), so you can change your build mid-game. **Unlearn everything** asks
   you to confirm, then resets all schools for 100 political power. A free **Refresh school
@@ -40,7 +49,7 @@ bonuses to that spirit.
 - **Army Combat:** Adaptability, Amphibious Landing, Battlefield Salvage, Blitzkrieg, Defensive Warfare, Fortification, Homeland Defence, Special Forces.
 - **Army Command:** Army Training, Command and Staff, Logistics Discipline, Morale, Officer Training, Staff Planning, Supply.
 - **Government:** Diplomacy, Mobilization, National Resilience, National Security, Occupation, Political Science, Population, Public Order, Puppet Administration, Volunteer Corps, War Justification.
-- **Industry:** Construction, Consumer Economy, Energy, Factory Management, Fuel Production, Industrial Partnerships (DLC), Industry, Licensing, Railways, Recycling, Resource Extraction, Urban Planning.
+- **Industry:** Construction, Consumer Economy, Energy, Factory Management, Fuel Production, Industrial Expansion, Industrial Partnerships (DLC), Industry, Licensing, Railways, Recycling, Resource Extraction, Urban Planning.
 - **Intelligence:** Agency Expansion, Agent Training, Counter Intelligence, Cryptography, Operations, Secrecy.
 - **Naval:** Carrier Operations, Convoy Management, Fleet Command, Fleet Discipline, Mine Warfare, Naval Engineering, Naval Gunnery, Naval Scouting, Ship Speed and Repair, Submarine Warfare.
 - **Research:** Equipment Design, Military Doctrine, Nuclear Research, Science, Special Projects (DLC).
@@ -48,8 +57,8 @@ bonuses to that spirit.
 (DLC) schools need *Arms Against Tyranny* (Industrial Partnerships) or *Götterdämmerung*
 (Special Projects) and are hidden without it.
 
-School of Industry V also gives 50 civilian factories, 50 military factories and 50 dockyards in
-random core states, as far as they have room.
+Industrial Expansion gives 10 civilian factories, 10 military factories and 10 dockyards per level
+in random core states, as far as they have room.
 
 ## Install
 

@@ -9,14 +9,6 @@ defined_text = {
 	text = { localization_key = inl_level_none }
 }
 defined_text = {
-	name = inl_next_officer_training
-	text = { trigger = { has_country_flag = inl_officer_training_IV } localization_key = inl_grant_officer_training_V_tt }
-	text = { trigger = { has_country_flag = inl_officer_training_III } localization_key = inl_grant_officer_training_IV_tt }
-	text = { trigger = { has_country_flag = inl_officer_training_II } localization_key = inl_grant_officer_training_III_tt }
-	text = { trigger = { has_country_flag = inl_officer_training_I } localization_key = inl_grant_officer_training_II_tt }
-	text = { localization_key = inl_grant_officer_training_I_tt }
-}
-defined_text = {
 	name = inl_rank_officer_training
 	text = { trigger = { has_country_flag = inl_officer_training_V } localization_key = inl_rank_5 }
 	text = { trigger = { has_country_flag = inl_officer_training_IV } localization_key = inl_rank_4 }
@@ -33,14 +25,6 @@ defined_text = {
 	text = { trigger = { has_country_flag = inl_logistics_discipline_II } localization_key = inl_level_logistics_discipline_II }
 	text = { trigger = { has_country_flag = inl_logistics_discipline_I } localization_key = inl_level_logistics_discipline_I }
 	text = { localization_key = inl_level_none }
-}
-defined_text = {
-	name = inl_next_logistics_discipline
-	text = { trigger = { has_country_flag = inl_logistics_discipline_IV } localization_key = inl_grant_logistics_discipline_V_tt }
-	text = { trigger = { has_country_flag = inl_logistics_discipline_III } localization_key = inl_grant_logistics_discipline_IV_tt }
-	text = { trigger = { has_country_flag = inl_logistics_discipline_II } localization_key = inl_grant_logistics_discipline_III_tt }
-	text = { trigger = { has_country_flag = inl_logistics_discipline_I } localization_key = inl_grant_logistics_discipline_II_tt }
-	text = { localization_key = inl_grant_logistics_discipline_I_tt }
 }
 defined_text = {
 	name = inl_rank_logistics_discipline
@@ -61,14 +45,6 @@ defined_text = {
 	text = { localization_key = inl_level_none }
 }
 defined_text = {
-	name = inl_next_licensing
-	text = { trigger = { has_country_flag = inl_licensing_IV } localization_key = inl_grant_licensing_V_tt }
-	text = { trigger = { has_country_flag = inl_licensing_III } localization_key = inl_grant_licensing_IV_tt }
-	text = { trigger = { has_country_flag = inl_licensing_II } localization_key = inl_grant_licensing_III_tt }
-	text = { trigger = { has_country_flag = inl_licensing_I } localization_key = inl_grant_licensing_II_tt }
-	text = { localization_key = inl_grant_licensing_I_tt }
-}
-defined_text = {
 	name = inl_rank_licensing
 	text = { trigger = { has_country_flag = inl_licensing_V } localization_key = inl_rank_5 }
 	text = { trigger = { has_country_flag = inl_licensing_IV } localization_key = inl_rank_4 }
@@ -85,14 +61,6 @@ defined_text = {
 	text = { trigger = { has_country_flag = inl_fighter_aces_II } localization_key = inl_level_fighter_aces_II }
 	text = { trigger = { has_country_flag = inl_fighter_aces_I } localization_key = inl_level_fighter_aces_I }
 	text = { localization_key = inl_level_none }
-}
-defined_text = {
-	name = inl_next_fighter_aces
-	text = { trigger = { has_country_flag = inl_fighter_aces_IV } localization_key = inl_grant_fighter_aces_V_tt }
-	text = { trigger = { has_country_flag = inl_fighter_aces_III } localization_key = inl_grant_fighter_aces_IV_tt }
-	text = { trigger = { has_country_flag = inl_fighter_aces_II } localization_key = inl_grant_fighter_aces_III_tt }
-	text = { trigger = { has_country_flag = inl_fighter_aces_I } localization_key = inl_grant_fighter_aces_II_tt }
-	text = { localization_key = inl_grant_fighter_aces_I_tt }
 }
 defined_text = {
 	name = inl_rank_fighter_aces
@@ -113,14 +81,6 @@ defined_text = {
 	text = { localization_key = inl_level_none }
 }
 defined_text = {
-	name = inl_next_fortification
-	text = { trigger = { has_country_flag = inl_fortification_IV } localization_key = inl_grant_fortification_V_tt }
-	text = { trigger = { has_country_flag = inl_fortification_III } localization_key = inl_grant_fortification_IV_tt }
-	text = { trigger = { has_country_flag = inl_fortification_II } localization_key = inl_grant_fortification_III_tt }
-	text = { trigger = { has_country_flag = inl_fortification_I } localization_key = inl_grant_fortification_II_tt }
-	text = { localization_key = inl_grant_fortification_I_tt }
-}
-defined_text = {
 	name = inl_rank_fortification
 	text = { trigger = { has_country_flag = inl_fortification_V } localization_key = inl_rank_5 }
 	text = { trigger = { has_country_flag = inl_fortification_IV } localization_key = inl_rank_4 }
@@ -137,14 +97,6 @@ defined_text = {
 	text = { trigger = { has_country_flag = inl_naval_scouting_II } localization_key = inl_level_naval_scouting_II }
 	text = { trigger = { has_country_flag = inl_naval_scouting_I } localization_key = inl_level_naval_scouting_I }
 	text = { localization_key = inl_level_none }
-}
-defined_text = {
-	name = inl_next_naval_scouting
-	text = { trigger = { has_country_flag = inl_naval_scouting_IV } localization_key = inl_grant_naval_scouting_V_tt }
-	text = { trigger = { has_country_flag = inl_naval_scouting_III } localization_key = inl_grant_naval_scouting_IV_tt }
-	text = { trigger = { has_country_flag = inl_naval_scouting_II } localization_key = inl_grant_naval_scouting_III_tt }
-	text = { trigger = { has_country_flag = inl_naval_scouting_I } localization_key = inl_grant_naval_scouting_II_tt }
-	text = { localization_key = inl_grant_naval_scouting_I_tt }
 }
 defined_text = {
 	name = inl_rank_naval_scouting

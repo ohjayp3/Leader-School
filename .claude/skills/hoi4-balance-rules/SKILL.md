@@ -30,9 +30,9 @@ Resilience, `floating_airport` = Carrier Operations, `aggressiveness` = Blitzkri
 - Each level is a total, not an addition: level V sets the final value.
 - **Resource Extraction V** also gives +1 oil and +1 rubber (`country_resource_oil`/`_rubber`,
   Oli's pick on 2026-12-20; levels I to IV give none). Like research slots, it has no study penalty.
-- **School of Industry V** also gives 50 civilian factories, 50 military factories and 50
-  dockyards in random core states, each with its own building slot (Oli's pick on 2026-12-24;
-  levels I to IV give none, no study penalty). Don't replace base game files to do more.
+- **Industrial Expansion** (`factory_builder`): 10 civilian factories, 10 military factories and
+  10 dockyards per level in random core states, each with its own building slot (Oli's pick on
+  2026-12-24, as its own school). No study penalty. Don't replace base game files to do more.
 
 ## Signs to watch
 
