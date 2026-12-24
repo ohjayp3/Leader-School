@@ -18,6 +18,7 @@ The plain-English explanations (localisation/inl_about_l_<lang>.yml) are written
 """
 import re
 import sys
+import zlib
 from pathlib import Path
 
 ROOT = Path(sys.argv[1] if len(sys.argv) > 1 else Path(__file__).resolve().parent.parent)
@@ -185,7 +186,13 @@ def build_progress(sections):
             out += [f"\tset_variable = {{ {v}_{what} = {v}_missing }}",
                     f"\tmultiply_variable = {{ {v}_{what} = inl_school_{what} }}",
                     f"\tclamp_variable = {{ var = {v}_{what} max = {top} }}"]
-    out += ["\tset_country_flag = inl_progress_ready", "}"]
+    # The flag's number changes with the schools and PICKS, so an update recounts running saves once.
+    stamp = zlib.crc32(repr((sorted((k, sorted(v)) for k, v in sections.items()), PICKS)).encode())
+    out += [f"\tset_country_flag = inl_progress_ready_{stamp}", "}",
+            "# Called daily: recounts once in a save made before this set of schools and picks.",
+            "inl_progress_refresh = {",
+            f"\tif = {{ limit = {{ NOT = {{ has_country_flag = inl_progress_ready_{stamp} }} }} inl_bundle_recalc = yes }}",
+            "}"]
     write(ROOT / "common/scripted_effects/inl_00_progress_effects.txt", "\n".join(out) + "\n")
 
 

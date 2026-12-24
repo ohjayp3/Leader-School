@@ -752,5 +752,9 @@ inl_progress_recalc = {
 	set_variable = { inl_picks_navy_days = inl_picks_navy_missing }
 	multiply_variable = { inl_picks_navy_days = inl_school_days }
 	clamp_variable = { var = inl_picks_navy_days max = 730 }
-	set_country_flag = inl_progress_ready
+	set_country_flag = inl_progress_ready_1083146156
+}
+# Called daily: recounts once in a save made before this set of schools and picks.
+inl_progress_refresh = {
+	if = { limit = { NOT = { has_country_flag = inl_progress_ready_1083146156 } } inl_bundle_recalc = yes }
 }
