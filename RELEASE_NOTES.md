@@ -1,6 +1,16 @@
-**Institute of National Leadership** v4.11 for Hearts of Iron IV 1.20.
+**Institute of National Leadership** v4.12 for Hearts of Iron IV 1.20.
 
-## What's new in v4.11
+## What's new in v4.12
+
+A new name, no change in play. Prices, timers and bonuses are the same, and saves carry on.
+
+- **Schools are now bureaus.** *School of Industry* is *Bureau of Industry*, *Show schools* is
+  *Show bureaus*, and so on in every button, tooltip, message and difficulty text.
+- It's *Bureau* in French, *Amt* in German, *Biuro* in Polish and *Oficina* in Spanish. Russian
+  still shows English.
+- You still study at a bureau and can still unlearn it, so those buttons work as before.
+
+## From v4.11
 
 - **New school: Industrial Expansion** (Industry section). Each level gives 10 civilian factories,
   10 military factories and 10 dockyards, up to 50 of each at level 5, spread at random over the

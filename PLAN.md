@@ -14,6 +14,11 @@ as the decision is pressed. Check `error.log` after each new release.
 - Content left over from the original mod: Army Training also gives air and navy experience;
   Recycling includes a lack-of-resources production penalty.
 
+## To check (v4.12)
+
+- The tab, spirit, pop-ups and game rule say Bureau, never School, and long names fit their buttons.
+- An old save keeps its levels.
+
 ## To check (v4.11)
 
 - Industrial Expansion with a major: each level adds 10 to the civilian, military and dockyard
@@ -78,6 +83,8 @@ as the decision is pressed. Check `error.log` after each new release.
 
 ## Decisions to keep
 
+- Players see "Bureau", never "School" (Oli, 2026-12-24): Amt, Biuro, Oficina, Bureau (French).
+  Keys, flags, effects and code comments keep `school`, so old saves work. Studying and Unlearn keep their names.
 - Players see levels as 1 to 5, never Roman numerals (Oli, 2026-12-24). Flags, effects and text keys
   keep their `_I` to `_V` names, so old saves work.
 - Schools stay separate. No merging.
