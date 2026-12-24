@@ -186,8 +186,10 @@ def build_progress(sections):
             out += [f"\tset_variable = {{ {v}_{what} = {v}_missing }}",
                     f"\tmultiply_variable = {{ {v}_{what} = inl_school_{what} }}",
                     f"\tclamp_variable = {{ var = {v}_{what} max = {top} }}"]
-    # The flag's number changes with the schools and PICKS, so an update recounts running saves once.
-    stamp = zlib.crc32(repr((sorted((k, sorted(v)) for k, v in sections.items()), PICKS)).encode())
+    # The flag's number changes with the schools, PICKS and Author's picks (inl_bundle_effects.txt),
+    # so an update recounts running saves once.
+    authors = read(ROOT / "common/scripted_effects/inl_bundle_effects.txt")
+    stamp = zlib.crc32(repr((sorted((k, sorted(v)) for k, v in sections.items()), PICKS, authors)).encode())
     out += [f"\tset_country_flag = inl_progress_ready_{stamp}", "}",
             "# Called daily: recounts once in a save made before this set of schools and picks.",
             "inl_progress_refresh = {",

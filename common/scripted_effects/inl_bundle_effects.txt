@@ -530,6 +530,117 @@ inl_bundle_recalc = {
 			multiply_variable = { inl_bundle_tmp = 70 }
 			add_to_variable = { inl_bundle_days = inl_bundle_tmp }
 		}
+		# factory_builder
+		set_variable = { inl_bundle_cur = 0 }
+		if = { limit = { has_country_flag = inl_factory_builder_I } set_variable = { inl_bundle_cur = 1 } }
+		if = { limit = { has_country_flag = inl_factory_builder_II } set_variable = { inl_bundle_cur = 2 } }
+		if = { limit = { has_country_flag = inl_factory_builder_III } set_variable = { inl_bundle_cur = 3 } }
+		if = { limit = { has_country_flag = inl_factory_builder_IV } set_variable = { inl_bundle_cur = 4 } }
+		if = { limit = { has_country_flag = inl_factory_builder_V } set_variable = { inl_bundle_cur = 5 } }
+		set_variable = { inl_bundle_miss = 5 }
+		subtract_from_variable = { inl_bundle_miss = inl_bundle_cur }
+		clamp_variable = { var = inl_bundle_miss min = 0 }
+		add_to_variable = { inl_bundle_missing = inl_bundle_miss }
+		if = {
+			limit = { has_country_flag = inl_easy }
+			set_variable = { inl_bundle_tmp = inl_bundle_miss }
+			multiply_variable = { inl_bundle_tmp = 75 }
+			add_to_variable = { inl_bundle_cost = inl_bundle_tmp }
+			set_variable = { inl_bundle_tmp = inl_bundle_miss }
+			multiply_variable = { inl_bundle_tmp = 35 }
+			add_to_variable = { inl_bundle_days = inl_bundle_tmp }
+		}
+		else_if = {
+			limit = { has_country_flag = inl_realistic }
+			set_variable = { inl_bundle_tmp = inl_bundle_miss }
+			multiply_variable = { inl_bundle_tmp = 225 }
+			add_to_variable = { inl_bundle_cost = inl_bundle_tmp }
+			set_variable = { inl_bundle_tmp = inl_bundle_miss }
+			multiply_variable = { inl_bundle_tmp = 140 }
+			add_to_variable = { inl_bundle_days = inl_bundle_tmp }
+		}
+		else = {
+			set_variable = { inl_bundle_tmp = inl_bundle_miss }
+			multiply_variable = { inl_bundle_tmp = 150 }
+			add_to_variable = { inl_bundle_cost = inl_bundle_tmp }
+			set_variable = { inl_bundle_tmp = inl_bundle_miss }
+			multiply_variable = { inl_bundle_tmp = 70 }
+			add_to_variable = { inl_bundle_days = inl_bundle_tmp }
+		}
+		# nuclear
+		set_variable = { inl_bundle_cur = 0 }
+		if = { limit = { has_country_flag = inl_nuclear_I } set_variable = { inl_bundle_cur = 1 } }
+		if = { limit = { has_country_flag = inl_nuclear_II } set_variable = { inl_bundle_cur = 2 } }
+		if = { limit = { has_country_flag = inl_nuclear_III } set_variable = { inl_bundle_cur = 3 } }
+		if = { limit = { has_country_flag = inl_nuclear_IV } set_variable = { inl_bundle_cur = 4 } }
+		if = { limit = { has_country_flag = inl_nuclear_V } set_variable = { inl_bundle_cur = 5 } }
+		set_variable = { inl_bundle_miss = 5 }
+		subtract_from_variable = { inl_bundle_miss = inl_bundle_cur }
+		clamp_variable = { var = inl_bundle_miss min = 0 }
+		add_to_variable = { inl_bundle_missing = inl_bundle_miss }
+		if = {
+			limit = { has_country_flag = inl_easy }
+			set_variable = { inl_bundle_tmp = inl_bundle_miss }
+			multiply_variable = { inl_bundle_tmp = 75 }
+			add_to_variable = { inl_bundle_cost = inl_bundle_tmp }
+			set_variable = { inl_bundle_tmp = inl_bundle_miss }
+			multiply_variable = { inl_bundle_tmp = 35 }
+			add_to_variable = { inl_bundle_days = inl_bundle_tmp }
+		}
+		else_if = {
+			limit = { has_country_flag = inl_realistic }
+			set_variable = { inl_bundle_tmp = inl_bundle_miss }
+			multiply_variable = { inl_bundle_tmp = 225 }
+			add_to_variable = { inl_bundle_cost = inl_bundle_tmp }
+			set_variable = { inl_bundle_tmp = inl_bundle_miss }
+			multiply_variable = { inl_bundle_tmp = 140 }
+			add_to_variable = { inl_bundle_days = inl_bundle_tmp }
+		}
+		else = {
+			set_variable = { inl_bundle_tmp = inl_bundle_miss }
+			multiply_variable = { inl_bundle_tmp = 150 }
+			add_to_variable = { inl_bundle_cost = inl_bundle_tmp }
+			set_variable = { inl_bundle_tmp = inl_bundle_miss }
+			multiply_variable = { inl_bundle_tmp = 70 }
+			add_to_variable = { inl_bundle_days = inl_bundle_tmp }
+		}
+		# agents_quantity
+		set_variable = { inl_bundle_cur = 0 }
+		if = { limit = { has_country_flag = inl_agents_quantity_I } set_variable = { inl_bundle_cur = 1 } }
+		if = { limit = { has_country_flag = inl_agents_quantity_II } set_variable = { inl_bundle_cur = 2 } }
+		if = { limit = { has_country_flag = inl_agents_quantity_III } set_variable = { inl_bundle_cur = 3 } }
+		if = { limit = { has_country_flag = inl_agents_quantity_IV } set_variable = { inl_bundle_cur = 4 } }
+		if = { limit = { has_country_flag = inl_agents_quantity_V } set_variable = { inl_bundle_cur = 5 } }
+		set_variable = { inl_bundle_miss = 5 }
+		subtract_from_variable = { inl_bundle_miss = inl_bundle_cur }
+		clamp_variable = { var = inl_bundle_miss min = 0 }
+		add_to_variable = { inl_bundle_missing = inl_bundle_miss }
+		if = {
+			limit = { has_country_flag = inl_easy }
+			set_variable = { inl_bundle_tmp = inl_bundle_miss }
+			multiply_variable = { inl_bundle_tmp = 75 }
+			add_to_variable = { inl_bundle_cost = inl_bundle_tmp }
+			set_variable = { inl_bundle_tmp = inl_bundle_miss }
+			multiply_variable = { inl_bundle_tmp = 35 }
+			add_to_variable = { inl_bundle_days = inl_bundle_tmp }
+		}
+		else_if = {
+			limit = { has_country_flag = inl_realistic }
+			set_variable = { inl_bundle_tmp = inl_bundle_miss }
+			multiply_variable = { inl_bundle_tmp = 225 }
+			add_to_variable = { inl_bundle_cost = inl_bundle_tmp }
+			set_variable = { inl_bundle_tmp = inl_bundle_miss }
+			multiply_variable = { inl_bundle_tmp = 140 }
+			add_to_variable = { inl_bundle_days = inl_bundle_tmp }
+		}
+		else = {
+			set_variable = { inl_bundle_tmp = inl_bundle_miss }
+			multiply_variable = { inl_bundle_tmp = 150 }
+			add_to_variable = { inl_bundle_cost = inl_bundle_tmp }
+			set_variable = { inl_bundle_tmp = inl_bundle_miss }
+			multiply_variable = { inl_bundle_tmp = 70 }
+			add_to_variable = { inl_bundle_days = inl_bundle_tmp }
+		}
 		clamp_variable = { var = inl_bundle_cost max = 2000 }
 		clamp_variable = { var = inl_bundle_days max = 730 }
 		if = {
@@ -604,5 +715,17 @@ inl_bundle_grant = {
 	if = {
 		limit = { NOT = { has_country_flag = inl_amphibious_V } }
 		inl_grant_amphibious_V = yes
+	}
+	if = {
+		limit = { NOT = { has_country_flag = inl_factory_builder_V } }
+		inl_grant_factory_builder_V = yes
+	}
+	if = {
+		limit = { NOT = { has_country_flag = inl_nuclear_V } }
+		inl_grant_nuclear_V = yes
+	}
+	if = {
+		limit = { NOT = { has_country_flag = inl_agents_quantity_V } }
+		inl_grant_agents_quantity_V = yes
 	}
 }

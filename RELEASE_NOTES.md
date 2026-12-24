@@ -1,6 +1,17 @@
-**Institute of National Leadership** v4.12 for Hearts of Iron IV 1.20.
+**Institute of National Leadership** v4.13 for Hearts of Iron IV 1.20.
 
-## What's new in v4.12
+## What's new in v4.13
+
+- **Author's picks takes three more bureaus**, all to level 5: *Industrial Expansion*, *Nuclear
+  Research* and *Agency Expansion*. That makes 17 bureaus.
+- The caps are the same: at most 2,000 political power and 730 days, free and instant in the
+  Cheats modes.
+- While you study Author's picks, Nuclear Research and Agency Expansion add their usual study
+  penalties. Industrial Expansion has none.
+- If you had already finished Author's picks in a running save, the button comes back for the
+  three new bureaus within a day of loading.
+
+## From v4.12
 
 A new name, no change in play. Prices, timers and bonuses are the same, and saves carry on.
 

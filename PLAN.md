@@ -14,6 +14,12 @@ as the decision is pressed. Check `error.log` after each new release.
 - Content left over from the original mod: Army Training also gives air and navy experience;
   Recycling includes a lack-of-resources production penalty.
 
+## To check (v4.13)
+
+- Author's picks lists 17 bureaus and the whole tooltip fits on screen.
+- In Cheats it gives Industrial Expansion, Nuclear Research and Agency Expansion 5 at once.
+- An old save with the first 14 finished shows the button again within a day of loading.
+
 ## To check (v4.12)
 
 - The tab, spirit, pop-ups and game rule say Bureau, never School, and long names fit their buttons.
