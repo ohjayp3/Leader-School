@@ -490,6 +490,15 @@ inl_railwayman_next_level = {
 	else_if = { limit = { has_country_flag = inl_railwayman_I } inl_grant_railwayman_II = yes }
 	else_if = { limit = { NOT = { has_country_flag = inl_railwayman_V } } inl_grant_railwayman_I = yes }
 }
+inl_factory_builder_next_level = {
+	set_variable = { inl_last_school = 67 }
+	inl_notify_graduation = yes
+	if = { limit = { has_country_flag = inl_factory_builder_IV } inl_grant_factory_builder_V = yes }
+	else_if = { limit = { has_country_flag = inl_factory_builder_III } inl_grant_factory_builder_IV = yes }
+	else_if = { limit = { has_country_flag = inl_factory_builder_II } inl_grant_factory_builder_III = yes }
+	else_if = { limit = { has_country_flag = inl_factory_builder_I } inl_grant_factory_builder_II = yes }
+	else_if = { limit = { NOT = { has_country_flag = inl_factory_builder_V } } inl_grant_factory_builder_I = yes }
+}
 inl_recruiter_next_level = {
 	set_variable = { inl_last_school = 55 }
 	inl_notify_graduation = yes

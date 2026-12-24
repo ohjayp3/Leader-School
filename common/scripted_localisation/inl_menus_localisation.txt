@@ -200,6 +200,14 @@ defined_text = {
 	text = { localization_key = inl_step_engineer_0_1 }
 }
 defined_text = {
+	name = inl_next_factory_builder
+	text = { trigger = { has_country_flag = inl_factory_builder_IV } localization_key = inl_step_factory_builder_4_5 }
+	text = { trigger = { has_country_flag = inl_factory_builder_III } localization_key = inl_step_factory_builder_3_4 }
+	text = { trigger = { has_country_flag = inl_factory_builder_II } localization_key = inl_step_factory_builder_2_3 }
+	text = { trigger = { has_country_flag = inl_factory_builder_I } localization_key = inl_step_factory_builder_1_2 }
+	text = { localization_key = inl_step_factory_builder_0_1 }
+}
+defined_text = {
 	name = inl_next_factory_manager
 	text = { trigger = { has_country_flag = inl_factory_manager_IV } localization_key = inl_step_factory_manager_4_5 }
 	text = { trigger = { has_country_flag = inl_factory_manager_III } localization_key = inl_step_factory_manager_3_4 }
@@ -726,6 +734,14 @@ defined_text = {
 	text = { trigger = { has_country_flag = inl_engineer_II } localization_key = inl_step_engineer_2_5 }
 	text = { trigger = { has_country_flag = inl_engineer_I } localization_key = inl_step_engineer_1_5 }
 	text = { localization_key = inl_step_engineer_0_5 }
+}
+defined_text = {
+	name = inl_top_factory_builder
+	text = { trigger = { has_country_flag = inl_factory_builder_IV } localization_key = inl_step_factory_builder_4_5 }
+	text = { trigger = { has_country_flag = inl_factory_builder_III } localization_key = inl_step_factory_builder_3_5 }
+	text = { trigger = { has_country_flag = inl_factory_builder_II } localization_key = inl_step_factory_builder_2_5 }
+	text = { trigger = { has_country_flag = inl_factory_builder_I } localization_key = inl_step_factory_builder_1_5 }
+	text = { localization_key = inl_step_factory_builder_0_5 }
 }
 defined_text = {
 	name = inl_top_factory_manager

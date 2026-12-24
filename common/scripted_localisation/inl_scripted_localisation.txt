@@ -1325,6 +1325,32 @@ defined_text = {
 		localization_key = inl_level_none
 	}
 }
+defined_text = {
+	name = inl_level_factory_builder
+	text = {
+		trigger = { has_country_flag = inl_factory_builder_V }
+		localization_key = inl_level_factory_builder_V
+	}
+	text = {
+		trigger = { has_country_flag = inl_factory_builder_IV }
+		localization_key = inl_level_factory_builder_IV
+	}
+	text = {
+		trigger = { has_country_flag = inl_factory_builder_III }
+		localization_key = inl_level_factory_builder_III
+	}
+	text = {
+		trigger = { has_country_flag = inl_factory_builder_II }
+		localization_key = inl_level_factory_builder_II
+	}
+	text = {
+		trigger = { has_country_flag = inl_factory_builder_I }
+		localization_key = inl_level_factory_builder_I
+	}
+	text = {
+		localization_key = inl_level_none
+	}
+}
 # Name of the school that just finished, for the graduation pop-up (inl.9).
 # inl_last_school is set by each inl_<school>_next_level effect.
 defined_text = {
@@ -1395,4 +1421,5 @@ defined_text = {
 	text = { trigger = { check_variable = { inl_last_school = 64 } } localization_key = inl_name_supplier }
 	text = { trigger = { check_variable = { inl_last_school = 65 } } localization_key = inl_name_visionary }
 	text = { trigger = { check_variable = { inl_last_school = 66 } } localization_key = inl_name_warmonger }
+	text = { trigger = { check_variable = { inl_last_school = 67 } } localization_key = inl_name_factory_builder }
 }

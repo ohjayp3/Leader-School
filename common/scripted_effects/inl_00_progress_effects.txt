@@ -475,6 +475,16 @@ inl_progress_recalc = {
 	add_to_variable = { inl_prog_industry_total = 1 }
 	add_to_variable = { inl_prog_industry_max = 5 }
 	if = { limit = { has_country_flag = inl_railwayman_V } add_to_variable = { inl_prog_industry_done = 1 } }
+	set_temp_variable = { inl_lvl_factory_builder = 0 }
+	if = { limit = { has_country_flag = inl_factory_builder_I } set_temp_variable = { inl_lvl_factory_builder = 1 } }
+	else_if = { limit = { has_country_flag = inl_factory_builder_II } set_temp_variable = { inl_lvl_factory_builder = 2 } }
+	else_if = { limit = { has_country_flag = inl_factory_builder_III } set_temp_variable = { inl_lvl_factory_builder = 3 } }
+	else_if = { limit = { has_country_flag = inl_factory_builder_IV } set_temp_variable = { inl_lvl_factory_builder = 4 } }
+	else_if = { limit = { has_country_flag = inl_factory_builder_V } set_temp_variable = { inl_lvl_factory_builder = 5 } }
+	add_to_variable = { inl_prog_industry_levels = inl_lvl_factory_builder }
+	add_to_variable = { inl_prog_industry_total = 1 }
+	add_to_variable = { inl_prog_industry_max = 5 }
+	if = { limit = { has_country_flag = inl_factory_builder_V } add_to_variable = { inl_prog_industry_done = 1 } }
 	set_variable = { inl_prog_agency_levels = 0 }
 	set_variable = { inl_prog_agency_done = 0 }
 	set_variable = { inl_prog_agency_total = 0 }
@@ -752,9 +762,9 @@ inl_progress_recalc = {
 	set_variable = { inl_picks_navy_days = inl_picks_navy_missing }
 	multiply_variable = { inl_picks_navy_days = inl_school_days }
 	clamp_variable = { var = inl_picks_navy_days max = 730 }
-	set_country_flag = inl_progress_ready_1083146156
+	set_country_flag = inl_progress_ready_621769043
 }
 # Called daily: recounts once in a save made before this set of schools and picks.
 inl_progress_refresh = {
-	if = { limit = { NOT = { has_country_flag = inl_progress_ready_1083146156 } } inl_bundle_recalc = yes }
+	if = { limit = { NOT = { has_country_flag = inl_progress_ready_621769043 } } inl_bundle_recalc = yes }
 }

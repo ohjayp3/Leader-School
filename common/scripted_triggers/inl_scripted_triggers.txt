@@ -59,6 +59,7 @@ inl_any_school_studying = {
 		has_decision = inl_promptitude_school
 		has_decision = inl_puppet_master_school
 		has_decision = inl_railways_school
+		has_decision = inl_industrial_expansion_school
 		has_decision = inl_read_about_reliability
 		has_decision = inl_recruiter_school
 		has_decision = inl_resources_school

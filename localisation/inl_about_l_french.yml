@@ -54,6 +54,7 @@
  inl_about_puppet_master:0 "- Coût de vassalisation : faire d'un pays un État fantoche coûte moins en conférence de paix\n- Autonomie des sujets : vos sujets avancent plus lentement vers l'indépendance\n- Votre autonomie : si vous êtes vous-même un sujet, vous gagnez votre indépendance plus vite"
  inl_about_quality_mining:0 "- Extraction : vos États produisent plus de chaque ressource\n- Ressources pour le marché : vous devez moins exporter et en gardez plus\n- Pétrole et caoutchouc : un petit supplément fixe au niveau 5"
  inl_about_railwayman:0 "- Chemins de fer : construits plus vite\n- Centres de ravitaillement : construits plus vite"
+ inl_about_factory_builder:0 "- Usines civiles : construisent et paient le commerce\n- Usines militaires : fabriquent fusils, chars et avions\n- Chantiers navals : construisent les navires\n- Chacun arrive avec son propre emplacement dans un État national au hasard que vous possédez et contrôlez. Un État a au plus 25 emplacements : les très petits pays en reçoivent moins"
  inl_about_recruiter:0 "- Population recrutable : une plus grande part de votre peuple peut servir\n- Main-d'œuvre hebdomadaire : des recrues supplémentaires arrivent chaque semaine"
  inl_about_reliability:0 "- Stabilité hebdomadaire : votre pays devient plus stable chaque semaine"
  inl_about_scavenger:0 "- Capture d'équipement : vos divisions récupèrent plus d'armes et de véhicules ennemis sur le champ de bataille"

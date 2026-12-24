@@ -1,6 +1,19 @@
-**Institute of National Leadership** v4.10 for Hearts of Iron IV 1.20.
+**Institute of National Leadership** v4.11 for Hearts of Iron IV 1.20.
 
-## What's new in v4.10
+## What's new in v4.11
+
+- **New school: Industrial Expansion** (Industry section). Each level gives 10 civilian factories,
+  10 military factories and 10 dockyards, up to 50 of each at level 5, spread at random over the
+  core states you own and control. Each one brings its own building slot, so your free slots stay
+  free.
+- The game allows 25 building slots per state, so a very small country gets as many as fit.
+  Dockyards need a coast. Press **Refresh school bonuses** later to get the rest once you have
+  more room.
+- Unlearning the school removes those factories and their slots again, except in states you have
+  lost.
+- It has no study penalty: factories are never taken away while you study.
+
+## From v4.10
 
 Clearer tooltips and menus. Prices, timers and school bonuses are unchanged.
 

@@ -14,6 +14,16 @@ as the decision is pressed. Check `error.log` after each new release.
 - Content left over from the original mod: Army Training also gives air and navy experience;
   Recycling includes a lack-of-resources production penalty.
 
+## To check (v4.11)
+
+- Industrial Expansion with a major: each level adds 10 to the civilian, military and dockyard
+  totals, spread over several core states, and no state goes over 25 slots. Cheats max adds 50.
+- Unlearn brings all three totals and the states' slots back to what they were.
+- Refresh school bonuses doesn't add more than the level gives.
+- A small country (Luxembourg): gets what fits, with no dockyards and no errors.
+- The school shows in the Industry section, the spirit's list and the Unlearn section.
+- `error.log` has nothing about `inl_ind_`, `inl_give_industry_` or `inl_factory_builder`.
+
 ## To check (v4.10)
 
 - Hover a school at level 0, 2 and 4: each bonus shows now -> next, with no raw key names, and

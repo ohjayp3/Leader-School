@@ -6,7 +6,7 @@ bonuses to that spirit.
 
 ## How it works
 
-- 66 schools in one decision tab, split into eight sections: Air, Army Combat, Army Command,
+- 67 schools in one decision tab, split into eight sections: Air, Army Combat, Army Command,
   Government, Industry, Intelligence, Naval and Research. Press a section's **Show schools**
   button to list its schools right under it, alphabetically. The button turns into **Hide**
   while the section is open.
@@ -49,13 +49,16 @@ bonuses to that spirit.
 - **Army Combat:** Adaptability, Amphibious Landing, Battlefield Salvage, Blitzkrieg, Defensive Warfare, Fortification, Homeland Defence, Special Forces.
 - **Army Command:** Army Training, Command and Staff, Logistics Discipline, Morale, Officer Training, Staff Planning, Supply.
 - **Government:** Diplomacy, Mobilization, National Resilience, National Security, Occupation, Political Science, Population, Public Order, Puppet Administration, Volunteer Corps, War Justification.
-- **Industry:** Construction, Consumer Economy, Energy, Factory Management, Fuel Production, Industrial Partnerships (DLC), Industry, Licensing, Railways, Recycling, Resource Extraction, Urban Planning.
+- **Industry:** Construction, Consumer Economy, Energy, Factory Management, Fuel Production, Industrial Expansion, Industrial Partnerships (DLC), Industry, Licensing, Railways, Recycling, Resource Extraction, Urban Planning.
 - **Intelligence:** Agency Expansion, Agent Training, Counter Intelligence, Cryptography, Operations, Secrecy.
 - **Naval:** Carrier Operations, Convoy Management, Fleet Command, Fleet Discipline, Mine Warfare, Naval Engineering, Naval Gunnery, Naval Scouting, Ship Speed and Repair, Submarine Warfare.
 - **Research:** Equipment Design, Military Doctrine, Nuclear Research, Science, Special Projects (DLC).
 
 (DLC) schools need *Arms Against Tyranny* (Industrial Partnerships) or *Götterdämmerung*
 (Special Projects) and are hidden without it.
+
+Industrial Expansion gives 10 civilian factories, 10 military factories and 10 dockyards per level
+in random core states, as far as they have room.
 
 ## Install
 

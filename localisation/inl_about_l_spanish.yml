@@ -54,6 +54,7 @@
  inl_about_puppet_master:0 "- Coste de títeres: convertir un país en títere cuesta menos en la conferencia de paz\n- Autonomía de los súbditos: tus súbditos avanzan más despacio hacia la independencia\n- Tu autonomía: si tú eres un súbdito, ganas la independencia más rápido"
  inl_about_quality_mining:0 "- Extracción de recursos: tus estados producen más de cada recurso\n- Recursos para el mercado: tienes que exportar menos, así que te quedas con más\n- Petróleo y caucho: un pequeño extra fijo en el nivel 5"
  inl_about_railwayman:0 "- Ferrocarriles: se construyen más rápido\n- Centros de suministro: se construyen más rápido"
+ inl_about_factory_builder:0 "- Fábricas civiles: construyen y pagan el comercio\n- Fábricas militares: fabrican fusiles, tanques y aviones\n- Astilleros: construyen barcos\n- Cada una llega con su propio espacio de construcción a un estado nacional al azar que posees y controlas. Un estado tiene como máximo 25 espacios, así que los países muy pequeños reciben menos"
  inl_about_recruiter:0 "- Población reclutable: una mayor parte de tu gente puede servir\n- Personal semanal: llegan reclutas adicionales cada semana"
  inl_about_reliability:0 "- Estabilidad semanal: tu país se vuelve más estable cada semana"
  inl_about_scavenger:0 "- Captura de equipo: tus divisiones recogen más armas y vehículos enemigos del campo de batalla"

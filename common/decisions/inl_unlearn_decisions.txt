@@ -1,7 +1,7 @@
 # Unlearn department: one decision per school you have at least level I in.
 inl_institute_category = {
 	inl_unlearn_engineer = {
-		priority = 168
+		priority = 169
 		icon = GFX_decision_generic_construction
 		allowed = {
 		}
@@ -19,7 +19,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_economist = {
-		priority = 167
+		priority = 168
 		icon = GFX_decision_generic_consumer_goods
 		allowed = {
 		}
@@ -73,7 +73,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_oil_magnate = {
-		priority = 153
+		priority = 154
 		icon = GFX_decision_oil
 		allowed = {
 		}
@@ -235,7 +235,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_scavenger = {
-		priority = 172
+		priority = 173
 		icon = GFX_decision_generic_confiscation
 		allowed = {
 		}
@@ -253,7 +253,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_inventor = {
-		priority = 160
+		priority = 161
 		icon = GFX_decision_generic_merge_plant_tank
 		allowed = {
 		}
@@ -271,7 +271,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_commander = {
-		priority = 169
+		priority = 170
 		icon = GFX_decision_generic_pickelhaube
 		allowed = {
 		}
@@ -343,7 +343,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_adaptability = {
-		priority = 180
+		priority = 181
 		icon = GFX_decision_generic_mountain_fortification
 		allowed = {
 		}
@@ -361,7 +361,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_land_air_education = {
-		priority = 152
+		priority = 153
 		icon = GFX_decision_generic_cavalry
 		allowed = {
 		}
@@ -379,7 +379,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_aggressiveness = {
-		priority = 171
+		priority = 172
 		icon = GFX_decision_generic_tank
 		allowed = {
 		}
@@ -397,7 +397,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_defensiveness = {
-		priority = 163
+		priority = 164
 		icon = GFX_decision_generic_fortification
 		allowed = {
 		}
@@ -415,7 +415,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_homeland_knowledge = {
-		priority = 151
+		priority = 152
 		icon = GFX_decision_generic_nationalism
 		allowed = {
 		}
@@ -451,7 +451,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_army_trainer = {
-		priority = 174
+		priority = 175
 		icon = GFX_decision_generic_army_support
 		allowed = {
 		}
@@ -505,7 +505,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_agents_quantity = {
-		priority = 179
+		priority = 180
 		icon = GFX_decision_infiltrate_state
 		allowed = {
 		}
@@ -541,7 +541,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_cryptography = {
-		priority = 164
+		priority = 165
 		icon = GFX_decision_generic_intelligence_operation
 		allowed = {
 		}
@@ -559,7 +559,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_counter_agency = {
-		priority = 165
+		priority = 166
 		icon = GFX_decision_generic_arrest
 		allowed = {
 		}
@@ -577,7 +577,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_agents_training = {
-		priority = 178
+		priority = 179
 		icon = GFX_decision_generic_guerilla_base
 		allowed = {
 		}
@@ -631,7 +631,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_amphibious = {
-		priority = 175
+		priority = 176
 		icon = GFX_decision_generic_coastal_fortification
 		allowed = {
 		}
@@ -649,7 +649,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_flying_carefulness = {
-		priority = 155
+		priority = 156
 		icon = GFX_decision_generic_air
 		allowed = {
 		}
@@ -667,7 +667,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_aviation_alloy = {
-		priority = 176
+		priority = 177
 		icon = GFX_decision_aluminium
 		allowed = {
 		}
@@ -685,7 +685,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_avgas_efficiency = {
-		priority = 173
+		priority = 174
 		icon = GFX_decision_oil
 		allowed = {
 		}
@@ -739,7 +739,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_convoys_practicality = {
-		priority = 166
+		priority = 167
 		icon = GFX_decision_generic_naval
 		allowed = {
 		}
@@ -757,7 +757,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_consolidated_fleet = {
-		priority = 157
+		priority = 158
 		icon = GFX_decision_generic_naval
 		allowed = {
 		}
@@ -775,7 +775,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_floating_airport = {
-		priority = 170
+		priority = 171
 		icon = GFX_decision_generic_air
 		allowed = {
 		}
@@ -811,7 +811,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_fleets_diligence = {
-		priority = 156
+		priority = 157
 		icon = GFX_decision_generic_naval
 		allowed = {
 		}
@@ -918,8 +918,26 @@ inl_institute_category = {
 			base = 0
 		}
 	}
+	inl_unlearn_factory_builder = {
+		priority = 151
+		icon = GFX_decision_generic_industry
+		allowed = {
+		}
+		visible = {
+			has_country_flag = inl_dept_unlearn
+			OR = { has_country_flag = inl_factory_builder_I has_country_flag = inl_factory_builder_II has_country_flag = inl_factory_builder_III has_country_flag = inl_factory_builder_IV has_country_flag = inl_factory_builder_V }
+		}
+		fire_only_once = no
+		cost = inl_unlearn_cost
+		complete_effect = {
+			inl_reset_factory_builder = yes
+		}
+		ai_will_do = {
+			base = 0
+		}
+	}
 	inl_unlearn_factory_manager = {
-		priority = 159
+		priority = 160
 		icon = GFX_decision_generic_industry
 		allowed = {
 		}
@@ -955,7 +973,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_energy = {
-		priority = 161
+		priority = 162
 		icon = GFX_decision_generic_electricity
 		allowed = {
 		}
@@ -991,7 +1009,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_diplomacy = {
-		priority = 162
+		priority = 163
 		icon = GFX_decision_generic_speech
 		allowed = {
 		}
@@ -1027,7 +1045,7 @@ inl_institute_category = {
 		}
 	}
 	inl_unlearn_air_combat = {
-		priority = 177
+		priority = 178
 		icon = GFX_decision_generic_air
 		allowed = {
 		}
