@@ -53,11 +53,8 @@ on_actions = {
 					}
 					set_country_flag = inl_shared_buttons_ready
 				}
-				# Saves from before v4.10: work out section progress and the section picks once
-				if = {
-					limit = { NOT = { has_country_flag = inl_progress_ready } }
-					inl_bundle_recalc = yes
-				}
+				# Saves from an older version: work out section progress and the section picks once
+				inl_progress_refresh = yes
 				# Cheats modes: clear a stuck My usual schools button (a click made before the fix never finished)
 				if = {
 					limit = {
