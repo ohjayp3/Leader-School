@@ -24,7 +24,7 @@ its bonuses to that spirit.
     speed while studying Science 3). Research and operative slots are never taken away.
   - **Cheats** (the default): bureaus are free and instant, one level at a time.
   - **Cheats max level**: bureaus are free, instant and go straight to level 5.
-- **Author's picks** takes the mod author's usual list of 14 bureaus to set levels in one go
+- **Author's picks** takes the mod author's usual list of 17 bureaus to set levels in one go
   (capped at 2,000 political power and 730 days; free and instant in the Cheats modes). While it
   is studied, the penalties of every bureau it still has to take are added together.
 - **Economy**, **Army**, **Air** and **Navy picks** are smaller versions of it: each takes six

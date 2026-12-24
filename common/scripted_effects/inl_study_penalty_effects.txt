@@ -2481,6 +2481,16 @@ inl_bundle_study_start = {
 		add_to_variable = { inl_pen_naval_invasion_penalty = 0.25 }
 		add_to_variable = { inl_pen_naval_invasion_planning_bonus_speed = -0.25 }
 	}
+	# Industrial Expansion (factory_builder) has no study penalty
+	if = {
+		limit = { NOT = { has_country_flag = inl_nuclear_V } }
+		add_to_variable = { inl_pen_nuclear_production_factor = -0.25 }
+		add_to_variable = { inl_pen_thermonuclear_production_factor = -0.25 }
+	}
+	if = {
+		limit = { NOT = { has_country_flag = inl_agents_quantity_V } }
+		add_to_variable = { inl_pen_agency_upgrade_time = 0.25 }
+	}
 	add_dynamic_modifier = { modifier = inl_study_penalty }
 	force_update_dynamic_modifier = yes
 }
