@@ -3873,6 +3873,7 @@ inl_give_industry_dock = {
 			limit = {
 				is_owned_by = PREV
 				is_controlled_by = PREV
+				impassable = no
 				is_coastal = yes
 				dockyard < 20
 				free_building_slots = {
@@ -3902,6 +3903,7 @@ inl_give_industry_civ = {
 			limit = {
 				is_owned_by = PREV
 				is_controlled_by = PREV
+				impassable = no
 				industrial_complex < 20
 				free_building_slots = {
 					building = industrial_complex
@@ -3930,6 +3932,7 @@ inl_give_industry_mil = {
 			limit = {
 				is_owned_by = PREV
 				is_controlled_by = PREV
+				impassable = no
 				is_demilitarized_zone = no
 				arms_factory < 20
 				free_building_slots = {
