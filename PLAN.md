@@ -14,6 +14,17 @@ as the decision is pressed. Check `error.log` after each new release.
 - Content left over from the original mod: Army Training also gives air and navy experience;
   Recycling includes a lack-of-resources production penalty.
 
+## To check (v4.10)
+
+- Hover a school at level 0, II and IV: each bonus shows now -> next, with no raw key names, and
+  the *What it does* list fits on screen (Amphibious Landing is the longest).
+- Section buttons show (levels/total) and go up after a school, a pick, Unlearn and Unlearn everything.
+- Section tooltips list each school with its level. Without a DLC, its school is not listed or counted.
+- Economy, Army, Air and Navy picks: right cost and days on Normal, free and instant in Cheats,
+  and gone once all six schools are at V.
+- An old save shows the right counts within a day of loading.
+- `error.log` has nothing about `inl_step_`, `inl_top_`, `inl_prog_` or `inl_picks_`.
+
 ## To check (v4.9)
 
 - Resource Extraction V: the resource panel shows +1 oil and +1 rubber, the tooltip lists both
@@ -49,7 +60,6 @@ as the decision is pressed. Check `error.log` after each new release.
 ## Ideas
 
 
-- Split My usual schools into a few smaller buttons, so each can charge the true price.
 - A custom window with a grid of schools, if the tab still looks plain.
 
 - More schools (#2): Faction Leadership, World Trade, Statecraft, Field Command.

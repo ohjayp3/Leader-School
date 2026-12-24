@@ -21,6 +21,7 @@
 ```bash
 python3 tools/check_mod.py                           # quick checks (also after edits and in CI)
 python3 tools/school_values.py                       # every school's value per level
+python3 tools/build_menus.py                         # rebuild generated tooltips, progress and picks
 python3 tools/compare_install.py . <installed_mod>   # repo vs installed copy; exit 1 if different
 ```
 
@@ -56,6 +57,10 @@ Write a new handover file before the release is finished:
   use unknown effects, triggers or modifiers (warning only for now).
 - Stop hook: won't let a session finish while `descriptor.mod`'s version has no handover
   file or `RELEASE_NOTES.md` section.
+- `tools/build_menus.py`: writes the "now -> next" lines, section progress and the Economy, Army,
+  Air and Navy picks (every file it owns says so on top). Run it after changing a school's bonuses,
+  level texts or study penalty, or the `PICKS` list in it. CI fails if its files are out of date.
+  Then update the hand-written explanations in `localisation/inl_about_l_*.yml`.
 - `tools/school_values.py`: every school's value per level. `tools/compare_install.py`:
   compares the repo with an installed copy.
 - Skills: `/release` (release checklist), `/sync-install` (update Oli's installed copy and

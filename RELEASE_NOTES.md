@@ -1,6 +1,20 @@
-**Institute of National Leadership** v4.9 for Hearts of Iron IV 1.20.
+**Institute of National Leadership** v4.10 for Hearts of Iron IV 1.20.
 
-## What's new in v4.9
+## What's new in v4.10
+
+Clearer tooltips and menus. Prices, timers and school bonuses are unchanged.
+
+- **Your current bonus next to the next one.** Each school now shows lines like *Construction
+  Speed: +20% -> +30%* instead of only the next level. In Cheats max it compares with level V.
+- **What each bonus does, in plain words.** Every school has a short *What it does* list, in
+  English, French, German, Polish and Spanish (Russian still shows English).
+- **Progress for each section.** The Show and Hide buttons count the levels you have taken, for
+  example *Show schools: Industry (12/60)*. Hover for every school in the section and its level.
+- **Economy, Army, Air and Navy picks.** Four smaller versions of Author's picks. Each takes six
+  schools to level V in one go, with the same 2,000 political power and 730 day caps, and free
+  and instant in the Cheats modes.
+
+## From v4.9
 
 - **School of Resource Extraction V now also gives +1 oil and +1 rubber**, a small flat bonus
   like the synthetic refinery techs. Levels I to IV are unchanged.

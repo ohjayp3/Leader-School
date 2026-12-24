@@ -11,7 +11,10 @@ bonuses to that spirit.
   button to list its schools right under it, alphabetically. The button turns into **Hide**
   while the section is open.
 - Every school has 5 levels, shown next to its name, for example (III/V). Its description shows
-  what the next level gives (totals at that level) and has its own line of wartime flavour text.
+  your current bonuses beside the next level's (for example +20% -> +30%), explains each bonus in
+  plain words and has its own line of wartime flavour text.
+- Each section's button counts the levels you have taken there, for example (12/60). Its tooltip
+  lists every school in the section with its level.
 - The spirit's description lists every school you've graduated and its level.
 - Five difficulty modes, picked by the host as a game rule (**Institute difficulty**) before the
   game starts:
@@ -24,6 +27,12 @@ bonuses to that spirit.
 - **Author's picks** takes the mod author's usual list of 14 schools to set levels in one go
   (capped at 2,000 political power and 730 days; free and instant in the Cheats modes). While it
   is studied, the penalties of every school it still has to take are added together.
+- **Economy**, **Army**, **Air** and **Navy picks** are smaller versions of it: each takes six
+  schools to level V, with the same caps.
+  - Economy: Urban Planning, Consumer Economy, Construction, Factory Management, Industry, Resource Extraction.
+  - Army: Blitzkrieg, Morale, Army Training, Defensive Warfare, Staff Planning, Supply.
+  - Air: Air Combat, Aircraft Design, Aviation Fuel, Fighter Aces, Flight Safety, Ground Support.
+  - Navy: Fleet Command, Naval Gunnery, Naval Scouting, Naval Engineering, Ship Speed and Repair, Submarine Warfare.
 - The **Unlearn schools** section lets you reset any school to level 0 for 50 political power
   (free in the Cheats modes), so you can change your build mid-game. **Unlearn everything** asks
   you to confirm, then resets all schools for 100 political power. A free **Refresh school
