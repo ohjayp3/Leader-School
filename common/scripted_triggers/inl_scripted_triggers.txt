@@ -2,6 +2,10 @@
 inl_any_school_studying = {
 	OR = {
 		has_decision = inl_usual_schools
+		has_decision = inl_picks_economy
+		has_decision = inl_picks_army
+		has_decision = inl_picks_air
+		has_decision = inl_picks_navy
 		has_decision = inl_aces_school
 		has_decision = inl_adaptability_school
 		has_decision = inl_agents_quantity_school

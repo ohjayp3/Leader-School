@@ -53,6 +53,8 @@ on_actions = {
 					}
 					set_country_flag = inl_shared_buttons_ready
 				}
+				# Saves from an older version: work out section progress and the section picks once
+				inl_progress_refresh = yes
 				# Cheats modes: clear a stuck My usual schools button (a click made before the fix never finished)
 				if = {
 					limit = {

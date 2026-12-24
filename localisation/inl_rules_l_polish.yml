@@ -9,7 +9,7 @@
  INL_OPT_CHEATS:0 "Kody"
  INL_OPT_CHEATS_DESC:0 "Szkoły są darmowe i natychmiastowe, po jednym poziomie."
  INL_OPT_CHEATS_MAX:0 "Kody: maksymalny poziom"
- INL_OPT_CHEATS_MAX_DESC:0 "Szkoły są darmowe, natychmiastowe i od razu dają poziom V."
+ INL_OPT_CHEATS_MAX_DESC:0 "Szkoły są darmowe, natychmiastowe i od razu dają poziom 5."
  inl_messages_turn_on:0 "Komunikaty o ukończeniu: WYŁ. (kliknij, aby włączyć)"
  inl_messages_turn_on_desc:0 "Kliknij, aby dostawać komunikat po każdej ukończonej szkole."
  inl_messages_turn_off:0 "Komunikaty o ukończeniu: WŁ. (kliknij, aby wyłączyć)"
