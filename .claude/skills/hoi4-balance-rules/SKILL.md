@@ -1,10 +1,13 @@
 ---
 name: hoi4-balance-rules
-description: Oli's standing balance rules for the Institute's schools (caps, steps, exceptions, signs, rejected bonus ideas). Use before adding a school, changing any school value, or proposing new bonuses.
+description: Oli's standing balance rules for the Institute's schools (caps, steps, exceptions, signs) and where the ideas list is. Use before adding a school, changing any school value, or proposing new bonuses.
 user-invocable: false
 ---
 
 # Balance rules for the Institute of National Leadership
+
+Players see a school as a **Bureau** and levels as 1 to 5; script names and this file keep `school`
+and `I` to `V`.
 
 These are decisions Oli has made. Follow them unless Oli says otherwise in the current
 conversation, and say so when a change would break one. See every current value with
@@ -47,11 +50,13 @@ read the opposite of how they sound. Check the wiki or game documentation for di
 
 While level N of a school is studied, that level's bonuses apply at half strength the other
 way round (dynamic modifier `inl_study_penalty`). Research slots are never taken away. A new
-school needs its penalty added in `inl_study_penalty_effects.txt`.
+school needs its penalty added in `inl_study_penalty_effects.txt`. After changing any value, run
+`python3 tools/build_menus.py`.
 
-## Ideas Oli has turned down
+## Ideas
 
-Don't propose these again: extra building slots, one-off research boosts,
-one-off command power or political power, cheaper generals, party popularity to stability,
-research sharing, advisor slots, and merging schools together (schools stay separate).
-Still open: Armoured Warfare, Artillery, Infantry and Air Defence schools.
+Read `docs/bureau-ideas.md` before suggesting a new school or bonus. Turned-down ideas may come up
+again, as long as you say they were turned down before.
+
+A merge of schools must make sense (bonuses that belong together) and not be too strong for one
+decision: Oli likes to fine-tune which bonuses to take. Propose it, don't build it unasked.

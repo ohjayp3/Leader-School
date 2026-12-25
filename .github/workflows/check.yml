@@ -2,7 +2,7 @@ name: Check mod
 
 # Runs on every pull request and every push to main.
 # - check_mod: this repo's own quick checks (braces, localisation in all six languages,
-#   UTF-8/BOM, inl_ prefix). Must pass.
+#   names used in texts, UTF-8/BOM, inl_ prefix). Must pass.
 # - CWTools: the standard HOI4 script validator. Knows which effects, triggers and
 #   modifiers exist in the game and in which scope, and comments on the changed lines of a
 #   pull request. Shown as a warning only for now (continue-on-error), because it checks
@@ -37,6 +37,9 @@ jobs:
       - uses: cwtools/cwtools-action@v1.1.0
         with:
           game: hoi4
+          # CW225 and CW226 misfire on valid texts: base game keys missing from the cached game
+          # data, and variables shown with [?name]. check_mod.py checks the mod's own names.
+          suppressedOffenceCategories: '{"failure":["CW225","CW226"],"warning":[],"notice":[]}'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Upload CWTools log

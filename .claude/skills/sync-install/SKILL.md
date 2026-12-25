@@ -1,7 +1,6 @@
 ---
 name: sync-install
-description: Compare Oli's installed copy of the mod with the repo, copy over missing or changed files, and read the game's error.log for problems from the mod.
-disable-model-invocation: true
+description: Compare Oli's installed copy of the mod with the repo, copy over missing or changed files, and read the game's error.log for problems from the mod. Use when Oli reports an in-game bug, or asks to install or update the mod on their PC.
 ---
 
 # Sync the installed mod and check error.log

@@ -89,8 +89,7 @@ as the decision is pressed. Check `error.log` after each new release.
 
 - A custom window with a grid of schools, if the tab still looks plain.
 
-- More schools (#2): Faction Leadership, World Trade, Statecraft, Field Command.
-- Test alongside the big overhaul mods (#5). None are installed so far.
+- New bureaus and bonuses, including turned-down ones: `docs/bureau-ideas.md`.
 
 ## Decisions to keep
 
@@ -98,7 +97,9 @@ as the decision is pressed. Check `error.log` after each new release.
   Keys, flags, effects and code comments keep `school`, so old saves work. Studying and Unlearn keep their names.
 - Players see levels as 1 to 5, never Roman numerals (Oli, 2026-12-24). Flags, effects and text keys
   keep their `_I` to `_V` names, so old saves work.
-- Schools stay separate. No merging.
+- Merging schools is fine only if the bonuses belong together and the result isn't too strong for one
+  decision (Oli, 2026-12-25). Oli likes fine control over which bonuses to take, so when in doubt keep
+  them separate. Propose each merge first; Oli picks.
 - No extra buffs or awards, no AI access, no school limit, no specialisations.
 - One price for every school, no higher tier. Easy, Normal and Realistic share one button per
   school.
