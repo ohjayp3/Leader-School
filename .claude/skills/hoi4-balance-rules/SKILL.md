@@ -6,6 +6,9 @@ user-invocable: false
 
 # Balance rules for the Institute of National Leadership
 
+Players see a school as a **Bureau** and levels as 1 to 5; script names and this file keep `school`
+and `I` to `V`.
+
 These are decisions Oli has made. Follow them unless Oli says otherwise in the current
 conversation, and say so when a change would break one. See every current value with
 `python3 tools/school_values.py`. Internal school names differ from display names
@@ -47,11 +50,14 @@ read the opposite of how they sound. Check the wiki or game documentation for di
 
 While level N of a school is studied, that level's bonuses apply at half strength the other
 way round (dynamic modifier `inl_study_penalty`). Research slots are never taken away. A new
-school needs its penalty added in `inl_study_penalty_effects.txt`.
+school needs its penalty added in `inl_study_penalty_effects.txt`. After changing any value, run
+`python3 tools/build_menus.py`.
 
 ## Ideas Oli has turned down
 
 Don't propose these again: extra building slots, one-off research boosts,
 one-off command power or political power, cheaper generals, party popularity to stability,
 research sharing, advisor slots, and merging schools together (schools stay separate).
-Still open: Armoured Warfare, Artillery, Infantry and Air Defence schools.
+Also turned down (2026-12-24), as new schools: Armoured Warfare, Artillery, Infantry, Air Defence,
+World Trade, Encirclement and survival, Destroyers and anti-submarine, War Economy.
+Ideas Oli hasn't ruled on are in `PLAN.md`.

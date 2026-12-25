@@ -25,6 +25,16 @@ look for:
 - Script files (`.txt`) are UTF-8 with LF line endings. (`inl_decisions.txt`
   used a legacy encoding and CRLF before v4.5; that is no longer true.)
 
+- Player texts (localisation values) say "Bureau", never "School", and show
+  levels as 1 to 5, never Roman numerals. Script names, keys and flags keep
+  `school` and `_I` to `_V` so old saves work: don't flag those.
+- Changed bonuses, level texts, study penalties or picks need
+  `python3 tools/build_menus.py` run and its output committed, and the
+  hand-written `localisation/inl_about_l_*.yml` updated to match.
+
+If the game isn't installed where you run (cloud sessions), use the HOI4 wiki
+instead of its documentation folder and say so.
+
 Start by running `python3 tools/check_mod.py`: it already checks braces,
-localisation keys in all six languages, BOMs and the `inl` prefix, so spend
-the review on what it can't see.
+localisation keys in all six languages, references from texts to `inl` names,
+BOMs and the `inl` prefix, so spend the review on what it can't see.

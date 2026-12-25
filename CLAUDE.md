@@ -14,7 +14,8 @@
   on_actions, game rules), `events/`, `localisation/`, `interface/`, `gfx/`. Every name uses
   the `inl` prefix.
 - What scripts, keys and these docs call a school is shown to players as a **Bureau** (since v4.12).
-  Player texts never say school; script names keep it so old saves work.
+  Player texts never say school, and show levels as 1 to 5; script names keep `school` and `_I` to
+  `_V` so old saves work.
 - Localisation ships in six languages: english, french, german, polish, russian, spanish.
 - Targets HOI4 `1.20.*` (`supported_version` in `descriptor.mod`).
 
@@ -53,10 +54,12 @@ Write a new handover file before the release is finished:
 ## Automations in this repo
 
 - `tools/check_mod.py`: quick checks (braces, UTF-8, localisation keys in all six languages,
-  BOM and `l_<lang>:` header, `inl` prefix). A hook in `.claude/settings.json` runs it after
-  every edit to a `.txt`, `.yml` or `.gfx` file; CI runs it on every PR.
+  BOM and `l_<lang>:` header, `inl` names used in texts, `inl` prefix). Hooks in
+  `.claude/settings.json` run it after every Edit or Write to a `.txt`, `.yml` or `.gfx` file and
+  again before a session finishes (which catches shell edits); CI runs it on every PR.
 - `.github/workflows/check.yml`: the check above plus CWTools, which comments on lines that
-  use unknown effects, triggers or modifiers (warning only for now).
+  use unknown effects, triggers or modifiers (warning only for now). Two codes that misfire on
+  valid texts are switched off.
 - Stop hook: won't let a session finish while `descriptor.mod`'s version has no handover
   file or `RELEASE_NOTES.md` section.
 - `tools/build_menus.py`: writes the "now -> next" lines, section progress and the Economy, Army,

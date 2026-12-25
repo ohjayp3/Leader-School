@@ -7,6 +7,7 @@ Catches the mistakes that have bitten this mod before, without the game installe
 - localisation files that are not UTF-8 with BOM, have the wrong l_<lang>: header,
   or have key lines not indented under it
 - localisation keys missing from (or duplicated in) any of the six languages
+- texts that use an inl_ name that doesn't exist: $key$, [scripted_loc] or [?variable]
 - names without the inl_ prefix: mod files, and the top-level and decision names
   in script files
 
@@ -27,6 +28,7 @@ MOD_DIRS = ["common", "events", "interface", "localisation", "gfx"]
 ALLOWED_TOP_LEVEL = {"country_event", "news_event", "state_event", "unit_leader_event",
                      "operative_leader_event", "defined_text", "on_actions", "spriteTypes",
                      "add_namespace"}
+LOC_KEYS = {}  # language -> every localisation key, filled as needed
 KEY_LINE = re.compile(r'^(\s*)([A-Za-z0-9_.\-]+):\d*\s*"')
 
 
@@ -123,6 +125,33 @@ def check_localisation(path, rel, problems, keys_by_base):
     keys_by_base.setdefault(base, {})[lang] = set(keys)
 
 
+def check_text_references(root, problems):
+    """Every inl_ name used inside a text must be defined somewhere in the mod."""
+    script = "\n".join(re.sub(r"#.*", "", p.read_text(encoding="utf-8-sig", errors="replace"))
+                       for p in sorted((root / "common").rglob("*.txt")))
+    scripted_loc = set(re.findall(r"defined_text\s*=\s*\{\s*name\s*=\s*(\w+)", script))
+    variables = set(re.findall(r"(?:set_variable|set_temp_variable|add_to_variable)\s*=\s*\{\s*"
+                               r"(?:var\s*=\s*)?(\w+)", script))
+    for p in sorted((root / "localisation").rglob("*.yml")):
+        text = p.read_text(encoding="utf-8-sig", errors="replace")
+        lang = p.stem.rsplit("_l_", 1)[-1]
+        keys = LOC_KEYS.get(lang)
+        if keys is None:
+            keys = LOC_KEYS[lang] = {
+                m.group(2) for q in (root / "localisation").rglob(f"*_l_{lang}.yml")
+                for m in map(KEY_LINE.match, q.read_text(encoding="utf-8-sig", errors="replace").splitlines())
+                if m}
+        for n, line in enumerate(text.splitlines(), 1):
+            if line.lstrip().startswith("#"):
+                continue
+            for pattern, known, what in (
+                    (r"\$(inl_\w+)(?:\|[^$]*)?\$", keys, "text key"),
+                    (r"\[(?:\w+\.)*(inl_\w+)\]", scripted_loc, "scripted localisation"),
+                    (r"\[\?(?:\w+\.)*(inl_\w+)", variables, "variable")):
+                for name in sorted(set(re.findall(pattern, line)) - known):
+                    problems.append(f"{p.relative_to(root)}:{n}: uses {what} '{name}', which is not defined")
+
+
 def main():
     root = Path(sys.argv[1] if len(sys.argv) > 1 else Path(__file__).resolve().parent.parent)
     problems = []
@@ -151,6 +180,8 @@ def main():
             if missing:
                 shown = ", ".join(missing[:5]) + (f" and {len(missing) - 5} more" if len(missing) > 5 else "")
                 problems.append(f"localisation/{base}_l_{lang}.yml: missing {shown}")
+
+    check_text_references(root, problems)
 
     for line in problems:
         print(line)

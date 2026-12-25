@@ -1,7 +1,6 @@
 ---
 name: release
 description: Prepare a new release of the Institute of National Leadership (version, release notes, handover, checks, pull request) and hand over to Oli to publish it. Use only when Oli asks to release.
-disable-model-invocation: true
 argument-hint: "[version, e.g. 5.0]"
 ---
 
@@ -45,12 +44,16 @@ On a new branch, never on `main`:
 ## 4. Check it
 
 ```bash
+python3 tools/build_menus.py
 python3 tools/check_mod.py
 git diff --stat origin/main
 git status --short --ignored
 ```
 
+- `build_menus.py` rewrites the generated tooltips and menus: commit whatever it changes, or CI
+  fails. If bonuses changed, also update `localisation/inl_about_l_*.yml` by hand.
 - `check_mod.py` must pass.
+- Player texts say Bureau, never School, and show levels as 1 to 5.
 - No file that should ship may show as ignored (`!!`) in the last command.
 - If any school value changed, run the `balance-auditor` agent. If any script changed, run
   `code-reviewer`. Skip both for text-only releases.
