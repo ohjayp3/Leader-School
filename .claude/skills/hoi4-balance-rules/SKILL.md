@@ -1,6 +1,6 @@
 ---
 name: hoi4-balance-rules
-description: Oli's standing balance rules for the Institute's schools (caps, steps, exceptions, signs, rejected bonus ideas). Use before adding a school, changing any school value, or proposing new bonuses.
+description: Oli's standing balance rules for the Institute's schools (caps, steps, exceptions, signs) and where the ideas list is. Use before adding a school, changing any school value, or proposing new bonuses.
 user-invocable: false
 ---
 
@@ -53,11 +53,7 @@ way round (dynamic modifier `inl_study_penalty`). Research slots are never taken
 school needs its penalty added in `inl_study_penalty_effects.txt`. After changing any value, run
 `python3 tools/build_menus.py`.
 
-## Ideas Oli has turned down
+## Ideas
 
-Don't propose these again: extra building slots, one-off research boosts,
-one-off command power or political power, cheaper generals, party popularity to stability,
-research sharing, advisor slots, and merging schools together (schools stay separate).
-Also turned down (2026-12-24), as new schools: Armoured Warfare, Artillery, Infantry, Air Defence,
-World Trade, Encirclement and survival, Destroyers and anti-submarine, War Economy.
-Ideas Oli hasn't ruled on are in `PLAN.md`.
+Read `docs/bureau-ideas.md` before suggesting a new school or bonus. Turned-down ideas may come up
+again, as long as you say they were turned down before. Merging schools stays off the table.

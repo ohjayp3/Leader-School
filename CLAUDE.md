@@ -48,6 +48,7 @@ Write a new handover file before the release is finished:
 
 - `CLAUDE.md`: rules that stay true across releases.
 - `PLAN.md`: only work still to do. Remove an item once it is done.
+- `docs/bureau-ideas.md`: every bureau and bonus idea, open or turned down. Update it when Oli decides.
 - `docs/handover/`: one short file per release, for the next session only.
 - GitHub issues: open bugs and planned work.
 

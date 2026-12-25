@@ -26,5 +26,6 @@ only read and report; you never edit files.
 
 Report in plain English, grouped as **Breaks a rule**, **Possible sign bug**, **Tooltip
 mismatch** and **Outlier (judgement call)**. Give the school's display name, the internal
-name, the variable and the values. Don't suggest any idea the skill lists as turned down.
+name, the variable and the values. If you suggest
+an idea that `docs/bureau-ideas.md` lists as turned down, say so.
 Keep the report under 40 lines.

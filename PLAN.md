@@ -89,8 +89,7 @@ as the decision is pressed. Check `error.log` after each new release.
 
 - A custom window with a grid of schools, if the tab still looks plain.
 
-- More schools (#2): Faction Leadership, Statecraft, Field Command. Oli turned down World Trade and
-  the unit-type schools on 2026-12-24.
+- New bureaus and bonuses, including turned-down ones: `docs/bureau-ideas.md`.
 
 ## Decisions to keep
 
