@@ -14,6 +14,11 @@ as the decision is pressed. Check `error.log` after each new release.
 - Content left over from the original mod: Army Training also gives air and navy experience;
   Recycling includes a lack-of-resources production penalty.
 
+## To check (next release)
+
+- Industrial Expansion: convert all of a state's civilian factories to military, then unlearn. The
+  state's factory total and slots go back to what they were before the bureau (#34).
+
 ## To check (v4.14)
 
 - The game rules screen shows an "Institute of National Leadership" heading with only Institute
