@@ -3954,7 +3954,9 @@ inl_give_industry_mil = {
 	}
 }
 
-# State scope: take back the factories the school put here, and their slots.
+# State scope: take back the factories the school put here, and their slots. The player can convert
+# civilian and military factories into each other, so when a state has run out of one type, the
+# other is taken instead. Dockyards can't be converted.
 inl_take_industry_dock = {
 	while_loop_effect = {
 		limit = { check_variable = { inl_ind_dock > 0 } }
@@ -3974,6 +3976,10 @@ inl_take_industry_civ = {
 			limit = { industrial_complex > 0 }
 			remove_building = { type = industrial_complex level = 1 }
 		}
+		else_if = {
+			limit = { arms_factory > 0 }
+			remove_building = { type = arms_factory level = 1 }
+		}
 		add_extra_state_shared_building_slots = -1
 		subtract_from_variable = { inl_ind_civ = 1 }
 	}
@@ -3985,6 +3991,10 @@ inl_take_industry_mil = {
 		if = {
 			limit = { arms_factory > 0 }
 			remove_building = { type = arms_factory level = 1 }
+		}
+		else_if = {
+			limit = { industrial_complex > 0 }
+			remove_building = { type = industrial_complex level = 1 }
 		}
 		add_extra_state_shared_building_slots = -1
 		subtract_from_variable = { inl_ind_mil = 1 }
