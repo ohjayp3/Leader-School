@@ -30,6 +30,15 @@ When Oli picks an idea, move it to `PLAN.md`. When Oli turns one down, move it t
 - Research sharing
 - Advisor slots
 
+## Merging bureaus
+
+Open to it since 2026-12-25 if the bonuses belong together and the merged bureau isn't too strong for
+one decision. Oli likes fine control, so small, closely related bureaus are the best candidates.
+
+- Turned down on 2026-12-19: Public Order + National Security + National Resilience, and
+  Population + Mobilization, because Oli wants a separate decision for each kind of bonus
+  (stability and war support, for example).
+
 ## Turned down, then picked
 
 - Free factories: turned down at first, built as Industrial Expansion in v4.11.

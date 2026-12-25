@@ -56,4 +56,7 @@ school needs its penalty added in `inl_study_penalty_effects.txt`. After changin
 ## Ideas
 
 Read `docs/bureau-ideas.md` before suggesting a new school or bonus. Turned-down ideas may come up
-again, as long as you say they were turned down before. Merging schools stays off the table.
+again, as long as you say they were turned down before.
+
+A merge of schools must make sense (bonuses that belong together) and not be too strong for one
+decision: Oli likes to fine-tune which bonuses to take. Propose it, don't build it unasked.
